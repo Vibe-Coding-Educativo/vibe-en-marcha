@@ -69,10 +69,15 @@ SUELO = {1: "M0 311C20 306 34 304 60 304H215C250 304 268 303 300 298", 2: "M0 29
 BAJA = {1: 0, 2: 38, 3: 80, 4: 128}
 
 
+# En pantallas anchas y bajas el camino no ocupa todo el ancho: el suelo sigue por los dos lados
+ANTES, DESPUES = {1: "M-1800 314C-500 314 -50 319 0 311"}, {4: "C345 283 420 285 2100 285"}
+
+
 def suelo(n):
-    d = SUELO[n]
-    senda = d.replace("M0", "M-4")
-    return (f'<path d="{d}V361H0z" style="fill:var(--t)"/>' + ll(d, I, 4)
+    d = ANTES[n] + SUELO[n].removeprefix("M0 311") if n in ANTES else SUELO[n] + DESPUES.get(n, "")
+    x = d[1:].split()[0]
+    senda = d.replace("M0", "M-4", 1)
+    return (f'<path d="{d}V361H{x}z" style="fill:var(--t)"/>' + ll(d, I, 4)
             + f'<path d="{senda}" transform="translate(0 15)" fill="none" stroke="{W}" stroke-opacity=".6" stroke-width="7" stroke-dasharray="15 12"/>')
 
 
