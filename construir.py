@@ -63,6 +63,7 @@ def icono(n):
 def pandoc(md):
     h = subprocess.run(["pandoc", "-f", "markdown-auto_identifiers", "-t", "html5", "--wrap=none"], input=md,
                        capture_output=True, text=True, check=True).stdout.strip()
+    h = re.sub(r'<tr class="(?:header|odd|even)">', "<tr>", h)     # las versiones antiguas de pandoc las añaden
     h = re.sub(r'href="ayuda:([a-z]+)"', r'class="termino" href="ayuda.html#\1" data-ayuda="\1"', h)
     return re.sub(r'<a href="(https?://[^"]+)"', r'<a target="_blank" rel="noopener" href="\1"', h)
 
