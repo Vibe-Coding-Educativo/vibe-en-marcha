@@ -11,6 +11,7 @@
 - **Si algo falla**: los casos salen de las consultas reales del grupo; los nuevos se añaden cuando se repiten allí.
 - **Orientar**: una persona nueva tiene que saber qué paso es el suyo (portada y primera línea de cada paso) y qué hacer al terminar. Los programas se citan como ejemplos, sin dar a entender que son los únicos.
 - **Aspecto** (ADR 5): cada página, con su color y su dibujo de `recursos/dibujos/`. El camino de la portada se genera con `python3 herramientas/camino.py`; el suelo de una parada empieza donde acaba el de la anterior. Las infografías son HTML (`{{info:x}}`, en `construir.py`), nunca imágenes con texto. El escudo del grupo es el de su web.
+- **Menú** (`MENU` en `construir.py`): barra propia bajo el título; los pasos, con número y color, unidos como en el camino, y las secciones, botones con icono. Tiene que caber en una fila desde 1200 px en los cinco idiomas; por debajo se desliza.
 - **Grupo de Telegram**: cabecera, franja final (`grupo()`) y pie de todas las páginas.
 - **Público universal**: ni cursos ni instituciones de un país; edades («alumnado de 11 años»).
 - **Redacción**: impersonal, sin tutear; los prompts sí tutean a la IA. Se dice «prompt» y «paso» para las herramientas; «nivel», solo para el MIAE. Las siglas, desarrolladas la primera vez en cada página.

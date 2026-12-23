@@ -33,14 +33,10 @@ h1 { font-size: clamp(1.7rem, 1.2rem + 2.2vw, 2.7rem); letter-spacing: -.02em; m
 .entrada { max-width: 60ch; margin: .7rem 0 0; color: var(--suave); font-size: 1.08rem; }
 
 header { position: sticky; top: 0; z-index: 5; background: var(--papel); border-bottom: 1px solid var(--raya); }
-header .ancho { display: flex; align-items: center; gap: .4rem 1.4rem; min-height: 3.4rem; }
+header > .ancho { display: flex; align-items: center; gap: .4rem 1.4rem; min-height: 3.4rem; }
 .sitio { display: flex; align-items: center; gap: .55rem; color: var(--tinta); font-weight: 700; text-decoration: none; margin-right: auto; }
 .sitio img { border-radius: 7px; }
-nav { display: flex; gap: 1.2rem; }
 
-nav a, nav span { color: var(--tinta); white-space: nowrap; text-decoration: none; padding: .4rem 0; border-bottom: 3px solid transparent; }
-nav > span { color: var(--suave); cursor: default; } nav a .pal { padding: 0; border: 0; }
-nav a:hover { border-color: var(--raya); } nav a[aria-current] { border-color: var(--paso); font-weight: 700; }
 .utiles { display: flex; gap: .4rem; }
 .abre-ayuda, .tema { font: inherit; display: inline-flex; align-items: center; min-height: 2.3rem; padding: .2rem .8rem; border: 1px solid var(--raya); border-radius: 6px; background: var(--hoja); color: var(--tinta); text-decoration: none; cursor: pointer; }
 .tema { display: none; padding: .2rem .55rem; } .js .tema { display: inline-flex; }
@@ -169,14 +165,11 @@ dialog[open] { animation: entra .22s ease; } dialog.sale { animation: sale .2s e
 @keyframes entra { from { transform: translateX(var(--lado)); opacity: 0; } } @keyframes sale { to { transform: translateX(var(--lado)); opacity: 0; } } @keyframes crece { from { transform: scale(.7); opacity: 0; } } @keyframes vela { from { opacity: 0; } }
 
 footer { border-top: 1px solid var(--raya); color: var(--suave); font-size: .92rem; }
-@media (max-width: 40rem) { header .ancho { flex-wrap: wrap; row-gap: 0; padding-block: .4rem 0; } nav { order: 3; width: 100%; flex-wrap: wrap; gap: 0 1rem; font-size: .95rem; } .sitio { font-size: .98rem; flex: 1; min-width: 0; } .pasos > li { padding-left: 0; } .pasos > li::before { position: static; margin-bottom: .5rem; } .pasos > li:not(:last-child)::after { display: none; } .selector label { flex: 1 1 auto; } details > div { padding-left: .2rem; } }
+@media (max-width: 40rem) { header > .ancho { padding-block: .4rem; } .sitio { font-size: .98rem; flex: 1; min-width: 0; } .pasos > li { padding-left: 0; } .pasos > li::before { position: static; margin-bottom: .5rem; } .pasos > li:not(:last-child)::after { display: none; } .selector label { flex: 1 1 auto; } details > div { padding-left: .2rem; } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after, ::backdrop { animation: none !important; transition: none !important; } }
 
-/* En el móvil, «Paso 1 2 3 4»: la palabra sigue estando para los lectores de pantalla */
-@media (max-width: 40rem) { nav .pal:not(.una) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } nav { column-gap: .75rem !important; } nav a { min-width: 1.2rem; text-align: center; } }
 
-/* Las diez secciones, según el idioma, no caben junto al título hasta los 106rem: el menú baja a su fila */
-@media (min-width: 40.01rem) and (max-width: 106rem) { header .ancho { flex-wrap: wrap; row-gap: 0; padding-block: .4rem 0; } nav { order: 3; width: 100%; flex-wrap: wrap; gap: 0 1.2rem; } }
+@media (min-width: 40.01rem) { .sitio { white-space: nowrap; } }
 
 .niveles { list-style: none; padding: 0; margin: 0 0 1.4rem; max-width: 72ch; } .niveles li { position: relative; padding: .6rem 0 .6rem 7.6rem; border-bottom: 1px solid var(--raya); } .niveles span { display: block; color: var(--suave); }
 .declarar { flex-wrap: wrap; } .declarar label { flex: 1 1 14rem; } .declarar select { width: 100%; font: inherit; color: var(--tinta); background: var(--hoja); border: 2px solid var(--paso); border-radius: 6px; padding: .45rem .5rem; }
@@ -185,8 +178,6 @@ footer { border-top: 1px solid var(--raya); color: var(--suave); font-size: .92r
 .idiomas summary { display: flex; align-items: center; gap: .3rem; list-style: none; padding: .45rem .6rem; border: 1px solid var(--raya); border-radius: 8px; background: var(--hoja); cursor: pointer; font-weight: 400; text-transform: uppercase; font-size: .9rem; min-height: 2.5rem; } .idiomas summary::-webkit-details-marker { display: none; } .idiomas summary::before { content: none; }
 .idiomas > div { position: absolute; right: 0; top: calc(100% + .3rem); z-index: 20; min-width: 9rem; padding: .3rem; background: var(--hoja); border: 1px solid var(--raya); border-radius: 8px; box-shadow: 0 6px 20px rgb(0 0 0 / .18); } .idiomas > div a { display: block; padding: .5rem .7rem; color: var(--tinta); text-decoration: none; border-radius: 6px; } .idiomas > div a:hover { background: var(--raya); } .idiomas > div a[aria-current] { font-weight: 700; }
 @media (max-width: 47.99rem) { .sistemas td:nth-child(n)[data-t]:not([data-t=""])::before { content: attr(data-t) ": "; color: var(--suave); } }
-/* En el móvil, el menú es una fila que se desliza: en varias taparía un cuarto de la pantalla al quedarse arriba */
-@media (max-width: 40rem) { nav { flex-wrap: nowrap !important; overflow-x: auto; scrollbar-width: none; margin-inline: -1rem; padding-inline: 1rem; width: calc(100% + 2rem) !important; mask-image: linear-gradient(90deg, transparent 0, #000 1rem, #000 calc(100% - 2.2rem), transparent); } nav::-webkit-scrollbar { display: none; } nav a { white-space: nowrap; flex: none; } }
 .escala { position: absolute; left: 0; top: .95rem; width: 6.5rem; height: .85rem; border-radius: 4px; background: linear-gradient(90deg, var(--c0) calc(var(--n) * 20%), var(--t0) 0); mask: repeating-linear-gradient(90deg, #000 0 calc(20% - 3px), transparent 0 20%); }
 @media (max-width: 40rem) { .niveles li { padding-left: 0; } .escala { position: static; display: block; margin-bottom: .35rem; } }
 /* Los tres resultados de la VCER se distinguen de un vistazo */
@@ -201,4 +192,21 @@ footer { border-top: 1px solid var(--raya); color: var(--suave); font-size: .92r
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .astro { background: #f4edd2; box-shadow: none; mask: radial-gradient(circle at 72% 34%, transparent 46%, #000 47%); } :root:not([data-theme=light]) .eleccion::before { content: ""; position: absolute; inset: 0 0 45%; background: radial-gradient(circle, #fff 0 1.3px, transparent 1.8px) 0 0 / 97px 83px, radial-gradient(circle, #ffeebb 0 1px, transparent 1.6px) 31px 47px / 139px 127px, radial-gradient(circle, #fff 0 .8px, transparent 1.4px) 73px 11px / 61px 109px; mask: radial-gradient(ellipse 46rem 11rem at 22rem 5rem, transparent 92%, #000); } }
 @media (max-width: 40rem) { .idiomas summary .icono { display: none; } .utiles { gap: .3rem; } .sitio { font-size: .95rem; line-height: 1.15; } }
 .franja .ancho > div { min-width: 0; } @media (max-width: 40rem) { .franja h1 { hyphens: auto; } .franja .dibujo { width: 5.6rem; } }
-html { scroll-padding-top: 6.6rem; }
+html { scroll-padding-top: 7.8rem; }
+@media (max-width: 24rem) { .sitio img { display: none; } .sitio { font-size: .9rem; } }
+
+/* Menú: una barra propia. Los pasos, con su número y su color, unidos como en el camino; las secciones, botones con icono */
+header { border-bottom: 0; } nav { background: var(--barra); border-block: 1px solid var(--raya); }
+:root { --barra: #e3edf2; } :root[data-theme=dark] { --barra: #22323c; } @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) { --barra: #22323c; } }
+nav .ancho { display: flex; align-items: center; gap: .4rem 1.3rem; padding-block: .4rem; } nav ul { display: flex; align-items: center; list-style: none; margin: 0; padding: 0; } nav li { margin: 0; }
+nav a { display: flex; align-items: center; justify-content: center; min-height: 2.3rem; color: var(--tinta); text-decoration: none; white-space: nowrap; border: 2px solid transparent; transition: background-color .2s, border-color .2s, color .2s; }
+.n-pasos > li:first-child { font-weight: 700; margin-right: .55rem; } .n-pasos li + li + li { display: flex; align-items: center; } .n-pasos li + li + li::before { content: ""; width: .7rem; border-top: 3px dotted var(--suave); }
+.n-pasos a { width: 2.3rem; border-radius: 50%; font-weight: 700; background: var(--t); border-color: var(--c); } .n-pasos a:hover, .n-pasos a[aria-current] { background: var(--c); color: var(--sobre); }
+.n-pasos .p1 { --c: var(--c1); --t: var(--t1); } .n-pasos .p2 { --c: var(--c2); --t: var(--t2); } .n-pasos .p3 { --c: var(--c3); --t: var(--t3); } .n-pasos .p4 { --c: var(--c4); --t: var(--t4); }
+.n-pasos a[aria-current] { box-shadow: 0 0 0 2px var(--barra), 0 0 0 4px var(--c); }
+.n-mas { flex: 1; gap: .45rem; } .n-mas li { flex: 1 1 auto; } .n-mas a { gap: .4rem; padding: 0 .65rem; border-radius: 8px; background: var(--hoja); border-color: var(--raya); font-size: .97rem; } .n-mas .icono { width: 1.1rem; height: 1.1rem; color: var(--c0); flex: none; }
+.n-mas a:hover { border-color: var(--c0); } .n-mas a[aria-current] { background: var(--c0); border-color: var(--c0); color: var(--sobre); font-weight: 700; } .n-mas a[aria-current] .icono { color: inherit; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+/* Si no cabe, la barra se desliza y se difumina por el lado donde sigue */
+@media (max-width: 74rem) { nav .ancho { overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(90deg, #000 calc(100% - 2.5rem), transparent); } nav .ancho::-webkit-scrollbar { display: none; } nav ul { flex: none; } nav .ancho.fin { mask-image: none; } }
+@media (max-width: 40rem) { nav .ancho { gap: 1rem; } nav a { min-height: 2.2rem; } .n-pasos a { width: 2.2rem; } }

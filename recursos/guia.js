@@ -18,8 +18,12 @@
     // Declaración del MIAE: el nivel elegido entra en la frase
     const niv = $('select[data-nivel]');
     if (niv) niv.onchange = () => { const m = $('mark[data-campo=nivel]'); m.textContent = m.dataset.plantilla.replace('{n}', niv.value).replace('{nombre}', niv.selectedOptions[0].dataset.nombre); };
-    const nav = $('header nav'), aqui = nav && $('[aria-current]', nav);
-    if (aqui) nav.scrollLeft = aqui.offsetLeft - nav.offsetLeft - (nav.clientWidth - aqui.offsetWidth) / 2;
+    const nav = $('nav .ancho'), aqui = nav && $('[aria-current]', nav);
+    if (nav) {
+      if (aqui) { const n = nav.getBoundingClientRect(), a = aqui.getBoundingClientRect(); if (a.right > n.right - 40) nav.scrollLeft = a.left - n.left - (n.width - a.width) / 2; }
+      const fin = () => nav.classList.toggle('fin', nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4);
+      nav.addEventListener('scroll', fin, { passive: true }); addEventListener('resize', fin); fin();
+    }
     const idi = $('.idiomas');
     if (idi) { document.addEventListener('click', e => { if (!idi.contains(e.target)) idi.open = false; }); idi.addEventListener('keydown', e => { if (e.key === 'Escape') { idi.open = false; $('summary', idi).focus(); } }); }
 

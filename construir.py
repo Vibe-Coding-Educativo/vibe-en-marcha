@@ -330,10 +330,15 @@ def fichas():
     return [(k.strip(), t.strip(), pandoc(c)) for k, t, c in re.findall(r"^## (\S+) \| (.+?)\n(.*?)(?=^## |\Z)", md, re.M | re.S)]
 
 
+MENU = [("ideas", "lightbulb", "Ideas"), ("sistemas", "layout-grid", "Sistemas"), ("evaluar", "clipboard-check", "Evaluar"),
+        ("publicar", "globe", "Publicar"), ("buenas-practicas", "thumbs-up", "Buenas prácticas"), ("si-algo-falla", "wrench", "Si algo falla")]
+
+
 def marco(archivo, titulo, contenido, paso=0):
-    nav = ([(u, f'<span class="pal{" una" if n == 1 else ""}">{T("Paso")} </span>{n}') for n, *_, u in PASOS]
-           + [(u, T(n)) for u, n in (("ideas.html", "Ideas"), ("sistemas.html", "Sistemas"), ("evaluar.html", "Evaluar"), ("publicar.html", "Publicar"), ("buenas-practicas.html", "Buenas prácticas"), ("si-algo-falla.html", "Si algo falla"))])
-    enl = "".join(f'<a href="{a}"{" aria-current=page" if a == archivo or (a, archivo) == ("publicar.html", "github.html") else ""}>{n}</a>' if a else f'<span title="{T("En preparación")}">{n}</span>' for a, n in nav)
+    aqui = lambda u: " aria-current=page" if u == archivo or (u, archivo) == ("publicar.html", "github.html") else ""
+    pasos = "".join(f'<li><a class="p{n}" href="{u}"{aqui(u)}><span class="oculto">{T("Paso")} </span>{n}</a></li>' for n, *_, u in PASOS)
+    secciones = "".join(f'<li><a href="{u}.html"{aqui(u + ".html")}>{icono(i)}{T(n)}</a></li>' for u, i, n in MENU)
+    enl = f'<ul class="n-pasos"><li aria-hidden="true">{T("Paso")}</li>{pasos}</ul><ul class="n-mas">{secciones}</ul>'
     ay = "".join(f'<details data-ficha="{k}"><summary>{e(t)}</summary><div>{c}</div></details>' for k, t, c in fichas())
     f = "" if archivo == "index.html" else archivo
     alternos = "\n".join(f'<link rel="alternate" hreflang="{k}" href="{WEB}{k}/{f}">' for k in LISTOS)
@@ -363,10 +368,9 @@ def marco(archivo, titulo, contenido, paso=0):
 <a class="saltar" href="#contenido">{T("Saltar al contenido")}</a>
 <header><div class="ancho">
 <a class="sitio" href="./"><img src="../recursos/logo.svg" alt="" width="30" height="30"><span>{NOMBRE}</span></a>
-<nav aria-label="{T("Secciones")}">{enl}</nav>
 <div class="utiles"><a class="al-grupo" target="_blank" rel="noopener" href="{GRUPO}" title="{T("El grupo de Telegram")}">{icono("send")}<span>{T("Grupo")}</span></a>{idiomas}<a class="abre-ayuda" href="ayuda.html" title="{T("Ayuda")}">{icono("circle-help")}<span>{T("Ayuda")}</span></a>
 <button type="button" class="tema" aria-label="{T("Cambiar entre tema claro y oscuro")}" title="{T("Cambiar entre tema claro y oscuro")}">{icono("moon")}{icono("sun")}</button></div>
-</div></header>
+</div><nav aria-label="{T("Secciones")}"><div class="ancho">{enl}</div></nav></header>
 <main id="contenido">
 {contenido}
 {grupo()}
