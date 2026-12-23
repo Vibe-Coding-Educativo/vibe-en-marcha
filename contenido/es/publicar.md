@@ -16,14 +16,26 @@ Hay muchos más, como [Codeberg Pages](https://codeberg.page), de una asociació
 
 {{boton:Publicar con GitHub, con ayuda de la IA|github.html}}
 
+## Privacidad y control {#privacidad}
+
+Una aplicación publicada queda en manos de la empresa o la institución que gestiona el sitio. **Si no envía datos personales, el riesgo es pequeño. Si envía nombres, respuestas o notas a un servidor, tiene que ser uno autorizado por el centro**, nunca una web cualquiera.
+
+- **Enlace del chatbot o de la web donde se ha creado.** Es donde menos control se tiene: la empresa decide cuánto tiempo funciona y qué personas pueden abrirlo. Si pide una cuenta, sabe además quién entra. Si la aplicación utiliza IA, también recibe lo que se escribe en ella.
+- **Aula virtual.** Es donde más control hay, siempre que la gestione el centro o la administración educativa: los datos se quedan allí y solo entran las personas autorizadas.
+- **GitHub Pages, Netlify y Cloudflare Pages.** Son de empresas estadounidenses; GitHub pertenece a Microsoft. El alumnado no tiene que registrarse, pero la empresa recibe la dirección IP de cada visita, y [GitHub la guarda por seguridad](https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages). Cualquiera puede copiar lo que se publica, y al borrarlo no desaparecen esas copias.
+- **Codeberg Pages.** Es de una asociación alemana, que [recorta la dirección IP](https://codeberg.org/codeberg/org/src/branch/main/PrivacyPolicy.md) en sus registros. También es público.
+- **Visor Web-ZIP.** El archivo sigue en la nube donde se ha subido, que recibe cada visita. Su dirección puede pasar además por servicios intermedios, así que no debe contener datos personales.
+
+**Para no depender de ningún sitio, conviene guardar siempre una copia de los archivos en el ordenador.** Si la empresa cambia las condiciones o cierra, la aplicación se puede llevar a otro lugar.
+
+La propia aplicación también puede enviar datos sin que se note, por ejemplo al cargar tipos de letra, vídeos o contadores de otras webs. Antes de publicarla, se le pide a la IA que lo revise:
+
+{{prompt:revisar-privacidad}}
+
 ## Antes de dar el enlace
 
 ::: plegado Comprobar que se abre fuera de la propia cuenta
 Se abre el enlace en una ventana privada del navegador y en un móvil. Si pide iniciar sesión, el alumnado también tendrá que hacerlo.
-:::
-
-::: plegado Revisar que no haya datos personales ni claves
-{{prompt:revisar-privacidad}}
 :::
 
 ::: plegado Añadir la licencia y el uso de IA

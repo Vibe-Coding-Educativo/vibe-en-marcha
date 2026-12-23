@@ -16,14 +16,26 @@ N'hi ha molts més, com [Codeberg Pages](https://codeberg.page), d'una associaci
 
 {{boton:Publicar amb GitHub, amb ajuda de la IA|github.html}}
 
+## Privacitat i control {#privacidad}
+
+Una aplicació publicada queda en mans de l'empresa o la institució que gestiona el lloc. **Si no envia dades personals, el risc és petit. Si envia noms, respostes o notes a un servidor, ha de ser un d'autoritzat pel centre**, mai una web qualsevol.
+
+- **Enllaç del xatbot o de la web on s'ha creat.** És on es té menys control: l'empresa decideix quant de temps funciona i quines persones el poden obrir. Si demana un compte, a més sap qui hi entra. Si l'aplicació utilitza IA, també rep el que s'hi escriu.
+- **Aula virtual.** És on hi ha més control, sempre que la gestioni el centre o l'administració educativa: les dades es queden allà i només hi entren les persones autoritzades.
+- **GitHub Pages, Netlify i Cloudflare Pages.** Són d'empreses estatunidenques; GitHub pertany a Microsoft. L'alumnat no s'ha de registrar, però l'empresa rep l'adreça IP de cada visita, i [GitHub la desa per seguretat](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). Qualsevol persona pot copiar el que es publica, i en esborrar-ho no desapareixen aquestes còpies.
+- **Codeberg Pages.** És d'una associació alemanya, que [retalla l'adreça IP](https://codeberg.org/codeberg/org/src/branch/main/PrivacyPolicy.md) als seus registres. També és públic.
+- **Visor Web-ZIP.** El fitxer continua al núvol on s'ha pujat, que rep cada visita. A més, la seva adreça pot passar per serveis intermedis, de manera que no ha de contenir dades personals.
+
+**Per no dependre de cap lloc, convé desar sempre una còpia dels fitxers a l'ordinador.** Si l'empresa canvia les condicions o tanca, l'aplicació es pot portar a un altre lloc.
+
+La mateixa aplicació també pot enviar dades sense que es noti, per exemple en carregar tipus de lletra, vídeos o comptadors d'altres webs. Abans de publicar-la, es demana a la IA que ho revisi:
+
+{{prompt:revisar-privacidad}}
+
 ## Abans de donar l'enllaç
 
 ::: plegado Comprovar que s'obre fora del compte propi
 S'obre l'enllaç en una finestra privada del navegador i en un mòbil. Si demana iniciar sessió, l'alumnat també ho haurà de fer.
-:::
-
-::: plegado Revisar que no hi hagi dades personals ni claus
-{{prompt:revisar-privacidad}}
 :::
 
 ::: plegado Afegir la llicència i l'ús d'IA

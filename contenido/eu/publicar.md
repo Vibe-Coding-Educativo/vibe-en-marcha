@@ -16,14 +16,26 @@ Beste asko daude, hala nola [Codeberg Pages](https://codeberg.page), irabazi-asm
 
 {{boton:GitHubekin argitaratu, AAren laguntzarekin|github.html}}
 
+## Pribatutasuna eta kontrola {#privacidad}
+
+Argitaratutako aplikazio bat tokia kudeatzen duen enpresaren edo erakundearen esku geratzen da. **Datu pertsonalik bidaltzen ez badu, arriskua txikia da. Izenak, erantzunak edo notak zerbitzari batera bidaltzen baditu, ikastetxeak baimendutakoa izan behar du**, inoiz ez edozein webgune.
+
+- **Aplikazioa sortzeko erabili den txatbotaren edo webgunearen esteka.** Hor da kontrola txikiena: enpresak erabakitzen du zenbat denboran ibiliko den eta nork ireki dezakeen. Kontu bat eskatzen badu, gainera, badaki nor sartzen den. Aplikazioak AA erabiltzen badu, bertan idazten dena ere jasotzen du.
+- **Ikasgela birtuala.** Hor da kontrola handiena, ikastetxeak edo hezkuntza-administrazioak kudeatzen badu: datuak bertan geratzen dira eta baimendutako pertsonak bakarrik sartzen dira.
+- **GitHub Pages, Netlify eta Cloudflare Pages.** Estatu Batuetako enpresenak dira; GitHub Microsoftena da. Ikasleek ez dute izena eman behar, baina enpresak bisita bakoitzaren IP helbidea jasotzen du, eta [GitHubek segurtasunagatik gordetzen du](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). Edonork kopia dezake argitaratzen dena, eta ezabatzean kopia horiek ez dira desagertzen.
+- **Codeberg Pages.** Alemaniako elkarte batena da, eta [IP helbidea moztu egiten du](https://codeberg.org/codeberg/org/src/branch/main/PrivacyPolicy.md) bere erregistroetan. Hori ere publikoa da.
+- **Visor Web-ZIP.** Fitxategia igo den hodeian geratzen da, eta hodei horrek jasotzen du bisita bakoitza. Gainera, haren helbidea bitarteko zerbitzuetatik igaro daiteke; beraz, ez du datu pertsonalik izan behar.
+
+**Inongo tokiren mende ez egoteko, komeni da beti fitxategien kopia bat ordenagailuan gordetzea.** Enpresak baldintzak aldatzen baditu edo ixten badu, aplikazioa beste toki batera eraman daiteke.
+
+Aplikazioak berak ere datuak bidal ditzake oharkabean, adibidez beste webgune batzuetako letra-tipoak, bideoak edo kontagailuak kargatzean. Argitaratu aurretik, AAri berrikusteko eskatzen zaio:
+
+{{prompt:revisar-privacidad}}
+
 ## Esteka eman aurretik
 
 ::: plegado Norberaren kontutik kanpo irekitzen dela egiaztatzea
 Esteka nabigatzailearen leiho pribatu batean eta mugikor batean irekitzen da. Saioa hasteko eskatzen badu, ikasleek ere egin beharko dute.
-:::
-
-::: plegado Datu pertsonalik eta gakorik ez dagoela berrikustea
-{{prompt:revisar-privacidad}}
 :::
 
 ::: plegado Lizentzia gehitzea eta AAren erabilera aitortzea

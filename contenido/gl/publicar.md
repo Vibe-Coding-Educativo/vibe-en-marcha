@@ -16,14 +16,26 @@ Hai moitos máis, como [Codeberg Pages](https://codeberg.page), dunha asociació
 
 {{boton:Publicar con GitHub, con axuda da IA|github.html}}
 
+## Privacidade e control {#privacidad}
+
+Unha aplicación publicada queda en mans da empresa ou da institución que xestiona o sitio. **Se non envía datos persoais, o risco é pequeno. Se envía nomes, respostas ou notas a un servidor, ten que ser un autorizado polo centro**, nunca unha web calquera.
+
+- **Ligazón do chatbot ou da web onde se creou.** É onde menos control se ten: a empresa decide canto tempo funciona e que persoas poden abrila. Se pide unha conta, sabe ademais quen entra. Se a aplicación utiliza IA, tamén recibe o que se escribe nela.
+- **Aula virtual.** É onde máis control hai, sempre que a xestione o centro ou a administración educativa: os datos quedan alí e só entran as persoas autorizadas.
+- **GitHub Pages, Netlify e Cloudflare Pages.** Son de empresas estadounidenses; GitHub pertence a Microsoft. O alumnado non ten que rexistrarse, pero a empresa recibe o enderezo IP de cada visita, e [GitHub gárdao por seguridade](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). Calquera persoa pode copiar o que se publica, e ao borralo non desaparecen esas copias.
+- **Codeberg Pages.** É dunha asociación alemá, que [recorta o enderezo IP](https://codeberg.org/codeberg/org/src/branch/main/PrivacyPolicy.md) nos seus rexistros. Tamén é público.
+- **Visor Web-ZIP.** O ficheiro segue na nube onde se subiu, que recibe cada visita. O seu enderezo pode pasar ademais por servizos intermedios, así que non debe conter datos persoais.
+
+**Para non depender de ningún sitio, convén gardar sempre unha copia dos ficheiros no ordenador.** Se a empresa cambia as condicións ou pecha, a aplicación pódese levar a outro lugar.
+
+A propia aplicación tamén pode enviar datos sen que se note, por exemplo ao cargar tipos de letra, vídeos ou contadores doutras webs. Antes de publicala, pídeselle á IA que o revise:
+
+{{prompt:revisar-privacidad}}
+
 ## Antes de dar a ligazón
 
 ::: plegado Comprobar que se abre fóra da propia conta
 Ábrese a ligazón nunha xanela privada do navegador e nun móbil. Se pide iniciar sesión, o alumnado tamén terá que facelo.
-:::
-
-::: plegado Revisar que non haxa datos persoais nin claves
-{{prompt:revisar-privacidad}}
 :::
 
 ::: plegado Engadir a licenza e o uso de IA
