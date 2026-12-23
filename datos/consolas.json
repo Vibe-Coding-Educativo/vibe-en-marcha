@@ -41,7 +41,7 @@
       "coste": "Requiere una suscripción de pago",
       "orden": "claude",
       "unix": "curl -fsSL https://claude.ai/install.sh | bash",
-      "windows": "irm https://claude.ai/install.ps1 | iex",
+      "windows": "irm https://claude.ai/install.ps1 | iex; [Environment]::SetEnvironmentVariable('Path', [Environment]::GetEnvironmentVariable('Path', 'User') + \";$HOME\\.local\\bin\", 'User')",
       "aviso": "",
       "fuente": "https://code.claude.com/docs/en/setup"
     }
