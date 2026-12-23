@@ -71,5 +71,5 @@ Non fai falta para crear aplicacións. Para velo e seguir cada cambio, pódese a
 :::
 
 ::: plegado Cando convén pasar ao paso seguinte {#siguiente}
-Para a maioría das aplicacións, este paso e o 4 serven igual. O [paso 4](paso-4.html) interesa cando se quere que a IA traballe soa durante máis tempo, probe o que fai e publique o resultado.
+Para a maioría das aplicacións, este paso e o 4 serven igual. O [paso 4](paso-4.html) interesa a quen prefire o terminal, traballa nun servidor ou quere automatizar tarefas con ordes.
 :::

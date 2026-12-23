@@ -30,7 +30,7 @@ PASOS = [
     (1, "Nunca he creado una aplicación", "Se hace una actividad sencilla en un chat de IA. No hay que instalar nada.", "Empezar aquí", "paso-1.html"),
     (2, "Ya he hecho alguna en el chat y quiero algo más completo", "Se crea una aplicación con varias pantallas, también desde el navegador.", "Ir al paso 2", "paso-2.html"),
     (3, "Mis aplicaciones crecen y quiero tenerlas en mi ordenador", "Se instala un programa que crea y cambia los archivos.", "Ir al paso 3", "paso-3.html"),
-    (4, "Quiero que la IA también pruebe la aplicación, arregle sus fallos y la publique", "Se trabaja con una consola, escribiendo como en un chat.", "Ir al paso 4", "paso-4.html"),
+    (4, "Quiero trabajar con la IA desde la terminal", "Se trabaja con una consola, escribiendo como en un chat.", "Ir al paso 4", "paso-4.html"),
 ]
 CHATBOTS = [("Gemini", "https://gemini.google.com/"), ("ChatGPT", "https://chatgpt.com/"), ("Claude", "https://claude.ai/")]
 e = html.escape
@@ -192,7 +192,7 @@ def en_github():
 
 
 REPARTO = [("Escribir el código", "IA", "IA", "IA", "IA"), ("Guardar los archivos", "Persona", "La web", "IA", "IA"),
-           ("Buscar fallos", "Persona", "Persona", "Persona", "IA y persona"), ("Publicar", "Persona", "Persona", "Persona", "IA"),
+           ("Buscar fallos", "Persona", "Persona", "IA y persona", "IA y persona"), ("Publicar", "Persona", "Persona", "IA", "IA"),
            ("Decidir y dar el visto bueno", "Persona", "Persona", "Persona", "Persona")]
 
 

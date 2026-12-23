@@ -6,6 +6,8 @@ entrada: Per a persones que ja han creat alguna aplicació i poden instal·lar p
 
 La [consola](ayuda:consola) és un programa on s'escriu a la IA igual que en un xat. La diferència és que crea els fitxers, prova l'aplicació i corregeix els seus errors.
 
+Les aplicacions d'escriptori del [pas 3](paso-3.html) també poden crear, provar, corregir i publicar. Si ja se n'utilitza una, no cal instal·lar la consola: n'hi ha prou d'obrir una carpeta nova i enganxar [el prompt d'aquesta pàgina](#pedir).
+
 {{selectores}}
 
 ::: paso
@@ -40,7 +42,7 @@ La primera vegada s'obre el navegador per entrar amb el compte. Després, la con
 {{captura:consola-confianza.webp|Antigravity pregunta si es confia en la carpeta mi-primera-app|Antigravity demana permís per treballar a la carpeta.}}
 :::
 
-::: paso
+::: paso {#pedir}
 ### Demanar l'aplicació
 
 S'indiquen el tema i l'edat, es copia el prompt i s'enganxa a la consola.

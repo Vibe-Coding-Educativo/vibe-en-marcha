@@ -6,6 +6,8 @@ entrada: Para personas que ya han creado alguna aplicación y pueden instalar pr
 
 La [consola](ayuda:consola) es un programa en el que se le escribe a la IA igual que en un chat. La diferencia es que crea los archivos, prueba la aplicación y corrige sus errores.
 
+Las aplicaciones de escritorio del [paso 3](paso-3.html) también pueden crear, probar, corregir y publicar. Si ya se utiliza una, no hace falta instalar la consola: basta con abrir una carpeta nueva y pegar [el prompt de esta página](#pedir).
+
 {{selectores}}
 
 ::: paso
@@ -40,7 +42,7 @@ La primera vez se abre el navegador para entrar con la cuenta. Después, la cons
 {{captura:consola-confianza.webp|Antigravity pregunta si se confía en la carpeta mi-primera-app|Antigravity pide permiso para trabajar en la carpeta.}}
 :::
 
-::: paso
+::: paso {#pedir}
 ### Pedir la aplicación
 
 Se indican el tema y la edad, se copia el prompt y se pega en la consola.

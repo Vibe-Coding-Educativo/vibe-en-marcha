@@ -71,5 +71,5 @@ No cal per crear aplicacions. Per veure'l i seguir cada canvi, es pot obrir la m
 :::
 
 ::: plegado Quan convé passar al pas següent {#siguiente}
-Per a la majoria de les aplicacions, aquest pas i el 4 serveixen igual. El [pas 4](paso-4.html) interessa quan es vol que la IA treballi sola durant més temps, provi el que fa i en publiqui el resultat.
+Per a la majoria de les aplicacions, aquest pas i el 4 serveixen igual. El [pas 4](paso-4.html) interessa a qui prefereix el terminal, treballa en un servidor o vol automatitzar tasques amb ordres.
 :::

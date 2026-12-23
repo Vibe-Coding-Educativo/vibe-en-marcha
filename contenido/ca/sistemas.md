@@ -7,7 +7,7 @@ entrada: Amb què es pot crear una aplicació, què ofereix cada opció i per a 
 - **És la primera vegada**: un xatbot. No cal instal·lar res. [Pas 1](paso-1.html).
 - **Calen diverses pantalles**: una web per crear aplicacions. [Pas 2](paso-2.html).
 - **L'aplicació creix i convé tenir els fitxers**: una aplicació d'escriptori o un editor. [Pas 3](paso-3.html).
-- **La IA ha de provar, corregir i publicar**: una consola. [Pas 4](paso-4.html).
+- **La IA ha de provar, corregir i publicar**: una aplicació d'escriptori ([pas 3](paso-3.html)) o una consola ([pas 4](paso-4.html)).
 
 Canviar de sistema és fàcil: l'aplicació és un conjunt de fitxers que una altra IA pot llegir per continuar treballant-hi.
 

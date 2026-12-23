@@ -6,6 +6,8 @@ entrada: For anyone who has already created an app and can install programs on t
 
 The [console](ayuda:consola) is a program for sending prompts to the AI just as in a chat. The difference is that the AI creates the files, tests the app and fixes its own bugs.
 
+The desktop apps in [step 3](paso-3.html) can also create, test, fix and publish. If one is already in use, there is no need to install the console: just open a new folder and paste [the prompt on this page](#pedir).
+
 {{selectores}}
 
 ::: paso
@@ -40,7 +42,7 @@ The first time it runs, the browser opens for sign-in. Next, the console asks wh
 {{captura:consola-confianza.webp|Antigravity asks whether to trust the folder mi-primera-app|Antigravity asks for permission to work in the folder.}}
 :::
 
-::: paso
+::: paso {#pedir}
 ### Ask for the app
 
 Once the topic and age have been entered, the prompt is copied and pasted into the console.

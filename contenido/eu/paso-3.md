@@ -71,5 +71,5 @@ Ez da beharrezkoa aplikazioak sortzeko. Ikusteko eta aldaketa bakoitzari jarrait
 :::
 
 ::: plegado Noiz komeni den hurrengo urratsera pasatzea {#siguiente}
-Aplikazio gehienetarako, urrats honek eta 4.ak berdin balio dute. [4. urratsa](paso-4.html) interesgarria da AAk denbora gehiagoz bakarrik lan egitea, egiten duena probatzea eta emaitza argitaratzea nahi denean.
+Aplikazio gehienetarako, urrats honek eta 4.ak berdin balio dute. [4. urratsa](paso-4.html) interesgarria da terminala nahiago duenarentzat, zerbitzari batean lan egiten duenarentzat edo zereginak aginduen bidez automatizatu nahi dituenarentzat.
 :::

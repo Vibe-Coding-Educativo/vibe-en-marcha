@@ -71,5 +71,5 @@ This is not necessary to create apps. To inspect the code and follow every chang
 :::
 
 ::: plegado When to move on to the next step {#siguiente}
-For most apps, this step and step 4 work equally well. [Step 4](paso-4.html) is useful when the AI needs to work autonomously for longer, test what it builds and publish the result.
+For most apps, this step and step 4 work equally well. [Step 4](paso-4.html) suits anyone who prefers the terminal, works on a server or wants to automate tasks with commands.
 :::

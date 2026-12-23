@@ -7,7 +7,7 @@ entrada: What can be used to build an app, what each option offers and who it su
 - **First time**: a chatbot. No installation required. [Step 1](paso-1.html).
 - **Multiple screens needed**: an app-building website. [Step 2](paso-2.html).
 - **The app is growing and local files are needed**: a desktop app or code editor. [Step 3](paso-3.html).
-- **The AI should test, fix and publish**: a console. [Step 4](paso-4.html).
+- **The AI should test, fix and publish**: a desktop app ([step 3](paso-3.html)) or a console ([step 4](paso-4.html)).
 
 Switching systems is easy: an app is just a set of files that another AI can read and keep working on.
 

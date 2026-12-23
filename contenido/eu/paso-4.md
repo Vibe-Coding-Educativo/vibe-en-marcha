@@ -6,6 +6,8 @@ entrada: Aplikazioren bat sortu duten eta ordenagailuan programak instala ditzak
 
 [Kontsola](ayuda:consola) txat batean bezala AAri idazteko programa bat da. Aldea da fitxategiak sortzen dituela, aplikazioa probatzen duela eta bere akatsak zuzentzen dituela.
 
+[3. urratseko](paso-3.html) mahaigaineko aplikazioek ere sortu, probatu, zuzendu eta argitaratu dezakete. Dagoeneko bat erabiltzen bada, ez dago kontsola instalatu beharrik: nahikoa da karpeta berri bat irekitzea eta [orri honetako prompta](#pedir) itsastea.
+
 {{selectores}}
 
 ::: paso
@@ -40,7 +42,7 @@ Lehen aldian nabigatzailea irekitzen da kontuarekin sartzeko. Ondoren, kontsolak
 {{captura:consola-confianza.webp|Antigravityk galdetzen du mi-primera-app karpetaz fidatzen den|Antigravityk baimena eskatzen du karpetan lan egiteko.}}
 :::
 
-::: paso
+::: paso {#pedir}
 ### Aplikazioa eskatzea
 
 Gaia eta adina adierazten dira, prompta kopiatzen da eta kontsolan itsasten da.

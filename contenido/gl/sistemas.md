@@ -7,7 +7,7 @@ entrada: Con que se pode crear unha aplicación, que ofrece cada opción e para 
 - **É a primeira vez**: un chatbot. Non hai que instalar nada. [Paso 1](paso-1.html).
 - **Fan falta varias pantallas**: unha web para crear aplicacións. [Paso 2](paso-2.html).
 - **A aplicación medra e convén ter os ficheiros**: unha aplicación de escritorio ou un editor. [Paso 3](paso-3.html).
-- **A IA ten que probar, corrixir e publicar**: unha consola. [Paso 4](paso-4.html).
+- **A IA ten que probar, corrixir e publicar**: unha aplicación de escritorio ([paso 3](paso-3.html)) ou unha consola ([paso 4](paso-4.html)).
 
 Cambiar de sistema é doado: a aplicación é un conxunto de ficheiros que outra IA pode ler para continuar o traballo.
 
