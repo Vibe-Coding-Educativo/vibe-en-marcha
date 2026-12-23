@@ -18,8 +18,9 @@ Necesita Python 3, [pandoc](https://pandoc.org/) e ImageMagick. Las páginas que
 
 - Código, incluidas las aplicaciones de ejemplo de `aplicaciones/`: [AGPL v3](LICENSE).
 - Contenidos: [CC BY-SA 4.0](LICENSE-CONTENIDOS).
-- Tipografía Atkinson Hyperlegible: SIL Open Font License, en `recursos/fuentes`.
-- Iconos Lucide: ISC, en `recursos/iconos`.
+- Tipografía Atkinson Hyperlegible, de Braille Institute of America: SIL Open Font License, en `recursos/fuentes`.
+- Iconos Lucide: ISC, y MIT los que proceden de Feather, en `recursos/iconos`.
+- Escudo del grupo: comunidad Vibe Coding Educativo, CC BY-SA 4.0.
 - Las capturas muestran programas de terceros, cuyos derechos corresponden a sus titulares.
 
 © 2026 [Juan José de Haro](https://jjdeharo.github.io/)

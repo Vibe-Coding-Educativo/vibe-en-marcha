@@ -1,0 +1,29 @@
+paso: 0
+titulo: Créditos e privacidade
+entrada: Quen fixo a guía, que materiais doutras persoas utiliza e que ocorre cos datos de quen a visita.
+
+## Autoría e licenza
+
+A guía é de [Juan José de Haro](https://jjdeharo.github.io/), para a comunidade [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/). Creouse con axuda de IA.
+
+- **Textos, debuxos e infografías**: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.gl).
+- **Código e aplicacións de exemplo**: [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html).
+
+Todo está no [seu repositorio de GitHub](https://github.com/Vibe-Coding-Educativo/vibe-en-marcha), co motivo de cada decisión.
+
+## Materiais doutras persoas
+
+| Material | Autoría | Licenza |
+|---|---|---|
+| **Letra** Atkinson Hyperlegible | Braille Institute of America | [SIL Open Font License 1.1](../recursos/fuentes/OFL.txt) |
+| **Iconas** [Lucide](https://lucide.dev/) | Lucide Icons e colaboradores; algunhas proceden de Feather, de Cole Bemis | [ISC e MIT](../recursos/iconos/LICENSE) |
+| **Escudo** do grupo | Comunidade [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.gl) |
+
+As capturas de pantalla mostran programas e webs de Anthropic, GitHub, Google, Netlify e OpenAI. Inclúense só para explicar como se utilizan. As marcas e os dereitos son desas empresas, e a licenza da guía non os inclúe.
+
+## Privacidade {#privacidad}
+
+- **Non se piden nin se recollen datos.** Non hai rexistro, cookies nin contadores de visitas. As aplicacións de exemplo tampouco piden datos persoais nin gardan o que se escribe nelas.
+- **Só se lembra o tema claro ou escuro**, se se cambia co botón. Gárdase no propio navegador e bórrase ao pechar a lapela.
+- **Non se carga nada doutras webs.** A letra, as iconas e as imaxes están na propia guía. As ligazóns levan a outras páxinas, que teñen as súas condicións.
+- **A guía está publicada en GitHub Pages**, que recibe o enderezo IP de cada visita e [gárdao por seguridade](https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages).

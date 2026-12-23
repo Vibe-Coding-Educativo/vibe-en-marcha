@@ -75,6 +75,7 @@ def pandoc(md):
     h = subprocess.run(["pandoc", "-f", "markdown-auto_identifiers", "-t", "html5", "--wrap=none"], input=md,
                        capture_output=True, text=True, check=True).stdout.strip()
     h = re.sub(r'<tr class="(?:header|odd|even)">', "<tr>", h)     # las versiones antiguas de pandoc las añaden
+    h = re.sub(r"<table>.*?</table>", lambda m: rotular(m[0]), h, flags=re.S)
     h = re.sub(r'href="ayuda:([a-z]+)"', r'class="termino" href="ayuda.html#\1" data-ayuda="\1"', h)
     return re.sub(r'<a href="(https?://[^"]+)"', r'<a target="_blank" rel="noopener" href="\1"', h)
 
@@ -352,6 +353,15 @@ def ejemplo_iteracion():
     return cuerpo((RAIZ / f"contenido/{IDIOMA}/ejemplo-iteracion.md").read_text(encoding="utf-8"))
 
 
+def rotular(tabla):
+    """En el móvil no se ve la cabecera: cada celda, desde la tercera, lleva el rótulo de su columna."""
+    cab = [re.sub(r"<.*?>", "", x).strip() for x in re.findall(r"<th\b.*?>(.*?)</th>", tabla, re.S)]
+    def fila(m):
+        n = iter(range(len(cab)))
+        return re.sub(r"<td\b", lambda _: f'<td data-t="{cab[i]}"' if (i := next(n)) > 1 else "<td", m[0])
+    return re.sub(r"<tr\b.*?</tr>", fila, tabla, flags=re.S)
+
+
 def cuerpo(md):
     """Convierte por partes para que las marcas no pasen por pandoc."""
     guardado = []
@@ -473,7 +483,7 @@ def marco(archivo, titulo, contenido, paso=0):
 {contenido}
 {grupo(archivo == "index.html")}
 </main>
-<footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. {T("Contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. {T("Creado con ayuda de IA.")} <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p>{sello()}</div></footer>
+<footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. {T("Contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. {T("Creado con ayuda de IA.")} <a href="creditos.html">{T("Créditos y privacidad")}</a> · <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p>{sello()}</div></footer>
 <dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">{T("Ayuda")}</h2><button type="button" class="cerrar" aria-label="{T("Cerrar la ayuda")}">{icono("x")}</button></div><div class="fichas">{ay}</div></dialog>
 <dialog id="visor" aria-label="{T("Imagen ampliada")}"><button type="button" class="cerrar" aria-label="{T("Cerrar la imagen")}">{icono("x")}</button><img alt=""></dialog>
 </body>
@@ -483,7 +493,7 @@ def marco(archivo, titulo, contenido, paso=0):
     (RAIZ / IDIOMA / archivo).write_text(pag, encoding="utf-8")
 
 
-DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos"}
+DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos", "creditos": "evaluar"}
 
 
 def portada():
@@ -510,7 +520,7 @@ def pagina(a):
           f'<article class="ancho">{cuerpo(md)}</article>', n)
 
 
-PAGINAS = ("paso-1", "paso-2", "paso-3", "paso-4", "paso-5", "agentes-memoria", "agentes-equipo", "agentes-cuidados", "publicar", "github", "ideas", "sistemas", "evaluar", "buenas-practicas", "si-algo-falla")
+PAGINAS = ("paso-1", "paso-2", "paso-3", "paso-4", "paso-5", "agentes-memoria", "agentes-equipo", "agentes-cuidados", "publicar", "github", "ideas", "sistemas", "evaluar", "buenas-practicas", "si-algo-falla", "creditos")
 LISTOS = [k for k in IDIOMAS if k == "es" or (RAIZ / f"textos/{k}.json").exists()]
 
 

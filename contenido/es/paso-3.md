@@ -71,5 +71,5 @@ No hace falta para crear aplicaciones. Para verlo y seguir cada cambio, se puede
 :::
 
 ::: plegado Si se necesita algo más {#siguiente}
-Para la mayoría de las aplicaciones, este paso es suficiente, sin necesidad de pasar al [paso 4](paso-4.html). La terminal interesa a quien la prefiere, trabaja en un servidor o quiere que la IA trabaje sin nadie delante: puede ponerse en marcha a una hora o desde otro programa, hacer el encargo y cerrarse. También conviene conocerlo antes de [crear agentes](paso-5.html).
+Para la mayoría de las aplicaciones, este paso es suficiente, sin necesidad de pasar al [paso 4](paso-4.html). La terminal interesa a quien la prefiere, trabaja en un servidor o quiere que la IA trabaje sin nadie delante: puede ponerse en marcha a una hora o desde otro programa, hacer el encargo y cerrarse. También conviene conocerla antes de [crear agentes](paso-5.html).
 :::
