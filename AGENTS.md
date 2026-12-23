@@ -10,6 +10,8 @@
 - **Ideas**: están en `prompts/<idioma>/ideas.json`; cada una lleva una captura de la aplicación que salió de su prompt (`imagenes/idea-<id>.webp`). La aplicación está en `aplicaciones/<idioma>/<id>.html`, tal como salió del prompt; si se corrige un error, se dice en su `pie`. Si se cambia un prompt, se prueba otra vez y se rehacen la aplicación y la captura.
 - **Si algo falla**: los casos salen de las consultas reales del grupo; los nuevos se añaden cuando se repiten allí.
 - **Orientar**: una persona nueva tiene que saber qué paso es el suyo (portada y primera línea de cada paso) y qué hacer al terminar. Los programas se citan como ejemplos, sin dar a entender que son los únicos.
+- **Aspecto** (ADR 5): cada página, con su color y su dibujo de `recursos/dibujos/`. El camino de la portada se genera con `python3 herramientas/camino.py`; el suelo de una parada empieza donde acaba el de la anterior. Las infografías son HTML (`{{info:x}}`, en `construir.py`), nunca imágenes con texto. El escudo del grupo es el de su web.
+- **Grupo de Telegram**: cabecera, franja final (`grupo()`) y pie de todas las páginas.
 - **Público universal**: ni cursos ni instituciones de un país; edades («alumnado de 11 años»).
 - **Redacción**: impersonal, sin tutear; los prompts sí tutean a la IA. Se dice «prompt» y «paso» para las herramientas; «nivel», solo para el MIAE. Las siglas, desarrolladas la primera vez en cada página.
 - **Datos**: ninguna orden de instalación ni precio sin comprobarlo en la web oficial, y se cambia la fecha de `comprobado`. No se prometen minutos que no se hayan cronometrado.

@@ -11,6 +11,12 @@ entrada: What can be used to build an app, what each option offers and who it su
 
 Switching systems is easy: an app is just a set of files that another AI can read and keep working on.
 
+## Who does what
+
+With each step, the AI takes on more tasks. Deciding and checking always remain with the person.
+
+{{info:reparto}}
+
 {{sistemas}}
 
 ## What the group uses

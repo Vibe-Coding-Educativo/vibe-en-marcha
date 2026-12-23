@@ -2,6 +2,8 @@ paso: 1
 titulo: Unha páxina no chat
 entrada: Para comezar desde cero. Só fai falta un navegador e unha conta nun chat de IA.
 
+{{info:camino}}
+
 ## Crear a primeira aplicación
 
 ::: paso

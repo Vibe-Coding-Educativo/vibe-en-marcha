@@ -11,6 +11,12 @@ entrada: Con qué se puede crear una aplicación, qué ofrece cada opción y par
 
 Cambiar de sistema es fácil: la aplicación es un conjunto de archivos que otra IA puede leer y continuar.
 
+## Quién hace cada cosa
+
+Con cada paso, la IA se encarga de más tareas. Decidir y comprobar corresponde siempre a la persona.
+
+{{info:reparto}}
+
 {{sistemas}}
 
 ## Qué se utiliza en el grupo

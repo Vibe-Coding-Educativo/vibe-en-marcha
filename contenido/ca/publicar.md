@@ -33,5 +33,5 @@ El peu de l'aplicació ha de dir qui l'ha feta, amb quina [llicència](ayuda:lic
 :::
 
 ::: plegado Donar-la a conèixer a altres docents
-La comunitat [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) reuneix aplicacions dels seus membres al seu repositori de recursos i resol dubtes al seu grup de Telegram.
+La comunitat [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) reuneix aplicacions dels seus membres al seu repositori de recursos i resol dubtes al seu [grup de Telegram](https://t.me/vceduca).
 :::

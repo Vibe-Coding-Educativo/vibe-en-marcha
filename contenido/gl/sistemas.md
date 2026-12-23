@@ -11,6 +11,12 @@ entrada: Con que se pode crear unha aplicación, que ofrece cada opción e para 
 
 Cambiar de sistema é doado: a aplicación é un conxunto de ficheiros que outra IA pode ler para continuar o traballo.
 
+## Quen fai cada cousa
+
+Con cada paso, a IA encárgase de máis tarefas. Decidir e comprobar correspóndelle sempre á persoa.
+
+{{info:reparto}}
+
 {{sistemas}}
 
 ## Que se utiliza no grupo

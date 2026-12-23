@@ -33,5 +33,5 @@ El pie de la aplicación debe decir quién la ha hecho, con qué [licencia](ayud
 :::
 
 ::: plegado Darla a conocer a otros docentes
-La comunidad [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) reúne aplicaciones de sus miembros en su repositorio de recursos y resuelve dudas en su grupo de Telegram.
+La comunidad [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) reúne aplicaciones de sus miembros en su repositorio de recursos y resuelve dudas en su [grupo de Telegram](https://t.me/vceduca).
 :::

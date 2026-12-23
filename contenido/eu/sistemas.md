@@ -11,6 +11,12 @@ entrada: Zerekin sor daitekeen aplikazio bat, aukera bakoitzak zer eskaintzen du
 
 Sistemaz aldatzea erraza da: aplikazioa fitxategi multzo bat da, eta beste AA batek fitxategiak irakurri eta lanean jarrai dezake.
 
+## Nork egiten duen gauza bakoitza
+
+Urrats bakoitzean, AAk zeregin gehiago hartzen ditu bere gain. Erabakitzea eta egiaztatzea beti dagokio pertsonari.
+
+{{info:reparto}}
+
 {{sistemas}}
 
 ## Zer erabiltzen den taldean

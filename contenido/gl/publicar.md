@@ -33,5 +33,5 @@ O pé da aplicación debe dicir quen a fixo, con que [licenza](ayuda:licencia) s
 :::
 
 ::: plegado Dala a coñecer a outros docentes
-A comunidade [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) reúne aplicacións dos seus membros no seu repositorio de recursos e resolve dúbidas no seu grupo de Telegram.
+A comunidade [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) reúne aplicacións dos seus membros no seu repositorio de recursos e resolve dúbidas no seu [grupo de Telegram](https://t.me/vceduca).
 :::

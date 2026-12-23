@@ -2,6 +2,8 @@ paso: 0
 titulo: Publish with GitHub
 entrada: For apps created in steps 3 and 4. GitHub stores the project, keeps every version and publishes it as a web page. The AI can handle this without anyone having to learn how to use GitHub.
 
+{{info:github}}
+
 ## Publish the app
 
 ::: paso

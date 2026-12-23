@@ -2,6 +2,8 @@ paso: 0
 titulo: GitHubekin argitaratzea
 entrada: 3. eta 4. urratsetan sortutako aplikazioetarako. GitHubek proiektua gordetzen du, bertsio guztiak mantentzen ditu eta web-orri gisa argitaratzen du. Ez da erabiltzen ikasi behar: AAri eskatzen zaio.
 
+{{info:github}}
+
 ## Aplikazioa argitaratzea
 
 ::: paso

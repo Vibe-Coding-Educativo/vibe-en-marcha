@@ -56,6 +56,21 @@
       $$('details', ayuda).forEach(d => d.open = d.dataset.ficha === a.dataset.ayuda);
       ayuda.showModal(); const f = $('details[open]', ayuda); if (f) { f.scrollIntoView({ block: 'nearest' }); $('summary', f).focus(); } }));
 
+    // Portada: cada miniatura cambia el prompt y la aplicación que salió de él
+    const mu = $('.muestra');
+    if (mu) $$('.minis button', mu).forEach(b => b.onclick = () => {
+      $$('.minis button', mu).forEach(x => x.setAttribute('aria-pressed', x === b)); mu.classList.add('cambia');
+      setTimeout(() => { const g = $('.obra img', mu); $('.globo', mu).textContent = b.dataset.prompt; $('.obra', mu).href = b.dataset.app; g.src = $('img', b).src; g.alt = b.title; mu.classList.remove('cambia'); }, 220);
+    });
+
+    // Galería de ideas: al abrir una, las tarjetas se recolocan a la vista
+    $$('.ideas summary').forEach(s => s.addEventListener('click', e => {
+      e.preventDefault();
+      const d = s.parentElement;
+      const cambia = () => { d.open = !d.open; if (d.open) d.scrollIntoView({ block: 'start', behavior: 'instant' }); };
+      if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(cambia); else cambia();
+    }));
+
     const visor = $('#visor');
     $$('.ampliar').forEach(b => b.onclick = () => { const o = $('img', b), i = $('img', visor); i.src = o.currentSrc || o.src; i.alt = o.alt; visor.showModal(); });
   });

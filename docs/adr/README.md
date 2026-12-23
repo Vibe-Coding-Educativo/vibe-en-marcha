@@ -6,3 +6,4 @@
 | [2](0002-datos-que-caducan-aparte.md) | Los datos que caducan se guardan aparte de los textos | aceptado |
 | [3](0003-cinco-idiomas-desde-un-solo-original.md) | Cinco idiomas desde un solo original | aceptado |
 | [4](0004-cada-dato-con-su-cita.md) | Cada dato de una herramienta, con su cita literal | aceptado |
+| [5](0005-un-camino-con-color-y-ejemplos-a-la-vista.md) | Un camino con color y ejemplos a la vista | aceptado |

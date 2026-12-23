@@ -2,6 +2,8 @@ paso: 1
 titulo: Una pàgina al xat
 entrada: Per començar de zero. Només cal un navegador i un compte en un xat d'IA.
 
+{{info:camino}}
+
 ## Crear la primera aplicació
 
 ::: paso

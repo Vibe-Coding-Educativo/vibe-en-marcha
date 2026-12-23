@@ -33,5 +33,5 @@ The app’s footer should state who created it, under which [licence](ayuda:lice
 :::
 
 ::: plegado Share it with other teachers
-The [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) community collects its members’ apps in its resource repository and answers questions in its Telegram group.
+The [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) community collects its members’ apps in its resource repository and answers questions in its [Telegram group](https://t.me/vceduca).
 :::

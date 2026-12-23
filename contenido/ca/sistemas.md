@@ -11,6 +11,12 @@ entrada: Amb què es pot crear una aplicació, què ofereix cada opció i per a 
 
 Canviar de sistema és fàcil: l'aplicació és un conjunt de fitxers que una altra IA pot llegir per continuar treballant-hi.
 
+## Qui fa cada cosa
+
+Amb cada pas, la IA s'encarrega de més tasques. Decidir i comprovar correspon sempre a la persona.
+
+{{info:reparto}}
+
 {{sistemas}}
 
 ## Què es fa servir al grup

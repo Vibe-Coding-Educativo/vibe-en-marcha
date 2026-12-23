@@ -33,5 +33,5 @@ Aplikazioaren oinak adierazi behar du nork egin duen, zer [lizentziarekin](ayuda
 :::
 
 ::: plegado Beste irakasleei ezagutaraztea
-[Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) komunitateak bere kideen aplikazioak biltzen ditu baliabideen biltegian eta zalantzak argitzen ditu Telegram taldean.
+[Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) komunitateak bere kideen aplikazioak biltzen ditu baliabideen biltegian eta zalantzak argitzen ditu [Telegram taldean](https://t.me/vceduca).
 :::

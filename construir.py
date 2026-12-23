@@ -11,6 +11,7 @@ Marcas propias del Markdown:
   {{prompt:x}}               el prompt prompts/<idioma>/x.txt, con su botón de copiar
   {{formulario:x}}           igual, con los campos de tema y edad que lo completan
   {{captura:archivo|alt|pie}}  una imagen de imagenes/, que se amplía
+  {{info:x}}                 una infografía con texto: camino, github o reparto
   {{chatbots}} {{selectores}} {{terminal}} {{instalar}} {{arrancar}} {{volver}} {{aviso}}
                              salen de datos/consolas.json
 """
@@ -34,6 +35,7 @@ PASOS = [
 CHATBOTS = [("Gemini", "https://gemini.google.com/"), ("ChatGPT", "https://chatgpt.com/"), ("Claude", "https://claude.ai/")]
 e = html.escape
 WEB = "https://vibe-coding-educativo.github.io/vibe-en-marcha/"
+GRUPO = "https://t.me/vceduca"
 RESPONSABLE = "https://vibe-coding-educativo.github.io/vibe-responsable/"
 
 
@@ -57,6 +59,12 @@ def icono(n):
     s = re.sub(r"<!--.*?-->", "", (RAIZ / f"recursos/iconos/{n}.svg").read_text(encoding="utf-8"), flags=re.S)
     return ('<svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" '
             'stroke-linecap="round" stroke-linejoin="round">' + re.search(r"<svg[^>]*>(.*)</svg>", s, re.S).group(1).strip() + "</svg>")
+
+
+def dibujo(n):
+    """Ilustración propia de recursos/dibujos: va dentro de la página y no aporta texto."""
+    s = (RAIZ / f"recursos/dibujos/{n}.svg").read_text(encoding="utf-8").strip()
+    return s.replace("<svg ", '<svg class="dibujo" aria-hidden="true" ', 1)
 
 
 @functools.lru_cache(maxsize=None)
@@ -136,6 +144,7 @@ def bloque(m):
     if n == "descargar": return "".join(f'<p data-consola="{k}"><a class="boton" target="_blank" rel="noopener" href="{v["descarga"]}">{T("Descargar")} {e(v["nombre"].split(" (")[0])}</a></p>' for k, v in DATOS["escritorio"].items())
     if n == "abrir-carpeta": return "".join(f'<p data-consola="{k}">{T(v["carpeta"])}</p>' for k, v in DATOS["escritorio"].items())
     if n == "ciclo": return ciclo()
+    if n == "info": return {"camino": camino, "github": en_github, "reparto": reparto}[arg]()
     if n == "sistemas": return sistemas()
     if n == "niveles": return niveles()
     if n == "declaracion": return declaracion()
@@ -157,10 +166,42 @@ def capturas_al_lado(m):
 
 
 def ciclo():
-    return ('<ol class="ciclo">' + "".join(f"<li><b>{T(a)}</b><span>{T(d)}</span></li>" for a, d in [
+    """El ciclo de mejora, dibujado como una vuelta: 1 arriba a la izquierda y las demás en el sentido del reloj."""
+    f = f'<i class="flecha">{icono("arrow-right")}</i>'
+    return ('<ol class="ciclo">' + "".join(f"<li><b>{T(a)}</b><span>{T(d)}</span>{f}</li>" for a, d in [
         ("Probar", "como lo haría el alumnado"), ("Anotar", "qué falla y qué se esperaba"),
         ("Pedir", "un solo cambio"), ("Guardar", "la versión que funciona")])
         + f'</ol><p class="vuelta">{T("Y otra vez desde el principio, hasta que sirva para la clase.")}</p>')
+
+
+def flujo(partes):
+    """Infografía de un recorrido: cada parada con su dibujo, unidas por flechas."""
+    return '<ol class="flujo">' + "".join(
+        f'<li>{dibujo(d)}<b>{T(a)}</b><span>{T(b)}</span>{f"""<i class="flecha">{icono("arrow-right")}</i>""" if i < len(partes) - 1 else ""}</li>'
+        for i, (d, a, b) in enumerate(partes)) + "</ol>"
+
+
+def camino():
+    return flujo([("paso-1", "Se describe", "Un prompt dice qué debe hacer la aplicación."), ("ideas", "La IA la crea", "Entrega una página lista para abrir."),
+                  ("buenas", "Se prueba y se mejora", "Se pide un cambio cada vez."), ("movil", "Se comparte", "El alumnado la abre con un enlace.")])
+
+
+def en_github():
+    return flujo([("paso-3", "En el ordenador", "La aplicación es una carpeta con archivos."), ("github", "En GitHub", "La IA sube una copia y se guarda cada versión."),
+                  ("publicar", "En la web", "GitHub la publica con su propia dirección."), ("movil", "En clase", "El alumnado abre el enlace, sin cuenta.")])
+
+
+REPARTO = [("Escribir el código", "IA", "IA", "IA", "IA"), ("Guardar los archivos", "Persona", "La web", "IA", "IA"),
+           ("Buscar fallos", "Persona", "Persona", "Persona", "IA y persona"), ("Publicar", "Persona", "Persona", "Persona", "IA"),
+           ("Decidir y dar el visto bueno", "Persona", "Persona", "Persona", "Persona")]
+
+
+def reparto():
+    """Quién hace cada cosa en cada paso: se ve que la IA va asumiendo tareas y que decidir no cambia de manos."""
+    clase = {"IA": "ia", "Persona": "pe", "La web": "we", "IA y persona": "am"}
+    cab = "".join(f'<th scope="col" class="p{n}"><span class="pal">{T("Paso")} </span>{n}</th>' for n in range(1, 5))
+    fil = "".join(f'<tr><th scope="row">{T(q)}</th>' + "".join(f'<td class="{clase[v]}"><span>{T(v)}</span></td>' for v in vs) + "</tr>" for q, *vs in REPARTO)
+    return f'<table class="reparto"><thead><tr><td></td>{cab}</tr></thead><tbody>{fil}</tbody></table>'
 
 
 NIVELES = [("Trabajo completamente humano", "No se utiliza IA en ninguna etapa."),
@@ -173,7 +214,7 @@ NIVELES = [("Trabajo completamente humano", "No se utiliza IA en ninguna etapa."
 
 def niveles():
     return '<ol class="niveles" start="0">' + "".join(
-        f'<li><a target="_blank" rel="noopener" href="https://jjdeharo.github.io/miae/{IDIOMA}/?nivel={n}"><b>{T("Nivel")} {n}. {T(a)}</b></a><span>{T(d)}</span></li>'
+        f'<li><i class="escala" style="--n:{n}" aria-hidden="true"></i><a target="_blank" rel="noopener" href="https://jjdeharo.github.io/miae/{IDIOMA}/?nivel={n}"><b>{T("Nivel")} {n}. {T(a)}</b></a><span>{T(d)}</span></li>'
         for n, (a, d) in enumerate(NIVELES)) + "</ol>"
 
 
@@ -208,15 +249,47 @@ def sistemas():
     return "".join(sal)
 
 
+def las_ideas():
+    return json.loads((RAIZ / f"prompts/{IDIOMA}/ideas.json").read_text(encoding="utf-8"))
+
+
+def mini(i, alt=""):
+    f = f'imagenes/idea-{i["id"]}.webp'
+    return f'<img src="../{f}?v={huella(f)}" alt="{e(alt)}" width="900" height="760" loading="lazy">'
+
+
 def ideas():
-    d = json.loads((RAIZ / f"prompts/{IDIOMA}/ideas.json").read_text(encoding="utf-8"))
+    """Galería: cada idea enseña su aplicación y, al abrirse, el prompt con el que se creó."""
+    d = las_ideas()
     def una(i):
-        f = f'idea-{i["id"]}.webp'
-        fig = bloque(re.match(r"(.*)", f'captura:{f}|{i["titulo"]}|{i["pie"]}')) if (RAIZ / "imagenes" / f).exists() else ""
-        return (f'<details id="{i["id"]}"><summary><b>{e(i["titulo"])}</b><small>{e(i["materia"])} · {e(i["edad"])}</small></summary><div><p>{e(i["que"])}</p>'
-                + copiable(e(i["prompt"] + " " + d["final"])) + fig
-                + f'<p><a class="boton" target="_blank" rel="noopener" href="../aplicaciones/es/{i["id"]}.html">{T("Abrir la aplicación")}</a></p></div></details>')
+        fig = bloque(re.match(r"(.*)", f'captura:idea-{i["id"]}.webp|{i["titulo"]}|{i["pie"]}'))
+        return (f'<details id="{i["id"]}" style="view-transition-name:idea-{i["id"]}"><summary><span class="mini">{mini(i)}</span><b>{e(i["titulo"])}</b><small>{e(i["materia"])}<br>{e(i["edad"])}</small></summary>'
+                f'<div class="idea"><div><p>{e(i["que"])}</p>' + copiable(e(i["prompt"] + " " + d["final"]))
+                + f'<p><a class="boton" target="_blank" rel="noopener" href="../aplicaciones/es/{i["id"]}.html">{T("Abrir la aplicación")}</a></p></div>{fig}</div></details>')
     return '<div class="ideas">' + "".join(map(una, d["ideas"])) + "</div>"
+
+
+MUESTRA = ("ritmo", "balanza", "grupos", "color", "calentamiento")
+
+
+def muestra():
+    """La portada enseña lo que se consigue: el principio de un prompt y la aplicación que salió de él."""
+    todas = {i["id"]: i for i in las_ideas()["ideas"]}
+    op = [todas[k] for k in MUESTRA]
+    frase = lambda i: re.match(r".+?[.!?](?= |$)", i["prompt"]).group(0)
+    minis = "".join(f'<button type="button" aria-pressed="{"true" if n == 0 else "false"}" aria-label="{e(i["titulo"])}" title="{e(i["titulo"])}" data-prompt="{e(frase(i))}" data-app="../aplicaciones/es/{i["id"]}.html">{mini(i)}</button>' for n, i in enumerate(op))
+    grande = mini(op[0], op[0]["titulo"]).replace(' loading="lazy"', "")
+    return (f'<div class="muestra"><p class="globo">{e(frase(op[0]))}</p><a class="obra" target="_blank" rel="noopener" href="../aplicaciones/es/{op[0]["id"]}.html">{grande}'
+            f'<span>{T("Abrir la aplicación")}</span></a><div class="minis" role="group" aria-label="{T("Ver otra aplicación")}">{minis}</div></div>')
+
+
+def grupo():
+    """La comunidad, al pie de todas las páginas: con dudas o con una aplicación hecha, se sigue allí."""
+    f = "recursos/vibe-coding-educativo.webp"
+    return (f'<section class="grupo"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><div><h2>{T("El grupo de Telegram")}</h2>'
+            f'<p>{T("Vibe Coding Educativo reúne a docentes que crean aplicaciones con IA. En su grupo de Telegram se resuelven dudas, se enseñan aplicaciones y se comentan las novedades. Está abierto a cualquier docente, también sin experiencia.")}</p>'
+            f'<p class="botones"><a class="boton telegram" target="_blank" rel="noopener" href="{GRUPO}">{icono("send")}{T("Entrar en el grupo")}</a>'
+            f'<a class="boton claro" target="_blank" rel="noopener" href="https://vibe-coding-educativo.github.io/">{T("Ver la web de la comunidad")}</a></p></div></div></section>')
 
 
 def ejemplo_iteracion():
@@ -267,7 +340,7 @@ def marco(archivo, titulo, contenido, paso=0):
     idiomas = (f'<details class="idiomas"><summary aria-label="{T("Idioma")}: {IDIOMAS[IDIOMA]}">{icono("languages")}<span>{IDIOMA}</span></summary><div>'
                + "".join(f'<a href="../{k}/{f}" lang="{k}" hreflang="{k}"{" aria-current=true" if k == IDIOMA else ""}>{IDIOMAS[k]}</a>' for k in LISTOS) + "</div></details>") if len(LISTOS) > 1 else ""
     pag = f"""<!DOCTYPE html>
-<html lang="{IDIOMA}" data-paso="{paso}">
+<html lang="{IDIOMA}" data-paso="{paso}" data-pagina="{archivo[:-5]}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -291,13 +364,14 @@ def marco(archivo, titulo, contenido, paso=0):
 <header><div class="ancho">
 <a class="sitio" href="./"><img src="../recursos/logo.svg" alt="" width="30" height="30"><span>{NOMBRE}</span></a>
 <nav aria-label="{T("Secciones")}">{enl}</nav>
-<div class="utiles">{idiomas}<a class="abre-ayuda" href="ayuda.html">{T("Ayuda")}</a>
+<div class="utiles"><a class="al-grupo" target="_blank" rel="noopener" href="{GRUPO}" title="{T("El grupo de Telegram")}">{icono("send")}<span>{T("Grupo")}</span></a>{idiomas}<a class="abre-ayuda" href="ayuda.html" title="{T("Ayuda")}">{icono("circle-help")}<span>{T("Ayuda")}</span></a>
 <button type="button" class="tema" aria-label="{T("Cambiar entre tema claro y oscuro")}" title="{T("Cambiar entre tema claro y oscuro")}">{icono("moon")}{icono("sun")}</button></div>
 </div></header>
 <main id="contenido">
 {contenido}
+{grupo()}
 </main>
-<footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. {T("Contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. {T("Creado con ayuda de IA.")}</p></div></footer>
+<footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. {T("Contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. {T("Creado con ayuda de IA.")} <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p></div></footer>
 <dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">{T("Ayuda")}</h2><button type="button" class="cerrar" aria-label="{T("Cerrar la ayuda")}">{icono("x")}</button></div><div class="fichas">{ay}</div></dialog>
 <dialog id="visor" aria-label="{T("Imagen ampliada")}"><button type="button" class="cerrar" aria-label="{T("Cerrar la imagen")}">{icono("x")}</button><img alt=""></dialog>
 </body>
@@ -307,18 +381,25 @@ def marco(archivo, titulo, contenido, paso=0):
     (RAIZ / IDIOMA / archivo).write_text(pag, encoding="utf-8")
 
 
+SECCIONES = [("ideas", "Ideas", "Doce aplicaciones con su prompt, para probarlas y adaptarlas."), ("sistemas", "Sistemas", "Los programas más usados, comparados."),
+             ("evaluar", "Evaluar", "Si la aplicación es adecuada para el aula y cuánto ha hecho la IA."), ("publicar", "Publicar", "Dónde ponerla para que se abra con un enlace."),
+             ("buenas-practicas", "Buenas prácticas", "Costumbres que ahorran tiempo y problemas."), ("si-algo-falla", "Si algo falla", "Qué pedirle a la IA en cada caso.")]
+DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos"}
+
+
 def portada():
-    p = "".join(
-        f'<li class="p{n}">' + (f'<a href="{u}">' if u else '<div class="pendiente">') +
-        f'<span class="num">{T("Paso")} {n}</span><b>{T("«")}{e(T(t))}{T("»")}</b><span class="desc">{e(T(d))}</span>'
-        f'<span class="ir">{T(r) + icono("arrow-right") if u else T("En preparación")}</span>' + ("</a>" if u else "</div>") + "</li>"
-        for n, t, d, r, u in PASOS)
-    marco("index.html", NOMBRE, f"""<section class="portada ancho">
+    p = "".join(f'<li class="p{n}"><a href="{u}"><span class="parada">{dibujo(f"parada-{n}")}</span><span class="cuenta"><span class="num">{T("Paso")} {n}</span><b>{T("«")}{e(T(t))}{T("»")}</b><span class="desc">{e(T(d))}</span>'
+                f'<span class="ir">{T(r)}{icono("arrow-right")}</span></span></a></li>' for n, t, d, r, u in PASOS)
+    s = "".join(f'<li><a href="{a}.html">{dibujo(DIBUJOS.get(a, a))}<span><b>{T(t)}</b>{T(d)}</span></a></li>' for a, t, d in SECCIONES)
+    marco("index.html", NOMBRE, f"""<section class="portada"><div class="ancho"><div>
 <h1>{T("Crear una aplicación educativa hablando con la IA")}</h1>
-<p class="entrada">{T("Esta guía es para docentes que quieren hacer sus propias actividades interactivas sin saber programar. <strong>La primera vez, se empieza por el paso 1.</strong> Con alguna aplicación ya hecha, basta con elegir la frase que mejor describa la situación de cada persona. En todos los pasos se trabaja igual: se pide, se prueba y se corrige las veces que haga falta.")}</p>
-<ol class="escalera">{p}</ol>
-<p class="tras">{T('Si falta una idea, hay <a href="ideas.html">doce para empezar</a>. Para comparar programas, están los <a href="sistemas.html">sistemas más usados</a>. Con la aplicación ya hecha, conviene <a href="evaluar.html">evaluarla</a> y ver <a href="publicar.html">dónde publicarla</a>. Las <a href="buenas-practicas.html">buenas prácticas</a> ayudan a que salga mejor, y si no funciona, se puede consultar <a href="si-algo-falla.html">qué hacer cuando algo falla</a>.')}</p>
-</section>""")
+<p class="entrada">{T("Para docentes que quieren hacer sus propias actividades interactivas sin saber programar. Se pide, se prueba y se corrige las veces que haga falta.")}</p>
+<p class="botones"><a class="boton" href="paso-1.html">{T("Crear la primera")}{icono("arrow-right")}</a><a class="boton claro" href="ideas.html">{T("Ver las doce ideas")}</a></p></div>
+{muestra()}</div></section>
+<section class="eleccion"><div class="ancho"><h2>{T("Elegir por dónde empezar")}</h2>
+<p class="entrada">{T("La primera vez, por el paso 1. Con alguna aplicación ya hecha, basta con elegir la frase que mejor describa la situación de cada persona.")}</p>
+</div><i class="astro" aria-hidden="true"></i><ol class="camino">{p}</ol></section>
+<section class="ancho momentos"><h2>{T("Para cada momento")}</h2><ul class="secciones">{s}</ul></section>""")
 
 
 def pagina(a):
@@ -326,7 +407,7 @@ def pagina(a):
     d = dict(l.split(": ", 1) for l in cab.splitlines())
     n = int(d["paso"])
     num = f'<p class="num">{T("Paso")} {n}</p>' if n else ""
-    marco(a + ".html", d["titulo"], f'<div class="franja"><div class="ancho">{num}<h1>{e(d["titulo"])}</h1><p class="entrada">{pandoc(d["entrada"])[3:-4]}</p></div></div>'
+    marco(a + ".html", d["titulo"], f'<div class="franja"><div class="ancho"><div>{num}<h1>{e(d["titulo"])}</h1><p class="entrada">{pandoc(d["entrada"])[3:-4]}</p></div>{dibujo(DIBUJOS.get(a, a))}</div></div>'
           f'<article class="ancho">{cuerpo(md)}</article>', n)
 
 
@@ -340,7 +421,7 @@ def main():
         TEXTOS = {} if IDIOMA == "es" else json.loads((RAIZ / f"textos/{IDIOMA}.json").read_text(encoding="utf-8"))
         portada()
         for a in PAGINAS: pagina(a)
-        marco("ayuda.html", T("Ayuda"), f'<div class="franja"><div class="ancho"><h1>{T("Ayuda")}</h1></div></div><article class="ancho">'
+        marco("ayuda.html", T("Ayuda"), f'<div class="franja"><div class="ancho"><div><h1>{T("Ayuda")}</h1></div>{dibujo("ayuda")}</div></div><article class="ancho">'
               + "".join(f'<section id="{k}"><h2>{e(t)}</h2>{c}</section>' for k, t, c in fichas()) + "</article>")
     (RAIZ / "textos").mkdir(exist_ok=True)
     (RAIZ / "textos/fuente.json").write_text(json.dumps(list(USADOS), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

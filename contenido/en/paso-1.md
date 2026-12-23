@@ -2,6 +2,8 @@ paso: 1
 titulo: A single page in a chat
 entrada: For starting from scratch. All that is needed is a browser and an AI chat account.
 
+{{info:camino}}
+
 ## Create the first app
 
 ::: paso

@@ -2,6 +2,8 @@ paso: 1
 titulo: Orri bat txatean
 entrada: Hutsetik hasteko. Nabigatzaile bat eta AAren txat bateko kontu bat bakarrik behar dira.
 
+{{info:camino}}
+
 ## Lehen aplikazioa sortzea
 
 ::: paso
