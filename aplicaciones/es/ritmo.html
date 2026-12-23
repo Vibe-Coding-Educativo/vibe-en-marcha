@@ -81,7 +81,7 @@ footer { margin-top:16px; font-size:.8rem }
 <main>
 <header>
   <div class="mark" aria-hidden="true"><i></i><i></i><i></i></div>
-  <div><h1>Caja de ritmos</h1><p>Toca las casillas para encender o apagar golpes. Pulsa Tocar para escuchar tu ritmo.</p></div>
+  <div><h1>Caja de ritmos</h1><p>Toca las casillas para encender o apagar golpes. Pulsa Tocar para escuchar tu ritmo. Cada pulso dura dos casillas.</p></div>
 </header>
 <section class="machine" aria-label="Componer un ritmo">
   <div class="toolbar">
@@ -95,7 +95,7 @@ footer { margin-top:16px; font-size:.8rem }
       <output for="speed" id="bpm">100 ppm</output>
     </div>
   </div>
-  <div class="board" id="board" role="group" aria-label="Cuatro instrumentos y ocho tiempos"></div>
+  <div class="board" id="board" role="group" aria-label="Cuatro instrumentos con ocho casillas cada uno"></div>
   <div class="examples" role="group" aria-label="Ritmos de ejemplo">
     <span>Ejemplos</span>
     <button class="command" data-pattern="marcha">Marcha</button>
@@ -110,8 +110,8 @@ footer { margin-top:16px; font-size:.8rem }
   <ul class="cards">
     <li><strong>Sigue la marcha</strong><p>Pon Marcha y da una palmada cada vez que oigas la caja.</p></li>
     <li><strong>El mismo ritmo</strong><p>Escucha Rebote despacio y después rápido. ¿Qué cambia? ¿Qué sigue igual?</p></li>
-    <li><strong>Un tiempo en silencio</strong><p>En Fiesta, apaga todas las casillas del tiempo 8. Escucha el hueco antes de volver al 1.</p></li>
-    <li><strong>Tu ritmo en dos mitades</strong><p>Vacía la caja. Crea un ritmo que repita los mismos golpes en los tiempos 1–4 y 5–8.</p></li>
+    <li><strong>Una columna en silencio</strong><p>En Fiesta, apaga las casillas de la columna 8. Escucha el hueco antes de volver al 1.</p></li>
+    <li><strong>Tu ritmo en dos mitades</strong><p>Vacía la caja. Crea un ritmo que repita los mismos golpes en las casillas 1–4 y 5–8.</p></li>
   </ul>
 </section>
 <footer>Funciona sin conexión y no pide ni guarda datos personales.</footer>
@@ -153,7 +153,7 @@ const pads = instruments.map(({name, style}) => {
   return columns.map((column, time) => {
     const pad = document.createElement('button');
     pad.className = 'pad ' + style;
-    pad.setAttribute('aria-label', name + ', tiempo ' + (time + 1));
+    pad.setAttribute('aria-label', name + ', casilla ' + (time + 1));
     pad.addEventListener('click', () => {
       pad.setAttribute('aria-pressed', String(!isOn(pad)));
     });

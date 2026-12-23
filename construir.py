@@ -444,7 +444,7 @@ def marco(archivo, titulo, contenido, paso=0):
     ay = "".join(f'<details data-ficha="{k}"><summary>{e(t)}</summary><div>{c}</div></details>' for k, t, c in fichas())
     f = "" if archivo == "index.html" else archivo
     alternos = "\n".join(f'<link rel="alternate" hreflang="{k}" href="{WEB}{k}/{f}">' for k in LISTOS)
-    idiomas = (f'<details class="idiomas"><summary aria-label="{T("Idioma")}: {IDIOMAS[IDIOMA]}">{icono("languages")}<span>{IDIOMA}</span></summary><div>'
+    idiomas = (f'<details class="idiomas"><summary>{icono("languages")}<span>{IDIOMA}</span><span class="oculto"> · {T("Idioma")}: {IDIOMAS[IDIOMA]}</span></summary><div>'
                + "".join(f'<a href="../{k}/{f}" lang="{k}" hreflang="{k}"{" aria-current=true" if k == IDIOMA else ""}>{IDIOMAS[k]}</a>' for k in LISTOS) + "</div></details>") if len(LISTOS) > 1 else ""
     pag = f"""<!DOCTYPE html>
 <html lang="{IDIOMA}" data-paso="{paso}" data-pagina="{archivo[:-5]}">
@@ -473,6 +473,7 @@ def marco(archivo, titulo, contenido, paso=0):
 <script src="../recursos/guia.js?v={huella("recursos/guia.js")}"></script>
 </head>
 <body data-copiado="{T("Copiado")}">
+<p class="oculto aviso-copiado" role="status"></p>
 <a class="saltar" href="#contenido">{T("Saltar al contenido")}</a>
 <header><div class="ancho">
 <div class="marca"><a class="sitio" href="./"><img src="../recursos/logo.svg" alt="" width="30" height="30"><span>{NOMBRE}</span></a>{sello()}</div>

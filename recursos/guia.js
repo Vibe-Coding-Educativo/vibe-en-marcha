@@ -32,7 +32,8 @@
       try { await navigator.clipboard.writeText(p.textContent); }
       catch (_) { const s = getSelection(), g = document.createRange(); g.selectNodeContents(p); s.removeAllRanges(); s.addRange(g); if (!document.execCommand('copy')) return; }
       r.textContent = document.body.dataset.copiado; b.classList.add('hecho');
-      clearTimeout(b.t); b.t = setTimeout(() => { r.textContent = antes; b.classList.remove('hecho'); }, 2000);
+      const av = $('.aviso-copiado'); av.textContent = ''; setTimeout(() => av.textContent = r.textContent, 100);   // para los lectores de pantalla
+      clearTimeout(b.t); b.t = setTimeout(() => { r.textContent = antes; b.classList.remove('hecho'); av.textContent = ''; }, 2000);
     });
 
     // Ordenador y consola: se muestra solo lo que corresponde a la elección (Windows, si no se cambia)

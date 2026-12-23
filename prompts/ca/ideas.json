@@ -80,7 +80,7 @@
    "edad": "10 anys",
    "que": "Creació: es compon un ritme i s'escolta.",
    "prompt": "Crea una caixa de ritmes perquè l'alumnat de 10 anys compongui i escolti. Té quatre sons de percussió generats pel navegador i vuit temps que s'activen o es desactiven. Inclou botons per tocar i parar, un control de velocitat i tres ritmes d'exemple. Ressalta el temps que sona i proposa quatre reptes breus d'escolta o de composició.",
-   "pie": "Aplicació creada amb ChatGPT (Codex) a partir d'aquest prompt, sense retocs en el funcionament."
+   "pie": "Aplicació creada amb ChatGPT (Codex) a partir d'aquest prompt, amb correccions menors després d'avaluar-la."
   },
   {
    "id": "color",

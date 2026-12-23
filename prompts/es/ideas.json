@@ -80,7 +80,7 @@
    "edad": "10 años",
    "que": "Creación: se compone un ritmo y se escucha.",
    "prompt": "Crea una caja de ritmos para que alumnado de 10 años componga y escuche. Tiene cuatro sonidos de percusión generados por el navegador y ocho tiempos que se activan o se desactivan. Incluye botones para tocar y parar, un control de velocidad y tres ritmos de ejemplo. Resalta el tiempo que suena y propone cuatro retos breves de escucha o de composición.",
-   "pie": "Aplicación creada con ChatGPT (Codex) a partir de este prompt, sin retoques en su funcionamiento."
+   "pie": "Aplicación creada con ChatGPT (Codex) a partir de este prompt, con correcciones menores tras evaluarla."
   },
   {
    "id": "color",

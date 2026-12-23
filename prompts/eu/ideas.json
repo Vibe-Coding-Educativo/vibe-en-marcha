@@ -80,7 +80,7 @@
    "edad": "10 urte",
    "que": "Sorkuntza: erritmo bat konposatu eta entzuten da.",
    "prompt": "Sortu erritmo-kaxa bat 10 urteko ikasleek konposatu eta entzuteko. Nabigatzaileak sortutako lau perkusio-soinu eta aktibatu edo desaktibatzen diren zortzi pultsu ditu. Gehitu jotzeko eta gelditzeko botoiak, abiadura-kontrol bat eta adibideko hiru erritmo. Nabarmendu unean jotzen ari den pultsua eta proposatu entzuteko edo konposatzeko lau erronka labur.",
-   "pie": "ChatGPTrekin (Codex) prompt honetatik sortutako aplikazioa, funtzionamenduan aldaketarik egin gabe."
+   "pie": "ChatGPTrekin (Codex) prompt honetatik sortutako aplikazioa, ebaluatu ondoren egindako zuzenketa txikiekin."
   },
   {
    "id": "color",

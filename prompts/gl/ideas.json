@@ -80,7 +80,7 @@
    "edad": "10 anos",
    "que": "Creación: componse un ritmo e escóitase.",
    "prompt": "Crea unha caixa de ritmos para que alumnado de 10 anos compoña e escoite. Ten catro sons de percusión xerados polo navegador e oito tempos que se activan ou se desactivan. Inclúe botóns para tocar e parar, un control de velocidade e tres ritmos de exemplo. Resalta o tempo que soa e propón catro retos breves de escoita ou de composición.",
-   "pie": "Aplicación creada con ChatGPT (Codex) a partir deste prompt, sen retoques no seu funcionamento."
+   "pie": "Aplicación creada con ChatGPT (Codex) a partir deste prompt, con correccións menores tras avaliala."
   },
   {
    "id": "color",

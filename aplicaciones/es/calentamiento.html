@@ -142,7 +142,7 @@
     var n = entero("numero", 6);
     var s = n * entero("ejercicio", 40) + (n - 1) * entero("descanso", 20);
     var m = Math.floor(s / 60), r = s % 60;
-    $("total").textContent = "Duración del circuito: " + (m ? m + " min " : "") + (r ? r + " s" : "") + ", más " + PREPARACION + " s de preparación";
+    $("total").textContent = "Duración del circuito: " + [m ? m + " min" : "", r ? r + " s" : ""].filter(Boolean).join(" ") + ", más " + PREPARACION + " s de preparación";
   }
 
   function construirFases() {
