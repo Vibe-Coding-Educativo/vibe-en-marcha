@@ -26,7 +26,7 @@ PASOS = [
     (1, "Nunca he creado una aplicación", "Se hace una actividad sencilla en un chat de IA. No hay que instalar nada.", "Empezar aquí", "paso-1.html"),
     (2, "Ya he hecho alguna en el chat y quiero algo más completo", "Se crea una aplicación con varias pantallas, también desde el navegador.", "Ir al paso 2", "paso-2.html"),
     (3, "Mis aplicaciones crecen y quiero tenerlas en mi ordenador", "Se instala un programa que crea y cambia los archivos.", "Ir al paso 3", "paso-3.html"),
-    (4, "Quiero que la IA también pruebe, corrija y publique", "Se trabaja con una consola, escribiendo como en un chat.", "Ir al paso 4", "paso-4.html"),
+    (4, "Quiero que la IA también pruebe la aplicación, arregle sus fallos y la publique", "Se trabaja con una consola, escribiendo como en un chat.", "Ir al paso 4", "paso-4.html"),
 ]
 CHATBOTS = [("Gemini", "https://gemini.google.com/"), ("ChatGPT", "https://chatgpt.com/"), ("Claude", "https://claude.ai/")]
 e = html.escape
@@ -116,6 +116,7 @@ def bloque(m):
     if n == "descargar": return "".join(f'<p data-consola="{k}"><a class="boton" target="_blank" rel="noopener" href="{v["descarga"]}">Descargar {e(v["nombre"].split(" (")[0])}</a></p>' for k, v in DATOS["escritorio"].items())
     if n == "abrir-carpeta": return "".join(f'<p data-consola="{k}">{v["carpeta"]}</p>' for k, v in DATOS["escritorio"].items())
     if n == "ciclo": return CICLO
+    if n == "ideas": return ideas()
     if n == "ejemplo-iteracion": return ejemplo_iteracion()
     if n == "terminal": return "".join(f'<p data-sistema="{k}">{v["terminal"]}</p>' for k, v in DATOS["sistemas"].items())
     if n in ("instalar", "arrancar", "volver"): return variantes(lambda s, c: orden(s, c, n))
@@ -135,6 +136,16 @@ def capturas_al_lado(m):
 CICLO = ('<ol class="ciclo">' + "".join(f"<li><b>{t}</b><span>{d}</span></li>" for t, d in [
     ("Probar", "como lo haría el alumnado"), ("Anotar", "qué falla y qué se esperaba"),
     ("Pedir", "un solo cambio"), ("Guardar", "la versión que funciona")]) + '</ol><p class="vuelta">Y otra vez desde el principio, hasta que sirva para la clase.</p>')
+
+
+def ideas():
+    d = json.loads((RAIZ / f"prompts/{IDIOMA}/ideas.json").read_text(encoding="utf-8"))
+    def una(i):
+        f = f'idea-{i["id"]}.webp'
+        fig = bloque(re.match(r"(.*)", f'captura:{f}|{i["titulo"]}|{i["pie"]}')) if (RAIZ / "imagenes" / f).exists() else ""
+        return (f'<details id="{i["id"]}"><summary><b>{e(i["titulo"])}</b><small>{e(i["materia"])} · {e(i["edad"])}</small></summary><div><p>{e(i["que"])}</p>'
+                + copiable(e(i["prompt"] + " " + d["final"])) + fig + "</div></details>")
+    return '<div class="ideas">' + "".join(map(una, d["ideas"])) + "</div>"
 
 
 def ejemplo_iteracion():
@@ -174,7 +185,7 @@ def fichas():
 
 
 def marco(archivo, titulo, contenido, paso=0):
-    nav = [(u, f"Paso {n}") for n, *_, u in PASOS] + [("publicar.html", "Publicar"), ("buenas-practicas.html", "Buenas prácticas")]
+    nav = [(u, f'<span class="pal{" una" if n == 1 else ""}">Paso </span>{n}') for n, *_, u in PASOS] + [("ideas.html", "Ideas"), ("publicar.html", "Publicar"), ("buenas-practicas.html", "Buenas prácticas"), ("si-algo-falla.html", "Si algo falla")]
     enl = "".join(f'<a href="{a}"{" aria-current=page" if a == archivo or (a, archivo) == ("publicar.html", "github.html") else ""}>{n}</a>' if a else f'<span title="En preparación">{n}</span>' for a, n in nav)
     ay = "".join(f'<details data-ficha="{k}"><summary>{e(t)}</summary><div>{c}</div></details>' for k, t, c in fichas())
     pag = f"""<!DOCTYPE html>
@@ -221,13 +232,13 @@ def portada():
 <h1>Crear una aplicación educativa hablando con la IA</h1>
 <p class="entrada">Esta guía es para docentes que quieren hacer sus propias actividades interactivas sin saber programar. <strong>La primera vez, se empieza por el paso 1.</strong> Con alguna aplicación ya hecha, basta con elegir la frase que mejor describa la situación de cada persona. En todos los pasos se trabaja igual: se pide, se prueba y se corrige las veces que haga falta.</p>
 <ol class="escalera">{p}</ol>
-<p class="tras">Con la aplicación ya hecha, se puede ver <a href="publicar.html">dónde publicarla</a>. Para que salga mejor, conviene leer las <a href="buenas-practicas.html">buenas prácticas</a>.</p>
+<p class="tras">Si falta una idea, hay <a href="ideas.html">doce para empezar</a>. Con la aplicación ya hecha, se puede ver <a href="publicar.html">dónde publicarla</a>. Para que salga mejor, conviene leer las <a href="buenas-practicas.html">buenas prácticas</a>, y si no funciona, consultar <a href="si-algo-falla.html">qué hacer cuando algo falla</a>.</p>
 </section>""")
 
 
 def main():
     portada()
-    for a in ("paso-1", "paso-2", "paso-3", "paso-4", "publicar", "github", "buenas-practicas"):
+    for a in ("paso-1", "paso-2", "paso-3", "paso-4", "publicar", "github", "ideas", "buenas-practicas", "si-algo-falla"):
         cab, _, md = (RAIZ / f"contenido/{IDIOMA}/{a}.md").read_text(encoding="utf-8").partition("\n\n")
         d = dict(l.split(": ", 1) for l in cab.splitlines())
         n = int(d["paso"])

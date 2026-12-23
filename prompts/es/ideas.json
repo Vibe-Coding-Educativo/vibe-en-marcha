@@ -1,0 +1,113 @@
+{
+ "final": "Hazlo como una página HTML, en un solo archivo, que funcione sola en el navegador, en el ordenador y en el móvil, y que no pida ni guarde datos personales.",
+ "ideas": [
+  {
+   "id": "balanza",
+   "materia": "Matemáticas",
+   "titulo": "Una balanza para resolver ecuaciones",
+   "edad": "13 años",
+   "que": "Simulación: se ve por qué hay que hacer lo mismo en los dos lados.",
+   "prompt": "Crea una balanza interactiva para que alumnado de 13 años resuelva ecuaciones sencillas de primer grado, como 2x + 3 = 11. En cada plato se ven las x y las unidades. Se puede sumar, restar o dividir, siempre en los dos platos a la vez, y la balanza se mantiene en equilibrio. Al dejar una sola x, muestra la solución y los pasos seguidos. Incluye seis ecuaciones con soluciones enteras positivas, de menor a mayor dificultad.",
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+  },
+  {
+   "id": "estadistica",
+   "materia": "Matemáticas",
+   "titulo": "Media y mediana con puntos que se mueven",
+   "edad": "14 años",
+   "que": "Exploración: se cambia un dato y se observa qué ocurre.",
+   "prompt": "Crea una actividad para que alumnado de 14 años compare la media y la mediana. Muestra siete puntos sobre una recta del 0 al 20 que se pueden mover con el ratón, el dedo o el teclado, y marca la media y la mediana, que cambian al momento. Propón cuatro retos, como alejar la media sin mover la mediana, y comprueba si se han conseguido.",
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+  },
+  {
+   "id": "cadena",
+   "materia": "Ciencias de la naturaleza",
+   "titulo": "El equilibrio de una cadena alimentaria",
+   "edad": "12 años",
+   "que": "Simulación: se cambia una población y se siguen las consecuencias.",
+   "prompt": "Crea una simulación para que alumnado de 12 años explore una cadena alimentaria con hierba, conejos y zorros. Permite elegir la cantidad inicial de cada población, avanzar por estaciones y ver un gráfico con la evolución. Antes de avanzar, pide una predicción y después explica qué ha pasado y por qué. Avisa de que es un modelo simplificado y de qué deja fuera.",
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+  },
+  {
+   "id": "laboratorio",
+   "materia": "Ciencias de la naturaleza",
+   "titulo": "Diseñar un experimento",
+   "edad": "15 años",
+   "que": "Toma de decisiones: se eligen las variables y se analiza el resultado.",
+   "prompt": "Crea un laboratorio virtual para que alumnado de 15 años investigue cómo influye la luz en el crecimiento de una planta. Hay que elegir qué variable se cambia, cuáles se mantienen iguales y cuántas plantas se utilizan. Muestra resultados simulados con cierta variación entre plantas y señala los errores de diseño, como cambiar dos variables a la vez. Indica claramente que los datos son simulados.",
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+  },
+  {
+   "id": "conectores",
+   "materia": "Lengua",
+   "titulo": "Un texto que cambia con los conectores",
+   "edad": "12 años",
+   "que": "Práctica: se prueba cada conector y se lee el efecto.",
+   "prompt": "Crea una actividad en español para que alumnado de 12 años trabaje los conectores. Muestra ocho parejas de frases y deja elegir entre varios conectores, como «porque», «aunque», «por tanto» o «sin embargo». Al elegir uno, enseña la frase completa y explica qué relación expresa y si tiene sentido. Si varios conectores son posibles, acéptalos y explica la diferencia de significado.",
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+  },
+  {
+   "id": "historia",
+   "materia": "Lengua",
+   "titulo": "Una historia con varios finales",
+   "edad": "10 años",
+   "que": "Narración: cada decisión lleva a un camino distinto.",
+   "prompt": "Crea una historia interactiva en español para que alumnado de 10 años practique la comprensión lectora. Trata de una expedición que busca un faro abandonado. Tiene textos de unas 60 palabras, seis momentos de decisión y cuatro finales. Para decidir bien hay que haber entendido las pistas del texto. Al final muestra el camino seguido y permite volver a un momento anterior.",
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+  },
+  {
+   "id": "dialogo",
+   "materia": "Idiomas",
+   "titulo": "Pedir en un restaurante en inglés",
+   "edad": "12 años",
+   "que": "Diálogo: se elige qué responder y se oye cómo suena.",
+   "prompt": "Crea un diálogo interactivo en inglés, de nivel A2, para que alumnado de 12 años practique cómo pedir en un restaurante. En cada turno se elige entre tres respuestas: una adecuada, una correcta pero poco cortés y una que no encaja. Explica en español la diferencia. Añade un botón para escuchar cada frase con la voz del navegador y, si no hay voz en inglés, avisa sin que deje de funcionar lo demás.",
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+  },
+  {
+   "id": "cronologia",
+   "materia": "Geografía e Historia",
+   "titulo": "Ordenar inventos en el tiempo",
+   "edad": "11 años",
+   "que": "Juego: se colocan las tarjetas en una línea del tiempo.",
+   "prompt": "Crea un juego para que alumnado de 11 años ordene en una línea del tiempo la imprenta de Gutenberg, la máquina de vapor de Watt, el teléfono de Bell, el primer vuelo de los hermanos Wright, la llegada a la Luna y la creación de la Web. Las tarjetas se colocan con el ratón, el dedo o el teclado. Al comprobar, muestra la fecha de cada una y explica en una frase qué cambió. Si alguna fecha es aproximada, dilo.",
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+  },
+  {
+   "id": "ritmo",
+   "materia": "Música",
+   "titulo": "Una caja de ritmos",
+   "edad": "10 años",
+   "que": "Creación: se compone un ritmo y se escucha.",
+   "prompt": "Crea una caja de ritmos para que alumnado de 10 años componga y escuche. Tiene cuatro sonidos de percusión generados por el navegador y ocho tiempos que se activan o se desactivan. Incluye botones para tocar y parar, un control de velocidad y tres ritmos de ejemplo. Resalta el tiempo que suena y propone cuatro retos breves de escucha o de composición.",
+   "pie": "Aplicación creada con ChatGPT (Codex) a partir de este prompt, sin retoques."
+  },
+  {
+   "id": "color",
+   "materia": "Arte",
+   "titulo": "Combinar colores que se lean bien",
+   "edad": "14 años",
+   "que": "Exploración: se diseña un cartel y se comprueba el contraste.",
+   "prompt": "Crea un taller de color para que alumnado de 14 años diseñe un cartel sencillo. Permite elegir el color del fondo y el del texto, escribir un título corto y ver el cartel al momento. Calcula el contraste según las pautas WCAG e indica si se lee bien. Muestra también ejemplos de combinaciones complementarias y análogas, y explica cuándo conviene cada una.",
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+  },
+  {
+   "id": "calentamiento",
+   "materia": "Educación Física",
+   "titulo": "Un temporizador para hacer ejercicio por turnos",
+   "edad": "cualquier edad",
+   "que": "Herramienta para la clase: se proyecta y marca los cambios.",
+   "prompt": "Crea un temporizador para proyectar en clase de Educación Física. Permite elegir el número de estaciones, los segundos de ejercicio y los de descanso, y escribir el nombre de cada estación. Muestra la cuenta atrás en grande, avisa con color, texto y sonido al cambiar y enseña cuál es la estación siguiente. Incluye botones para empezar, pausar y volver al principio.",
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+  },
+  {
+   "id": "grupos",
+   "materia": "Para cualquier materia",
+   "titulo": "Formar grupos sin escribir nombres",
+   "edad": "cualquier edad",
+   "que": "Herramienta para la clase: reparte por números, sin datos personales.",
+   "prompt": "Crea una herramienta para proyectar en clase que forme grupos al azar. Se indica cuántas personas hay y de cuántas debe ser cada grupo. En lugar de nombres utiliza el número de cada persona. Reparte a las que sobran para que los grupos queden lo más iguales posible y muestra el resultado en grande. Permite dejar fuera los números de las personas ausentes y repetir el reparto.",
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+  }
+ ]
+}

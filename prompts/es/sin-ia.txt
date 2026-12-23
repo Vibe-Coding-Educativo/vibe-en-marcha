@@ -1,0 +1,1 @@
+Esta aplicación utiliza una IA mientras funciona y quiero que deje de necesitarla. Sustituye esa parte por contenidos incluidos en la propia aplicación: prepara al menos 30 preguntas variadas sobre el mismo tema, con su explicación. No debe pedir claves ni conectarse a ningún servicio. Lo demás debe seguir igual.

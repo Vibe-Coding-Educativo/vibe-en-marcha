@@ -1,0 +1,1 @@
+Quiero publicar esta aplicación en un alojamiento que solo admite páginas estáticas, como GitHub Pages. Dime primero si alguna parte necesita un servidor y qué se perdería sin ella. Si es posible, prepara una carpeta con la versión lista para publicar, con un archivo index.html y rutas relativas, y comprueba que se abre sin errores.

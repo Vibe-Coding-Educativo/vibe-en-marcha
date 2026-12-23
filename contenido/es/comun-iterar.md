@@ -4,4 +4,4 @@ Casi nunca sale bien a la primera, y no es señal de haberlo hecho mal: muchos d
 
 {{prompt:cambio}}
 
-En [Buenas prácticas](buenas-practicas.html#repetir) se explica cómo hacerlo, con un ejemplo real, y qué hacer si la IA no acierta.
+En [Buenas prácticas](buenas-practicas.html#repetir) se explica cómo hacerlo, con un ejemplo real, y en [Si algo falla](si-algo-falla.html), qué pedir ante los problemas más habituales.

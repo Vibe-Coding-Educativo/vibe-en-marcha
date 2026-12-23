@@ -1,0 +1,81 @@
+paso: 0
+titulo: Si algo falla
+entrada: Los problemas más habituales, muchos de ellos consultados en el grupo de Vibe Coding Educativo, y qué pedirle a la IA en cada caso.
+
+## Contar bien el fallo
+
+Casi todos los fallos se arreglan explicando a la IA qué se ha hecho, qué ha pasado y qué se esperaba. Una captura de pantalla ayuda mucho.
+
+{{prompt:fallo}}
+
+::: plegado Encontrar el mensaje de error
+En el ordenador, con la aplicación abierta, se pulsa la tecla F12 y se elige la pestaña «Consola». En algunos portátiles hay que pulsar también la tecla Fn. Los mensajes en rojo son los errores: se copian y se pegan en la conversación con la IA, aunque no se entiendan.
+:::
+
+## Al abrir la aplicación
+
+::: plegado La página sale en blanco {#blanco}
+Suele ocurrir al descargar una aplicación que dependía del chatbot o de la web donde se creó. También ocurre al abrir directamente un proyecto que necesita prepararse antes, como los de Google AI Studio.
+
+{{prompt:blanco}}
+:::
+
+::: plegado Se ve el código en lugar de la aplicación
+El archivo se ha guardado como texto. Su nombre debe terminar en .html, y no en .txt ni en .html.txt. Si se ha subido a una nube como Google Drive, hay que descargarlo: allí no se abren las páginas web. Para compartirlo, se puede elegir otro sitio en [Dónde publicar](publicar.html).
+:::
+
+::: plegado Funciona en un ordenador y en el centro no
+La red del centro puede bloquear la web en la que está publicada o algún servicio que utiliza. Conviene probarla allí antes de la clase. Una aplicación que lo lleva todo dentro, sin conectarse a otros servicios, da menos problemas.
+:::
+
+## Al utilizarla
+
+::: plegado La parte que utiliza IA ha dejado de funcionar {#sin-ia}
+Una aplicación que pide preguntas o respuestas a una IA solo funciona dentro de la plataforma en la que se creó, o con una clave que no debe publicarse. Lo más sencillo es que lleve los contenidos incluidos.
+
+{{prompt:sin-ia}}
+:::
+
+::: plegado El texto no se lee en modo oscuro
+El fondo cambia con el tema del dispositivo y el texto no, o al revés. Se puede pedir así: «En modo oscuro hay texto que no se lee. Revisa todos los colores en los dos temas y corrige los que tengan poco contraste».
+:::
+
+::: plegado En el móvil no se ve bien
+Se envía una captura del móvil y se dice qué queda cortado o demasiado pequeño. Conviene indicar el modelo del móvil o su tamaño de pantalla.
+:::
+
+::: plegado No recuerda el trabajo hecho
+Muchas aplicaciones no guardan nada, y algunas webs, como Google Sites, pueden impedirlo. Para conservar el resultado sin recoger datos, se puede pedir un botón que lo descargue en un archivo y otro que lo recupere.
+:::
+
+## Al publicarla
+
+::: plegado Funcionaba en Google AI Studio y en GitHub no {#estatica}
+Algunas aplicaciones hay que prepararlas antes de publicarlas, y otras necesitan un servidor. GitHub Pages solo admite páginas ya preparadas. Se puede pedir a una IA que trabaje con los archivos, como en el [paso 3](paso-3.html) o el [paso 4](paso-4.html):
+
+{{prompt:estatica}}
+:::
+
+::: plegado Los cambios no aparecen en la web
+La publicación puede tardar unos minutos, y el navegador puede mostrar la versión anterior. Se prueba en una ventana privada. Si allí tampoco aparecen, se le pide a la IA que compruebe si la última versión está publicada.
+:::
+
+## Al trabajar con la IA
+
+::: plegado Arregla una cosa y estropea otra {#atasco}
+Es la señal de que conviene volver a la última versión que funcionaba y pedir los cambios de uno en uno, como se explica en [Buenas prácticas](buenas-practicas.html#repetir).
+
+{{prompt:atasco}}
+:::
+
+::: plegado Se ha agotado el límite de uso
+Los planes gratuitos, y también los de pago, tienen un límite que se renueva pasadas unas horas o unos días. Se puede esperar o continuar con otra IA: basta con darle los archivos de la aplicación y contarle qué falta. Por eso conviene [guardar cada versión](buenas-practicas.html#repetir).
+:::
+
+::: plegado La respuesta se corta a la mitad
+Se escribe «continúa». Si el archivo queda incompleto, se le pide que lo entregue entero. Cuando ocurre a menudo, la aplicación es demasiado larga para el chat y conviene pasar al [paso 3](paso-3.html).
+:::
+
+## Si no se resuelve
+
+En el [grupo de Telegram de Vibe Coding Educativo](https://t.me/vceduca) se puede preguntar. Ayuda decir con qué IA se ha creado la aplicación, qué ocurre y dónde se puede ver.

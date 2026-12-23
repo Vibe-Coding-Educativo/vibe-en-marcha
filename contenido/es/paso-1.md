@@ -7,7 +7,7 @@ entrada: Para empezar desde cero. Solo hace falta un navegador y una cuenta en u
 ::: paso
 ### Preparar el prompt
 
-Basta con indicar el tema y la edad. El resto del [prompt](ayuda:prompt) ya está escrito.
+Basta con indicar el tema y la edad. El resto del [prompt](ayuda:prompt) ya está escrito. Si no se sabe qué crear, hay [ideas para empezar](ideas.html).
 
 {{formulario:paso-1-crear}}
 :::

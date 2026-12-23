@@ -1,0 +1,1 @@
+Quiero crear una aplicación sencilla para mi clase y necesito concretar la idea. Al alumnado de [edad] años le cuesta [dificultad concreta]. Propón tres aplicaciones distintas que no sean un cuestionario. De cada una, dime qué haría el alumnado, qué aprendería y qué tendría que explicar yo antes. No escribas código hasta que elija una.
