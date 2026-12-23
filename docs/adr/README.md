@@ -4,3 +4,5 @@
 |---|---|---|
 | [1](0001-hacer-antes-que-leer.md) | Cada paso empieza creando una aplicación | aceptado |
 | [2](0002-datos-que-caducan-aparte.md) | Los datos que caducan se guardan aparte de los textos | aceptado |
+| [3](0003-cinco-idiomas-desde-un-solo-original.md) | Cinco idiomas desde un solo original | aceptado |
+| [4](0004-cada-dato-con-su-cita.md) | Cada dato de una herramienta, con su cita literal | aceptado |

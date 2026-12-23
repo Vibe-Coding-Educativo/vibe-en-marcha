@@ -4,7 +4,7 @@ Guía para que docentes de cualquier país creen su primera aplicación educativ
 
 **Web:** https://vibe-coding-educativo.github.io/vibe-en-marcha/
 
-**Estado:** en construcción, por ahora solo en castellano. Están hechos la portada, los cuatro pasos, dónde publicar, la publicación con GitHub, las buenas prácticas, doce ideas para empezar, qué hacer si algo falla y la Ayuda.
+**Estado:** completa y a la espera de la revisión final, en castellano, catalán, gallego, euskera e inglés. Tiene la portada, los cuatro pasos, los sistemas más usados, la evaluación con la VCER y el nivel de IA del MIAE, dónde publicar, la publicación con GitHub, las buenas prácticas, doce ideas para empezar, qué hacer si algo falla y la Ayuda.
 
 ## Generar la web
 
