@@ -14,4 +14,4 @@ La página de sistemas da límites gratuitos, edades, formas de sacar los archiv
 
 La prueba de instalación encontró el primer día que Claude Code no quedaba disponible en Windows al abrir otra ventana, aunque su instalador terminaba bien: la orden de la guía añade ahora la ruta que faltaba.
 
-El recuento de los sistemas más nombrados sale de las conversaciones del grupo de octubre de 2025 a septiembre de 2026, contando a todas las personas. No se muestra como clasificación.
+El recuento de los sistemas más nombrados sale de las conversaciones del grupo de octubre de 2025 a septiembre de 2026, contando a todas las personas. La página da el orden, no las cifras, y avisa de que indica de qué se habla, no cuál es mejor.
