@@ -394,6 +394,13 @@ def marco(archivo, titulo, contenido, paso=0):
 <meta property="og:title" content="{e(titulo)}">
 <meta property="og:description" content="{e(T(LEMA))}.">
 <meta property="og:url" content="https://vibe-coding-educativo.github.io/vibe-en-marcha/{IDIOMA}/{"" if archivo == "index.html" else archivo}">
+<meta property="og:site_name" content="{NOMBRE}">
+<meta property="og:image" content="{WEB}recursos/redes/{IDIOMA}.jpg?v={huella(f"recursos/redes/{IDIOMA}.jpg")}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{NOMBRE}. {e(T("Crear una aplicación educativa hablando con la IA"))}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">
 <link rel="icon" href="../recursos/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../recursos/estilos.css?v={huella("recursos/estilos.css")}">
@@ -466,7 +473,7 @@ def main():
         novedades()
     (RAIZ / "textos").mkdir(exist_ok=True)
     (RAIZ / "textos/fuente.json").write_text(json.dumps(list(USADOS), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    (RAIZ / "index.html").write_text(f'<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>{NOMBRE}</title><script>var l={json.dumps(LISTOS)},n=(navigator.languages||[navigator.language]).map(function(x){{return x.slice(0,2)}}).find(function(x){{return l.includes(x)}});location.replace((n||"en")+"/")</script><noscript><meta http-equiv="refresh" content="0; url=es/"></noscript><a href="es/">{NOMBRE}</a></html>\n', encoding="utf-8")
+    (RAIZ / "index.html").write_text(f'<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>{NOMBRE}</title><meta name="description" content="{LEMA}."><meta property="og:type" content="website"><meta property="og:title" content="{NOMBRE}"><meta property="og:description" content="{LEMA}."><meta property="og:url" content="{WEB}"><meta property="og:image" content="{WEB}recursos/redes/es.jpg?v={huella("recursos/redes/es.jpg")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script>var l={json.dumps(LISTOS)},n=(navigator.languages||[navigator.language]).map(function(x){{return x.slice(0,2)}}).find(function(x){{return l.includes(x)}});location.replace((n||"en")+"/")</script><noscript><meta http-equiv="refresh" content="0; url=es/"></noscript><a href="es/">{NOMBRE}</a></html>\n', encoding="utf-8")
     if FALTAN: raise SystemExit("Textos sin traducir: " + json.dumps(FALTAN, ensure_ascii=False, indent=1))
 
 
