@@ -1,12 +1,12 @@
 paso: 0
 titulo: Zerbait gaizki badoa
-entrada: Arazo ohikoenak eta kasu bakoitzean AAri zer eskatu. Arazo horietako askori buruz galdetu dute Vibe Coding Educativo taldean.
+entrada: Arazo ohikoenak eta kasu bakoitzean AAri zer esan. Arazo horietako askori buruz galdetu dute Vibe Coding Educativo taldean.
 
 ## Akatsa ondo kontatzea
 
-Ia akats guztiak konpontzen dira AAri zer egin den, zer gertatu den eta zer espero zen azalduta. Pantaila-argazki batek asko laguntzen du.
+Ia akats guztiak konpontzen dira AAri zer egin den, zer gertatu den eta zer espero zen azalduta. Pantaila-argazki batek asko laguntzen du. Adibidez: «Azken ariketan Hurrengoa sakatzean ez da ezer gertatzen, eta laburpena atera beharko litzateke. Zergatik dela uste duzu?».
 
-{{prompt:fallo}}
+Azalpenak konbentzitzen ez badu, esan egiten zaio. Gainerakoak funtzionatzen jarraitzen duela egiaztatzeko ere eska dakioke.
 
 ::: plegado Errore-mezua aurkitzea
 Ordenagailuan, aplikazioa irekita dagoela, F12 tekla sakatzen da eta «Kontsola» fitxa aukeratzen da. Zenbait ordenagailu eramangarritan Fn tekla ere sakatu behar da. Gorriz agertzen diren mezuak erroreak dira: kopiatu eta AArekiko elkarrizketan itsasten dira, ulertu ez arren.

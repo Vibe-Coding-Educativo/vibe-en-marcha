@@ -9,7 +9,7 @@ entrada: Per començar de zero. Només cal un navegador i un compte en un xat d'
 ::: paso
 ### Preparar el prompt
 
-Només cal indicar el tema i l'edat. La resta del [prompt](ayuda:prompt) ja està escrita. Si no se sap què crear, hi ha [idees per començar](ideas.html).
+Per començar només cal indicar el tema i l'edat: la resta del [prompt](ayuda:prompt) ja està escrita. No és una fórmula, i també es pot explicar la idea amb paraules pròpies. Si no se sap què crear, hi ha [idees per començar](ideas.html).
 
 {{formulario:paso-1-crear}}
 :::
@@ -73,12 +73,6 @@ Quan l'aplicació estigui bé, es pot [compartir amb l'alumnat](#compartir) o, s
 La IA es pot equivocar en una resposta o en una explicació. Aquest prompt li demana una revisió, que no substitueix la del docent.
 
 {{prompt:revisar}}
-:::
-
-::: plegado Corregir un error
-Funciona millor descriure un sol error cada vegada, amb el resultat que s'esperava.
-
-{{prompt:fallo}}
 :::
 
 ::: plegado Compartir-la amb l'alumnat {#compartir}

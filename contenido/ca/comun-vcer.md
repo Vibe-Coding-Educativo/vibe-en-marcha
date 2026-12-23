@@ -9,4 +9,4 @@ Les tres millores que va proposar són:
 2. Anotar les decisions preses i què ha comprovat una persona.
 3. Incloure a la mateixa aplicació l'autoria, la llicència i una indicació per afegir equacions.
 
-Amb aquesta llista, el prompt següent ja està gairebé escrit. La primera millora i les dades d'autoria i llicència ja s'han afegit a l'aplicació publicada.
+Amb aquesta llista ja se sap de què cal parlar amb la IA. La primera millora i les dades d'autoria i llicència ja s'han afegit a l'aplicació publicada.

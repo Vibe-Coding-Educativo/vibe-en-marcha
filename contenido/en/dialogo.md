@@ -1,0 +1,6 @@
+P: My 12-year-old students believe that things float or sink depending on how much they weigh. I would like something interactive to work on this in class, but I am not sure what. Any ideas?
+IA: I can think of three options: 1. “Float or sink?”, with a prediction first. 2. Block laboratory: each test is marked on a graph of weight against size. 3. The boat challenge. […] I would combine 1 and 2. […] Would you use it on a projector, with the whole class, or would they have one device per pair?
+P: On a projector, with the whole class. But the graph seems too hard for them. What if we just do the first one for now?
+IA: An object appears with its weight, the class votes by a show of hands, you write down the votes if you like and press “Into the water!”. […] The first two prove them right on purpose, and from the log onwards their rule starts to fail.
+P: I have tried it. The cork shows up as a bottle, which is confusing. And something else worries me: almost everything that floats is large. Won't they end up thinking that large things float and small things sink? What would you do?
+IA: Cork: it is now a drawn cork, with no bottle. […] Instead of the two lists there is a table […]. With all four cells filled, it is clear at a glance that neither “large” nor “small” decides it.

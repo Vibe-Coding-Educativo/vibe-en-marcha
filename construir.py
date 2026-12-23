@@ -155,10 +155,11 @@ def bloque(m):
     if n == "selectores": return selectores()
     if n == "selector-escritorio": return selectores("escritorio")
     if n == "boton":
-        t, u = arg.split("|"); return f'<p><a class="boton" {"target=_blank rel=noopener " if u.startswith("http") else ""}href="{u}">{e(t)}</a></p>'
+        t, u = arg.split("|"); return f'<p><a class="boton" {"target=_blank rel=noopener " if u.startswith(("http", "../aplicaciones")) else ""}href="{u}">{e(t)}</a></p>'
     if n == "descargar": return "".join(f'<p data-consola="{k}"><a class="boton" target="_blank" rel="noopener" href="{v["descarga"]}">{T("Descargar")} {e(v["nombre"].split(" (")[0])}</a></p>' for k, v in DATOS["escritorio"].items())
     if n == "abrir-carpeta": return "".join(f'<p data-consola="{k}">{T(v["carpeta"])}</p>' for k, v in DATOS["escritorio"].items())
     if n == "ciclo": return ciclo()
+    if n == "dialogo": return dialogo()
     if n == "info": return {"camino": camino, "github": en_github, "reparto": reparto, "agente": un_agente, "conversacion": la_conversacion, "oficio": el_oficio, "memoria": la_memoria, "equipo": un_equipo}[arg]()
     if n == "etapas": return etapas()
     if n == "programar": return "".join(f'<p data-consola="{k}">{T(v["programar"])}</p>' for k, v in DATOS["escritorio"].items())
@@ -182,12 +183,19 @@ def capturas_al_lado(m):
     return f'{li[:ini]}<div class="con-capturas"><div>{li[ini:-5]}</div><div class="capturas">{"".join(fig)}</div></div></li>'
 
 
+def dialogo():
+    """Una conversación real, abreviada: cada línea de contenido/<idioma>/dialogo.md empieza por «P:» (la persona) o «IA:»."""
+    lineas = (RAIZ / f"contenido/{IDIOMA}/dialogo.md").read_text(encoding="utf-8").strip().splitlines()
+    quien = {"P": ("persona", T("Docente")), "IA": ("ia", T("IA"))}
+    return '<ol class="dialogo">' + "".join('<li class="{}"><b>{}</b><p>{}</p></li>'.format(*quien[q], e(x)) for q, _, x in (l.partition(": ") for l in lineas)) + "</ol>"
+
+
 def ciclo():
     """El ciclo de mejora, dibujado como una vuelta: 1 arriba a la izquierda y las demás en el sentido del reloj."""
     f = f'<i class="flecha">{icono("arrow-right")}</i>'
     return ('<ol class="ciclo">' + "".join(f"<li><b>{T(a)}</b><span>{T(d)}</span>{f}</li>" for a, d in [
         ("Probar", "como lo haría el alumnado"), ("Anotar", "qué falla y qué se esperaba"),
-        ("Pedir", "un solo cambio"), ("Guardar", "la versión que funciona")])
+        ("Hablar", "con la IA, de un solo cambio"), ("Guardar", "la versión que funciona")])
         + f'</ol><p class="vuelta">{T("Y otra vez desde el principio, hasta que sirva para la clase.")}</p>')
 
 
@@ -240,8 +248,8 @@ def etapas():
 
 
 def camino():
-    return flujo([("paso-1", "Se describe", "Un prompt dice qué debe hacer la aplicación."), ("ideas", "La IA la crea", "Entrega una página lista para abrir."),
-                  ("buenas", "Se prueba y se mejora", "Se pide un cambio cada vez."), ("movil", "Se comparte", "El alumnado la abre con un enlace.")])
+    return flujo([("paso-1", "Se cuenta la idea", "Un prompt para empezar, o palabras propias."), ("ideas", "La IA crea una versión", "Entrega una página lista para abrir."),
+                  ("buenas", "Se prueba y se habla", "Se decide con la IA qué cambiar, hasta que quede bien."), ("movil", "Se comparte", "El alumnado la abre con un enlace.")])
 
 
 def en_github():
@@ -488,7 +496,7 @@ def marco(archivo, titulo, contenido, paso=0):
 
 SECCIONES = [("ideas", "Ideas", "Doce aplicaciones con su prompt, para probarlas y adaptarlas."), ("sistemas", "Sistemas", "Los programas más usados, comparados."),
              ("evaluar", "Evaluar", "Si la aplicación es adecuada para el aula y cuánto ha hecho la IA."), ("publicar", "Publicar", "Dónde ponerla para que se abra con un enlace."),
-             ("buenas-practicas", "Buenas prácticas", "Costumbres que ahorran tiempo y problemas."), ("si-algo-falla", "Si algo falla", "Qué pedirle a la IA en cada caso.")]
+             ("buenas-practicas", "Buenas prácticas", "Cómo conversar con la IA y otras costumbres útiles."), ("si-algo-falla", "Si algo falla", "Qué decirle a la IA en cada caso.")]
 DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos"}
 
 
@@ -498,7 +506,7 @@ def portada():
     s = "".join(f'<li><a href="{a}.html">{dibujo(DIBUJOS.get(a, a))}<span><b>{T(t)}</b>{T(d)}</span></a></li>' for a, t, d in SECCIONES)
     marco("index.html", NOMBRE, f"""<section class="portada"><div class="ancho"><div>
 <h1>{T("Crear una aplicación educativa hablando con la IA")}</h1>
-<p class="entrada">{T("Para docentes que quieren hacer sus propias actividades interactivas sin saber programar. Se pide, se prueba y se corrige las veces que haga falta.")}</p>
+<p class="entrada">{T("Para docentes que quieren hacer sus propias actividades interactivas sin saber programar. Se cuenta la idea, se prueba y se habla hasta que sirva.")}</p>
 <p class="botones"><a class="boton" href="paso-1.html">{T("Crear la primera")}{icono("arrow-right")}</a><a class="boton claro" href="ideas.html">{T("Ver las doce ideas")}</a></p></div>
 {muestra()}</div></section>
 <section class="eleccion"><div class="ancho"><h2>{T("Elegir por dónde empezar")}</h2>

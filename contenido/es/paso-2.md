@@ -17,7 +17,7 @@ Hay otras parecidas, como [Lovable](https://lovable.dev/), [Replit](https://repl
 ::: paso
 ### Pedir la aplicación por pantallas
 
-Conviene decir qué pantallas hacen falta y qué hay en cada una. Aquí solo se cambian el tema y la edad.
+Conviene decir qué pantallas hacen falta y qué hay en cada una. En este ejemplo solo se cambian el tema y la edad. Si no se tiene claro, se le cuenta la idea a la IA y se decide con ella.
 
 {{formulario:paso-2-crear}}
 
@@ -46,10 +46,6 @@ La aplicación queda en la cuenta de la plataforma. Google AI Studio permite des
 
 ::: plegado Qué datos no hay que escribir
 Para utilizar Google AI Studio hay que tener 18 años. Fuera del Espacio Económico Europeo, Suiza y el Reino Unido, Google puede utilizar lo que se escribe en el plan gratuito para mejorar sus productos. En ningún caso se deben incluir nombres, notas ni ningún otro dato del alumnado, ni en el prompt ni en la aplicación.
-:::
-
-::: plegado Corregir un fallo
-{{prompt:fallo}}
 :::
 
 ::: plegado Cuándo conviene pasar al paso siguiente {#siguiente}

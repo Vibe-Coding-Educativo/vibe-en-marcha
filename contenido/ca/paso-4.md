@@ -45,7 +45,7 @@ La primera vegada s'obre el navegador per entrar amb el compte. Després, la con
 ::: paso {#pedir}
 ### Demanar l'aplicació
 
-S'indiquen el tema i l'edat, es copia el prompt i s'enganxa a la consola.
+S'indiquen el tema i l'edat, es copia el prompt i s'enganxa a la consola. També se li pot explicar la idea i parlar-ne abans que creï res.
 
 {{formulario:paso-4-crear}}
 
@@ -68,10 +68,6 @@ L'aplicació ja és a l'ordinador. Ara es pot [publicar](publicar.html), [tancar
 S'obre el terminal i s'enganxa aquesta ordre. La consola troba els fitxers allà on es van deixar.
 
 {{volver}}
-:::
-
-::: plegado Corregir un error
-{{prompt:fallo}}
 :::
 
 ::: plegado Si la instal·lació dona un error

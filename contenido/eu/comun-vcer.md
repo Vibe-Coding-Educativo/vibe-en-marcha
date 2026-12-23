@@ -9,4 +9,4 @@ Proposatu zituen hiru hobekuntzak hauek dira:
 2. Zer erabaki hartu diren eta pertsona batek zer egiaztatu duen jasotzea.
 3. Aplikazioan bertan egiletza, lizentzia eta ekuazio gehiago gehitzeko oharra sartzea.
 
-Zerrenda honekin, hurrengo prompta ia idatzita dago. Lehen hobekuntza eta egiletza- eta lizentzia-datuak dagoeneko gehitu zaizkio argitaratutako aplikazioari.
+Zerrenda honekin, badakigu zertaz hitz egin AArekin. Lehen hobekuntza eta egiletza- eta lizentzia-datuak dagoeneko gehitu zaizkio argitaratutako aplikazioari.

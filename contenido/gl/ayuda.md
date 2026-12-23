@@ -1,5 +1,5 @@
 ## prompt | Prompt
-O texto co que se lle pide algo a unha IA. Canto máis concreto é, máis se achega o resultado ao que se busca.
+O texto co que se lle pide algo a unha IA. Canto máis concreto é, máis se achega o resultado ao que se busca. Só é o principio: o máis importante é a conversa que vén despois.
 
 ## html | Ficheiro HTML
 Unha páxina web gardada nun ficheiro que remata en «.html». Ábrese con dobre clic en calquera navegador, tamén sen conexión se o leva todo dentro.

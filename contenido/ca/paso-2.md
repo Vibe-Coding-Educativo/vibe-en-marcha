@@ -17,7 +17,7 @@ N'hi ha d'altres de semblants, com [Lovable](https://lovable.dev/), [Replit](htt
 ::: paso
 ### Demanar l'aplicació per pantalles
 
-Convé dir quines pantalles calen i què hi ha a cadascuna. Aquí només es canvien el tema i l'edat.
+Convé dir quines pantalles calen i què hi ha a cadascuna. En aquest exemple només es canvien el tema i l'edat. Si no es té clar, s'explica la idea a la IA i es decideix amb ella.
 
 {{formulario:paso-2-crear}}
 
@@ -46,10 +46,6 @@ L'aplicació queda al compte de la plataforma. Google AI Studio permet descarreg
 
 ::: plegado Quines dades no s'han d'escriure
 Per utilitzar Google AI Studio cal tenir 18 anys. Fora de l'Espai Econòmic Europeu, Suïssa i el Regne Unit, Google pot fer servir el que s'escriu en el pla gratuït per millorar els seus productes. En cap cas no s'han d'incloure noms, notes ni cap altra dada de l'alumnat, ni al prompt ni a l'aplicació.
-:::
-
-::: plegado Corregir un error
-{{prompt:fallo}}
 :::
 
 ::: plegado Quan convé passar al pas següent {#siguiente}

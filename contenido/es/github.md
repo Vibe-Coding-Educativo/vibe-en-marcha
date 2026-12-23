@@ -1,6 +1,6 @@
 paso: 0
 titulo: Publicar con GitHub
-entrada: Para aplicaciones creadas en los pasos 3 y 4. GitHub guarda el proyecto, conserva todas sus versiones y lo publica como página web. No hace falta aprender a utilizarlo: se le pide a la IA.
+entrada: Para aplicaciones creadas en los pasos 3 y 4. GitHub guarda el proyecto, conserva todas sus versiones y lo publica como página web. No hace falta aprender a utilizarlo: se le pide a la IA y se le pregunta lo que no se entienda.
 
 {{info:github}}
 

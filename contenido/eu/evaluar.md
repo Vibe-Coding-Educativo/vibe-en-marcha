@@ -31,7 +31,7 @@ Aplikazioaren [HTML fitxategia](ayuda:html) eta [ebaluazio-fitxategia]({{vcer-md
 | **Hobetzekoa** | Akatsak ditu, eta aurretik zuzentzea komeni da |
 | **Ez gomendagarria** | Akats nabarmenak ditu edukian edo ikasleen datuak ikastetxetik kanpora bidaltzen ditu |
 
-Txostena puntuazioa gehien igoko luketen hiru hobekuntzekin amaitzen da. Banan-banan eskatzen dira eta berriro ebaluatzen da.
+Txostena puntuazioa gehien igoko luketen hiru hobekuntzekin amaitzen da. Komeni da aplikazioa sortu zuen AArekin komentatzea, zeintzuk interesatzen diren erabakitzea, banan-banan aplikatzea eta berriro ebaluatzea.
 
 {{captura:vcer-informe.webp|Txostena: Recomendable emaitza, 20tik 15 puntu eta alderdi bakoitzaren puntuazioa|ChatGPTren txostenaren hasiera, «La balanza de las ecuaciones» aplikazioari buruz.}}
 :::

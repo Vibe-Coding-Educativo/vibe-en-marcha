@@ -1,10 +1,10 @@
 paso: 0
 titulo: Hasteko ideiak
-entrada: Zer sortu ez dakienarentzat. Ideia bakoitzak prompt oso bat du, bere horretan erabil edo beste gai eta adin batera egoki daitekeena.
+entrada: Zer sortu ez dakienarentzat. Ideia bakoitzak hasteko prompt bat du. Talde bakoitzera egokitzen duena ondorengo elkarrizketa da.
 
 ## Ideia bat aukeratzea
 
-Prompta kopiatu eta txatbot batean itsasten da, [1. urratsean](paso-1.html) bezala, edo gainerako urratsetako edozeinetan. Ondoren, beti bezala, aplikazioa [probatu eta errepikatu](buenas-practicas.html#repetir) behar da.
+Prompta kopiatu eta txatbot batean itsasten da, [1. urratsean](paso-1.html) bezala, edo gainerako urratsetako edozeinetan. Emaitza abiapuntua da: gero probatu eta [AArekin hitz egiten jarraitzen da](buenas-practicas.html#conversar).
 
 Ideia bakoitzak prompt horrekin lortutako aplikazioa dakar, aurretik probatzeko. Beste AA batekin, edo errepikatzean, emaitza ezberdina izango da.
 
@@ -12,7 +12,7 @@ Ideia bakoitzak prompt horrekin lortutako aplikazioa dakar, aurretik probatzeko.
 
 ## Lehendik dagoen aplikazio bat egokitzea {#adaptar}
 
-Askotan azkarragoa da egindako aplikazio batetik abiatzea. Orri honetako hamabiek balio dute, bai eta lizentziak horretarako aukera ematen duen beste edozeinek ere. Ireki, Ktrl + S sakatuta gorde (Cmd + S Mac batean), fitxategia txatbotean erantsi eta **aldaketa bakar bat** eskatzen da:
+Askotan azkarragoa da egindako aplikazio batetik abiatzea. Orri honetako hamabiek balio dute, bai eta lizentziak horretarako aukera ematen duen beste edozeinek ere. Ireki, Ktrl + S sakatuta gorde (Cmd + S Mac batean), fitxategia txatbotean erantsi eta **aldaketa bakar bat** kontatzen zaio, norberaren hitzekin. Prompt hauek adibideak dira:
 
 ::: plegado Adina aldatzea
 {{prompt:adaptar-edad}}
@@ -56,7 +56,7 @@ Hobeto funtzionatzen dute ikasgelako zailtasun zehatz batetik abiatzen diren ide
 - **Praktika behar duen zerbait, berehalako erantzuna jasota**: akatsak azaltzen dituzten ariketak.
 - **Ikasgelan errepikatzen den zeregin bat**: txandak banatzea, denbora neurtzea edo taldeak sortzea.
 
-Ideia zehazteko laguntza AAri ere eska dakioke.
+Hasteko ez da beharrezkoa ideia argi izatea. Zailtasuna AAri kontatu eta ideia harekin bila daiteke, [elkarrizketa honetan](buenas-practicas.html#conversar) bezala.
 
 {{prompt:idea-propia}}
 

@@ -9,7 +9,7 @@ entrada: For starting from scratch. All that is needed is a browser and an AI ch
 ::: paso
 ### Prepare the prompt
 
-Only the topic and age need to be entered. The rest of the [prompt](ayuda:prompt) is already written. For anyone unsure what to build, there are [starter ideas](ideas.html).
+To get started, only the topic and age need to be entered: the rest of the [prompt](ayuda:prompt) is already written. It is not a formula, and the idea can also be explained in one's own words. For anyone unsure what to build, there are [starter ideas](ideas.html).
 
 {{formulario:paso-1-crear}}
 :::
@@ -73,12 +73,6 @@ Once the app works well, the options are to [share it with students](#compartir)
 AI can get an answer or an explanation wrong. This prompt asks it to review the content, though it does not replace a teacher’s check.
 
 {{prompt:revisar}}
-:::
-
-::: plegado Fix a bug
-It works best to describe one bug at a time, along with what was expected to happen.
-
-{{prompt:fallo}}
 :::
 
 ::: plegado Share it with students {#compartir}

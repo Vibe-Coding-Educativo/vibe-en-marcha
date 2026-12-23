@@ -9,7 +9,7 @@ entrada: Hutsetik hasteko. Nabigatzaile bat eta AAren txat bateko kontu bat baka
 ::: paso
 ### Prompta prestatzea
 
-Nahikoa da gaia eta adina adieraztea. [Promptaren](ayuda:prompt) gainerakoa idatzita dago jada. Zer sortu jakin ezean, badaude [hasteko ideiak](ideas.html).
+Hasteko, nahikoa da gaia eta adina adieraztea: [promptaren](ayuda:prompt) gainerakoa idatzita dago jada. Ez da formula bat, eta ideia norberaren hitzekin ere konta daiteke. Zer sortu jakin ezean, badaude [hasteko ideiak](ideas.html).
 
 {{formulario:paso-1-crear}}
 :::
@@ -73,12 +73,6 @@ Aplikazioa ondo dagoenean, [ikasleekin parteka daiteke](#compartir) edo, nahikoa
 AAk huts egin dezake erantzun edo azalpen batean. Prompt honek berrikuspen bat eskatzen dio, baina irakasleak ere berrikusi egin behar du.
 
 {{prompt:revisar}}
-:::
-
-::: plegado Akats bat zuzentzea
-Hobeto funtzionatzen du aldi bakoitzean akats bakarra deskribatzeak, espero zen emaitza adierazita.
-
-{{prompt:fallo}}
 :::
 
 ::: plegado Ikasleekin partekatzea {#compartir}

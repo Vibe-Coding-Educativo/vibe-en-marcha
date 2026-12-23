@@ -2,6 +2,27 @@ paso: 0
 titulo: Best practices
 entrada: Habits that save time and prevent problems. They apply across all five steps.
 
+## Talking with the AI {#conversar}
+
+**A prompt is for getting started; the app is made in conversation.** The AI knows the technical side, and each teacher knows their own group. Talking brings the two together, and that does not fit into a text written in advance.
+
+This conversation is real. It was held in Spanish with Claude for this guide, without using any template. The AI's replies are abridged.
+
+{{dialogo}}
+
+{{captura:dialogo-tabla.webp|Table with four cells: large and small objects that float, and large and small objects that sink|The last screen, after the conversation. The first version only had two lists: objects that float and objects that sink.}}
+
+{{boton:Open the app|../aplicaciones/es/flota.html}}
+
+Four things moved it forward, and they apply to any other conversation:
+
+- **Describing the difficulty, not the app.** The idea came out of the conversation.
+- **Asking for an opinion.** The AI suggested three options, said which it preferred and asked how the app would be used.
+- **Ruling something out, with a reason.** A graph that was too hard for that age was dropped before it was built.
+- **Testing and sharing doubts.** One question about what the class might understand changed the objects and the final screen.
+
+Deciding matters too: the AI makes suggestions, sometimes very confidently, and the person accepts, changes or rejects them. An app made this way corresponds to [level 4 of the MIAE](evaluar.html#miae), co-creation.
+
 ## Iterate until it works well {#repetir}
 
 Hardly any app turns out right on the first try. The first version shows the idea working; the following ones turn it into something ready for the classroom. **The key is to iterate methodically.**
@@ -9,12 +30,10 @@ Hardly any app turns out right on the first try. The first version shows the ide
 {{ciclo}}
 
 - **Testing as students would.** This includes giving wrong answers, leaving blanks, clicking twice, going all the way to the end and opening the app on a mobile phone.
-- **Asking for one change at a time.** With five changes at once, it is hard to tell which one broke something.
+- **Discussing one change at a time.** With five changes at once, it is hard to tell which one broke something.
 - **Describing what happens and what was expected.** “It doesn’t work” does not help; “clicking Next on the last exercise does nothing, whereas the summary should appear” does. Pasting a screenshot also helps.
 - **Saving each working version** before asking for the next change.
 - **Knowing when to stop.** The app is finished when it works for class, not when it is perfect.
-
-{{prompt:cambio}}
 
 ### A real example
 
@@ -23,9 +42,9 @@ Hardly any app turns out right on the first try. The first version shows the ide
 ### From the idea to the classroom {#aula}
 
 1. **Choose a specific difficulty**, such as comparing fractions. It should be possible to say in one sentence what will be learned.
-2. **Create the app** with the topic and the age, as in [step 1](paso-1.html).
+2. **Explain it to the AI**, discuss what it could be like and create the first version, as in [step 1](paso-1.html).
 3. **Test a correct answer and a wrong one.** In both cases, it must be clear what has happened.
-4. **Note one problem and ask for a single change**, for example not giving the solution after the first mistake.
+4. **Discuss a single problem with the AI**, for example that it gives the solution after the first mistake, and decide on the change.
 5. **Repeat the tests** and [check that the content is correct](evaluar.html).
 6. **[Get the link](publicar.html#enlace)** and open it from outside the author’s own account.
 7. **Save a copy of the file** to be able to continue another day.

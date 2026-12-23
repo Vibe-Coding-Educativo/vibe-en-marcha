@@ -31,7 +31,7 @@ There are other programs of this kind; these are three of the most widely used.
 ::: paso
 ### Ask for ideas before changing anything
 
-This prompt asks the AI to read the app, explain it and suggest improvements. The reply simply needs to indicate the preferred option.
+This prompt asks the AI to read the app, explain it and suggest improvements. From there it becomes a conversation: choosing one, asking why it was suggested or proposing a different idea.
 
 {{prompt:paso-3-continuar}}
 

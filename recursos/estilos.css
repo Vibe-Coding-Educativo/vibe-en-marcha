@@ -125,6 +125,9 @@ table { border-collapse: collapse; width: 100%; margin: 0 0 1.2rem; background: 
 .flecha { display: grid; place-items: center; color: var(--paso); } .flecha .icono { width: 1.7rem; height: 1.7rem; stroke-width: 2.6; }
 /* La vuelta: 1 y 2 arriba, 3 abajo a la derecha y 4 abajo a la izquierda, con las flechas en el sentido del reloj */
 .ciclo { list-style: none; counter-reset: c; margin: 1.2rem 0 .6rem; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2.4rem; max-width: 44rem; }
+.pasos ul { margin-bottom: 1rem; }
+.dialogo { list-style: none; max-width: 46rem; margin: 1.2rem 0 1.6rem; padding: 0; display: grid; gap: .8rem; } .dialogo li { max-width: 88%; padding: .7rem 1rem; border-radius: 16px 16px 16px 3px; background: var(--velo); } .dialogo p { margin: .1rem 0 0; }
+.dialogo .persona { justify-self: end; border-radius: 16px 16px 3px 16px; background: #14714a; color: #fff; }
 .ciclo li { counter-increment: c; position: relative; padding: .9rem 1rem; border-radius: 14px; background: var(--t1); } .ciclo li:nth-child(2) { background: var(--t4); } .ciclo li:nth-child(3) { background: var(--t2); grid-area: 2 / 2; } .ciclo li:nth-child(4) { background: var(--t3); grid-area: 2 / 1; }
 .ciclo b { display: block; font-size: 1.25rem; } .ciclo b::before { content: counter(c) ". "; } .vuelta { color: var(--suave); }
 .ciclo .flecha { position: absolute; width: 2.4rem; height: 2.4rem; } .ciclo li:nth-child(1) .flecha { left: 100%; top: calc(50% - 1.2rem); } .ciclo li:nth-child(2) .flecha { top: 100%; left: calc(50% - 1.2rem); rotate: 90deg; } .ciclo li:nth-child(3) .flecha { right: 100%; top: calc(50% - 1.2rem); rotate: 180deg; } .ciclo li:nth-child(4) .flecha { bottom: 100%; left: calc(50% - 1.2rem); rotate: -90deg; }

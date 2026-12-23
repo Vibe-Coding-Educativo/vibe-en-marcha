@@ -1,5 +1,5 @@
 ## prompt | Prompt
-The text used to ask an AI for something. The more specific it is, the closer the result comes to what is needed.
+The text used to ask an AI for something. The more specific it is, the closer the result comes to what is needed. It is only the beginning: the most important part is the conversation that follows.
 
 ## html | HTML file
 A web page saved in a file ending in “.html”. It opens with a double click in any browser, even offline if everything is self-contained.

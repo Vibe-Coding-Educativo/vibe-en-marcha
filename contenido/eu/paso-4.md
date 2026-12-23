@@ -45,7 +45,7 @@ Lehen aldian nabigatzailea irekitzen da kontuarekin sartzeko. Ondoren, kontsolak
 ::: paso {#pedir}
 ### Aplikazioa eskatzea
 
-Gaia eta adina adierazten dira, prompta kopiatzen da eta kontsolan itsasten da.
+Gaia eta adina adierazten dira, prompta kopiatzen da eta kontsolan itsasten da. Ideia kontatu eta horri buruz hitz egin ere egin daiteke, ezer sortu aurretik.
 
 {{formulario:paso-4-crear}}
 
@@ -68,10 +68,6 @@ Aplikazioa ordenagailuan dago jada. Orain [argitara daiteke](publicar.html), [it
 Terminala irekitzen da eta agindu hau itsasten da. Kontsolak utzitako tokian aurkitzen ditu fitxategiak.
 
 {{volver}}
-:::
-
-::: plegado Akats bat zuzentzea
-{{prompt:fallo}}
 :::
 
 ::: plegado Instalazioak errore bat ematen badu

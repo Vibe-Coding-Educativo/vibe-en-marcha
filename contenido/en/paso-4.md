@@ -45,7 +45,7 @@ The first time it runs, the browser opens for sign-in. Next, the console asks wh
 ::: paso {#pedir}
 ### Ask for the app
 
-Once the topic and age have been entered, the prompt is copied and pasted into the console.
+Once the topic and age have been entered, the prompt is copied and pasted into the console. The idea can also be explained and discussed before anything is created.
 
 {{formulario:paso-4-crear}}
 
@@ -68,10 +68,6 @@ The app is now on the computer. It can be [published](publicar.html) or [closed 
 This command is pasted into the terminal. The console finds the files where they were left.
 
 {{volver}}
-:::
-
-::: plegado Fix a bug
-{{prompt:fallo}}
 :::
 
 ::: plegado If installation fails

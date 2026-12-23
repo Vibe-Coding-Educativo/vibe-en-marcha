@@ -10,7 +10,7 @@ No cal saber com es munta un [agent](ayuda:agente), ni tan sols demanar-lo amb a
 
 {{info:conversacion}}
 
-Els prompts d'aquesta pàgina s'han provat l'un darrere l'altre, en una mateixa conversa amb Codex, amb dos materials que contenien dos enllaços trencats posats expressament.
+Els prompts d'aquesta pàgina són exemples del que es pot dir, no fórmules. S'han provat l'un darrere l'altre, en una mateixa conversa amb Codex, amb dos materials que contenien dos enllaços trencats posats expressament.
 
 ::: paso {#pedir}
 ### Explicar què es vol aconseguir

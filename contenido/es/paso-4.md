@@ -45,7 +45,7 @@ La primera vez se abre el navegador para entrar con la cuenta. Después, la cons
 ::: paso {#pedir}
 ### Pedir la aplicación
 
-Se indican el tema y la edad, se copia el prompt y se pega en la consola.
+Se indican el tema y la edad, se copia el prompt y se pega en la consola. También se le puede contar la idea y hablarla antes de que cree nada.
 
 {{formulario:paso-4-crear}}
 
@@ -68,10 +68,6 @@ La aplicación ya está en el ordenador. Ahora se puede [publicar](publicar.html
 Se abre la terminal y se pega esta orden. La consola encuentra los archivos donde se dejaron.
 
 {{volver}}
-:::
-
-::: plegado Corregir un fallo
-{{prompt:fallo}}
 :::
 
 ::: plegado Si la instalación da un error

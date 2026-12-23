@@ -10,7 +10,7 @@ Ez da jakin behar [agente](ayuda:agente) bat nola sortzen den, eta ez da izen ho
 
 {{info:conversacion}}
 
-Orri honetako promptak bata bestearen atzetik probatu dira Codexekin, elkarrizketa berean, nahita hautsitako bi esteka zituzten bi material erabiliz.
+Orri honetako promptak esan daitekeenaren adibideak dira, ez formulak. Bata bestearen atzetik probatu dira Codexekin, elkarrizketa berean, nahita hautsitako bi esteka zituzten bi material erabiliz.
 
 ::: paso {#pedir}
 ### Zer lortu nahi den azaltzea

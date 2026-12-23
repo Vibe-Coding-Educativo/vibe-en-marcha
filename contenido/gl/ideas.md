@@ -1,10 +1,10 @@
 paso: 0
 titulo: Ideas para comezar
-entrada: Para cando non se sabe que crear. Cada idea ten un prompt completo, que se pode utilizar tal cal ou adaptar a outro tema e outra idade.
+entrada: Para cando non se sabe que crear. Cada idea ten un prompt para comezar. O que a axusta a cada grupo é a conversa que vén despois.
 
 ## Elixir unha idea
 
-Cópiase o prompt e pégase nun chatbot, como no [paso 1](paso-1.html), ou en calquera dos outros pasos. Despois, como sempre, toca [probar e repetir](buenas-practicas.html#repetir).
+Cópiase o prompt e pégase nun chatbot, como no [paso 1](paso-1.html), ou en calquera dos outros pasos. O resultado é un punto de partida: despois próbase e [séguese falando coa IA](buenas-practicas.html#conversar).
 
 Cada idea inclúe a aplicación que se obtivo con ese prompt, para probala antes. Con outra IA, ou ao repetilo, o resultado será distinto.
 
@@ -12,7 +12,7 @@ Cada idea inclúe a aplicación que se obtivo con ese prompt, para probala antes
 
 ## Adaptar unha aplicación que xa existe {#adaptar}
 
-Moitas veces é máis rápido partir dunha aplicación feita. Serven as doce desta páxina e calquera outra cuxa licenza o permita. Ábrese, gárdase con Ctrl + S (Cmd + S en Mac), anéxase o ficheiro no chatbot e pídese **un só cambio**:
+Moitas veces é máis rápido partir dunha aplicación feita. Serven as doce desta páxina e calquera outra cuxa licenza o permita. Ábrese, gárdase con Ctrl + S (Cmd + S en Mac), anéxase o ficheiro no chatbot e cóntaselle, con palabras propias, **un só cambio**. Estes prompts son exemplos:
 
 ::: plegado Cambiar a idade
 {{prompt:adaptar-edad}}
@@ -56,7 +56,7 @@ Funcionan mellor as ideas que parten dunha dificultade concreta da clase:
 - **Algo que require práctica** con resposta inmediata: exercicios que expliquen os erros.
 - **Unha tarefa que se repite** na aula: repartir quendas, medir o tempo ou formar grupos.
 
-Tamén se lle pode pedir axuda á IA para concretala.
+Non fai falta tela clara para comezar. Pódeselle contar a dificultade á IA e buscala con ela, como [nesta conversa](buenas-practicas.html#conversar).
 
 {{prompt:idea-propia}}
 

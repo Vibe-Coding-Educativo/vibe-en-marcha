@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Flota o se hunde?</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, sans-serif; background:#fff; color:#14213d; text-align:center; }
+  main { max-width:1100px; margin:0 auto; padding:2vh 20px; }
+  h1 { font-size:clamp(28px,5vh,52px); margin:1vh 0; }
+  p { font-size:clamp(20px,3vh,30px); margin:1vh 0; }
+  #tanque { position:relative; height:48vh; min-height:280px; margin:1vh 0; border:4px solid #14213d; border-top:0; border-radius:0 0 18px 18px; overflow:hidden; }
+  #agua { position:absolute; left:0; right:0; bottom:0; height:65%; background:#a8dcf5; border-top:4px solid #3a9ad1; }
+  #objeto { position:absolute; left:50%; transform:translate(-50%,-50%); top:14%; line-height:1; transition:top 1.6s cubic-bezier(.4,0,.3,1); z-index:1; }
+  .corcho { display:inline-block; width:.8em; height:1em; vertical-align:middle; background:radial-gradient(#8a5a2b 15%, transparent 18%) 0 0/.27em .23em, #d2a56d; border:.05em solid #8a5a2b; border-radius:.1em .1em .2em .2em; }
+  button { font:inherit; font-size:clamp(20px,3vh,28px); padding:.5em 1.1em; margin:.4em; border:3px solid #14213d; border-radius:14px; background:#fff; color:#14213d; cursor:pointer; }
+  button.principal { background:#14213d; color:#fff; }
+  input { font:inherit; font-size:clamp(20px,3vh,28px); width:4em; text-align:center; border:2px solid #888; border-radius:8px; }
+  label { font-size:clamp(20px,3vh,28px); margin:0 .8em; }
+  #resultado { min-height:1.4em; font-weight:700; }
+  table { width:100%; border-collapse:collapse; table-layout:fixed; }
+  th, td { border:3px solid #14213d; padding:8px; font-size:clamp(20px,3vh,28px); }
+  td p { font-size:clamp(18px,2.6vh,26px); }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <section id="juego">
+    <p id="contador"></p>
+    <h1 id="nombre"></h1>
+    <div id="tanque"><div id="agua"></div><div id="objeto" aria-hidden="true"></div></div>
+    <div id="votos">
+      <label>Flota: <input id="vf" type="number" min="0"></label>
+      <label>Se hunde: <input id="vh" type="number" min="0"></label>
+    </div>
+    <p id="resultado" aria-live="polite"></p>
+    <button id="soltar" class="principal">¡Al agua!</button>
+    <button id="siguiente" hidden>Siguiente</button>
+  </section>
+
+  <section id="final" hidden>
+    <h1>¿Qué decide si flota?</h1>
+    <table>
+      <tr><td></td><th>Flotan</th><th>Se hunden</th></tr>
+      <tr><th>Grandes</th><td data-flota="true" data-grande="true"></td><td data-flota="false" data-grande="true"></td></tr>
+      <tr><th>Pequeños</th><td data-flota="true" data-grande="false"></td><td data-flota="false" data-grande="false"></td></tr>
+    </table>
+    <p>¿Todo lo que pesa mucho se hunde? ¿Todo lo grande flota?</p>
+    <p>Entonces, ¿en qué más se diferencian?</p>
+    <button id="reiniciar">Volver a empezar</button>
+  </section>
+</main>
+<script>
+// Para cambiar los objetos: nombre, dibujo, peso, ¿flota?, ¿es grande?
+const corcho = '<span class="corcho"></span>';
+const objetos = [
+  ["Una piedra grande", "🪨", "2 kg", false, true],
+  ["Un tapón de corcho", corcho, "5 g", true, false],
+  ["Un tronco", "🪵", "3 kg", true, true],
+  ["Una moneda", "🪙", "8 g", false, false],
+  ["Una sandía", "🍉", "5 kg", true, true],
+  ["Una uva", "🍇", "6 g", false, false],
+  ["Un cubito de hielo", "🧊", "20 g", true, false],
+  ["Un ancla", "⚓", "20 kg", false, true]
+];
+const $ = id => document.getElementById(id);
+let i = 0;
+
+function mostrar() {
+  const [nombre, dibujo, peso, , grande] = objetos[i];
+  $("contador").textContent = `Objeto ${i + 1} de ${objetos.length}`;
+  $("nombre").textContent = `${nombre}: ${peso}`;
+  const o = $("objeto");
+  o.style.transition = "none";
+  o.innerHTML = dibujo;
+  o.style.fontSize = grande ? "18vh" : "8vh";
+  o.style.top = "14%";
+  o.offsetHeight; // aplica la posición antes de reactivar la animación
+  o.style.transition = "";
+  $("vf").value = $("vh").value = "";
+  $("resultado").textContent = "¿Qué pasará? ¡Votad!";
+  $("soltar").hidden = false;
+  $("siguiente").hidden = true;
+}
+
+$("soltar").onclick = () => {
+  const flota = objetos[i][3];
+  $("objeto").style.top = flota ? "36%" : "86%";
+  $("resultado").textContent = flota ? "¡FLOTA!" : "¡SE HUNDE!";
+  $("soltar").hidden = true;
+  $("siguiente").hidden = false;
+  $("siguiente").textContent = i < objetos.length - 1 ? "Siguiente" : "Ver todos";
+};
+
+$("siguiente").onclick = () => {
+  if (++i < objetos.length) return mostrar();
+  for (const celda of document.querySelectorAll("td[data-flota]")) {
+    celda.innerHTML = objetos
+      .filter(o => String(o[3]) === celda.dataset.flota && String(o[4]) === celda.dataset.grande)
+      .map(o => `<p>${o[1]} ${o[0]}: ${o[2]}</p>`).join("");
+  }
+  $("juego").hidden = true;
+  $("final").hidden = false;
+};
+
+$("reiniciar").onclick = () => {
+  i = 0;
+  $("final").hidden = true;
+  $("juego").hidden = false;
+  mostrar();
+};
+
+mostrar();
+</script>
+<p style="margin:2rem auto 1rem;padding:0 1rem;max-width:60rem;text-align:center;font-size:.85rem;opacity:.85">Aplicación de ejemplo de <a style="color:inherit" href="https://vibe-coding-educativo.github.io/vibe-en-marcha/es/buenas-practicas.html#conversar">Vibe coding en marcha</a> (grupo Vibe Coding Educativo), creada con IA. Licencia <a style="color:inherit" href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL v3</a>.</p>
+</body>
+</html>

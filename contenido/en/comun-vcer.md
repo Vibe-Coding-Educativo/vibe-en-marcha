@@ -9,4 +9,4 @@ The three improvements it suggested were:
 2. Recording the decisions made and what a human has verified.
 3. Including the author, licence and instructions for adding equations inside the app itself.
 
-With this list, the next prompt is practically written. The first improvement, along with the author and licence details, has already been added to the published app.
+With this list, it is clear what to discuss with the AI. The first improvement, along with the author and licence details, has already been added to the published app.

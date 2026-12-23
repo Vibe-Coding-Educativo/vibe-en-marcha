@@ -17,7 +17,7 @@ There are similar platforms, such as [Lovable](https://lovable.dev/), [Replit](h
 ::: paso
 ### Ask for the app screen by screen
 
-It helps to specify which screens are needed and what goes on each one. Here, only the topic and age need to be changed.
+It helps to specify which screens are needed and what goes on each one. In this example, only the topic and age need to be changed. If the screens are not clear yet, the idea can be explained to the AI and worked out together.
 
 {{formulario:paso-2-crear}}
 
@@ -46,10 +46,6 @@ The app stays in the platform account. Google AI Studio lets users download the 
 
 ::: plegado What data not to enter
 Google AI Studio requires users to be at least 18 years old. Outside the European Economic Area, Switzerland and the United Kingdom, Google may use what is entered on the free plan to improve its products. Under no circumstances should names, grades or any other student data be included, either in the prompt or in the app.
-:::
-
-::: plegado Fix a bug
-{{prompt:fallo}}
 :::
 
 ::: plegado When to move on to the next step {#siguiente}

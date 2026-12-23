@@ -31,7 +31,7 @@ Badira mota honetako programa gehiago; hauek dira erabilienetako hiru.
 ::: paso
 ### Ezer aldatu aurretik ideiak eskatzea
 
-Prompt honek AAri aplikazioa irakurri, azaldu eta hobekuntzak proposatzeko eskatzen dio. Ondoren, nahikoa da zein hobekuntza nahiago den esatea.
+Prompt honek AAri aplikazioa irakurri, azaldu eta hobekuntzak proposatzeko eskatzen dio. Hortik aurrera elkarrizketa dator: bat aukeratu, zergatik proposatzen duen galdetu edo beste ideia bat kontatzen zaio.
 
 {{prompt:paso-3-continuar}}
 

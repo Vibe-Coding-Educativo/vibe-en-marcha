@@ -17,7 +17,7 @@ Antzeko beste batzuk daude, hala nola [Lovable](https://lovable.dev/), [Replit](
 ::: paso
 ### Aplikazioa pantailaka eskatzea
 
-Komeni da adieraztea zer pantaila behar diren eta zer dagoen bakoitzean. Hemen gaia eta adina bakarrik aldatzen dira.
+Komeni da adieraztea zer pantaila behar diren eta zer dagoen bakoitzean. Adibide honetan gaia eta adina bakarrik aldatzen dira. Argi ez badago, ideia AAri kontatu eta harekin erabakitzen da.
 
 {{formulario:paso-2-crear}}
 
@@ -46,10 +46,6 @@ Aplikazioa plataformako kontuan geratzen da. Google AI Studiok kodea ZIP fitxate
 
 ::: plegado Zer datu ez diren idatzi behar
 Google AI Studio erabiltzeko gutxienez 18 urte izan behar dira. Europako Esparru Ekonomikotik, Suitzatik eta Erresuma Batutik kanpo, Googlek doako planean idazten dena erabil dezake bere produktuak hobetzeko. Inola ere ez dira sartu behar ikasleen izenak, notak edo bestelako datuak, ez promptean ez aplikazioan.
-:::
-
-::: plegado Akats bat zuzentzea
-{{prompt:fallo}}
 :::
 
 ::: plegado Noiz komeni den hurrengo urratsera pasatzea {#siguiente}

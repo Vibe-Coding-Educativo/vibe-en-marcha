@@ -1,0 +1,6 @@
+P: Mis alumnos de 12 años creen que las cosas flotan o se hunden según lo que pesan. Me gustaría algo interactivo para trabajarlo en clase, pero no tengo claro qué. ¿Qué se te ocurre?
+IA: Se me ocurren tres opciones: 1. «¿Flota o se hunde?» con apuesta previa. 2. Laboratorio de bloques: cada prueba queda marcada en una gráfica de peso frente a tamaño. 3. El reto del barco. […] Yo combinaría la 1 y la 2. […] ¿La usarías tú proyectada, con toda la clase, o tendrían un dispositivo por parejas?
+P: Proyectada, con toda la clase. Pero la gráfica me parece difícil para ellos. ¿Y si de momento hacemos solo la primera?
+IA: Aparece un objeto con su peso, la clase vota a mano alzada, anotas los votos si quieres y pulsas «¡Al agua!». […] Los dos primeros les dan la razón a propósito, y a partir del tronco su regla empieza a fallar.
+P: La he probado. El tapón de corcho sale como una botella y confunde. Y me preocupa otra cosa: casi todo lo que flota es grande. ¿No acabarán pensando que lo grande flota y lo pequeño se hunde? ¿Tú qué harías?
+IA: Corcho: ahora es un tapón dibujado, sin botella. […] En lugar de las dos listas hay una tabla […]. Con las cuatro casillas llenas, se ve de un vistazo que ni «lo grande» ni «lo pequeño» decide.

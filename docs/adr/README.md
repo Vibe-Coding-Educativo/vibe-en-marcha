@@ -9,3 +9,4 @@
 | [5](0005-un-camino-con-color-y-ejemplos-a-la-vista.md) | Un camino con color y ejemplos a la vista | aceptado |
 | [6](0006-version-y-novedades-a-la-vista.md) | Versión y novedades a la vista | aceptado |
 | [7](0007-los-agentes-son-el-paso-5.md) | Los agentes son el paso 5 | aceptado |
+| [8](0008-el-dialogo-antes-que-los-prompts.md) | El diálogo, antes que los prompts | aceptado |

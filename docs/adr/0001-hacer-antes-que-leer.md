@@ -10,7 +10,7 @@ La guía se dirige a docentes con experiencia muy distinta. Quien llega nuevo ti
 
 La portada lleva a cuatro pasos independientes, los de la infografía «¿En qué paso estás?». Cada tarjeta empieza por la situación de la persona, en primera persona, y no por la herramienta; la portada dice que la primera vez se empieza por el paso 1, y cada paso indica para quién es y qué hacer al acabar. Cada uno empieza por las acciones necesarias para tener una aplicación, con un prompt que se completa con el tema y la edad. Las ampliaciones van plegadas y las definiciones, en una Ayuda que se abre sin salir de la página. Las tareas técnicas se resuelven con un prompt para la IA.
 
-Todos los pasos acaban con «Repetir hasta que quede bien», a la vista y sin plegar: la primera versión casi nunca es la buena, y una persona nueva puede creer que ha fallado ella. «Dónde publicar» y «Buenas prácticas» son páginas aparte, porque sirven para los cuatro pasos.
+Los pasos 1 a 4 acaban con «Seguir hablando hasta que quede bien» ([ADR 8](0008-el-dialogo-antes-que-los-prompts.md)), a la vista y sin plegar: la primera versión casi nunca es la buena, y una persona nueva puede creer que ha fallado ella. «Dónde publicar» y «Buenas prácticas» son páginas aparte, porque sirven para los cuatro pasos.
 
 ## Alternativas descartadas
 

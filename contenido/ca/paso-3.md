@@ -31,7 +31,7 @@ Hi ha més programes d'aquest tipus; aquests són tres dels més utilitzats.
 ::: paso
 ### Demanar idees abans de canviar res
 
-Aquest prompt fa que la IA llegeixi l'aplicació, l'expliqui i proposi millores. Després només cal contestar quina es prefereix.
+Aquest prompt fa que la IA llegeixi l'aplicació, l'expliqui i proposi millores. A partir d'aquí es conversa: se'n tria una, es pregunta per què la proposa o se li explica una altra idea.
 
 {{prompt:paso-3-continuar}}
 

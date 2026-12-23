@@ -1,5 +1,5 @@
 ## prompt | Prompt
-El text amb què es demana alguna cosa a una IA. Com més concret és, més s'acosta el resultat al que es busca.
+El text amb què es demana alguna cosa a una IA. Com més concret és, més s'acosta el resultat al que es busca. Només és el començament: el més important és la conversa que ve després.
 
 ## html | Fitxer HTML
 Una pàgina web guardada en un fitxer que acaba en «.html». S'obre amb doble clic en qualsevol navegador, també sense connexió si ho porta tot a dins.

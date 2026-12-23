@@ -2,6 +2,27 @@ paso: 0
 titulo: Boas prácticas
 entrada: Costumes que aforran tempo e evitan problemas. Serven para os cinco pasos.
 
+## Conversar coa IA {#conversar}
+
+**Un prompt serve para comezar; a aplicación faise conversando.** A IA coñece a técnica, e cada docente coñece o seu grupo. Ao falar xúntanse as dúas cousas, e iso non cabe nun texto escrito de antemán.
+
+Esta conversa é real. Fíxose en castelán para a guía con Claude, sen utilizar ningún modelo. As respostas da IA están abreviadas.
+
+{{dialogo}}
+
+{{captura:dialogo-tabla.webp|Táboa con catro cadros: obxectos grandes e pequenos que aboian, e grandes e pequenos que afunden|A última pantalla, despois da conversa. A primeira versión só tiña dúas listas: os que aboian e os que afunden.}}
+
+{{boton:Abrir a aplicación|../aplicaciones/es/flota.html}}
+
+Hai catro cousas que a fixeron avanzar, e serven para calquera outra:
+
+- **Contar a dificultade, non a aplicación.** A idea saíu da conversa.
+- **Pedir opinión.** A IA propuxo tres opcións, dixo cal prefería e preguntou como se ía utilizar.
+- **Descartar cun motivo.** Unha gráfica difícil para esa idade deixouse fóra antes de creala.
+- **Probar e contar as dúbidas.** Unha pregunta sobre o que podía entender a clase cambiou os obxectos e a pantalla final.
+
+Tamén hai que saber decidir: a IA propón, ás veces con moita seguridade, e a persoa acepta, cambia ou rexeita. Unha aplicación feita así corresponde ao [nivel 4 do MIAE](evaluar.html#miae), o da cocreación.
+
 ## Repetir ata que quede ben {#repetir}
 
 Case ningunha aplicación queda ben á primeira. A primeira versión serve para ver a idea funcionando; as seguintes convértena en algo que se pode levar á aula. **A clave está en repetir con orde.**
@@ -9,12 +30,10 @@ Case ningunha aplicación queda ben á primeira. A primeira versión serve para 
 {{ciclo}}
 
 - **Probar como o alumnado.** Responder mal, deixar ocos, premer dúas veces, chegar ao final e abrila nun móbil.
-- **Pedir un cambio cada vez.** Con cinco cambios xuntos, é difícil saber cal estragou algo.
+- **Falar dun cambio cada vez.** Con cinco cambios xuntos, é difícil saber cal estragou algo.
 - **Dicir qué se ve e qué se esperaba.** «Non funciona» non axuda; «ao premer Seguinte no último exercicio non pasa nada, e debería saír o resumo», si. Tamén se pode pegar unha captura de pantalla.
 - **Gardar cada versión que funciona**, antes de pedir o cambio seguinte.
 - **Parar a tempo.** Está rematada cando serve para a clase, non cando é perfecta.
-
-{{prompt:cambio}}
 
 ### Un exemplo real
 
@@ -23,9 +42,9 @@ Case ningunha aplicación queda ben á primeira. A primeira versión serve para 
 ### Da idea á aula {#aula}
 
 1. **Elixir unha dificultade concreta**, como comparar fraccións. Tense que poder dicir nunha frase que se vai aprender.
-2. **Crear a aplicación** co tema e a idade, como no [paso 1](paso-1.html).
+2. **Contarlla á IA**, falar de como podería ser e crear a primeira versión, como no [paso 1](paso-1.html).
 3. **Probar un acerto e un fallo.** Nos dous casos ten que quedar claro que pasou.
-4. **Anotar un problema e pedir un só cambio**, por exemplo que non dea a solución ao primeiro fallo.
+4. **Falar coa IA dun só problema**, por exemplo que dá a solución ao primeiro fallo, e decidir o cambio.
 5. **Repetir as probas** e [revisar que o contido é correcto](evaluar.html).
 6. **[Conseguir a ligazón](publicar.html#enlace)** e abrila desde fóra da propia conta.
 7. **Gardar unha copia do ficheiro** para poder seguir outro día.

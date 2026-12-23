@@ -1,0 +1,6 @@
+P: Els meus alumnes de 12 anys creuen que les coses suren o s'enfonsen segons el que pesen. M'agradaria una cosa interactiva per treballar-ho a classe, però no tinc clar què. Què se t'acut?
+IA: Se m'acuden tres opcions: 1. «Sura o s'enfonsa?» amb aposta prèvia. 2. Laboratori de blocs: cada prova queda marcada en una gràfica de pes respecte a mida. 3. El repte del vaixell. […] Jo combinaria la 1 i la 2. […] La faries servir projectada, amb tota la classe, o tindrien un dispositiu per parelles?
+P: Projectada, amb tota la classe. Però la gràfica em sembla difícil per a ells. I si de moment fem només la primera?
+IA: Apareix un objecte amb el seu pes, la classe vota a mà alçada, anotes els vots si vols i prems «A l'aigua!». […] Els dos primers els donen la raó expressament, i a partir del tronc la seva regla comença a fallar.
+P: L'he provada. El tap de suro surt com una ampolla i confon. I em preocupa una altra cosa: gairebé tot el que sura és gran. No acabaran pensant que el que és gran sura i el que és petit s'enfonsa? Tu què faries?
+IA: Suro: ara és un tap dibuixat, sense ampolla. […] En lloc de les dues llistes hi ha una taula […]. Amb les quatre caselles plenes, es veu d'un cop d'ull que ni «el que és gran» ni «el que és petit» decideix.

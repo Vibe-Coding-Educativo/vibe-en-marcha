@@ -9,7 +9,7 @@ entrada: Para empezar desde cero. Solo hace falta un navegador y una cuenta en u
 ::: paso
 ### Preparar el prompt
 
-Basta con indicar el tema y la edad. El resto del [prompt](ayuda:prompt) ya está escrito. Si no se sabe qué crear, hay [ideas para empezar](ideas.html).
+Para empezar basta con indicar el tema y la edad: el resto del [prompt](ayuda:prompt) ya está escrito. No es una fórmula, y también se puede contar la idea con palabras propias. Si no se sabe qué crear, hay [ideas para empezar](ideas.html).
 
 {{formulario:paso-1-crear}}
 :::
@@ -73,12 +73,6 @@ Cuando la aplicación esté bien, se puede [compartir con el alumnado](#comparti
 La IA puede equivocarse en una respuesta o en una explicación. Este prompt le pide una revisión, que no sustituye a la del docente.
 
 {{prompt:revisar}}
-:::
-
-::: plegado Corregir un fallo
-Funciona mejor describir un solo fallo cada vez, con el resultado que se esperaba.
-
-{{prompt:fallo}}
 :::
 
 ::: plegado Compartirla con el alumnado {#compartir}

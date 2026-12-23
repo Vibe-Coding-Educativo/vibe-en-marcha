@@ -1,10 +1,10 @@
 paso: 0
 titulo: Ideas para empezar
-entrada: Para cuando no se sabe qué crear. Cada idea tiene un prompt completo, que se puede utilizar tal cual o adaptar a otro tema y otra edad.
+entrada: Para cuando no se sabe qué crear. Cada idea tiene un prompt para empezar. Lo que la ajusta a cada grupo es la conversación que viene después.
 
 ## Elegir una idea
 
-Se copia el prompt y se pega en un chatbot, como en el [paso 1](paso-1.html), o en cualquiera de los otros pasos. Después, como siempre, toca [probar y repetir](buenas-practicas.html#repetir).
+Se copia el prompt y se pega en un chatbot, como en el [paso 1](paso-1.html), o en cualquiera de los otros pasos. El resultado es un punto de partida: después se prueba y [se sigue hablando con la IA](buenas-practicas.html#conversar).
 
 Cada idea incluye la aplicación que se obtuvo con ese prompt, para probarla antes. Con otra IA, o al repetirlo, el resultado será distinto.
 
@@ -12,7 +12,7 @@ Cada idea incluye la aplicación que se obtuvo con ese prompt, para probarla ant
 
 ## Adaptar una aplicación que ya existe {#adaptar}
 
-Muchas veces es más rápido partir de una aplicación hecha. Sirven las doce de esta página y cualquier otra cuya licencia lo permita. Se abre, se guarda con Ctrl + S (Cmd + S en Mac), se adjunta el archivo en el chatbot y se pide **un solo cambio**:
+Muchas veces es más rápido partir de una aplicación hecha. Sirven las doce de esta página y cualquier otra cuya licencia lo permita. Se abre, se guarda con Ctrl + S (Cmd + S en Mac), se adjunta el archivo en el chatbot y se le cuenta, con palabras propias, **un solo cambio**. Estos prompts son ejemplos:
 
 ::: plegado Cambiar la edad
 {{prompt:adaptar-edad}}
@@ -56,7 +56,7 @@ Funcionan mejor las ideas que parten de una dificultad concreta de la clase:
 - **Algo que requiere práctica** con respuesta inmediata: ejercicios que expliquen los errores.
 - **Una tarea que se repite** en el aula: repartir turnos, medir el tiempo o formar grupos.
 
-También se le puede pedir ayuda a la IA para concretarla.
+No hace falta tenerla clara para empezar. Se le puede contar la dificultad a la IA y buscarla con ella, como en [esta conversación](buenas-practicas.html#conversar).
 
 {{prompt:idea-propia}}
 

@@ -31,7 +31,7 @@ S'adjunten el [fitxer HTML](ayuda:html) de l'aplicació i el [fitxer d'avaluaci�
 | **Millorable** | Té errors que convé corregir abans |
 | **No recomanable** | Hi ha errors evidents en el contingut o envia dades de l'alumnat fora del centre |
 
-L'informe acaba amb les tres millores que farien pujar més la puntuació. Es demanen d'una en una i es torna a avaluar.
+L'informe acaba amb les tres millores que farien pujar més la puntuació. Convé comentar-les amb la IA que va crear l'aplicació, decidir quines interessen, aplicar-les d'una en una i tornar a avaluar.
 
 {{captura:vcer-informe.webp|Informe amb el resultat Recomendable, 15 punts de 20 i la puntuació de cada aspecte|Començament de l'informe de ChatGPT sobre «La balanza de las ecuaciones».}}
 :::

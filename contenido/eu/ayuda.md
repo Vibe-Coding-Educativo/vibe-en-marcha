@@ -1,5 +1,5 @@
 ## prompt | Prompta
-AAri zerbait eskatzeko testua. Zenbat eta zehatzagoa izan, orduan eta gehiago hurbiltzen da emaitza bilatzen denera.
+AAri zerbait eskatzeko testua. Zenbat eta zehatzagoa izan, orduan eta gehiago hurbiltzen da emaitza bilatzen denera. Hasiera baino ez da: garrantzitsuena ondorengo elkarrizketa da.
 
 ## html | HTML fitxategia
 «.html» amaiera duen fitxategi batean gordetako web-orria. Edozein nabigatzailetan klik bikoitza eginez irekitzen da, baita konexiorik gabe ere, dena barruan badarama.

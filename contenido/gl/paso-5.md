@@ -10,7 +10,7 @@ Non cómpre saber como se monta un [axente](ayuda:agente), nin sequera pedilo co
 
 {{info:conversacion}}
 
-Os prompts desta páxina probáronse un tras outro, nunha mesma conversa con Codex, con dous materiais nos que se puxeran á mantenta dúas ligazóns rotas.
+Os prompts desta páxina son exemplos do que se pode dicir, non fórmulas. Probáronse un tras outro, nunha mesma conversa con Codex, con dous materiais nos que se puxeran á mantenta dúas ligazóns rotas.
 
 ::: paso {#pedir}
 ### Contar que se quere conseguir

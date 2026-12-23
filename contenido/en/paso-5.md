@@ -10,7 +10,7 @@ There is no need to know how to set up an [agent](ayuda:agente) or even to ask f
 
 {{info:conversacion}}
 
-The prompts on this page were tested in sequence in a single conversation with Codex, using two teaching resources with two deliberately broken links.
+The prompts on this page are examples of what can be said, not formulas. They were tested in sequence in a single conversation with Codex, using two teaching resources with two deliberately broken links.
 
 ::: paso {#pedir}
 ### Describe the desired result

@@ -31,7 +31,7 @@ Se adjuntan el [archivo HTML](ayuda:html) de la aplicación y el [archivo de eva
 | **Mejorable** | Tiene fallos que conviene corregir antes |
 | **No recomendable** | Hay errores evidentes en el contenido o envía datos del alumnado fuera del centro |
 
-El informe termina con las tres mejoras que más subirían la puntuación. Se piden de una en una y se vuelve a evaluar.
+El informe termina con las tres mejoras que más subirían la puntuación. Conviene comentarlas con la IA que creó la aplicación, decidir cuáles interesan, aplicarlas de una en una y volver a evaluar.
 
 {{captura:vcer-informe.webp|Informe con el resultado Recomendable, 15 puntos de 20 y la puntuación de cada aspecto|Comienzo del informe de ChatGPT sobre «La balanza de las ecuaciones».}}
 :::

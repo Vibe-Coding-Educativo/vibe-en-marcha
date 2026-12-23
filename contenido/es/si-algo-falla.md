@@ -1,12 +1,12 @@
 paso: 0
 titulo: Si algo falla
-entrada: Los problemas más habituales, muchos de ellos consultados en el grupo de Vibe Coding Educativo, y qué pedirle a la IA en cada caso.
+entrada: Los problemas más habituales, muchos de ellos consultados en el grupo de Vibe Coding Educativo, y qué decirle a la IA en cada caso.
 
 ## Contar bien el fallo
 
-Casi todos los fallos se arreglan explicando a la IA qué se ha hecho, qué ha pasado y qué se esperaba. Una captura de pantalla ayuda mucho.
+Casi todos los fallos se arreglan explicando a la IA qué se ha hecho, qué ha pasado y qué se esperaba. Una captura de pantalla ayuda mucho. Por ejemplo: «Al pulsar Siguiente en el último ejercicio no pasa nada, y debería salir el resumen. ¿A qué crees que se debe?».
 
-{{prompt:fallo}}
+Si la explicación no convence, se le dice. También se le puede pedir que compruebe que lo demás sigue funcionando.
 
 ::: plegado Encontrar el mensaje de error
 En el ordenador, con la aplicación abierta, se pulsa la tecla F12 y se elige la pestaña «Consola». En algunos portátiles hay que pulsar también la tecla Fn. Los mensajes en rojo son los errores: se copian y se pegan en la conversación con la IA, aunque no se entiendan.

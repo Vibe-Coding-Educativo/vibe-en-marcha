@@ -31,7 +31,7 @@ Hai máis programas deste tipo; estes son tres dos máis utilizados.
 ::: paso
 ### Pedir ideas antes de cambiar nada
 
-Este prompt fai que a IA lea a aplicación, a explique e propoña melloras. Despois abonda con contestar cal se prefire.
+Este prompt fai que a IA lea a aplicación, a explique e propoña melloras. A partir de aí convérsase: elíxese unha, pregúntase por que a propón ou cóntaselle outra idea.
 
 {{prompt:paso-3-continuar}}
 

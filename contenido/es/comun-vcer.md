@@ -9,4 +9,4 @@ Las tres mejoras que propuso son:
 2. Anotar las decisiones tomadas y qué ha comprobado una persona.
 3. Incluir en la propia aplicación la autoría, la licencia y una indicación para añadir ecuaciones.
 
-Con esta lista, el siguiente prompt ya está casi escrito. La primera mejora y los datos de autoría y licencia ya se han añadido a la aplicación publicada.
+Con esta lista ya se sabe de qué hablar con la IA. La primera mejora y los datos de autoría y licencia ya se han añadido a la aplicación publicada.

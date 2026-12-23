@@ -1,7 +1,10 @@
-### Repetir ata que quede ben
+### Seguir falando ata que quede ben
 
-Case nunca sae ben á primeira, e non é sinal de telo feito mal: moitos detalles só se descobren ao usar a aplicación. Adóitanse dar varias voltas ao mesmo ciclo: **probar, ver qué falla, pedir un só cambio e volver probar**.
+O prompt só dá a primeira versión. O que a converte na aplicación que se buscaba é a conversa que vén despois, e aí non fan falta modelos: escríbeselle á IA con palabras correntes.
 
-{{prompt:cambio}}
+- **Contar que se viu e que se esperaba**: «Ao fallar dá a solución enseguida e non lles deixa pensar».
+- **Pedirlle opinión**: «Ti que mellorarías?».
+- **Levarlle a contraria, co motivo**: «Iso é difícil para esta idade. Busca algo máis sinxelo».
+- **Preguntar o que non se entenda** antes de dalo por bo.
 
-En [Boas prácticas](buenas-practicas.html#repetir) explícase como facelo, cun exemplo real, e en [Se algo falla](si-algo-falla.html), que pedir ante os problemas máis habituais.
+Case nunca sae ben á primeira, e non é sinal de telo feito mal. Fálase dun só cambio cada vez e, despois de cada un, vólvese probar. En [Boas prácticas](buenas-practicas.html#conversar) hai unha conversa real, da idea á aplicación, e en [Se algo falla](si-algo-falla.html), os problemas máis habituais.

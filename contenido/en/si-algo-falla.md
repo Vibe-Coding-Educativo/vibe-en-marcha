@@ -1,12 +1,12 @@
 paso: 0
 titulo: If something goes wrong
-entrada: The most common problems—many of them raised in the Vibe Coding Educativo group—and what to ask the AI in each case.
+entrada: The most common problems—many of them raised in the Vibe Coding Educativo group—and what to tell the AI in each case.
 
 ## Describe the bug clearly
 
-Almost every bug can be fixed by telling the AI what was done, what happened and what was expected. A screenshot helps a great deal.
+Almost every bug can be fixed by telling the AI what was done, what happened and what was expected. A screenshot helps a great deal. For example: “Clicking Next on the last exercise does nothing, whereas the summary should appear. What do you think is causing it?”.
 
-{{prompt:fallo}}
+If the explanation is not convincing, it is worth saying so. The AI can also be asked to check that everything else still works.
 
 ::: plegado Find the error message
 With the app open on a computer, the “Console” tab is available by pressing F12. On some laptops, the Fn key must be pressed at the same time. The messages in red are errors and can be copied into the conversation with the AI even if their meaning is unclear.

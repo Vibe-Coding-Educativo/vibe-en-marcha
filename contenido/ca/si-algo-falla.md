@@ -1,12 +1,12 @@
 paso: 0
 titulo: Si alguna cosa falla
-entrada: Els problemes més habituals, molts dels quals s'han consultat al grup de Vibe Coding Educativo, i què demanar a la IA en cada cas.
+entrada: Els problemes més habituals, molts dels quals s'han consultat al grup de Vibe Coding Educativo, i què dir a la IA en cada cas.
 
 ## Explicar bé l'error
 
-Gairebé tots els errors s'arreglen explicant a la IA què s'ha fet, què ha passat i què s'esperava. Una captura de pantalla ajuda molt.
+Gairebé tots els errors s'arreglen explicant a la IA què s'ha fet, què ha passat i què s'esperava. Una captura de pantalla ajuda molt. Per exemple: «En prémer Següent a l'últim exercici no passa res, i hi hauria de sortir el resum. A què creus que es deu?».
 
-{{prompt:fallo}}
+Si l'explicació no convenç, se li diu. També se li pot demanar que comprovi que la resta continua funcionant.
 
 ::: plegado Trobar el missatge d'error
 A l'ordinador, amb l'aplicació oberta, es prem la tecla F12 i es tria la pestanya «Consola». En alguns portàtils cal prémer també la tecla Fn. Els missatges en vermell són els errors: es copien i s'enganxen a la conversa amb la IA, encara que no s'entenguin.

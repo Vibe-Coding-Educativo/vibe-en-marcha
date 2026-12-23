@@ -1,10 +1,10 @@
 paso: 0
 titulo: Idees per començar
-entrada: Per quan no se sap què crear. Cada idea té un prompt complet, que es pot utilitzar tal qual o adaptar a un altre tema i una altra edat.
+entrada: Per quan no se sap què crear. Cada idea té un prompt per començar. El que l'ajusta a cada grup és la conversa que ve després.
 
 ## Triar una idea
 
-Es copia el prompt i s'enganxa en un xatbot, com al [pas 1](paso-1.html), o en qualsevol dels altres passos. Després, com sempre, toca [provar i repetir](buenas-practicas.html#repetir).
+Es copia el prompt i s'enganxa en un xatbot, com al [pas 1](paso-1.html), o en qualsevol dels altres passos. El resultat és un punt de partida: després es prova i [es continua parlant amb la IA](buenas-practicas.html#conversar).
 
 Cada idea inclou l'aplicació que es va obtenir amb aquell prompt, per provar-la abans. Amb una altra IA, o en repetir-lo, el resultat serà diferent.
 
@@ -12,7 +12,7 @@ Cada idea inclou l'aplicació que es va obtenir amb aquell prompt, per provar-la
 
 ## Adaptar una aplicació que ja existeix {#adaptar}
 
-Sovint és més ràpid partir d'una aplicació feta. Serveixen les dotze d'aquesta pàgina i qualsevol altra que tingui una llicència que ho permeti. S'obre, es desa amb Ctrl + S (Cmd + S al Mac), s'adjunta el fitxer al xatbot i es demana **un sol canvi**:
+Sovint és més ràpid partir d'una aplicació feta. Serveixen les dotze d'aquesta pàgina i qualsevol altra que tingui una llicència que ho permeti. S'obre, es desa amb Ctrl + S (Cmd + S al Mac), s'adjunta el fitxer al xatbot i s'hi explica, amb paraules pròpies, **un sol canvi**. Aquests prompts en són exemples:
 
 ::: plegado Canviar l'edat
 {{prompt:adaptar-edad}}
@@ -56,7 +56,7 @@ Funcionen millor les idees que parteixen d'una dificultat concreta de la classe:
 - **Una cosa que requereix pràctica** amb resposta immediata: exercicis que expliquin els errors.
 - **Una tasca que es repeteix** a l'aula: repartir torns, mesurar el temps o formar grups.
 
-També es pot demanar ajuda a la IA per concretar-la.
+No cal tenir-la clara per començar. Es pot explicar la dificultat a la IA i buscar la idea amb ella, com en [aquesta conversa](buenas-practicas.html#conversar).
 
 {{prompt:idea-propia}}
 

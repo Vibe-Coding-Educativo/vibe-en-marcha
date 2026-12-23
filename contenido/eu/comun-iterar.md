@@ -1,7 +1,10 @@
-### Ondo geratu arte errepikatzea
+### Hitz egiten jarraitzea, ondo geratu arte
 
-Ia inoiz ez da ondo ateratzen lehenengoan, eta hori ez da gaizki egin izanaren seinale: xehetasun asko aplikazioa erabiltzean bakarrik ikusten dira. Ziklo bera hainbat aldiz errepikatu ohi da: **probatu, zer dabilen gaizki ikusi, aldaketa bakarra eskatu eta berriro probatu**.
+Promptak lehen bertsioa baino ez du ematen. Bilatzen zen aplikazio bihurtzen duena ondorengo elkarrizketa da, eta horretarako ez da txantiloirik behar: hitz arruntekin idazten zaio AAri.
 
-{{prompt:cambio}}
+- **Zer ikusi den eta zer espero zen kontatzea**: «Huts egitean berehala ematen du erantzuna, eta ez die pentsatzen uzten».
+- **Iritzia eskatzea**: «Zuk zer hobetuko zenuke?».
+- **Kontra egitea, arrazoia emanda**: «Hori zaila da adin honetarako. Bilatu zerbait errazagoa».
+- **Ulertzen ez dena galdetzea**, ontzat eman aurretik.
 
-[Jardunbide egokietan](buenas-practicas.html#repetir) azaltzen da nola egin, benetako adibide batekin, eta [Zerbait gaizki badoa](si-algo-falla.html) atalean, ohiko arazoen aurrean zer eskatu.
+Ia inoiz ez da ondo ateratzen lehenengoan, eta hori ez da gaizki egin izanaren seinale. Aldi bakoitzean aldaketa bakar bati buruz hitz egiten da, eta bakoitzaren ondoren berriro probatzen da. [Jardunbide egokietan](buenas-practicas.html#conversar) benetako elkarrizketa bat dago, ideiatik aplikaziora, eta [Zerbait gaizki badoa](si-algo-falla.html) atalean, ohiko arazoak.
