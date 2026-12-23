@@ -101,7 +101,7 @@ th:first-child,td:first-child{text-align:left}
 
 <section>
 <h2 id="preguntaTitulo">2. Haz tu predicción</h2>
-<p class="suave">«Igual» quiere decir que casi no cambia (un 5 % como mucho, o un solo animal).</p>
+<p class="suave">«Igual» quiere decir que casi no cambia (un 5 % como mucho).</p>
 <div id="preguntas"></div>
 <button type="button" class="principal" id="avanzar" disabled>Avanzar una estación</button>
 <p class="suave" id="marcador"></p>
@@ -155,11 +155,11 @@ function simular(antes, est){
     const saciadoZ = c*c/(c*c+2500);            // con pocos conejos, a un zorro le cuesta mucho encontrarlos
     const brote  = (est.brote*h*Math.max(0,1-h/CAPACIDAD) + 8*est.brote*Math.max(0,1-h/CAPACIDAD))/PASOS;
     const comida = Math.min(h+brote, 2*c*saciadoC/PASOS);
-    const nacenC = est.crias*c*saciadoC/PASOS;
+    const nacenC = antes.c >= 2 ? est.crias*c*saciadoC/PASOS : 0;
     const cazados= Math.min(c, 6*z*saciadoZ/PASOS);
     const hambreC= c*0.9*Math.max(0,0.6-saciadoC)/PASOS;
     const otrasC = c*0.08/PASOS;
-    const nacenZ = est.zorritos*z*saciadoZ/PASOS;
+    const nacenZ = antes.z >= 2 ? est.zorritos*z*saciadoZ/PASOS : 0;
     const mueren = z*(0.03 + 0.18*(1-saciadoZ) + 0.004*z)/PASOS;
     h += brote-comida;
     c  = Math.max(0, c+nacenC-cazados-hambreC-otrasC);
@@ -206,7 +206,7 @@ const estacion = n => ESTACIONES[n%4];
 const nombreMomento = n => `${estacion(n).nombre}, año ${Math.floor(n/4)+1}`;
 
 function tendencia(a,b){
-  if(Math.abs(b-a) <= Math.max(a*0.05, a>0?1:0)) return "igual";
+  if(Math.abs(b-a) <= a*0.05) return "igual";
   return b>a ? "sube" : "baja";
 }
 

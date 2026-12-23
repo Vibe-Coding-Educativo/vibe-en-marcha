@@ -142,7 +142,7 @@ const TURNS = [
     es: "¿Puedo ayudarte en algo más?",
     options: [
       ["Could we have the bill, please?", "«Could we have…, please?» es muy educado. «The bill» es la cuenta."],
-      ["Money. How much? Quick.", "Son palabras sueltas y con prisas. Quizá te entiendan, pero suena brusco."],
+      ["Give me the bill now.", "La frase está bien escrita, pero es una orden y suena a prisas. Falta «please»."],
       ["I'd like to go to bed, please.", "Es educado, pero pedir irte a la cama no encaja en un restaurante."]
     ]
   },
@@ -202,6 +202,7 @@ function stopSpeaking() {
   speakingButton = null;
   if (synth) synth.cancel();
 }
+let current = null;
 
 function speak(text, button) {
   if (!voice) return;
@@ -211,8 +212,9 @@ function speak(text, button) {
   u.lang = voice.lang.replace("_", "-");
   u.rate = 0.85;
   speakingButton = button;
+  current = u;
   button.setAttribute("aria-pressed", "true");
-  u.onend = () => { if (speakingButton === button) { button.setAttribute("aria-pressed", "false"); speakingButton = null; } };
+  u.onend = () => { if (speakingButton === button && current === u) { button.setAttribute("aria-pressed", "false"); speakingButton = null; } };
   u.onerror = e => {
     u.onend();
     if (e.error !== "interrupted" && e.error !== "canceled")

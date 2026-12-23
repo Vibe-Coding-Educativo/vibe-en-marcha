@@ -26,7 +26,7 @@
    "edad": "12 años",
    "que": "Simulación: se cambia una población y se siguen las consecuencias.",
    "prompt": "Crea una simulación para que alumnado de 12 años explore una cadena alimentaria con hierba, conejos y zorros. Permite elegir la cantidad inicial de cada población, avanzar por estaciones y ver un gráfico con la evolución. Antes de avanzar, pide una predicción y después explica qué ha pasado y por qué. Avisa de que es un modelo simplificado y de qué deja fuera.",
-   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con Claude a partir de este prompt, con correcciones menores tras revisarla."
   },
   {
    "id": "laboratorio",
@@ -44,7 +44,7 @@
    "edad": "12 años",
    "que": "Práctica: se prueba cada conector y se lee el efecto.",
    "prompt": "Crea una actividad en español para que alumnado de 12 años trabaje los conectores. Muestra ocho parejas de frases y deja elegir entre varios conectores, como «porque», «aunque», «por tanto» o «sin embargo». Al elegir uno, enseña la frase completa y explica qué relación expresa y si tiene sentido. Si varios conectores son posibles, acéptalos y explica la diferencia de significado.",
-   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con Claude a partir de este prompt, con correcciones menores tras revisarla."
   },
   {
    "id": "historia",
@@ -53,7 +53,7 @@
    "edad": "10 años",
    "que": "Narración: cada decisión lleva a un camino distinto.",
    "prompt": "Crea una historia interactiva en español para que alumnado de 10 años practique la comprensión lectora. Trata de una expedición que busca un faro abandonado. Tiene textos de unas 60 palabras, seis momentos de decisión y cuatro finales. Para decidir bien hay que haber entendido las pistas del texto. Al final muestra el camino seguido y permite volver a un momento anterior.",
-   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con Claude a partir de este prompt, con correcciones menores tras revisarla."
   },
   {
    "id": "dialogo",
@@ -62,7 +62,7 @@
    "edad": "12 años",
    "que": "Diálogo: se elige qué responder y se oye cómo suena.",
    "prompt": "Crea un diálogo interactivo en inglés, de nivel A2, para que alumnado de 12 años practique cómo pedir en un restaurante. En cada turno se elige entre tres respuestas: una adecuada, una correcta pero poco cortés y una que no encaja. Explica en español la diferencia. Añade un botón para escuchar cada frase con la voz del navegador y, si no hay voz en inglés, avisa sin que deje de funcionar lo demás.",
-   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con Claude a partir de este prompt, con correcciones menores tras revisarla."
   },
   {
    "id": "cronologia",
