@@ -57,7 +57,7 @@ If the app appears next to the conversation, it is a preview and can already be 
 {{captura:chat-descargar.webp|Claude menu, in Spanish, with the options Descargar como HTML and Guardar como artefacto|In Claude, the arrow next to “Copiar” (Copy) downloads the file.}}
 :::
 
-::: plegado The file cannot be found or opened {#abrir}
+::: plegado The file cannot be found, or it is unclear how to open it {#abrir}
 - **On a computer**, it is usually in the “Downloads” folder and opens with a double click. If another program opens it, a right click gives the option of opening it with the browser.
 - **On Android**, it is in the files app, under “Downloads”, and opens with the browser.
 - **On iPhone and iPad**, the preview in “Files” may show the page without its buttons working. A link is more reliable, as when [sharing it](#compartir).

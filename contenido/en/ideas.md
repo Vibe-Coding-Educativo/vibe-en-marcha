@@ -22,7 +22,7 @@ Starting from a finished app is often quicker. The twelve on this page can be us
 {{prompt:adaptar-pistas}}
 :::
 
-::: plegado Grade the difficulty
+::: plegado Add difficulty levels
 {{prompt:adaptar-dificultad}}
 :::
 
@@ -40,13 +40,13 @@ Starting from a finished app is often quicker. The twelve on this page can be us
 
 After each change, it is worth testing a correct answer, a wrong answer followed by a correct one, and two wrong answers in a row. This shows whether the change works and whether everything else is still the same.
 
-## Start from existing teaching material {#material}
+## Start from your own teaching material {#material}
 
 A worksheet or a set of notes can become an interactive activity. The document is attached to the chatbot with this prompt:
 
 {{prompt:material}}
 
-The questions and answers must then be compared with the original, because the AI may change them. The document must not contain names, marks or other student data, and it must be the teacher’s own or have a licence that allows adaptation.
+The exercise statements and solutions must then be compared with the original, because the AI may change them. The document must not contain names, marks or other student data, and it must be the teacher’s own or have a licence that allows adaptation.
 
 ## Come up with an original idea
 
