@@ -1,0 +1,1 @@
+Traduce toda la aplicación al [idioma], también los botones, los mensajes y las explicaciones. Adapta los ejemplos que no tengan sentido en ese idioma y dime cuáles has cambiado.

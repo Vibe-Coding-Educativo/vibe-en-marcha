@@ -56,6 +56,12 @@ Karpeta berri eta huts bat irekitzen da, eta gaia eta adina zehaztuta itsasten d
 {{formulario:paso-4-crear}}
 :::
 
+::: plegado Programa instalatu gabe lan egitea {#nube}
+Googleren kontu pertsonal batekin, doakoarekin ere bai, [Antigravityk nabigatzailean funtzionatzen du](https://antigravity.google/docs/remote-agents/). AAk Googleren ordenagailu batean egiten du lan, eta aurrera jarraitzen du norberarena itzalita ere. Fitxategiak igo edo [GitHub](github.html) biltegi bat konekta dakizkioke, eta hori da aldaketak berreskuratzeko modurik argiena.
+
+18 urtetik gorakoentzat da, eta laneko edo ikastetxeko kontuek agian ez dute izango. Ez da ikasleen datuak dituen fitxategirik igo behar.
+:::
+
 ::: plegado Aurreko bertsio batera itzultzea
 AAri kopiak gordetzeko eskatu bazaio, nahikoa da hau esatea: «itzuli azken aldaketaren aurreko bertsiora». [GitHubekin](github.html), bertsio guztiak gordeta geratzen dira.
 :::

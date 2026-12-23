@@ -31,7 +31,7 @@ Beste asko daude, hala nola Qwen, DeepSeek, Copilot edo Mistral. Aukeratzeko, ba
 
 Txatbotaren arabera, aplikazioa elkarrizketaren ondoan irekitzen da edo [HTML fitxategi](ayuda:html) gisa deskargatzen da, eta klik bikoitza eginez irekitzen da. Batzuetan txatak lagin-irudi bat bakarrik erakusten du, adibide honetan bezala, eta aplikazioa deskargatzeko botoia sakatu behar da.
 
-Komeni da hainbat galderari ondo eta gaizki erantzutea, nola erantzuten duen ikusteko.
+Komeni da hainbat galderari ondo eta gaizki erantzutea, nola erantzuten duen ikusteko. Irekitzen ez bada edo fitxategia agertzen ez bada, laguntza dago [beheraxeago](#no-abre).
 
 {{captura:chat-resultado.webp|ChatGPTren erantzuna jardueraren lagin batekin eta Descargar página HTML botoiarekin|ChatGPTren erantzuna prompt horri. Aplikazioa «Descargar página HTML» sakatuta lortzen da.}}
 :::
@@ -39,6 +39,30 @@ Komeni da hainbat galderari ondo eta gaizki erantzutea, nola erantzuten duen iku
 
 ::: paso {#repetir}
 {{incluir:comun-iterar}}
+:::
+
+## Aplikazioa irekitzen ez bada {#no-abre}
+
+::: plegado AAk kodea eman du, eta ez fitxategi bat {#codigo}
+Prompt honekin eskatzen zaio fitxategia:
+
+{{prompt:rescate}}
+
+Txatak ezin badu fitxategirik sortu, kode osoa kopiatzen da, testu-editore soil batean itsasten da, Windowsen Notepad programan adibidez, eta .html amaiera duen izen batekin gordetzen da, hala nola «zatikiak.html». Mac batean, TextEdit formaturik gabeko testuaren moduan egon behar da. Beste txatbot batekin ere proba daiteke.
+:::
+
+::: plegado Ez da deskargatzeko botoirik agertzen {#descarga}
+Aplikazioa elkarrizketaren ondoan ikusten bada, aurrebista bat da eta dagoeneko proba daiteke. Gordetzeko, beheranzko gezi bat edo menu bat bilatzen da haren ondoan. Ez badago, aurreko ataleko prompta erabiltzen da.
+
+{{captura:chat-descargar.webp|Clauderen menua, Descargar como HTML eta Guardar como artefacto aukerekin|Clauden, «Copiar» botoiaren ondoko geziak fitxategia deskargatzeko aukera ematen du.}}
+:::
+
+::: plegado Fitxategia ez da aurkitzen edo ez da jakiten nola ireki {#abrir}
+- **Ordenagailuan**, «Deskargak» karpetan geratu ohi da eta klik bikoitza eginez irekitzen da. Beste programa batekin irekitzen bada, eskuineko botoiarekin klik egin eta nabigatzailearekin irekitzea aukeratzen da.
+- **Androiden**, fitxategien aplikazioan dago, «Deskargak» atalean, eta nabigatzailearekin irekitzen da.
+- **iPhone eta iPad gailuetan**, «Fitxategiak» aplikazioaren aurrebistak orria erakuts dezake botoiek funtzionatu gabe. Seguruagoa da esteka batekin irekitzea, [partekatzean](#compartir) bezala.
+
+Aplikazioaren ordez kodea ikusten bada, konponbidea [Zerbait gaizki badoa](si-algo-falla.html) orrian dago.
 :::
 
 ## Zer egin orain

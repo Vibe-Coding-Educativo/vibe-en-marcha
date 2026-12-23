@@ -31,7 +31,7 @@ Hay muchos más, como Qwen, DeepSeek, Copilot o Mistral. Para elegir, se pueden 
 
 Según el chatbot, la aplicación se abre junto a la conversación o se descarga como [archivo HTML](ayuda:html), que se abre con doble clic. A veces el chat enseña solo una imagen de muestra, como en este ejemplo, y la aplicación está en el botón de descarga.
 
-Conviene responder bien y mal a varias preguntas para ver cómo reacciona.
+Conviene responder bien y mal a varias preguntas para ver cómo reacciona. Si no se abre o no aparece el archivo, hay ayuda [un poco más abajo](#no-abre).
 
 {{captura:chat-resultado.webp|Respuesta de ChatGPT con una muestra de la actividad y el botón Descargar página HTML|Respuesta de ChatGPT a ese prompt. La aplicación se obtiene con «Descargar página HTML».}}
 :::
@@ -39,6 +39,30 @@ Conviene responder bien y mal a varias preguntas para ver cómo reacciona.
 
 ::: paso {#repetir}
 {{incluir:comun-iterar}}
+:::
+
+## Si la aplicación no se abre {#no-abre}
+
+::: plegado La IA ha dado código y no un archivo {#codigo}
+Se le pide el archivo con este prompt:
+
+{{prompt:rescate}}
+
+Si el chat no puede crear archivos, se copia todo el código, se pega en un editor de texto sencillo, como el Bloc de notas, y se guarda con un nombre acabado en .html, por ejemplo «fracciones.html». En Mac, TextEdit debe estar en modo de texto sin formato. También se puede probar con otro chatbot.
+:::
+
+::: plegado No aparece ningún botón para descargar {#descarga}
+Si la aplicación se ve junto a la conversación, es una vista previa y ya se puede probar. Para guardarla, se busca una flecha hacia abajo o un menú junto a ella. Si no hay ninguno, sirve el prompt del apartado anterior.
+
+{{captura:chat-descargar.webp|Menú de Claude con las opciones Descargar como HTML y Guardar como artefacto|En Claude, la flecha junto a «Copiar» permite descargar el archivo.}}
+:::
+
+::: plegado El archivo no se encuentra o no se sabe abrir {#abrir}
+- **En el ordenador** suele quedar en la carpeta «Descargas» y se abre con doble clic. Si se abre con otro programa, se pulsa con el botón derecho y se elige abrirlo con el navegador.
+- **En Android** está en la aplicación de archivos, en «Descargas», y se abre con el navegador.
+- **En iPhone y iPad**, la vista previa de «Archivos» puede mostrar la página sin que funcionen los botones. Es más seguro abrirla con un enlace, como al [compartirla](#compartir).
+
+Si se ve el código en lugar de la aplicación, la solución está en [Si algo falla](si-algo-falla.html).
 :::
 
 ## Qué hacer ahora

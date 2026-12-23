@@ -331,6 +331,39 @@ def fichas():
     return [(k.strip(), t.strip(), pandoc(c)) for k, t, c in re.findall(r"^## (\S+) \| (.+?)\n(.*?)(?=^## |\Z)", md, re.M | re.S)]
 
 
+def version():
+    """Versión y fecha: las de la última novedad o, si aún no hay ninguna, las de partida."""
+    d = json.loads((RAIZ / "datos/novedades.json").read_text(encoding="utf-8"))
+    u = (d["novedades"] or [d])[0]
+    return u["version"], fecha(u["fecha"]), d["novedades"]
+
+
+def fecha(iso):
+    a, m, d = iso.split("-")
+    return f"{int(d)}/{int(m)}/{a}"
+
+
+def sello():
+    """La versión, en la cabecera de todas las páginas; con novedades, lleva a ellas."""
+    v, f, hay = version()
+    t = f'{T("Versión {v}").replace("{v}", v)}<span> · {f}</span>'
+    return f'<a class="version" href="novedades.html" title="{T("Novedades")}">{t}</a>' if hay else f'<span class="version">{t}</span>'
+
+
+def novedades():
+    """La página aparece con el primer cambio; antes no hay nada que contar."""
+    tit, ent = T("Novedades"), T("Qué ha cambiado en la guía, de lo más reciente a lo más antiguo.")
+    hay, f = version()[2], RAIZ / IDIOMA / "novedades.html"
+    if not hay: f.unlink(missing_ok=True); return
+    def titulo(u):
+        if u == "index.html": return NOMBRE
+        if u in ("ayuda.html",): return T("Ayuda")
+        return re.search(r"^titulo: (.+)$", (RAIZ / f"contenido/{IDIOMA}/{u[:-5]}.md").read_text(encoding="utf-8"), re.M).group(1)
+    lista = "".join(f'<section><h2>{T("Versión {v}").replace("{v}", n["version"])} <small>{fecha(n["fecha"])}</small></h2><ul>'
+                    + "".join(f'<li>{e(c[IDIOMA])} <a href="{c["pagina"]}">{e(titulo(c["pagina"]))}</a></li>' for c in n["cambios"]) + "</ul></section>" for n in hay)
+    marco("novedades.html", tit, f'<div class="franja"><div class="ancho"><div><h1>{tit}</h1><p class="entrada">{ent}</p></div>{dibujo("buenas")}</div></div><article class="ancho novedades">{lista}</article>')
+
+
 MENU = [("ideas", "lightbulb", "Ideas"), ("sistemas", "layout-grid", "Sistemas"), ("evaluar", "clipboard-check", "Evaluar"),
         ("publicar", "globe", "Publicar"), ("buenas-practicas", "thumbs-up", "Buenas prácticas"), ("si-algo-falla", "wrench", "Si algo falla")]
 
@@ -355,7 +388,6 @@ def marco(archivo, titulo, contenido, paso=0):
 <title>{e(titulo)}{"" if archivo == "index.html" else " | " + NOMBRE}</title>
 <meta name="description" content="{e(T(LEMA))}.">
 <meta name="author" content="Juan José de Haro">
-<meta name="robots" content="noindex">
 {alternos}
 <link rel="canonical" href="https://vibe-coding-educativo.github.io/vibe-en-marcha/{IDIOMA}/{"" if archivo == "index.html" else archivo}">
 <meta property="og:type" content="website">
@@ -370,7 +402,7 @@ def marco(archivo, titulo, contenido, paso=0):
 <body data-copiado="{T("Copiado")}">
 <a class="saltar" href="#contenido">{T("Saltar al contenido")}</a>
 <header><div class="ancho">
-<a class="sitio" href="./"><img src="../recursos/logo.svg" alt="" width="30" height="30"><span>{NOMBRE}</span></a>
+<div class="marca"><a class="sitio" href="./"><img src="../recursos/logo.svg" alt="" width="30" height="30"><span>{NOMBRE}</span></a>{sello()}</div>
 <div class="utiles"><a class="al-grupo" target="_blank" rel="noopener" href="{GRUPO}" title="{T("El grupo de Telegram")}">{icono("send")}<span>{T("Grupo")}</span></a>{idiomas}<a class="abre-ayuda" href="ayuda.html" title="{T("Ayuda")}">{icono("circle-help")}<span>{T("Ayuda")}</span></a>
 <button type="button" class="tema" aria-label="{T("Cambiar entre tema claro y oscuro")}" title="{T("Cambiar entre tema claro y oscuro")}">{icono("moon")}{icono("sun")}</button></div>
 </div><nav aria-label="{T("Secciones")}"><div class="ancho">{enl}</div></nav></header>
@@ -378,7 +410,7 @@ def marco(archivo, titulo, contenido, paso=0):
 {contenido}
 {grupo()}
 </main>
-<footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. {T("Contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. {T("Creado con ayuda de IA.")} <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p></div></footer>
+<footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. {T("Contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. {T("Creado con ayuda de IA.")} <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p>{sello()}</div></footer>
 <dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">{T("Ayuda")}</h2><button type="button" class="cerrar" aria-label="{T("Cerrar la ayuda")}">{icono("x")}</button></div><div class="fichas">{ay}</div></dialog>
 <dialog id="visor" aria-label="{T("Imagen ampliada")}"><button type="button" class="cerrar" aria-label="{T("Cerrar la imagen")}">{icono("x")}</button><img alt=""></dialog>
 </body>
@@ -405,6 +437,7 @@ def portada():
 {muestra()}</div></section>
 <section class="eleccion"><div class="ancho"><h2>{T("Elegir por dónde empezar")}</h2>
 <p class="entrada">{T("La primera vez, por el paso 1. Con alguna aplicación ya hecha, basta con elegir la frase que mejor describa la situación de cada persona.")}</p>
+<p class="atajos">{T("Con una aplicación ya hecha:")} <a href="ideas.html#adaptar">{T("Adaptarla")}</a> <a href="publicar.html#enlace">{T("Compartirla")}</a> <a href="si-algo-falla.html">{T("Arreglar un fallo")}</a></p>
 </div><i class="astro" aria-hidden="true"></i><ol class="camino">{p}</ol></section>
 <section class="ancho momentos"><h2>{T("Para cada momento")}</h2><ul class="secciones">{s}</ul></section>""")
 
@@ -430,6 +463,7 @@ def main():
         for a in PAGINAS: pagina(a)
         marco("ayuda.html", T("Ayuda"), f'<div class="franja"><div class="ancho"><div><h1>{T("Ayuda")}</h1></div>{dibujo("ayuda")}</div></div><article class="ancho">'
               + "".join(f'<section id="{k}"><h2>{e(t)}</h2>{c}</section>' for k, t, c in fichas()) + "</article>")
+        novedades()
     (RAIZ / "textos").mkdir(exist_ok=True)
     (RAIZ / "textos/fuente.json").write_text(json.dumps(list(USADOS), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (RAIZ / "index.html").write_text(f'<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>{NOMBRE}</title><script>var l={json.dumps(LISTOS)},n=(navigator.languages||[navigator.language]).map(function(x){{return x.slice(0,2)}}).find(function(x){{return l.includes(x)}});location.replace((n||"en")+"/")</script><noscript><meta http-equiv="refresh" content="0; url=es/"></noscript><a href="es/">{NOMBRE}</a></html>\n', encoding="utf-8")

@@ -10,6 +10,44 @@ Each idea includes the app produced from that prompt so it can be tried out firs
 
 {{ideas}}
 
+## Adapt an existing app {#adaptar}
+
+Starting from a finished app is often quicker. The twelve on this page can be used, as can any other whose licence allows it. The app is opened, saved with Ctrl + S (Cmd + S on a Mac) and attached to the chatbot, with a request for **a single change**:
+
+::: plegado Change the age
+{{prompt:adaptar-edad}}
+:::
+
+::: plegado Add hints
+{{prompt:adaptar-pistas}}
+:::
+
+::: plegado Grade the difficulty
+{{prompt:adaptar-dificultad}}
+:::
+
+::: plegado Use other exercises
+{{prompt:adaptar-ejercicios}}
+:::
+
+::: plegado Change the language
+{{prompt:adaptar-idioma}}
+:::
+
+::: plegado Make it easier to read
+{{prompt:adaptar-lectura}}
+:::
+
+After each change, it is worth testing a correct answer, a wrong answer followed by a correct one, and two wrong answers in a row. This shows whether the change works and whether everything else is still the same.
+
+## Start from existing teaching material {#material}
+
+A worksheet or a set of notes can become an interactive activity. The document is attached to the chatbot with this prompt:
+
+{{prompt:material}}
+
+The questions and answers must then be compared with the original, because the AI may change them. The document must not contain names, marks or other student data, and it must be the teacher’s own or have a licence that allows adaptation.
+
 ## Come up with an original idea
 
 The best ideas start from a specific difficulty in class:

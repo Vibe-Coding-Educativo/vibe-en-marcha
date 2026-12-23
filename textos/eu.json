@@ -168,5 +168,12 @@
  "Decidir y dar el visto bueno": "Erabaki eta oniritzia eman",
  "Crear la primera": "Lehenengoa sortu",
  "Costumbres que ahorran tiempo y problemas.": "Denbora eta arazoak aurrezten dituzten ohiturak.",
- "Buscar fallos": "Akatsak bilatu"
+ "Buscar fallos": "Akatsak bilatu",
+ "Versión {v}": "{v} bertsioa",
+ "Novedades": "Berritasunak",
+ "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo.": "Zer aldatu den gidan, berrienetik zaharrenera.",
+ "Con una aplicación ya hecha:": "Aplikazioa eginda badago:",
+ "Adaptarla": "Egokitzea",
+ "Compartirla": "Partekatzea",
+ "Arreglar un fallo": "Akats bat konpontzea"
 }

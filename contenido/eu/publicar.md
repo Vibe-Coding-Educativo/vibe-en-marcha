@@ -2,7 +2,23 @@ paso: 0
 titulo: Non argitaratu
 entrada: Jada probatutako aplikazio bat partekatzeko. Tokia hura nork ikusi behar duen eta zenbat denbora iraun behar duen kontuan hartuta aukeratzen da.
 
-## Tokia aukeratzea
+## Ikasleentzako esteka bat lortzea {#enlace}
+
+::: paso
+### Aplikazioa igotzea
+
+- **Ikastetxeak ikasgela birtuala badu**, errazena [fitxategia hara igotzea](#moodle) da. Ez da beste konturik behar, eta baimendutako pertsonak bakarrik sartzen dira.
+- **Ez badu**, [Netlify Drop](#netlify) zerbitzuak esteka bat ematen du karpeta arrastatzean. Esteka duen edonork ireki dezake.
+- **Proba azkar baterako**, [txatbotaren estekak](paso-1.html#compartir) balio du, baina kontu bat eska dezake.
+:::
+
+::: paso
+### Esteka probatzea eman aurretik
+
+Nabigatzailearen leiho pribatu batean eta mugikor batean irekitzen da. Jarduerak agertu eta funtzionatu egin behar du, AArekiko elkarrizketa edo datu pertsonalak erakutsi gabe. Saioa hasteko eskatzen badu, ikasleek ere egin beharko dute.
+:::
+
+## Beste toki bat aukeratzea
 
 | Zer behar den | Non | Abantaila | Muga |
 |---|---|---|---|
@@ -53,10 +69,6 @@ Aplikazioak berak ere datuak bidal ditzake oharkabean, adibidez beste webgune ba
 {{prompt:revisar-privacidad}}
 
 ## Esteka eman aurretik
-
-::: plegado Norberaren kontutik kanpo irekitzen dela egiaztatzea
-Esteka nabigatzailearen leiho pribatu batean eta mugikor batean irekitzen da. Saioa hasteko eskatzen badu, ikasleek ere egin beharko dute.
-:::
 
 ::: plegado Lizentzia gehitzea eta AAren erabilera aitortzea
 Aplikazioaren oinak adierazi behar du nork egin duen, zer [lizentziarekin](ayuda:licencia) berrerabil daitekeen eta AArekin sortu dela.

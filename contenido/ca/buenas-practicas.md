@@ -20,6 +20,16 @@ Gairebé cap aplicació queda bé a la primera. La primera versió serveix per v
 
 {{ejemplo-iteracion}}
 
+### De la idea a l'aula {#aula}
+
+1. **Triar una dificultat concreta**, com comparar fraccions. S'ha de poder dir en una frase què s'aprendrà.
+2. **Crear l'aplicació** amb el tema i l'edat, com en el [pas 1](paso-1.html).
+3. **Provar un encert i un error.** En tots dos casos ha de quedar clar què ha passat.
+4. **Anotar un problema i demanar un sol canvi**, per exemple que no doni la solució al primer error.
+5. **Repetir les proves** i [revisar que el contingut és correcte](evaluar.html).
+6. **[Aconseguir l'enllaç](publicar.html#enlace)** i obrir-lo des de fora del compte propi.
+7. **Desar una còpia del fitxer** per poder continuar un altre dia.
+
 ### Quan la IA no l'encerta
 
 Si després de dos o tres intents l'error continua, insistir en el mateix sol empitjorar-ho. Val més tornar a l'última versió que funcionava i demanar un altre enfocament, o començar una conversa nova amb l'aplicació i una descripció clara del problema.

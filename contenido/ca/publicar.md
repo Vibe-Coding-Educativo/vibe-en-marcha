@@ -2,7 +2,23 @@ paso: 0
 titulo: On publicar
 entrada: Per compartir una aplicació ja provada. El lloc depèn de qui l'ha de veure i de quant temps ha de durar.
 
-## Triar el lloc
+## Aconseguir un enllaç per a l'alumnat {#enlace}
+
+::: paso
+### Pujar l'aplicació
+
+- **Si el centre té aula virtual**, el més senzill és [pujar-hi el fitxer](#moodle). No cal cap altre compte i només hi entren les persones autoritzades.
+- **Si no en té**, [Netlify Drop](#netlify) dona un enllaç en arrossegar la carpeta. Qualsevol persona que el tingui la pot obrir.
+- **Per a una prova ràpida**, serveix [l'enllaç del xatbot](paso-1.html#compartir), que pot demanar un compte.
+:::
+
+::: paso
+### Provar l'enllaç abans de donar-lo
+
+S'obre en una finestra privada del navegador i en un mòbil. Ha d'aparèixer l'activitat i funcionar, sense mostrar la conversa amb la IA ni dades personals. Si demana iniciar sessió, l'alumnat també ho haurà de fer.
+:::
+
+## Triar un altre lloc
 
 | Què cal | On | Avantatge | Límit |
 |---|---|---|---|
@@ -53,10 +69,6 @@ La mateixa aplicació també pot enviar dades sense que es noti, per exemple en 
 {{prompt:revisar-privacidad}}
 
 ## Abans de donar l'enllaç
-
-::: plegado Comprovar que s'obre fora del compte propi
-S'obre l'enllaç en una finestra privada del navegador i en un mòbil. Si demana iniciar sessió, l'alumnat també ho haurà de fer.
-:::
 
 ::: plegado Afegir la llicència i l'ús d'IA
 El peu de l'aplicació ha de dir qui l'ha feta, amb quina [llicència](ayuda:licencia) es pot reutilitzar i que s'ha creat amb IA.

@@ -56,6 +56,12 @@ A aplicación xa está no ordenador. Agora pódese [publicar](publicar.html), [c
 {{formulario:paso-4-crear}}
 :::
 
+::: plegado Traballar sen instalar o programa {#nube}
+Cunha conta persoal de Google, tamén gratuíta, [Antigravity funciona no navegador](https://antigravity.google/docs/remote-agents/). A IA traballa nun ordenador de Google e segue aínda que se apague o propio. Pódenselle subir ficheiros ou conectar un repositorio de [GitHub](github.html), que é a forma máis clara de recuperar os cambios.
+
+É para maiores de 18 anos, e as contas de traballo ou de centro poden non telo. Non se deben subir ficheiros con datos do alumnado.
+:::
+
 ::: plegado Volver a unha versión anterior
 Se se lle pediu á IA que garde copias, abonda con dicirlle: «volve á versión anterior ao último cambio». Con [GitHub](github.html), todas as versións quedan gardadas.
 :::

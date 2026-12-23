@@ -2,7 +2,23 @@ paso: 0
 titulo: Dónde publicar
 entrada: Para compartir una aplicación ya probada. El sitio depende de quién tiene que verla y de cuánto tiempo debe durar.
 
-## Elegir el sitio
+## Conseguir un enlace para el alumnado {#enlace}
+
+::: paso
+### Subir la aplicación
+
+- **Si el centro tiene aula virtual**, lo más sencillo es [subir allí el archivo](#moodle). No hace falta otra cuenta y solo entran las personas autorizadas.
+- **Si no la tiene**, [Netlify Drop](#netlify) da un enlace al arrastrar la carpeta. Cualquiera que lo tenga puede abrirla.
+- **Para una prueba rápida**, sirve [el enlace del chatbot](paso-1.html#compartir), que puede pedir una cuenta.
+:::
+
+::: paso
+### Probar el enlace antes de darlo
+
+Se abre en una ventana privada del navegador y en un móvil. Tiene que aparecer la actividad y funcionar, sin mostrar la conversación con la IA ni datos personales. Si pide iniciar sesión, el alumnado también tendrá que hacerlo.
+:::
+
+## Elegir otro sitio
 
 | Qué se necesita | Dónde | Ventaja | Límite |
 |---|---|---|---|
@@ -53,10 +69,6 @@ La propia aplicación también puede enviar datos sin que se note, por ejemplo a
 {{prompt:revisar-privacidad}}
 
 ## Antes de dar el enlace
-
-::: plegado Comprobar que se abre fuera de la propia cuenta
-Se abre el enlace en una ventana privada del navegador y en un móvil. Si pide iniciar sesión, el alumnado también tendrá que hacerlo.
-:::
 
 ::: plegado Añadir la licencia y el uso de IA
 El pie de la aplicación debe decir quién la ha hecho, con qué [licencia](ayuda:licencia) se puede reutilizar y que se ha creado con IA.

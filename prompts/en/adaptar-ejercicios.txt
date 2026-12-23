@@ -1,0 +1,1 @@
+Replace the exercises with these: [the new exercises]. If you see any mistake in them, tell me before changing anything. Keep the design and the way it works.

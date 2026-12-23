@@ -34,11 +34,16 @@
  "Ver otra aplicación",
  "Elegir por dónde empezar",
  "La primera vez, por el paso 1. Con alguna aplicación ya hecha, basta con elegir la frase que mejor describa la situación de cada persona.",
+ "Con una aplicación ya hecha:",
+ "Adaptarla",
+ "Compartirla",
+ "Arreglar un fallo",
  "Para cada momento",
  "Idioma",
  "Crear aplicaciones educativas con inteligencia artificial, desde el primer día",
  "Copiado",
  "Saltar al contenido",
+ "Versión {v}",
  "El grupo de Telegram",
  "Grupo",
  "Ayuda",
@@ -168,5 +173,7 @@
  "un solo cambio",
  "Guardar",
  "la versión que funciona",
- "Y otra vez desde el principio, hasta que sirva para la clase."
+ "Y otra vez desde el principio, hasta que sirva para la clase.",
+ "Novedades",
+ "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo."
 ]

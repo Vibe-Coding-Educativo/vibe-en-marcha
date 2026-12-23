@@ -56,6 +56,12 @@ Se abre una carpeta nueva y vacía, y se pega este prompt con el tema y la edad.
 {{formulario:paso-4-crear}}
 :::
 
+::: plegado Trabajar sin instalar el programa {#nube}
+Con una cuenta personal de Google, también gratuita, [Antigravity funciona en el navegador](https://antigravity.google/docs/remote-agents/). La IA trabaja en un ordenador de Google y sigue aunque se apague el propio. Se le pueden subir archivos o conectar un repositorio de [GitHub](github.html), que es la forma más clara de recuperar los cambios.
+
+Es para mayores de 18 años, y las cuentas de trabajo o de centro pueden no tenerlo. No se deben subir archivos con datos del alumnado.
+:::
+
 ::: plegado Volver a una versión anterior
 Si se ha pedido a la IA que guarde copias, basta con decirle: «vuelve a la versión anterior al último cambio». Con [GitHub](github.html), todas las versiones quedan guardadas.
 :::

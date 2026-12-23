@@ -2,7 +2,23 @@ paso: 0
 titulo: Where to publish
 entrada: For sharing an app that has already been tested. The right place depends on who needs to access it and how long it should stay online.
 
-## Choose a platform
+## Get a link for students {#enlace}
+
+::: paso
+### Upload the app
+
+- **If the school has a virtual classroom**, the simplest option is to [upload the file there](#moodle). No other account is needed and only authorised people have access.
+- **If it does not**, [Netlify Drop](#netlify) gives a link when the folder is dragged in. Anyone with the link can open the app.
+- **For a quick trial**, [the chatbot’s link](paso-1.html#compartir) is enough, although it may require an account.
+:::
+
+::: paso
+### Test the link before sharing it
+
+The link should be opened in a private browser window and on a mobile phone. The activity must appear and work, without showing the conversation with the AI or any personal data. If sign-in is required, students will have to sign in too.
+:::
+
+## Choose another platform
 
 | What is needed | Where | Advantage | Limitation |
 |---|---|---|---|
@@ -53,10 +69,6 @@ The app itself can also send data unnoticed, for example when it loads fonts, vi
 {{prompt:revisar-privacidad}}
 
 ## Before sharing the link
-
-::: plegado Check that it opens outside the creator’s account
-The link should be tested in a private browser window and on a mobile phone. If sign-in is required, students will have to sign in too.
-:::
 
 ::: plegado Add the licence and AI-use declaration
 The app’s footer should state who created it, under which [licence](ayuda:licencia) it may be reused, and that it was built with AI.

@@ -1,0 +1,1 @@
+Facilita la lectura: lletra més gran, frases curtes, paraules habituals i bon contrast. Afegeix un botó per escoltar els enunciats amb la veu del navegador. Conserva els continguts.

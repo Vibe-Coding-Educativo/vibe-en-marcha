@@ -1,0 +1,1 @@
+Make it easier to read: larger text, short sentences, common words and good contrast. Add a button to listen to the instructions with the browser's voice. Keep the content.

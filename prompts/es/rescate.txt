@@ -1,0 +1,1 @@
+Entrégame la aplicación completa en un único archivo HTML descargable, preparado para abrirlo directamente en el navegador. Si no puedes crear el archivo, pregúntame qué dispositivo utilizo y explícame paso a paso cómo guardarlo y abrirlo.

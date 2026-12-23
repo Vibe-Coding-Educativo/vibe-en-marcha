@@ -31,7 +31,7 @@ There are many others, such as Qwen, DeepSeek, Copilot or Mistral. Their feature
 
 Depending on the chatbot, the app opens alongside the conversation or downloads as an [HTML file](ayuda:html), which opens with a double click. Sometimes the chat shows only a preview image, as in this example, and the app itself is available via the download button.
 
-It helps to give a mix of correct and incorrect answers to see how the app responds.
+It helps to give a mix of correct and incorrect answers to see how the app responds. If the app does not open or no file appears, there is help [a little further down](#no-abre).
 
 {{captura:chat-resultado.webp|ChatGPT response showing a preview of the activity and the Descargar página HTML button|ChatGPT’s response to that prompt. The app is downloaded with “Descargar página HTML”.}}
 :::
@@ -39,6 +39,30 @@ It helps to give a mix of correct and incorrect answers to see how the app respo
 
 ::: paso {#repetir}
 {{incluir:comun-iterar}}
+:::
+
+## If the app does not open {#no-abre}
+
+::: plegado The AI has given code instead of a file {#codigo}
+This prompt asks for the file:
+
+{{prompt:rescate}}
+
+If the chat cannot create files, all the code can be copied, pasted into a simple text editor such as Notepad, and saved with a name ending in .html, for example “fractions.html”. On a Mac, TextEdit must be in plain text mode. Another chatbot may also work.
+:::
+
+::: plegado There is no download button {#descarga}
+If the app appears next to the conversation, it is a preview and can already be tested. To save it, there is usually a downward arrow or a menu beside it. If there is none, the prompt in the previous section will help.
+
+{{captura:chat-descargar.webp|Claude menu, in Spanish, with the options Descargar como HTML and Guardar como artefacto|In Claude, the arrow next to “Copiar” (Copy) downloads the file.}}
+:::
+
+::: plegado The file cannot be found or opened {#abrir}
+- **On a computer**, it is usually in the “Downloads” folder and opens with a double click. If another program opens it, a right click gives the option of opening it with the browser.
+- **On Android**, it is in the files app, under “Downloads”, and opens with the browser.
+- **On iPhone and iPad**, the preview in “Files” may show the page without its buttons working. A link is more reliable, as when [sharing it](#compartir).
+
+If the code appears instead of the app, the solution is in [If something goes wrong](si-algo-falla.html).
 :::
 
 ## What to do next

@@ -1,0 +1,1 @@
+Read the attached document and use it to create an interactive activity for students aged [age], in a single HTML file that works offline. Use only the content of the document. Before creating it, tell me which exercises you will include and whether you see any mistakes or anything you do not understand.

@@ -2,7 +2,23 @@ paso: 0
 titulo: Onde publicar
 entrada: Para compartir unha aplicación xa probada. O sitio depende de quen ten que vela e de canto tempo debe durar.
 
-## Elixir o sitio
+## Conseguir unha ligazón para o alumnado {#enlace}
+
+::: paso
+### Subir a aplicación
+
+- **Se o centro ten aula virtual**, o máis sinxelo é [subir alí o ficheiro](#moodle). Non fai falta outra conta e só entran as persoas autorizadas.
+- **Se non a ten**, [Netlify Drop](#netlify) dá unha ligazón ao arrastrar o cartafol. Calquera que a teña pode abrir a aplicación.
+- **Para unha proba rápida**, serve [a ligazón do chatbot](paso-1.html#compartir), que pode pedir unha conta.
+:::
+
+::: paso
+### Probar a ligazón antes de dala
+
+Ábrese nunha xanela privada do navegador e nun móbil. Ten que aparecer a actividade e funcionar, sen mostrar a conversa coa IA nin datos persoais. Se pide iniciar sesión, o alumnado tamén terá que facelo.
+:::
+
+## Elixir outro sitio
 
 | Que se necesita | Onde | Vantaxe | Límite |
 |---|---|---|---|
@@ -22,7 +38,7 @@ Hai moitos máis, como [Codeberg Pages](https://codeberg.page), dunha asociació
 1. Na materia, actívase o modo de edición.
 2. No tema elixido, engádese un recurso de tipo «Ficheiro».
 3. Escríbese o nome e arrástrase o [ficheiro HTML](ayuda:html) ao recadro dos ficheiros.
-4. Nas opcións de aparencia, elíxese «Abrir» para que ocupe toda a ventá.
+4. Nas opcións de aparencia, elíxese «Abrir» para que ocupe toda a xanela.
 5. Gárdase e próbase co rol de estudante.
 
 Se a aplicación ten varios ficheiros, súbese o ZIP, descomprímese alí mesmo e márcase «index.html» como ficheiro principal.
@@ -31,7 +47,7 @@ Se a aplicación ten varios ficheiros, súbese o ZIP, descomprímese alí mesmo 
 ::: plegado Publicala con Netlify Drop {#netlify}
 1. Éntrase en [Netlify Drop](https://app.netlify.com/drop) cunha conta. Sen ela, a páxina queda protexida cun contrasinal temporal.
 2. Arrástrase o cartafol da aplicación. O ficheiro principal debe chamarse «index.html».
-3. Cópiase a ligazón e ábrese nunha ventá privada. Se non se ve, o proxecto está como privado e hai que facelo público en Netlify.
+3. Cópiase a ligazón e ábrese nunha xanela privada. Se non se ve, o proxecto está como privado e hai que facelo público en Netlify.
 
 {{captura:netlify-drop.webp|Páxina de Netlify Drop cun recadro para arrastrar o proxecto|Netlify Drop: o cartafol, o ZIP ou o ficheiro HTML arrástrase ao recadro.}}
 :::
@@ -53,10 +69,6 @@ A propia aplicación tamén pode enviar datos sen que se note, por exemplo ao ca
 {{prompt:revisar-privacidad}}
 
 ## Antes de dar a ligazón
-
-::: plegado Comprobar que se abre fóra da propia conta
-Ábrese a ligazón nunha xanela privada do navegador e nun móbil. Se pide iniciar sesión, o alumnado tamén terá que facelo.
-:::
 
 ::: plegado Engadir a licenza e o uso de IA
 O pé da aplicación debe dicir quen a fixo, con que [licenza](ayuda:licencia) se pode reutilizar e que se creou con IA.

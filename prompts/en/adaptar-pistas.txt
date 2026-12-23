@@ -1,0 +1,1 @@
+When the first answer is wrong, show a hint that helps students think without revealing the solution, and allow a second attempt. If they fail again, explain the solution. Keep the rest of the activity as it is.

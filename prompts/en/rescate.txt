@@ -1,0 +1,1 @@
+Give me the complete app as a single downloadable HTML file, ready to open directly in the browser. If you cannot create the file, ask me which device I use and explain step by step how to save it and open it.

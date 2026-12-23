@@ -20,6 +20,16 @@ Case ningunha aplicación queda ben á primeira. A primeira versión serve para 
 
 {{ejemplo-iteracion}}
 
+### Da idea á aula {#aula}
+
+1. **Elixir unha dificultade concreta**, como comparar fraccións. Tense que poder dicir nunha frase que se vai aprender.
+2. **Crear a aplicación** co tema e a idade, como no [paso 1](paso-1.html).
+3. **Probar un acerto e un fallo.** Nos dous casos ten que quedar claro que pasou.
+4. **Anotar un problema e pedir un só cambio**, por exemplo que non dea a solución ao primeiro fallo.
+5. **Repetir as probas** e [revisar que o contido é correcto](evaluar.html).
+6. **[Conseguir a ligazón](publicar.html#enlace)** e abrila desde fóra da propia conta.
+7. **Gardar unha copia do ficheiro** para poder seguir outro día.
+
 ### Cando a IA non acerta
 
 Se despois de dous ou tres intentos o fallo segue, insistir co mesmo adoita empeoralo. É mellor volver á última versión que funcionaba e pedir outro enfoque, ou comezar unha conversa nova coa aplicación e unha descrición clara do problema.

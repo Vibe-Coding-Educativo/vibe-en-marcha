@@ -10,6 +10,44 @@ Cada idea incluye la aplicación que se obtuvo con ese prompt, para probarla ant
 
 {{ideas}}
 
+## Adaptar una aplicación que ya existe {#adaptar}
+
+Muchas veces es más rápido partir de una aplicación hecha. Sirven las doce de esta página y cualquier otra cuya licencia lo permita. Se abre, se guarda con Ctrl + S (Cmd + S en Mac), se adjunta el archivo en el chatbot y se pide **un solo cambio**:
+
+::: plegado Cambiar la edad
+{{prompt:adaptar-edad}}
+:::
+
+::: plegado Añadir pistas
+{{prompt:adaptar-pistas}}
+:::
+
+::: plegado Graduar la dificultad
+{{prompt:adaptar-dificultad}}
+:::
+
+::: plegado Poner otros ejercicios
+{{prompt:adaptar-ejercicios}}
+:::
+
+::: plegado Cambiar el idioma
+{{prompt:adaptar-idioma}}
+:::
+
+::: plegado Facilitar la lectura
+{{prompt:adaptar-lectura}}
+:::
+
+Después de cada cambio conviene probar un acierto, un fallo seguido de un acierto y dos fallos seguidos. Así se ve si el cambio funciona y si lo demás sigue como estaba.
+
+## Partir de un material propio {#material}
+
+Una ficha o unos apuntes pueden convertirse en una actividad interactiva. Se adjunta el documento en el chatbot con este prompt:
+
+{{prompt:material}}
+
+Después hay que comparar los enunciados y las soluciones con el original, porque la IA puede cambiarlos. El documento no debe tener nombres, notas ni otros datos del alumnado, y tiene que ser propio o con una licencia que permita adaptarlo.
+
 ## Encontrar una idea propia
 
 Funcionan mejor las ideas que parten de una dificultad concreta de la clase:

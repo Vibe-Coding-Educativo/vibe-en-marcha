@@ -1,0 +1,1 @@
+Cuando la primera respuesta sea incorrecta, muestra una pista que ayude a pensar sin revelar la solución y permite un segundo intento. Si vuelve a fallar, explica la solución. Conserva el resto de la actividad tal como está.

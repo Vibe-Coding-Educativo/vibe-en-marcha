@@ -1,0 +1,1 @@
+Tradueix tota l'aplicació a l'idioma següent: [idioma]. Inclou-hi també els botons, els missatges i les explicacions. Adapta els exemples que no tinguin sentit en aquest idioma i digue'm quins has canviat.

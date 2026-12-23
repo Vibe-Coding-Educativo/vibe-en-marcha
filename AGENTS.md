@@ -17,14 +17,11 @@
 - **Redacción**: impersonal, sin tutear; los prompts sí tutean a la IA. Se dice «prompt» y «paso» para las herramientas; «nivel», solo para el MIAE. Las siglas, desarrolladas la primera vez en cada página.
 - **Datos**: ninguna orden de instalación ni precio sin comprobarlo en la web oficial, y se cambia la fecha de `comprobado`. No se prometen minutos que no se hayan cronometrado.
 - **Capturas**: de pruebas reales, sin correos, nombres, cuentas ni proyectos. El pie dice qué programa es.
+- **Versión y novedades** (ADR 6): todo cambio que note quien lee la guía añade una versión al principio de `novedades`, en `datos/novedades.json`, con cada cambio en los cinco idiomas. La página de novedades empieza con el primer cambio posterior al 23-12-2026.
 - **Antes de dar un cambio por bueno**: `probar-web es/<página>.html -t ambos -c` y mirar las capturas.
-
-## Pendiente
-
-- Visto bueno para quitar `noindex` y enlazarla desde la web del grupo.
 
 ## Publicar
 
-Mientras no esté lista, las páginas llevan `noindex` (en `marco()`, `construir.py`) y no se enlazan desde la web de Vibe Coding Educativo. Al terminar, se quita y se enlaza, con el visto bueno de Juanjo.
+La guía está enlazada desde la portada de Vibe Coding Educativo.
 
 La web es GitHub Pages, desde la raíz de `main`: cada commit subido queda publicado. Por eso se regenera y se prueba antes de subir.

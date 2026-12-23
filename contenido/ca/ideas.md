@@ -10,6 +10,44 @@ Cada idea inclou l'aplicació que es va obtenir amb aquell prompt, per provar-la
 
 {{ideas}}
 
+## Adaptar una aplicació que ja existeix {#adaptar}
+
+Sovint és més ràpid partir d'una aplicació feta. Serveixen les dotze d'aquesta pàgina i qualsevol altra que tingui una llicència que ho permeti. S'obre, es desa amb Ctrl + S (Cmd + S al Mac), s'adjunta el fitxer al xatbot i es demana **un sol canvi**:
+
+::: plegado Canviar l'edat
+{{prompt:adaptar-edad}}
+:::
+
+::: plegado Afegir pistes
+{{prompt:adaptar-pistas}}
+:::
+
+::: plegado Graduar la dificultat
+{{prompt:adaptar-dificultad}}
+:::
+
+::: plegado Posar-hi altres exercicis
+{{prompt:adaptar-ejercicios}}
+:::
+
+::: plegado Canviar l'idioma
+{{prompt:adaptar-idioma}}
+:::
+
+::: plegado Facilitar la lectura
+{{prompt:adaptar-lectura}}
+:::
+
+Després de cada canvi convé provar un encert, un error seguit d'un encert i dos errors seguits. Així es veu si el canvi funciona i si la resta continua igual.
+
+## Partir d'un material propi {#material}
+
+Una fitxa o uns apunts es poden convertir en una activitat interactiva. S'adjunta el document al xatbot amb aquest prompt:
+
+{{prompt:material}}
+
+Després cal comparar els enunciats i les solucions amb l'original, perquè la IA els pot canviar. El document no ha de tenir noms, notes ni altres dades de l'alumnat, i ha de ser propi o amb una llicència que permeti adaptar-lo.
+
 ## Trobar una idea pròpia
 
 Funcionen millor les idees que parteixen d'una dificultat concreta de la classe:

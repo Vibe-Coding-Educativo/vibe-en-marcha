@@ -1,0 +1,1 @@
+Adapt this activity for students aged [age]: change the vocabulary, the examples and the difficulty. Keep the design and the way it works.

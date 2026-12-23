@@ -56,6 +56,12 @@ The prompt is completed with the topic and age, then pasted into the AI tool aft
 {{formulario:paso-4-crear}}
 :::
 
+::: plegado Work without installing the program {#nube}
+With a personal Google account, including a free one, [Antigravity works in the browser](https://antigravity.google/docs/remote-agents/). The AI works on a Google computer and carries on even when the user’s own is switched off. Files can be uploaded, or a [GitHub](github.html) repository can be connected, which is the clearest way to get the changes back.
+
+It is for people aged 18 or over, and work or school accounts may not include it. Files with student data must not be uploaded.
+:::
+
 ::: plegado Go back to a previous version
 If the AI was asked to keep copies, a request such as “go back to the version before the last change” is enough. With [GitHub](github.html), every version is saved.
 :::

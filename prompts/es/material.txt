@@ -1,0 +1,1 @@
+Lee el documento adjunto y crea con él una actividad interactiva para alumnado de [edad] años, en un solo archivo HTML que funcione sin conexión. Usa solo los contenidos del documento. Antes de crearla, dime qué ejercicios vas a incluir y si ves algún error o algo que no entiendas.

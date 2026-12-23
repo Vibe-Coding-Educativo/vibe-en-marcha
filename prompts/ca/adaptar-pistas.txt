@@ -1,0 +1,1 @@
+Quan la primera resposta sigui incorrecta, mostra una pista que ajudi a pensar sense revelar la solució i permet un segon intent. Si torna a fallar, explica la solució. Conserva la resta de l'activitat tal com està.

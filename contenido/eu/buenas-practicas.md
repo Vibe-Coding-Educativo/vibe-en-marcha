@@ -20,6 +20,16 @@ Ia aplikazio bat ere ez da ondo geratzen lehenengoan. Lehen bertsioak ideiak nol
 
 {{ejemplo-iteracion}}
 
+### Ideiatik ikasgelara {#aula}
+
+1. **Zailtasun zehatz bat aukeratzea**, zatikiak alderatzea adibidez. Esaldi batean esan ahal izan behar da zer ikasiko den.
+2. **Aplikazioa sortzea** gaiarekin eta adinarekin, [1. urratsean](paso-1.html) bezala.
+3. **Asmatze bat eta hutsegite bat probatzea.** Bi kasuetan argi geratu behar da zer gertatu den.
+4. **Arazo bat apuntatzea eta aldaketa bakar bat eskatzea**, adibidez, lehen hutsegitean erantzuna ez ematea.
+5. **Probak errepikatzea** eta [edukia zuzena dela berrikustea](evaluar.html).
+6. **[Esteka lortzea](publicar.html#enlace)** eta norberaren kontutik kanpo irekitzea.
+7. **Fitxategiaren kopia bat gordetzea**, beste egun batean jarraitu ahal izateko.
+
 ### AAk asmatzen ez duenean
 
 Bi edo hiru saiakeraren ondoren akatsak hor jarraitzen badu, gauza berarekin tematzeak okertu egin ohi du. Hobe da funtzionatzen zuen azken bertsiora itzultzea eta beste ikuspegi bat eskatzea, edo elkarrizketa berri bat hastea aplikazioarekin eta arazoaren deskribapen argi batekin.

@@ -56,6 +56,12 @@ S'obre una carpeta nova i buida, i s'hi enganxa aquest prompt amb el tema i l'ed
 {{formulario:paso-4-crear}}
 :::
 
+::: plegado Treballar sense instal·lar el programa {#nube}
+Amb un compte personal de Google, també gratuït, [Antigravity funciona al navegador](https://antigravity.google/docs/remote-agents/). La IA treballa en un ordinador de Google i continua encara que s'apagui el propi. S'hi poden pujar fitxers o connectar un repositori de [GitHub](github.html), que és la manera més clara de recuperar els canvis.
+
+És per a majors de 18 anys, i els comptes de feina o de centre poden no tenir-ho. No s'hi han de pujar fitxers amb dades de l'alumnat.
+:::
+
 ::: plegado Tornar a una versió anterior
 Si s'ha demanat a la IA que guardi còpies, només cal dir-li: «torna a la versió anterior a l'últim canvi». Amb [GitHub](github.html), totes les versions queden guardades.
 :::

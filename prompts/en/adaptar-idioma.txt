@@ -1,0 +1,1 @@
+Translate the whole app into [language], including the buttons, messages and explanations. Adapt any examples that make no sense in that language and tell me which ones you changed.

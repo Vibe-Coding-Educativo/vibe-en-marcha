@@ -1,0 +1,1 @@
+Llegeix el document adjunt i crea amb ell una activitat interactiva per a alumnat de [edat] anys, en un sol fitxer HTML que funcioni sense connexió. Fes servir només els continguts del document. Abans de crear-la, digue'm quins exercicis hi inclouràs i si veus algun error o alguna cosa que no entenguis.

@@ -20,6 +20,16 @@ Hardly any app turns out right on the first try. The first version shows the ide
 
 {{ejemplo-iteracion}}
 
+### From the idea to the classroom {#aula}
+
+1. **Choose a specific difficulty**, such as comparing fractions. It should be possible to say in one sentence what will be learned.
+2. **Create the app** with the topic and the age, as in [step 1](paso-1.html).
+3. **Test a correct answer and a wrong one.** In both cases, it must be clear what has happened.
+4. **Note one problem and ask for a single change**, for example not giving the solution after the first mistake.
+5. **Repeat the tests** and [check that the content is correct](evaluar.html).
+6. **[Get the link](publicar.html#enlace)** and open it from outside the author’s own account.
+7. **Save a copy of the file** to be able to continue another day.
+
 ### When the AI misses the mark
 
 If the bug is still there after two or three attempts, pushing the same request usually makes it worse. It is better to go back to the last working version and ask for a different approach, or start a new conversation with the app and a clear description of the problem.

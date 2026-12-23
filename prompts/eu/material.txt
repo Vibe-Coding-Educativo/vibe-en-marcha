@@ -1,0 +1,1 @@
+Irakurri erantsitako dokumentua eta sortu harekin jarduera interaktibo bat adin honetako ikasleentzat: [adina]. Konexiorik gabe dabilen HTML fitxategi bakar batean egin. Erabili dokumentuaren edukiak bakarrik. Sortu aurretik, esadazu zer ariketa sartuko dituzun eta akatsen bat edo ulertzen ez duzun zerbait ikusten duzun.

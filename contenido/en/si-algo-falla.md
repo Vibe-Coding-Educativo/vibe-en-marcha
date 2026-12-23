@@ -72,6 +72,8 @@ This is a sign that it is worth going back to the last working version and askin
 
 ::: plegado The usage limit has been reached
 Free plans—and paid ones too—have limits that reset after a few hours or days. It is possible to wait or continue with another AI by giving it the app’s files and explaining what is left to do. That is why it pays to [save every working version](buenas-practicas.html#repetir).
+
+Switching programs with the same account does not always help: [Claude and Claude Code](https://support.claude.com/en/articles/11145838) share the same limit and, on some plans, so do [ChatGPT and Codex](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan).
 :::
 
 ::: plegado The response cuts off halfway through

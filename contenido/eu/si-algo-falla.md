@@ -72,6 +72,8 @@ Funtzionatzen zuen azken bertsiora itzultzea eta aldaketak banan-banan eskatzea 
 
 ::: plegado Erabilera-muga agortu da
 Doako planek, eta ordainpekoek ere bai, ordu edo egun batzuk igaro ondoren berritzen den muga bat dute. Itxaron egin daiteke edo beste AA batekin jarraitu: nahikoa da aplikazioaren fitxategiak ematea eta zer falta den kontatzea. Horregatik komeni da [bertsio bakoitza gordetzea](buenas-practicas.html#repetir).
+
+Kontu berarekin programaz aldatzeak ez du beti balio: [Claudek eta Claude Codek](https://support.claude.com/en/articles/11145838) muga bera partekatzen dute eta, plan batzuetan, [ChatGPTk eta Codexek](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) ere bai.
 :::
 
 ::: plegado Erantzuna erdian mozten da

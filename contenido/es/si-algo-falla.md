@@ -72,6 +72,8 @@ Es la señal de que conviene volver a la última versión que funcionaba y pedir
 
 ::: plegado Se ha agotado el límite de uso
 Los planes gratuitos, y también los de pago, tienen un límite que se renueva pasadas unas horas o unos días. Se puede esperar o continuar con otra IA: basta con darle los archivos de la aplicación y contarle qué falta. Por eso conviene [guardar cada versión](buenas-practicas.html#repetir).
+
+Cambiar de programa con la misma cuenta no siempre sirve: [Claude y Claude Code](https://support.claude.com/en/articles/11145838) gastan del mismo límite y, en algunos planes, también [ChatGPT y Codex](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan).
 :::
 
 ::: plegado La respuesta se corta a la mitad

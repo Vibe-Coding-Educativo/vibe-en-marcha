@@ -1,0 +1,1 @@
+Ordena los ejercicios de más fácil a más difícil y añade tres grados de dificultad, que se puedan elegir al empezar. Conserva todo lo demás.

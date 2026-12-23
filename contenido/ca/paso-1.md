@@ -31,7 +31,7 @@ N'hi ha molts més, com Qwen, DeepSeek, Copilot o Mistral. Per triar-ne un, es p
 
 Segons el xatbot, l'aplicació s'obre al costat de la conversa o es descarrega com a [fitxer HTML](ayuda:html), que s'obre amb doble clic. De vegades el xat ensenya només una imatge de mostra, com en aquest exemple, i l'aplicació s'obté amb el botó de descàrrega.
 
-Convé respondre bé i malament a diverses preguntes per veure com reacciona.
+Convé respondre bé i malament a diverses preguntes per veure com reacciona. Si no s'obre o no apareix el fitxer, hi ha ajuda [una mica més avall](#no-abre).
 
 {{captura:chat-resultado.webp|Resposta de ChatGPT amb una mostra de l'activitat i el botó Descargar página HTML|Resposta de ChatGPT a aquest prompt. L'aplicació s'obté amb «Descargar página HTML».}}
 :::
@@ -39,6 +39,30 @@ Convé respondre bé i malament a diverses preguntes per veure com reacciona.
 
 ::: paso {#repetir}
 {{incluir:comun-iterar}}
+:::
+
+## Si l'aplicació no s'obre {#no-abre}
+
+::: plegado La IA ha donat codi i no un fitxer {#codigo}
+Se li demana el fitxer amb aquest prompt:
+
+{{prompt:rescate}}
+
+Si el xat no pot crear fitxers, es copia tot el codi, s'enganxa en un editor de text senzill, com el Bloc de notes, i es desa amb un nom acabat en .html, per exemple «fraccions.html». Al Mac, TextEdit ha d'estar en mode de text sense format. També es pot provar amb un altre xatbot.
+:::
+
+::: plegado No apareix cap botó per descarregar {#descarga}
+Si l'aplicació es veu al costat de la conversa, és una vista prèvia i ja es pot provar. Per desar-la, es busca una fletxa cap avall o un menú al costat. Si no n'hi ha cap, serveix el prompt de l'apartat anterior.
+
+{{captura:chat-descargar.webp|Menú de Claude amb les opcions Descargar como HTML i Guardar como artefacto|A Claude, la fletxa al costat de «Copiar» permet descarregar el fitxer.}}
+:::
+
+::: plegado El fitxer no es troba o no se sap obrir {#abrir}
+- **A l'ordinador** sol quedar a la carpeta «Baixades» i s'obre amb doble clic. Si s'obre amb un altre programa, es prem amb el botó dret i es tria obrir-lo amb el navegador.
+- **A Android** és a l'aplicació de fitxers, a «Baixades», i s'obre amb el navegador.
+- **A l'iPhone i l'iPad**, la vista prèvia de «Fitxers» pot mostrar la pàgina sense que funcionin els botons. És més segur obrir-la amb un enllaç, com en [compartir-la](#compartir).
+
+Si es veu el codi en lloc de l'aplicació, la solució és a [Si alguna cosa falla](si-algo-falla.html).
 :::
 
 ## Què fer ara

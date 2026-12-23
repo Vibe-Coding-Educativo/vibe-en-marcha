@@ -72,6 +72,8 @@ La publicació pot trigar uns minuts, i el navegador pot mostrar la versió ante
 
 ::: plegado S'ha esgotat el límit d'ús
 Els plans gratuïts, i també els de pagament, tenen un límit que es renova passades unes hores o uns dies. Es pot esperar o continuar amb una altra IA: només cal donar-li els fitxers de l'aplicació i explicar-li què falta. Per això convé [guardar cada versió](buenas-practicas.html#repetir).
+
+Canviar de programa amb el mateix compte no sempre serveix: [Claude i Claude Code](https://support.claude.com/en/articles/11145838) gasten del mateix límit i, en alguns plans, també [ChatGPT i Codex](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan).
 :::
 
 ::: plegado La resposta es talla per la meitat

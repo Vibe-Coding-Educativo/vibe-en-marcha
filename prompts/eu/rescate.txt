@@ -1,0 +1,1 @@
+Emadazu aplikazio osoa deskargatzeko moduko HTML fitxategi bakar batean, nabigatzailean zuzenean irekitzeko prest. Ezin baduzu fitxategia sortu, galdetu zer gailu erabiltzen dudan eta azaldu urratsez urrats nola gorde eta ireki.

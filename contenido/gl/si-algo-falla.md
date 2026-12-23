@@ -72,6 +72,8 @@ A publicación pode tardar uns minutos, e o navegador pode mostrar a versión an
 
 ::: plegado Esgotouse o límite de uso
 Os plans gratuítos, e tamén os de pago, teñen un límite que se renova pasadas unhas horas ou uns días. Pódese esperar ou continuar con outra IA: abonda con darlle os ficheiros da aplicación e contarlle qué falta. Por iso convén [gardar cada versión](buenas-practicas.html#repetir).
+
+Cambiar de programa coa mesma conta non sempre serve: [Claude e Claude Code](https://support.claude.com/en/articles/11145838) gastan do mesmo límite e, nalgúns plans, tamén [ChatGPT e Codex](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan).
 :::
 
 ::: plegado A resposta córtase á metade
