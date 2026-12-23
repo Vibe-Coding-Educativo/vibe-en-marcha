@@ -1,0 +1,1 @@
+I want to create a simple app for my class and need to narrow down the idea. Students aged [age] struggle with [specific difficulty]. Suggest three different app ideas other than quizzes. For each one, tell me what the students would do, what they would learn and what I would need to explain beforehand. Do not write any code until I choose one.

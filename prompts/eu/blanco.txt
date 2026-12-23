@@ -1,0 +1,1 @@
+Aplikazioa nabigatzailean irekitzean, orria hutsik agertzen da. Bilatu arrazoia eta konpondu. HTML fitxategia klik bikoitza eginez irekitzean funtzionatu behar du, zerbitzaririk gabe, ezer instalatu gabe eta sortu zen plataformaren mende egon gabe. Eman fitxategi osoa eta esadazu nola egiaztatu.

@@ -129,5 +129,15 @@ footer { border-top: 1px solid var(--raya); color: var(--suave); font-size: .92r
 /* En el móvil, «Paso 1 2 3 4»: la palabra sigue estando para los lectores de pantalla */
 @media (max-width: 40rem) { nav .pal:not(.una) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } nav { column-gap: .75rem !important; } nav a { min-width: 1.2rem; text-align: center; } }
 
-/* Las ocho secciones no caben junto al título hasta los 62rem: el menú baja a su fila */
-@media (min-width: 40.01rem) and (max-width: 62rem) { header .ancho { flex-wrap: wrap; row-gap: 0; padding-block: .4rem 0; } nav { order: 3; width: 100%; flex-wrap: wrap; gap: 0 1.2rem; } }
+/* Las diez secciones, según el idioma, no caben junto al título hasta los 106rem: el menú baja a su fila */
+@media (min-width: 40.01rem) and (max-width: 106rem) { header .ancho { flex-wrap: wrap; row-gap: 0; padding-block: .4rem 0; } nav { order: 3; width: 100%; flex-wrap: wrap; gap: 0 1.2rem; } }
+
+.niveles { list-style: none; padding: 0; margin: 0 0 1.4rem; max-width: 72ch; } .niveles li { padding: .6rem 0; border-bottom: 1px solid var(--raya); } .niveles span { display: block; color: var(--suave); }
+.declarar { flex-wrap: wrap; } .declarar label { flex: 1 1 14rem; } .declarar select { width: 100%; font: inherit; color: var(--tinta); background: var(--hoja); border: 2px solid var(--paso); border-radius: 6px; padding: .45rem .5rem; }
+.sistemas small { display: block; color: var(--suave); } td:nth-child(n)[data-t]::before { content: none; }
+.idiomas { position: relative; border: 0; max-width: none; } .idiomas::details-content { height: auto; overflow: visible; transition: none; }
+.idiomas summary { display: flex; align-items: center; gap: .3rem; list-style: none; padding: .45rem .6rem; border: 1px solid var(--raya); border-radius: 8px; background: var(--hoja); cursor: pointer; font-weight: 400; text-transform: uppercase; font-size: .9rem; min-height: 2.5rem; } .idiomas summary::-webkit-details-marker { display: none; } .idiomas summary::before { content: none; }
+.idiomas > div { position: absolute; right: 0; top: calc(100% + .3rem); z-index: 20; min-width: 9rem; padding: .3rem; background: var(--hoja); border: 1px solid var(--raya); border-radius: 8px; box-shadow: 0 6px 20px rgb(0 0 0 / .18); } .idiomas > div a { display: block; padding: .5rem .7rem; color: var(--tinta); text-decoration: none; border-radius: 6px; } .idiomas > div a:hover { background: var(--raya); } .idiomas > div a[aria-current] { font-weight: 700; }
+@media (max-width: 47.99rem) { .sistemas td:nth-child(n)[data-t]:not([data-t=""])::before { content: attr(data-t) ": "; color: var(--suave); } }
+/* En el móvil, el menú es una fila que se desliza: en varias taparía un cuarto de la pantalla al quedarse arriba */
+@media (max-width: 40rem) { nav { flex-wrap: nowrap !important; overflow-x: auto; scrollbar-width: none; margin-inline: -1rem; padding-inline: 1rem; width: calc(100% + 2rem) !important; mask-image: linear-gradient(90deg, transparent 0, #000 1rem, #000 calc(100% - 2.2rem), transparent); } nav::-webkit-scrollbar { display: none; } nav a { white-space: nowrap; flex: none; } }

@@ -1,0 +1,1 @@
+Neste cartafol hai unha aplicación que xa funciona. Lea e explícame en poucas liñas que fai e como está organizada. Despois propón tres melloras útiles para o alumnado, sen cambiar nada aínda. Cando elixa unha, garda antes unha copia da versión actual, fai o cambio, próbao e comproba que o demais segue funcionando.

@@ -1,0 +1,81 @@
+paso: 0
+titulo: Zerbait gaizki badoa
+entrada: Arazo ohikoenak eta kasu bakoitzean AAri zer eskatu. Arazo horietako askori buruz galdetu dute Vibe Coding Educativo taldean.
+
+## Akatsa ondo kontatzea
+
+Ia akats guztiak konpontzen dira AAri zer egin den, zer gertatu den eta zer espero zen azalduta. Pantaila-argazki batek asko laguntzen du.
+
+{{prompt:fallo}}
+
+::: plegado Errore-mezua aurkitzea
+Ordenagailuan, aplikazioa irekita dagoela, F12 tekla sakatzen da eta «Kontsola» fitxa aukeratzen da. Zenbait ordenagailu eramangarritan Fn tekla ere sakatu behar da. Gorriz agertzen diren mezuak erroreak dira: kopiatu eta AArekiko elkarrizketan itsasten dira, ulertu ez arren.
+:::
+
+## Aplikazioa irekitzean
+
+::: plegado Orria hutsik agertzen da {#blanco}
+Sortu zen txatbotaren edo webgunearen mende zegoen aplikazio bat deskargatzean gertatu ohi da. Aurretik prestatu behar den proiektu bat zuzenean irekitzean ere gertatzen da, Google AI Studiokoak adibidez.
+
+{{prompt:blanco}}
+:::
+
+::: plegado Aplikazioaren ordez kodea ikusten da
+Fitxategia testu gisa gorde da. Izenak .html luzapena izan behar du, ez .txt edo .html.txt. Google Drive bezalako hodei batera igo bada, deskargatu egin behar da: han ez dira web-orriak irekitzen. Partekatzeko, beste toki bat aukera daiteke [Non argitaratu](publicar.html) atalean.
+:::
+
+::: plegado Ordenagailu batean badabil eta ikastetxean ez
+Ikastetxeko sareak argitaratuta dagoen webgunea edo erabiltzen duen zerbitzuren bat blokea dezake. Komeni da han probatzea eskola hasi aurretik. Dena barruan daraman aplikazio batek, beste zerbitzuetara konektatu gabe, arazo gutxiago ematen ditu.
+:::
+
+## Erabiltzean
+
+::: plegado AA erabiltzen duen zatiak funtzionatzeari utzi dio {#sin-ia}
+AA bati galderak edo erantzunak eskatzen dizkion aplikazio batek sortu zen plataformaren barruan bakarrik funtzionatzen du, edo argitaratu behar ez den gako batekin. Errazena edukiak aplikazioan bertan txertatzea da.
+
+{{prompt:sin-ia}}
+:::
+
+::: plegado Testua ezin da irakurri modu ilunean
+Atzeko planoa gailuaren itxura-ezarpenaren arabera aldatzen da eta testua ez, edo alderantziz. Honela eska daiteke: «Modu ilunean irakurtzen ez den testua dago. Berrikusi kolore guztiak modu argian eta ilunean eta zuzendu kontraste gutxi dutenak».
+:::
+
+::: plegado Mugikorrean ez da ondo ikusten
+Mugikorraren pantaila-argazki bat bidaltzen da eta zer geratzen den moztuta edo txikiegi esaten da. Komeni da mugikorraren modeloa edo pantailaren tamaina adieraztea.
+:::
+
+::: plegado Ez du egindako lana gogoratzen
+Aplikazio askok ez dute ezer gordetzen, eta webgune batzuek, Google Sitesek adibidez, eragotzi egin dezakete. Datuak bildu gabe emaitza gordetzeko, emaitza fitxategi batean deskargatzeko botoi bat eta berreskuratzeko beste bat eska daitezke.
+:::
+
+## Argitaratzean
+
+::: plegado Google AI Studion bazebilen eta GitHuben ez {#estatica}
+Aplikazio batzuk argitaratu aurretik prestatu behar dira, eta beste batzuek zerbitzaria behar dute. GitHub Pagesek aurretik prestatutako orriak bakarrik onartzen ditu. Fitxategiekin lan egiten duen AA bati eska dakioke, [3. urratsean](paso-3.html) edo [4. urratsean](paso-4.html) bezala:
+
+{{prompt:estatica}}
+:::
+
+::: plegado Aldaketak ez dira webgunean agertzen
+Argitaratzeko minutu batzuk behar izan daitezke, eta nabigatzaileak aurreko bertsioa erakuts dezake. Leiho pribatu batean probatzen da. Han ere agertzen ez badira, AAri eskatzen zaio azken bertsioa argitaratuta dagoen egiaztatzeko.
+:::
+
+## AArekin lan egitean
+
+::: plegado Gauza bat konpondu eta bestea hondatzen du {#atasco}
+Funtzionatzen zuen azken bertsiora itzultzea eta aldaketak banan-banan eskatzea komeni den seinale da, [Jardunbide egokietan](buenas-practicas.html#repetir) azaltzen den bezala.
+
+{{prompt:atasco}}
+:::
+
+::: plegado Erabilera-muga agortu da
+Doako planek, eta ordainpekoek ere bai, ordu edo egun batzuk igaro ondoren berritzen den muga bat dute. Itxaron egin daiteke edo beste AA batekin jarraitu: nahikoa da aplikazioaren fitxategiak ematea eta zer falta den kontatzea. Horregatik komeni da [bertsio bakoitza gordetzea](buenas-practicas.html#repetir).
+:::
+
+::: plegado Erantzuna erdian mozten da
+«Jarraitu» idazten da. Fitxategia osatu gabe geratzen bada, osoa emateko eskatzen zaio. Maiz gertatzen denean, aplikazioa luzeegia da txaterako eta komeni da [3. urratsera](paso-3.html) pasatzea.
+:::
+
+## Konpontzen ez bada
+
+[Vibe Coding Educativoren Telegram taldean](https://t.me/vceduca) galde daiteke. Lagungarria da aplikazioa zer AArekin sortu den, zer gertatzen den eta non ikus daitekeen esatea.

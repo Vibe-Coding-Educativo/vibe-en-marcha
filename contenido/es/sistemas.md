@@ -1,0 +1,24 @@
+paso: 0
+titulo: Sistemas más usados
+entrada: Con qué se puede crear una aplicación, qué ofrece cada opción y para quién es.
+
+## Elegir por la situación
+
+- **Es la primera vez**: un chatbot. No hay que instalar nada. [Paso 1](paso-1.html).
+- **Hacen falta varias pantallas**: una web para crear aplicaciones. [Paso 2](paso-2.html).
+- **La aplicación crece y conviene tener los archivos**: una aplicación de escritorio o un editor. [Paso 3](paso-3.html).
+- **La IA tiene que probar, corregir y publicar**: una consola. [Paso 4](paso-4.html).
+
+Cambiar de sistema es fácil: la aplicación es un conjunto de archivos que otra IA puede leer y continuar.
+
+{{sistemas}}
+
+## Qué se utiliza en el grupo
+
+En las conversaciones del grupo de Telegram de Vibe Coding Educativo, entre octubre de 2025 y septiembre de 2026, los sistemas más nombrados son Gemini, Codex, ChatGPT, Claude, Antigravity, Canva y Google AI Studio, por este orden. Es un recuento de menciones: indica de qué se habla, no cuál es mejor.
+
+## Antes de decidir
+
+- **El límite gratuito cambia a menudo.** La fecha de la última comprobación figura encima de cada tabla.
+- **La edad mínima** se refiere a las personas que crean la aplicación con la IA. El alumnado que solo la utiliza no necesita cuenta si la aplicación no lleva IA dentro.
+- **Poder sacar los archivos** evita perder el trabajo si el servicio cambia o cierra.

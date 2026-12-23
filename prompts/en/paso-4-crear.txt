@@ -1,0 +1,1 @@
+Create a web app for students aged {edad} to practise {tema}. It should state whether each answer is right and explain why. It must work offline, on both a computer and a mobile phone, and neither ask for nor store personal data. Test it, fix any bugs you find and open it in the browser.

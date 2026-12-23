@@ -1,0 +1,1 @@
+Ao abrir a aplicación no navegador, a páxina sae en branco. Busca a causa e arránxaa. Debe funcionar ao abrir o ficheiro HTML con dobre clic, sen servidor, sen instalar nada e sen depender da plataforma na que se creou. Entrega o ficheiro completo e dime como comprobalo.

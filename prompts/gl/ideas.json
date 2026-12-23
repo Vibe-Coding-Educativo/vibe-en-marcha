@@ -1,0 +1,113 @@
+{
+ "final": "Faino como unha páxina HTML, nun só ficheiro, que funcione soa no navegador, no ordenador e no móbil, e que non pida nin garde datos persoais.",
+ "ideas": [
+  {
+   "id": "balanza",
+   "materia": "Matemáticas",
+   "titulo": "Unha balanza para resolver ecuacións",
+   "edad": "13 anos",
+   "que": "Simulación: vese por que hai que facer o mesmo nos dous lados.",
+   "prompt": "Crea unha balanza interactiva para que alumnado de 13 anos resolva ecuacións sinxelas de primeiro grao, como 2x + 3 = 11. En cada prato vense os x e as unidades. Pódese sumar, restar ou dividir, sempre nos dous pratos á vez, e a balanza mantense en equilibrio. Ao deixar un só x, mostra a solución e os pasos seguidos. Inclúe seis ecuacións con solucións enteiras positivas, de menor a maior dificultade.",
+   "pie": "Aplicación creada con Claude a partir deste prompt, con correccións menores tras avaliala."
+  },
+  {
+   "id": "estadistica",
+   "materia": "Matemáticas",
+   "titulo": "Media e mediana con puntos que se moven",
+   "edad": "14 anos",
+   "que": "Exploración: cámbiase un dato e obsérvase qué ocorre.",
+   "prompt": "Crea unha actividade para que alumnado de 14 anos compare a media e a mediana. Mostra sete puntos sobre unha recta do 0 ao 20 que se poden mover co rato, co dedo ou co teclado, e marca a media e a mediana, que cambian ao momento. Propón catro retos, como afastar a media sen mover a mediana, e comproba se se conseguiron.",
+   "pie": "Aplicación creada con Claude a partir deste prompt, sen retoques no seu funcionamento."
+  },
+  {
+   "id": "cadena",
+   "materia": "Ciencias da natureza",
+   "titulo": "O equilibrio dunha cadea alimentaria",
+   "edad": "12 anos",
+   "que": "Simulación: cámbiase unha poboación e séguense as consecuencias.",
+   "prompt": "Crea unha simulación para que alumnado de 12 anos explore unha cadea alimentaria con herba, coellos e raposos. Permite elixir a cantidade inicial de cada poboación, avanzar por estacións e ver un gráfico coa evolución. Antes de avanzar, pide unha predición e despois explica qué pasou e por que. Avisa de que é un modelo simplificado e do que deixa fóra.",
+   "pie": "Aplicación creada con Claude a partir deste prompt, con correccións menores tras revisala."
+  },
+  {
+   "id": "laboratorio",
+   "materia": "Ciencias da natureza",
+   "titulo": "Deseñar un experimento",
+   "edad": "15 anos",
+   "que": "Toma de decisións: elíxense as variables e analízase o resultado.",
+   "prompt": "Crea un laboratorio virtual para que alumnado de 15 anos investigue como inflúe a luz no crecemento dunha planta. Hai que elixir que variable se cambia, cales se manteñen iguais e cantas plantas se utilizan. Mostra resultados simulados con certa variación entre plantas e sinala os erros de deseño, como cambiar dúas variables á vez. Indica claramente que os datos son simulados.",
+   "pie": "Aplicación creada con Claude a partir deste prompt, sen retoques no seu funcionamento."
+  },
+  {
+   "id": "conectores",
+   "materia": "Lingua",
+   "titulo": "Un texto que cambia cos conectores",
+   "edad": "12 anos",
+   "que": "Práctica: próbase cada conector e lese o efecto.",
+   "prompt": "Crea unha actividade en castelán para que alumnado de 12 anos traballe os conectores. Mostra oito parellas de frases e deixa elixir entre varios conectores, como «porque», «aunque», «por tanto» ou «sin embargo». Ao elixir un, mostra a frase completa e explica que relación expresa e se ten sentido. Se varios conectores son posibles, acéptaos e explica a diferenza de significado.",
+   "pie": "Aplicación creada con Claude a partir deste prompt, con correccións menores tras revisala."
+  },
+  {
+   "id": "historia",
+   "materia": "Lingua",
+   "titulo": "Unha historia con varios finais",
+   "edad": "10 anos",
+   "que": "Narración: cada decisión leva a un camiño distinto.",
+   "prompt": "Crea unha historia interactiva en castelán para que alumnado de 10 anos practique a comprensión lectora. Trata dunha expedición que busca un faro abandonado. Ten textos dunhas 60 palabras, seis momentos de decisión e catro finais. Para decidir ben cómpre ter entendido as pistas do texto. Ao final mostra o camiño seguido e permite volver a un momento anterior.",
+   "pie": "Aplicación creada con Claude a partir deste prompt, con correccións menores tras revisala."
+  },
+  {
+   "id": "dialogo",
+   "materia": "Idiomas",
+   "titulo": "Pedir nun restaurante en inglés",
+   "edad": "12 anos",
+   "que": "Diálogo: elíxese que responder e óese como soa.",
+   "prompt": "Crea un diálogo interactivo en inglés, de nivel A2, para que alumnado de 12 anos practique como pedir nun restaurante. En cada quenda elíxese entre tres respostas: unha adecuada, unha correcta pero pouco cortés e unha que non encaixa. Explica en castelán a diferenza. Engade un botón para escoitar cada frase coa voz do navegador e, se non hai voz en inglés, avisa sen que deixe de funcionar o demais.",
+   "pie": "Aplicación creada con Claude a partir deste prompt, con correccións menores tras revisala."
+  },
+  {
+   "id": "cronologia",
+   "materia": "Xeografía e Historia",
+   "titulo": "Ordenar inventos no tempo",
+   "edad": "11 anos",
+   "que": "Xogo: colócanse as tarxetas nunha liña do tempo.",
+   "prompt": "Crea un xogo para que alumnado de 11 anos ordene nunha liña do tempo a imprenta de Gutenberg, a máquina de vapor de Watt, o teléfono de Bell, o primeiro voo dos irmáns Wright, a chegada á Lúa e a creación da Web. As tarxetas colócanse co rato, co dedo ou co teclado. Ao comprobar, mostra a data de cada unha e explica nunha frase qué cambiou. Se algunha data é aproximada, dio.",
+   "pie": "Aplicación creada con Claude a partir deste prompt, con correccións menores tras revisala."
+  },
+  {
+   "id": "ritmo",
+   "materia": "Música",
+   "titulo": "Unha caixa de ritmos",
+   "edad": "10 anos",
+   "que": "Creación: componse un ritmo e escóitase.",
+   "prompt": "Crea unha caixa de ritmos para que alumnado de 10 anos compoña e escoite. Ten catro sons de percusión xerados polo navegador e oito tempos que se activan ou se desactivan. Inclúe botóns para tocar e parar, un control de velocidade e tres ritmos de exemplo. Resalta o tempo que soa e propón catro retos breves de escoita ou de composición.",
+   "pie": "Aplicación creada con ChatGPT (Codex) a partir deste prompt, sen retoques no seu funcionamento."
+  },
+  {
+   "id": "color",
+   "materia": "Arte",
+   "titulo": "Combinar cores que se lean ben",
+   "edad": "14 anos",
+   "que": "Exploración: deséñase un cartel e compróbase o contraste.",
+   "prompt": "Crea un obradoiro de cor para que alumnado de 14 anos deseñe un cartel sinxelo. Permite elixir a cor do fondo e a do texto, escribir un título curto e ver o cartel ao momento. Calcula o contraste segundo as pautas WCAG e indica se se le ben. Mostra tamén exemplos de combinacións complementarias e análogas, e explica cando convén cada unha.",
+   "pie": "Aplicación creada con Claude a partir deste prompt, con correccións menores tras revisala."
+  },
+  {
+   "id": "calentamiento",
+   "materia": "Educación Física",
+   "titulo": "Un temporizador para facer exercicio por quendas",
+   "edad": "calquera idade",
+   "que": "Ferramenta para a clase: proxéctase e marca os cambios.",
+   "prompt": "Crea un temporizador para proxectar na clase de Educación Física. Permite elixir o número de estacións, os segundos de exercicio e os de descanso, e escribir o nome de cada estación. Mostra a conta atrás en grande, avisa con cor, texto e son ao cambiar e indica cal é a estación seguinte. Inclúe botóns para comezar, poñer en pausa e volver ao principio.",
+   "pie": "Aplicación creada con Claude a partir deste prompt, con correccións menores tras revisala."
+  },
+  {
+   "id": "grupos",
+   "materia": "Para calquera materia",
+   "titulo": "Formar grupos sen escribir nomes",
+   "edad": "calquera idade",
+   "que": "Ferramenta para a clase: reparte por números, sen datos persoais.",
+   "prompt": "Crea unha ferramenta para proxectar na clase que forme grupos ao azar. Indícase cantas persoas hai e de cantas debe ser cada grupo. En lugar de nomes utiliza o número de cada persoa. Reparte as que sobran para que os grupos queden o máis iguais posible e mostra o resultado en grande. Permite deixar fóra os números das persoas ausentes e repetir o reparto.",
+   "pie": "Aplicación creada con Claude a partir deste prompt, sen retoques no seu funcionamento."
+  }
+ ]
+}

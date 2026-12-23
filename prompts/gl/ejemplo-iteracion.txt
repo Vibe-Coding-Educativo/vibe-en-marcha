@@ -1,0 +1,1 @@
+Cambia só isto: cando o alumnado falle, non mostres aínda a resposta correcta. Dá unha pista curta co debuxo das barras e deixa que o intente outra vez. Se volve fallar, explica a solución con frases curtas, sen produtos cruzados. Non toques nada máis. Cando remates, dime qué cambiaches para que poida comprobalo.

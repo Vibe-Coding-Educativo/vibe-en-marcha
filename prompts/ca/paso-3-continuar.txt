@@ -1,0 +1,1 @@
+En aquesta carpeta hi ha una aplicació que ja funciona. Llegeix-la i explica'm en poques línies què fa i com està organitzada. Després proposa tres millores útils per a l'alumnat, sense canviar res encara. Quan en triï una, guarda abans una còpia de la versió actual, fes el canvi, prova'l i comprova que la resta continua funcionant.

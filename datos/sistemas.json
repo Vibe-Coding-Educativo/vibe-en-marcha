@@ -1,0 +1,667 @@
+{
+ "comprobado": "2026-12-23",
+ "sistemas": [
+  {
+   "id": "gemini-canvas",
+   "nombre": "Gemini",
+   "empresa": "Google",
+   "tipo": "chat",
+   "url": "https://gemini.google.com",
+   "gratis": "Sí, con límite de uso",
+   "edad": "13 años, según el país",
+   "exporta": "Se copia el código",
+   "datos": "Se usan para entrenar la IA, salvo que se desactive",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://support.google.com/gemini/answer/16275805?hl=en",
+     "cita": "Your limit refreshes every 5 hours until you reach your weekly limit."
+    },
+    {
+     "dato": "edad",
+     "url": "https://support.google.com/gemini/answer/13278668?hl=en",
+     "cita": "You must be 13 (or the applicable age in your country) or over to use Gemini with a personal or school Google Account and 18 or over to use Gemini with a work account."
+    },
+    {
+     "dato": "edad",
+     "url": "https://support.google.com/gemini/answer/16275805?hl=en",
+     "cita": "To use Gemini Apps with a Google AI plan in the European Economic Area, Switzerland, or the United Kingdom, you must be 18 years of age or older."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://support.google.com/gemini/answer/16047321?hl=en",
+     "cita": "To open text in a new Google Doc: Click Export to Docs."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://support.google.com/gemini/answer/16047321?hl=en",
+     "cita": "To open slides in Google Slides: Click Export to Slides."
+    },
+    {
+     "dato": "datos",
+     "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+     "cita": "You can control whether Google uses your chat content, including text & attachments, to train generative AI models in Gemini History."
+    },
+    {
+     "dato": "datos",
+     "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+     "cita": "If this setting is on: Google uses the content of your chats to train generative AI models."
+    }
+   ]
+  },
+  {
+   "id": "chatgpt",
+   "nombre": "ChatGPT",
+   "empresa": "OpenAI",
+   "tipo": "chat",
+   "url": "https://chatgpt.com",
+   "gratis": "Sí, con límite de uso",
+   "edad": "13 años, según el país, con permiso familiar hasta los 18",
+   "exporta": "Se copia el código",
+   "datos": "Se usan para entrenar la IA, salvo que se desactive",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+     "cita": "ChatGPT is free to use."
+    },
+    {
+     "dato": "gratis",
+     "url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+     "cita": "Free tier users have access to a range of chat capabilities and tools."
+    },
+    {
+     "dato": "edad",
+     "url": "https://openai.com/policies/eu-terms-of-use/",
+     "cita": "You must be at least 13 years old or the minimum age required in your country to consent to use the Services."
+    },
+    {
+     "dato": "edad",
+     "url": "https://openai.com/policies/eu-terms-of-use/",
+     "cita": "If you are under 18, you must have your parent or legal guardian’s permission to use the Services and ask them to read these Terms with you."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks-in-chatgpt",
+     "cita": "Depending on the code block and the actions available to you, you can: Copy the code."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks-in-chatgpt",
+     "cita": "If you see Download, you can also save a copy on your device."
+    },
+    {
+     "dato": "datos",
+     "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+     "cita": "When you use our services for individuals (Free, Plus, Pro), we may use your content to train our models."
+    },
+    {
+     "dato": "datos",
+     "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+     "cita": "You can choose whether your conversations help improve our models."
+    }
+   ]
+  },
+  {
+   "id": "claude-artefactos",
+   "nombre": "Claude",
+   "empresa": "Anthropic",
+   "tipo": "chat",
+   "url": "https://claude.ai",
+   "gratis": "Sí, con límite de uso",
+   "edad": "18 años",
+   "exporta": "Se copia o se descarga",
+   "datos": "Se usan para entrenar la IA, salvo que se desactive",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+     "cita": "Artifacts are available on Free, Pro, Max, Ultra, Team, and Enterprise plans, and in Claude Code on every plan that includes Claude Code."
+    },
+    {
+     "dato": "gratis",
+     "url": "https://support.claude.com/en/articles/8114491-getting-started-with-claude",
+     "cita": "While using the free Claude plan, there is a session-based usage limit that will reset every five hours."
+    },
+    {
+     "dato": "edad",
+     "url": "https://www.anthropic.com/legal/consumer-terms",
+     "cita": "You must be at least 18 years old to use the Services."
+    },
+    {
+     "dato": "edad",
+     "url": "https://support.claude.com/en/articles/13117299-minimum-age-requirement-access-restriction",
+     "cita": "We require all users to be at least 18 years old to create and use a Claude account."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+     "cita": "Artifacts made from a template: Click \"Share,\" then \"Export,\" or open \"Artifact options\" (the three dots next to the artifact's name) and choose \"Export.\" Docs export to Word, PDF, Markdown, HTML, plain text, and Google Docs."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+     "cita": "Decks export to PowerPoint and PDF, or go straight to Google Slides as editable files."
+    },
+    {
+     "dato": "datos",
+     "url": "https://www.anthropic.com/legal/consumer-terms",
+     "cita": "may use Materials to provide, maintain, and improve the Services and to develop other products and services, including training our models, unless you opt out of training through your account settings."
+    },
+    {
+     "dato": "datos",
+     "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training",
+     "cita": "Your Incognito chats are not used to improve Claude, even if you have enabled Model Improvement in your Privacy Settings."
+    }
+   ]
+  },
+  {
+   "id": "google-ai-studio",
+   "nombre": "Google AI Studio",
+   "empresa": "Google",
+   "tipo": "web",
+   "url": "https://aistudio.google.com/apps",
+   "gratis": "Sí, con límite de uso y hasta 10 aplicaciones publicadas",
+   "edad": "18 años",
+   "exporta": "ZIP o GitHub",
+   "datos": "No se usan en el Espacio Económico Europeo, Suiza y el Reino Unido; en otros países, sí",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://aistudio.google.com/docs/pricing",
+     "cita": "Start building free of charge with generous limits"
+    },
+    {
+     "dato": "gratis",
+     "url": "https://aistudio.google.com/docs/pricing",
+     "cita": "Free input & output tokens."
+    },
+    {
+     "dato": "edad",
+     "url": "https://aistudio.google.com/docs/terms",
+     "cita": "You must be 18 years of age or older to use the APIs."
+    },
+    {
+     "dato": "edad",
+     "url": "https://aistudio.google.com/docs/terms",
+     "cita": "You also will not use the Services as part of a website, application, or other service (collectively, \"API Clients\") that is directed towards or is likely to be accessed by individuals under the age of 18."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://aistudio.google.com/docs/aistudio-build-mode",
+     "cita": "GitHub: Sync your project with a new or existing GitHub repository to manage source code or collaborate with teammates"
+    },
+    {
+     "dato": "exporta",
+     "url": "https://aistudio.google.com/docs/aistudio-build-mode",
+     "cita": "ZIP download: If you download your app as a ZIP file to run it elsewhere, you will need to set up the GEMINI_API_KEY environment variable in your hosting environment."
+    },
+    {
+     "dato": "datos",
+     "url": "https://aistudio.google.com/docs/terms",
+     "cita": "When you use Unpaid Services, including, for example, Google AI Studio and the unpaid quota on Gemini API, Google uses the content you submit to the Services and any generated responses to provide, improve, and develop Google products and services and machine learning technologies"
+    },
+    {
+     "dato": "datos",
+     "url": "https://aistudio.google.com/docs/terms",
+     "cita": "To help with quality and improve our products, human reviewers may read, annotate, and process your API input and output."
+    }
+   ]
+  },
+  {
+   "id": "lovable",
+   "nombre": "Lovable",
+   "empresa": "Lovable",
+   "tipo": "web",
+   "url": "https://lovable.dev",
+   "gratis": "5 créditos al día, hasta 30 al mes",
+   "edad": "18 años",
+   "exporta": "GitHub; el ZIP es de pago",
+   "datos": "Se usan para entrenar la IA, salvo que se desactive",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://docs.lovable.dev/introduction/subscription-plans",
+     "cita": "daily build credits are capped at 30 per calendar month"
+    },
+    {
+     "dato": "edad",
+     "url": "https://lovable.dev/terms",
+     "cita": "If you are under 18, you must have your parent or legal guardian's permission to use the Services."
+    },
+    {
+     "dato": "edad",
+     "url": "https://lovable.dev/privacy",
+     "cita": "You must be 18 or older to create your own Lovable account."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://docs.lovable.dev/integrations/github",
+     "cita": "You can export and two-way sync your Lovable project code with github.com"
+    },
+    {
+     "dato": "exporta",
+     "url": "https://docs.lovable.dev/integrations/github",
+     "cita": "github.com (available on all plans)"
+    },
+    {
+     "dato": "datos",
+     "url": "https://docs.lovable.dev/features/business/data-opt-out",
+     "cita": "As of September 9, 2026, Lovable may use customer data from Free and Pro plans (prompts including images and files you attach, code, project files, generated outputs, and usage data) to train, develop, and improve its AI models"
+    },
+    {
+     "dato": "datos",
+     "url": "https://docs.lovable.dev/features/business/data-opt-out",
+     "cita": "If you're on the Free or Pro plan, you can opt your own data out of AI model training."
+    }
+   ]
+  },
+  {
+   "id": "bolt",
+   "nombre": "Bolt",
+   "empresa": "StackBlitz",
+   "tipo": "web",
+   "url": "https://bolt.new",
+   "gratis": "300.000 tokens al día, hasta un millón al mes",
+   "edad": "18 años",
+   "exporta": "ZIP o GitHub",
+   "datos": "Desactivado en el Espacio Económico Europeo, Suiza y el Reino Unido; en otros países se puede desactivar",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://support.bolt.new/account/tokens",
+     "cita": "If you’re on the Free plan, you can use up to 300K tokens a day and up to 1 million tokens a month."
+    },
+    {
+     "dato": "gratis",
+     "url": "https://support.bolt.new/account/tokens",
+     "cita": "Your daily tokens reset each day at 00:00 UTC, and your monthly limit resets on the 1st of each month at 00:00 UTC."
+    },
+    {
+     "dato": "edad",
+     "url": "https://stackblitz.com/terms-of-service",
+     "cita": "You must be at least eighteen (18) years old, or the age of majority in your jurisdiction if higher, to access or use the Services."
+    },
+    {
+     "dato": "edad",
+     "url": "https://stackblitz.com/terms-of-service",
+     "cita": "The Services are not directed to, and may not be used by, anyone under eighteen (18)"
+    },
+    {
+     "dato": "exporta",
+     "url": "https://support.bolt.new/managing-projects/projects-files",
+     "cita": "Using Bolt on desktop, you can download your project as a zip file to work on it outside of Bolt, using your own code editor."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://support.bolt.new/managing-projects/projects-files",
+     "cita": "You can’t currently download a project from a mobile device."
+    },
+    {
+     "dato": "datos",
+     "url": "https://support.bolt.new/settings/account-settings",
+     "cita": "Controls whether Bolt can use your projects and chats to train AI models."
+    },
+    {
+     "dato": "datos",
+     "url": "https://stackblitz.com/privacy-policy",
+     "cita": "to train, fine-tune, evaluate, benchmark, and improve artificial-intelligence models developed by or for StackBlitz."
+    }
+   ]
+  },
+  {
+   "id": "replit",
+   "nombre": "Replit",
+   "empresa": "Replit",
+   "tipo": "web",
+   "url": "https://replit.com",
+   "gratis": "No; hay una prueba de 3 días",
+   "edad": "13 años, con permiso familiar hasta los 18",
+   "exporta": "ZIP o GitHub",
+   "datos": "Se usan para mejorar la IA; solo se desactiva en el plan Pro",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://docs.replit.com/billing/plans/starter-plan",
+     "cita": "If you're eligible, you can try Replit with a 3-day free trial of Replit Core after signup"
+    },
+    {
+     "dato": "gratis",
+     "url": "https://docs.replit.com/billing/plans/starter-plan",
+     "cita": "Starter plan builders get a limited Free Mode allowance for Replit AI work."
+    },
+    {
+     "dato": "edad",
+     "url": "https://replit.com/terms-of-service",
+     "cita": "If you are under 18, you must have your parent or guardian's permission to use the Service."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://docs.replit.com/help/projects-and-files",
+     "cita": "Select the three-dot menu at the top of the file tree and choose Download as zip."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://docs.replit.com/help/projects-and-files",
+     "cita": "Link your GitHub account from your account's connected services, then open the Git tool in your project and connect the repository."
+    },
+    {
+     "dato": "datos",
+     "url": "https://docs.replit.com/legal-and-security-info/model-improvement",
+     "cita": "We use content you provide, including your prompts, instructions, context, and responses generated for you, to help develop and improve our models and AI features"
+    },
+    {
+     "dato": "datos",
+     "url": "https://docs.replit.com/legal-and-security-info/model-improvement",
+     "cita": "Pro users can opt out from their content being used to develop and improve our models."
+    }
+   ]
+  },
+  {
+   "id": "canva-code",
+   "nombre": "Canva Code",
+   "empresa": "Canva",
+   "tipo": "web",
+   "url": "https://www.canva.com/ai-code-generator/",
+   "gratis": "No está en el plan gratuito",
+   "edad": "13 años, según el país",
+   "exporta": "Se copia el código",
+   "datos": "Se puede desactivar su uso para entrenar la IA",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://www.canva.com/help/ai-access/",
+     "cita": "These tools aren't available to Canva Free accounts."
+    },
+    {
+     "dato": "edad",
+     "url": "https://www.canva.com/policies/privacy-policy/",
+     "cita": "Canva’s general service is not directed to children under 13, and children under 13 may not access or use the Service other than through Canva Education."
+    },
+    {
+     "dato": "edad",
+     "url": "https://www.canva.com/policies/privacy-policy/",
+     "cita": "In some countries, the minimum age to access or use the Service may be higher."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://www.canva.com/help/canva-code/",
+     "cita": "Select Copy code to save it to your clipboard."
+    },
+    {
+     "dato": "datos",
+     "url": "https://www.canva.com/policies/privacy-policy/",
+     "cita": "We may analyze your activity, content, media uploads and related data in your account to improve the service and train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service."
+    },
+    {
+     "dato": "datos",
+     "url": "https://www.canva.com/policies/privacy-policy/",
+     "cita": "You can manage the use of your data for training AI to improve our Service in the privacy controls page under your privacy settings."
+    }
+   ]
+  },
+  {
+   "id": "antigravity",
+   "nombre": "Antigravity",
+   "empresa": "Google",
+   "tipo": "escritorio",
+   "url": "https://antigravity.google/",
+   "gratis": "Sí, con límite de uso",
+   "edad": "18 años",
+   "exporta": "Trabaja con los archivos del ordenador",
+   "datos": "Se usan para entrenar la IA, salvo que se desactive",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://antigravity.google/docs/plans",
+     "cita": "Free and Google AI Plus users (not on Google AI Pro or Ultra plans) receive the following benefits: A meaningful quota, refreshed weekly"
+    },
+    {
+     "dato": "edad",
+     "url": "https://antigravity.google/docs/faq",
+     "cita": "Age: Antigravity is unavailable to users under 18."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://antigravity.google/docs/projects",
+     "cita": "Local mode: The agent works directly in your active local folders or Git checkouts."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://antigravity.google/docs/projects",
+     "cita": "In Remote Agents, projects attach external Resources (GitHub repositories, Google Drive files, and uploaded files) instead of local folders"
+    },
+    {
+     "dato": "datos",
+     "url": "https://antigravity.google/terms/",
+     "cita": "We use Interactions to evaluate, develop, and improve Google and Alphabet research, products, services and machine learning technologies."
+    }
+   ]
+  },
+  {
+   "id": "chatgpt-codex",
+   "nombre": "ChatGPT con Codex",
+   "empresa": "OpenAI",
+   "tipo": "escritorio",
+   "url": "https://chatgpt.com/codex",
+   "gratis": "Sí, con uso muy limitado",
+   "edad": "13 años, según el país, con permiso familiar hasta los 18",
+   "exporta": "Trabaja con los archivos del ordenador",
+   "datos": "Se usan para entrenar la IA, salvo que se desactive",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+     "cita": "Codex is included across ChatGPT plans, including Free and Go."
+    },
+    {
+     "dato": "gratis",
+     "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+     "cita": "It is not included with Free or Go."
+    },
+    {
+     "dato": "edad",
+     "url": "https://openai.com/policies/eu-terms-of-use/",
+     "cita": "You must be at least 13 years old or the minimum age required in your country to consent to use the Services."
+    },
+    {
+     "dato": "edad",
+     "url": "https://openai.com/policies/eu-terms-of-use/",
+     "cita": "If you are under 18, you must have your parent or legal guardian’s permission to use the Services and ask them to read these Terms with you."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://learn.chatgpt.com/docs/app",
+     "cita": "Start a chat, create a project, or open a folder."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://learn.chatgpt.com/docs/cloud",
+     "cita": "You can also ask Codex to check out any repository available to Codex through your connected GitHub or GitLab account."
+    },
+    {
+     "dato": "datos",
+     "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+     "cita": "When you use our services for individuals (Free, Plus, Pro), we may use your content to train our models."
+    },
+    {
+     "dato": "datos",
+     "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+     "cita": "You can choose whether your conversations help improve our models."
+    }
+   ]
+  },
+  {
+   "id": "claude-code",
+   "nombre": "Claude Code",
+   "empresa": "Anthropic",
+   "tipo": "escritorio",
+   "url": "https://claude.com/product/claude-code",
+   "gratis": "No, requiere una suscripción",
+   "edad": "18 años",
+   "exporta": "Trabaja con los archivos del ordenador",
+   "datos": "Se usan para entrenar la IA, salvo que se desactive",
+   "fuentes": [
+    {
+     "dato": "exporta",
+     "url": "https://code.claude.com/docs/en/overview",
+     "cita": "Claude Code works directly with git."
+    },
+    {
+     "dato": "gratis",
+     "url": "https://code.claude.com/docs/en/authentication",
+     "cita": "Claude Pro, Max, or Ultra subscription"
+    },
+    {
+     "dato": "edad",
+     "url": "https://www.anthropic.com/legal/consumer-terms",
+     "cita": "You must be at least 18 years old to use the Services."
+    },
+    {
+     "dato": "datos",
+     "url": "https://code.claude.com/docs/en/data-usage",
+     "cita": "Consumer users (Free, Pro, Max, and Ultra plans): We give you the choice to allow your data to be used to improve future Claude models."
+    },
+    {
+     "dato": "datos",
+     "url": "https://code.claude.com/docs/en/data-usage",
+     "cita": "We will train new models using data from Free, Pro, Max, and Ultra accounts when this setting is on (including when you use Claude Code from these accounts)."
+    }
+   ]
+  },
+  {
+   "id": "opencode",
+   "nombre": "OpenCode",
+   "empresa": "Software libre",
+   "tipo": "escritorio",
+   "url": "https://opencode.ai/",
+   "gratis": "Sí; se conecta con distintas IA, algunas gratuitas",
+   "edad": "Depende de la IA que se conecte",
+   "exporta": "Trabaja con los archivos del ordenador",
+   "datos": "Depende de la IA que se conecte",
+   "fuentes": [
+    {
+     "dato": "exporta",
+     "url": "https://opencode.ai/docs/cli/",
+     "cita": "Pass a directory to work in a different project"
+    },
+    {
+     "dato": "gratis",
+     "url": "https://opencode.ai/product",
+     "cita": "OpenCode comes with a set of free models that you can use without creating an account."
+    },
+    {
+     "dato": "gratis",
+     "url": "https://opencode.ai/docs/console/models/",
+     "cita": "DeepSeek V4.1 Flash 1214 Free is free on OpenCode for a limited time."
+    },
+    {
+     "dato": "edad",
+     "url": "https://opencode.ai/legal/privacy-policy",
+     "cita": "As noted in the Terms of Use, we do not knowingly collect or solicit Personal Data from children under 18 years of age; if you are a child under the age of 18, please do not attempt to register for or otherwise use the Services or send us any Personal Data."
+    },
+    {
+     "dato": "edad",
+     "url": "https://opencode.ai/legal/terms-of-service",
+     "cita": "if you are a child under 13 years of age, please do not attempt to register for or otherwise use the Services"
+    },
+    {
+     "dato": "datos",
+     "url": "https://opencode.ai/legal/terms-of-service",
+     "cita": "In addition, if you are using the Services through an unpaid account, we may use Content to further develop and improve our Services, except Content obtained or derived from a Connected Service (as defined in our Privacy Policy), which we never use for that purpose."
+    },
+    {
+     "dato": "datos",
+     "url": "https://opencode.ai/docs/console/models/",
+     "cita": "Your use is logged for security purposes and to improve NVIDIA products and services."
+    }
+   ]
+  },
+  {
+   "id": "vscode-github-copilot",
+   "nombre": "Visual Studio Code con Copilot",
+   "empresa": "Microsoft",
+   "tipo": "editor",
+   "url": "https://code.visualstudio.com/",
+   "gratis": "Sí; Copilot tiene límite de uso",
+   "edad": "13 años, según el país",
+   "exporta": "Trabaja con los archivos del ordenador",
+   "datos": "Se usan para entrenar la IA, salvo que se desactive",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://code.visualstudio.com/docs/supporting/faq",
+     "cita": "Yes, VS Code is free for private or commercial use."
+    },
+    {
+     "dato": "gratis",
+     "url": "https://github.com/features/copilot/plans",
+     "cita": "No credit card required."
+    },
+    {
+     "dato": "edad",
+     "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+     "cita": "You must be age 13 or older."
+    },
+    {
+     "dato": "edad",
+     "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+     "cita": "If you are a resident of a country outside the United States, your country’s minimum age may be older; in such a case, you are responsible for complying with your country’s laws."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://code.visualstudio.com/docs/editing/workspaces/workspaces",
+     "cita": "A Visual Studio Code workspace is the collection of one or more folders that are opened in a VS Code window (instance)."
+    },
+    {
+     "dato": "datos",
+     "url": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies",
+     "cita": "Starting on April 24, 2026, if you have a Copilot Free, Copilot Pro, Copilot Pro+, or Copilot Max plan, GitHub may use your interactions with GitHub features and services—including inputs, outputs, code snippets, and associated context—to train and improve AI models."
+    },
+    {
+     "dato": "datos",
+     "url": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies",
+     "cita": "You can opt-out from allowing your data to be used for training in your personal settings for GitHub Copilot."
+    }
+   ]
+  },
+  {
+   "id": "cursor",
+   "nombre": "Cursor",
+   "empresa": "Cursor",
+   "tipo": "editor",
+   "url": "https://cursor.com/",
+   "gratis": "Sí, con uso limitado",
+   "edad": "18 años",
+   "exporta": "Trabaja con los archivos del ordenador",
+   "datos": "No se usan con el modo de privacidad activado",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+     "cita": "Agent and Chat with limited usage"
+    },
+    {
+     "dato": "edad",
+     "url": "https://cursor.com/terms-of-service",
+     "cita": "You must be at least the age of majority in your jurisdiction (e.g., 18 years old in the United States) or 18 years old, whichever is higher, to use the Service."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://docs.grok.com/build/agents-window/integrations/github",
+     "cita": "The Cursor GitHub App connects your repositories so you can use features like Cloud Agents and Bugbot."
+    },
+    {
+     "dato": "datos",
+     "url": "https://cursor.com/data-use",
+     "cita": "If you enable “Privacy Mode” in Cursor’s settings: Customer Data will not be used for training by Cursor."
+    },
+    {
+     "dato": "datos",
+     "url": "https://cursor.com/data-use",
+     "cita": "Cursor maintains zero data retention (ZDR) agreements with all providers, and AI model providers will not store or train on your data."
+    }
+   ]
+  }
+ ]
+}

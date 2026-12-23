@@ -1,0 +1,1 @@
+Vull publicar aquesta aplicació en un allotjament que només admet pàgines estàtiques, com GitHub Pages. Digues-me primer si alguna part necessita un servidor i què s'hi perdria sense aquesta part. Si és possible, prepara una carpeta amb la versió a punt per publicar, amb un fitxer index.html i rutes relatives, i comprova que s'obre sense errors.

@@ -1,0 +1,1 @@
+Aplikazio honek AA bat erabiltzen du funtzionatzen duen bitartean, eta haren beharrik ez izatea nahi dut. Ordezkatu zati hori aplikazioan bertan txertatutako edukiekin: prestatu gai berari buruzko gutxienez 30 galdera askotariko, bakoitza bere azalpenarekin. Ez du gakorik eskatu behar eta ez da inongo zerbitzutara konektatu behar. Gainerakoak berdin jarraitu behar du.

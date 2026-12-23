@@ -1,0 +1,1 @@
+This app uses an AI while running and I want it to stop needing one. Replace that part with built-in content: prepare at least 30 varied questions on the same topic, each with its explanation. It must not ask for keys or connect to any external service. Everything else should remain the same.

@@ -1,0 +1,69 @@
+paso: 3
+titulo: Aplikazioa, ordenagailuan
+entrada: Aplikazioren bat duten eta ordenagailuan gorde eta hobetzen jarraitu nahi duten pertsonentzat. Programa bat instalatu behar da, baina ez da terminala erabiltzen.
+
+## Karpeta batekin lan egitea
+
+{{selector-escritorio}}
+
+::: paso
+### Karpeta prestatzea
+
+Karpeta berri bat sortzen da, adibidez «nire-aplikazioa», eta barruan kopiatzen da lehendik dagoen aplikazioa: 1. urratseko [HTML fitxategia](ayuda:html) edo 2. urratseko ZIParen edukia. [Karpeta](ayuda:carpeta) horretan ez da beste ezer egon behar.
+:::
+
+::: paso
+### Programa instalatzea
+
+Webgune ofizialetik deskargatzen da eta beste edozein programa bezala instalatzen da. Lehen aldian kontuarekin sartzeko eskatzen du.
+
+{{descargar}}
+
+Badira mota honetako programa gehiago; hauek dira erabilienetako hiru.
+:::
+
+::: paso
+### Karpeta irekitzea
+
+{{abrir-carpeta}}
+:::
+
+::: paso
+### Ezer aldatu aurretik ideiak eskatzea
+
+Prompt honek AAri aplikazioa irakurri, azaldu eta hobekuntzak proposatzeko eskatzen dio. Ondoren, nahikoa da zein hobekuntza nahiago den esatea.
+
+{{prompt:paso-3-continuar}}
+
+Programak [baimena](ayuda:permiso) eskatzen du ordenagailuan zerbait exekutatu aurretik; komeni da zer egin nahi duen irakurtzea onartu baino lehen.
+
+{{captura:escritorio-propuestas.webp|Antigravityk aplikazioa nola dagoen antolatuta azaltzen du eta hiru hobekuntza proposatzen ditu: pista-botoi bat, ekuazio gehiago eta kentzen diren piezak ikustea|Antigravityren erantzuna prompt honi «Ekuazioen balantza» aplikazioarekin. Hiru hobekuntza proposatzen ditu eta bat aukeratu arte itxaroten du.}}
+
+{{captura:escritorio-mejora.webp|Zatikien aplikazioa txanda amaitzean Repasar mis 3 fallos botoiarekin|Claudek zatikien aplikaziorako proposatu zituen hiru hobekuntzetako bat: huts egindako ariketak bakarrik errepasatzea.}}
+:::
+
+::: paso {#repetir}
+{{incluir:comun-iterar}}
+:::
+
+## Zer egin orain
+
+Aplikazioa ordenagailuan dago jada. Orain [argitara daiteke](publicar.html), [beste bat hutsetik sortu](#nueva) edo, lan gehiago AAren esku uzteko, [hurrengo urratsera pasatu](#siguiente).
+
+::: plegado Beste aplikazio bat hutsetik sortzea {#nueva}
+Karpeta berri eta huts bat irekitzen da, eta gaia eta adina zehaztuta itsasten da prompt hau.
+
+{{formulario:paso-4-crear}}
+:::
+
+::: plegado Aurreko bertsio batera itzultzea
+AAri kopiak gordetzeko eskatu bazaio, nahikoa da hau esatea: «itzuli azken aldaketaren aurreko bertsiora». [GitHubekin](github.html), bertsio guztiak gordeta geratzen dira.
+:::
+
+::: plegado Kodea ikustea
+Ez da beharrezkoa aplikazioak sortzeko. Ikusteko eta aldaketa bakoitzari jarraitzeko, karpeta bera ireki daiteke [Visual Studio Code](https://code.visualstudio.com/) bezalako editore batekin.
+:::
+
+::: plegado Noiz komeni den hurrengo urratsera pasatzea {#siguiente}
+Aplikazio gehienetarako, urrats honek eta 4.ak berdin balio dute. [4. urratsa](paso-4.html) interesgarria da AAk denbora gehiagoz bakarrik lan egitea, egiten duena probatzea eta emaitza argitaratzea nahi denean.
+:::

@@ -1,0 +1,81 @@
+paso: 0
+titulo: Se algo falla
+entrada: Os problemas máis habituais, moitos deles consultados no grupo de Vibe Coding Educativo, e que pedirlle á IA en cada caso.
+
+## Contar ben o fallo
+
+Case todos os fallos se arranxan explicándolle á IA qué se fixo, qué pasou e qué se esperaba. Unha captura de pantalla axuda moito.
+
+{{prompt:fallo}}
+
+::: plegado Atopar a mensaxe de erro
+No ordenador, coa aplicación aberta, prémese a tecla F12 e elíxese a lapela «Consola». Nalgúns portátiles hai que premer tamén a tecla Fn. As mensaxes en vermello son os erros: cópianse e péganse na conversa coa IA, aínda que non se entendan.
+:::
+
+## Ao abrir a aplicación
+
+::: plegado A páxina sae en branco {#blanco}
+Adoita ocorrer ao descargar unha aplicación que dependía do chatbot ou da web onde se creou. Tamén ocorre ao abrir directamente un proxecto que necesita prepararse antes, como os de Google AI Studio.
+
+{{prompt:blanco}}
+:::
+
+::: plegado Vese o código en lugar da aplicación
+O ficheiro gardouse como texto. O seu nome debe rematar en .html, e non en .txt nin en .html.txt. Se se subiu a unha nube como Google Drive, hai que descargalo: alí non se abren as páxinas web. Para compartilo, pódese elixir outro sitio en [Onde publicar](publicar.html).
+:::
+
+::: plegado Funciona nun ordenador e no centro non
+A rede do centro pode bloquear a web na que está publicada ou algún servizo que utiliza. Convén probala alí antes da clase. Unha aplicación que o leva todo dentro, sen conectarse a outros servizos, dá menos problemas.
+:::
+
+## Ao utilizala
+
+::: plegado A parte que utiliza IA deixou de funcionar {#sin-ia}
+Unha aplicación que pide preguntas ou respostas a unha IA só funciona dentro da plataforma na que se creou, ou cunha clave que non debe publicarse. O máis sinxelo é que leve os contidos incluídos.
+
+{{prompt:sin-ia}}
+:::
+
+::: plegado O texto non se le en modo escuro
+O fondo cambia co tema do dispositivo e o texto non, ou ao revés. Pódese pedir así: «En modo escuro hai texto que non se le. Revisa todas as cores nos dous temas e corrixe as que teñan pouco contraste».
+:::
+
+::: plegado No móbil non se ve ben
+Envíase unha captura do móbil e dise qué queda cortado ou demasiado pequeno. Convén indicar o modelo do móbil ou o seu tamaño de pantalla.
+:::
+
+::: plegado Non lembra o traballo feito
+Moitas aplicacións non gardan nada, e algunhas webs, como Google Sites, poden impedilo. Para conservar o resultado sen recoller datos, pódese pedir un botón que o descargue nun ficheiro e outro que o recupere.
+:::
+
+## Ao publicala
+
+::: plegado Funcionaba en Google AI Studio e en GitHub non {#estatica}
+Algunhas aplicacións hai que preparalas antes de publicalas, e outras necesitan un servidor. GitHub Pages só admite páxinas xa preparadas. Pódeselle pedir a unha IA que traballe cos ficheiros, como no [paso 3](paso-3.html) ou no [paso 4](paso-4.html):
+
+{{prompt:estatica}}
+:::
+
+::: plegado Os cambios non aparecen na web
+A publicación pode tardar uns minutos, e o navegador pode mostrar a versión anterior. Próbase nunha xanela privada. Se alí tampouco aparecen, pídeselle á IA que comprobe se a última versión está publicada.
+:::
+
+## Ao traballar coa IA
+
+::: plegado Arranxa unha cousa e estraga outra {#atasco}
+É o sinal de que convén volver á última versión que funcionaba e pedir os cambios dun en un, como se explica en [Boas prácticas](buenas-practicas.html#repetir).
+
+{{prompt:atasco}}
+:::
+
+::: plegado Esgotouse o límite de uso
+Os plans gratuítos, e tamén os de pago, teñen un límite que se renova pasadas unhas horas ou uns días. Pódese esperar ou continuar con outra IA: abonda con darlle os ficheiros da aplicación e contarlle qué falta. Por iso convén [gardar cada versión](buenas-practicas.html#repetir).
+:::
+
+::: plegado A resposta córtase á metade
+Escríbese «continúa». Se o ficheiro queda incompleto, pídeselle que o entregue enteiro. Cando ocorre a miúdo, a aplicación é demasiado longa para o chat e convén pasar ao [paso 3](paso-3.html).
+:::
+
+## Se non se resolve
+
+No [grupo de Telegram de Vibe Coding Educativo](https://t.me/vceduca) pódese preguntar. Axuda dicir con que IA se creou a aplicación, qué ocorre e onde se pode ver.

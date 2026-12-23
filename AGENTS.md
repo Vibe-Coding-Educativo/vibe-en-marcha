@@ -2,7 +2,9 @@
 
 `CLAUDE.md` y `GEMINI.md` son enlaces a este archivo. Las decisiones están en `docs/adr`.
 
-- **Fuentes**: textos en `contenido/<idioma>/`, prompts en `prompts/<idioma>/`, consolas, aplicaciones de escritorio, precios y órdenes de instalación en `datos/consolas.json`. `es/` e `index.html` se generan con `python3 construir.py` y no se editan a mano.
+- **Fuentes**: textos en `contenido/<idioma>/`, prompts en `prompts/<idioma>/`, consolas, aplicaciones de escritorio, precios y órdenes de instalación en `datos/consolas.json`. Las carpetas `es/`, `ca/`, `gl/`, `eu/`, `en/` e `index.html` se generan con `python3 construir.py` y no se editan a mano.
+- **Idiomas**: el castellano es el original; un cambio de texto se lleva en el mismo trabajo a `ca`, `gl`, `eu` y `en` (`contenido/`, `prompts/` y `textos/<idioma>.json`, que traduce los rótulos y los textos de `datos/`; la clave es el castellano y `construir.py` avisa de lo que falta). Las aplicaciones de ejemplo y las capturas se quedan en castellano.
+- **Sistemas más usados**: `datos/sistemas.json`; cada dato lleva su cita literal y su página oficial, para poder comprobar cada día que sigue allí.
 - **Hacer antes que leer**: cada paso empieza por crear una aplicación; lo demás va plegado o en la Ayuda. Lo técnico (GitHub, publicar, volver atrás) se le pide a la IA con un prompt, no se explica a mano.
 - **Repetir**: casi nada sale bien a la primera. Todos los pasos terminan con el mismo fragmento, `contenido/<idioma>/comun-iterar.md`, que se inserta con `{{incluir:comun-iterar}}`; el detalle y el ejemplo real están en `buenas-practicas.md`.
 - **Ideas**: están en `prompts/<idioma>/ideas.json`; cada una lleva una captura de la aplicación que salió de su prompt (`imagenes/idea-<id>.webp`). La aplicación está en `aplicaciones/<idioma>/<id>.html`, tal como salió del prompt; si se corrige un error, se dice en su `pie`. Si se cambia un prompt, se prueba otra vez y se rehacen la aplicación y la captura.
@@ -16,9 +18,7 @@
 
 ## Pendiente
 
-- **Contenidos**: evaluación con VCER y MIAE, y los sistemas más usados, con capturas.
-- **Idiomas**: catalán, gallego, euskera e inglés, cuando el castellano esté terminado. Las aplicaciones de ejemplo se quedan en castellano.
-- **Mantenimiento**: revisión periódica de enlaces, precios, instrucciones y prompts. Ninguna orden automática puede quedarse esperando una confirmación.
+- Visto bueno para quitar `noindex` y enlazarla desde la web del grupo.
 
 ## Publicar
 

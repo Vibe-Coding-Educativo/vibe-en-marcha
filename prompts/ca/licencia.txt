@@ -1,0 +1,1 @@
+Afegeix un peu discret a l'aplicació amb aquest text: «[Nom de l'autoria], [any]. Llicència CC BY-SA 4.0. Creada amb ajuda de [nom de la IA] i revisada per la seva autoria». Enllaça la llicència a https://creativecommons.org/licenses/by-sa/4.0/deed.ca i comprova que el peu es llegeix bé al mòbil.

@@ -1,0 +1,1 @@
+Mostra'm les últimes versions guardades, amb la data i el que va canviar a cadascuna. Quan en triï una, recupera-la sense esborrar les altres.

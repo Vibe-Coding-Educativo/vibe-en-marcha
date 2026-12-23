@@ -1,0 +1,1 @@
+I want to publish this app on a host that only supports static pages, such as GitHub Pages. First tell me whether any part needs a server and what would be lost without it. If possible, prepare a folder with the ready-to-publish version, including an index.html file and relative paths, and check that it opens without errors.

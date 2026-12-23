@@ -1,0 +1,81 @@
+paso: 0
+titulo: Si alguna cosa falla
+entrada: Els problemes més habituals, molts dels quals s'han consultat al grup de Vibe Coding Educativo, i què demanar a la IA en cada cas.
+
+## Explicar bé l'error
+
+Gairebé tots els errors s'arreglen explicant a la IA què s'ha fet, què ha passat i què s'esperava. Una captura de pantalla ajuda molt.
+
+{{prompt:fallo}}
+
+::: plegado Trobar el missatge d'error
+A l'ordinador, amb l'aplicació oberta, es prem la tecla F12 i es tria la pestanya «Consola». En alguns portàtils cal prémer també la tecla Fn. Els missatges en vermell són els errors: es copien i s'enganxen a la conversa amb la IA, encara que no s'entenguin.
+:::
+
+## En obrir l'aplicació
+
+::: plegado La pàgina surt en blanc {#blanco}
+Sol passar en descarregar una aplicació que depenia del xatbot o de la web on es va crear. També passa en obrir directament un projecte que cal preparar abans, com els de Google AI Studio.
+
+{{prompt:blanco}}
+:::
+
+::: plegado Es veu el codi en lloc de l'aplicació
+El fitxer s'ha guardat com a text. El seu nom ha d'acabar en .html, i no en .txt ni en .html.txt. Si s'ha pujat a un núvol com Google Drive, cal descarregar-lo: allà no s'obren les pàgines web. Per compartir-lo, es pot triar un altre lloc a [On publicar](publicar.html).
+:::
+
+::: plegado Funciona en un ordinador i al centre no
+La xarxa del centre pot bloquejar la web on està publicada o algun servei que utilitza. Convé provar-la allà abans de la classe. Una aplicació que ho porta tot a dins, sense connectar-se a altres serveis, dona menys problemes.
+:::
+
+## En utilitzar-la
+
+::: plegado La part que fa servir IA ha deixat de funcionar {#sin-ia}
+Una aplicació que demana preguntes o respostes a una IA només funciona dins la plataforma on es va crear, o amb una clau que no s'ha de publicar. El més senzill és que porti els continguts inclosos.
+
+{{prompt:sin-ia}}
+:::
+
+::: plegado El text no es llegeix en mode fosc
+El fons canvia amb el tema del dispositiu i el text no, o a l'inrevés. Es pot demanar així: «En mode fosc hi ha text que no es llegeix. Revisa tots els colors en tots dos temes i corregeix els que tinguin poc contrast».
+:::
+
+::: plegado Al mòbil no es veu bé
+S'envia una captura del mòbil i es diu què queda tallat o massa petit. Convé indicar el model del mòbil o la mida de la pantalla.
+:::
+
+::: plegado No recorda la feina feta
+Moltes aplicacions no guarden res, i algunes webs, com Google Sites, ho poden impedir. Per conservar el resultat sense recollir dades, es pot demanar un botó que el descarregui en un fitxer i un altre que el recuperi.
+:::
+
+## En publicar-la
+
+::: plegado Funcionava a Google AI Studio i a GitHub no {#estatica}
+Algunes aplicacions cal preparar-les abans de publicar-les, i d'altres necessiten un servidor. GitHub Pages només admet pàgines ja preparades. Es pot demanar a una IA que treballi amb els fitxers, com al [pas 3](paso-3.html) o al [pas 4](paso-4.html):
+
+{{prompt:estatica}}
+:::
+
+::: plegado Els canvis no apareixen a la web
+La publicació pot trigar uns minuts, i el navegador pot mostrar la versió anterior. Es prova en una finestra privada. Si allà tampoc no apareixen, es demana a la IA que comprovi si l'última versió està publicada.
+:::
+
+## En treballar amb la IA
+
+::: plegado Arregla una cosa i n'espatlla una altra {#atasco}
+És el senyal que convé tornar a l'última versió que funcionava i demanar els canvis d'un en un, com s'explica a [Bones pràctiques](buenas-practicas.html#repetir).
+
+{{prompt:atasco}}
+:::
+
+::: plegado S'ha esgotat el límit d'ús
+Els plans gratuïts, i també els de pagament, tenen un límit que es renova passades unes hores o uns dies. Es pot esperar o continuar amb una altra IA: només cal donar-li els fitxers de l'aplicació i explicar-li què falta. Per això convé [guardar cada versió](buenas-practicas.html#repetir).
+:::
+
+::: plegado La resposta es talla per la meitat
+S'escriu «continua». Si el fitxer queda incomplet, se li demana que el lliuri sencer. Quan passa sovint, l'aplicació és massa llarga per al xat i convé passar al [pas 3](paso-3.html).
+:::
+
+## Si no es resol
+
+Al [grup de Telegram de Vibe Coding Educativo](https://t.me/vceduca) s'hi pot preguntar. Ajuda dir amb quina IA s'ha creat l'aplicació, què passa i on es pot veure.

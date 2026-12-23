@@ -1,0 +1,77 @@
+paso: 4
+titulo: La IA treballa a l'ordinador
+entrada: Per a persones que ja han creat alguna aplicació i poden instal·lar programes al seu ordinador. La primera vegada és més fàcil començar pel [pas 1](paso-1.html).
+
+## Crear una aplicació des de la consola
+
+La [consola](ayuda:consola) és un programa on s'escriu a la IA igual que en un xat. La diferència és que crea els fitxers, prova l'aplicació i corregeix els seus errors.
+
+{{selectores}}
+
+::: paso
+### Obrir el terminal
+
+{{terminal}}
+
+El [terminal](ayuda:terminal) és una finestra on s'escriuen ordres. Aquí només cal enganxar-ne dues.
+:::
+
+::: paso
+### Instal·lar la consola
+
+S'enganxa aquesta ordre i es prem Intro.
+
+{{instalar}}
+:::
+
+::: paso
+### Obrir-la en una carpeta nova
+
+Es tanca el terminal, se n'obre un altre i s'enganxa aquesta ordre, que crea la [carpeta del projecte](ayuda:carpeta) i posa en marxa la consola.
+
+{{arrancar}}
+
+La primera vegada s'obre el navegador per entrar amb el compte. Després, la consola pregunta si es confia en la carpeta: com que és nova i està buida, s'accepta.
+
+{{aviso}}
+
+{{captura:consola-condiciones.webp|Pantalla de condicions d'Antigravity amb la casella d'ús de dades marcada|Antigravity, la primera vegada: la casella marcada autoritza l'ús de les dades.}}
+
+{{captura:consola-confianza.webp|Antigravity pregunta si es confia en la carpeta mi-primera-app|Antigravity demana permís per treballar a la carpeta.}}
+:::
+
+::: paso
+### Demanar l'aplicació
+
+S'indiquen el tema i l'edat, es copia el prompt i s'enganxa a la consola.
+
+{{formulario:paso-4-crear}}
+
+La consola pot demanar [permís](ayuda:permiso) abans d'executar alguna acció. En acabar, obre l'aplicació al navegador.
+
+{{captura:consola-trabajando.webp|Antigravity mostra les quatre tasques en què ha dividit la feina|Antigravity divideix la feina en tasques: preparar, crear, provar i corregir.}}
+
+{{captura:consola-resultado.webp|Aplicació de fraccions equivalents creada des de la consola|Aplicació generada amb Antigravity a partir d'aquest prompt.}}
+:::
+
+::: paso {#repetir}
+{{incluir:comun-iterar}}
+:::
+
+## Què fer ara
+
+L'aplicació ja és a l'ordinador. Ara es pot [publicar](publicar.html) o [tancar i seguir un altre dia](#volver).
+
+::: plegado Tornar a obrir el projecte un altre dia {#volver}
+S'obre el terminal i s'enganxa aquesta ordre. La consola troba els fitxers allà on es van deixar.
+
+{{volver}}
+:::
+
+::: plegado Corregir un error
+{{prompt:fallo}}
+:::
+
+::: plegado Si la instal·lació dona un error
+Es copia el missatge complet del terminal i s'enganxa en qualsevol xatbot, indicant el sistema operatiu. Si el terminal no reconeix l'ordre de la consola, normalment n'hi ha prou de tancar tots els terminals i obrir-ne un de nou.
+:::

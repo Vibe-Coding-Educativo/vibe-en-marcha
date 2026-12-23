@@ -1,0 +1,69 @@
+paso: 3
+titulo: An app on the computer
+entrada: For anyone who already has an app and wants to keep it on their computer and continue improving it. A program needs to be installed, but the terminal is not used.
+
+## Work with a folder
+
+{{selector-escritorio}}
+
+::: paso
+### Prepare the folder
+
+The existing app goes into a new folder, for example “my-app”: the [HTML file](ayuda:html) from step 1 or the contents of the ZIP from step 2. There should be nothing else in that [folder](ayuda:carpeta).
+:::
+
+::: paso
+### Install the program
+
+The program is downloaded from its official website and installed in the usual way. The first time it opens, it asks for sign-in.
+
+{{descargar}}
+
+There are other programs of this kind; these are three of the most widely used.
+:::
+
+::: paso
+### Open the folder
+
+{{abrir-carpeta}}
+:::
+
+::: paso
+### Ask for ideas before changing anything
+
+This prompt asks the AI to read the app, explain it and suggest improvements. The reply simply needs to indicate the preferred option.
+
+{{prompt:paso-3-continuar}}
+
+The program asks for [permission](ayuda:permiso) before running anything on the computer; it is worth reading what it wants to do before granting permission.
+
+{{captura:escritorio-propuestas.webp|Antigravity explains how the app is organised and suggests three improvements: a hint button, more equations and showing the removed pieces|Antigravity’s response to this prompt with “The Equation Balance”. It suggests three improvements and waits for a choice.}}
+
+{{captura:escritorio-mejora.webp|The fractions app with the Repasar mis 3 fallos button at the end of the round|One of the three improvements Claude suggested for the fractions app: reviewing only the exercises answered incorrectly.}}
+:::
+
+::: paso {#repetir}
+{{incluir:comun-iterar}}
+:::
+
+## What to do next
+
+The app is now on the computer. The options are to [publish it](publicar.html), [create another one from scratch](#nueva) or, to let the AI handle more of the work, [move on to the next step](#siguiente).
+
+::: plegado Create another app from scratch {#nueva}
+The prompt is completed with the topic and age, then pasted into the AI tool after a new, empty folder has been opened.
+
+{{formulario:paso-4-crear}}
+:::
+
+::: plegado Go back to a previous version
+If the AI was asked to keep copies, a request such as “go back to the version before the last change” is enough. With [GitHub](github.html), every version is saved.
+:::
+
+::: plegado View the code
+This is not necessary to create apps. To inspect the code and follow every change, the same folder can be opened in an editor such as [Visual Studio Code](https://code.visualstudio.com/).
+:::
+
+::: plegado When to move on to the next step {#siguiente}
+For most apps, this step and step 4 work equally well. [Step 4](paso-4.html) is useful when the AI needs to work autonomously for longer, test what it builds and publish the result.
+:::

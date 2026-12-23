@@ -1,0 +1,1 @@
+Quero publicar esta aplicación nun aloxamento que só admite páxinas estáticas, como GitHub Pages. Dime primeiro se algunha parte necesita un servidor e que se perdería sen ela. Se é posible, prepara un cartafol coa versión lista para publicar, cun ficheiro index.html e rutas relativas, e comproba que se abre sen erros.

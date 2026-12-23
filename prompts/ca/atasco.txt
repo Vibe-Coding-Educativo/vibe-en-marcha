@@ -1,0 +1,1 @@
+Els canvis anteriors no han resolt el problema. Deixa de provar correccions: torna a l'última versió que funcionava, explica què creus que ho causa i proposa dues solucions diferents abans de canviar res.

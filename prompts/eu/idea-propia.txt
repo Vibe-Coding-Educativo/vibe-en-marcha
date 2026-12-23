@@ -1,0 +1,1 @@
+Nire ikasgelarako aplikazio erraz bat sortu nahi dut eta ideia zehaztu behar dut. [adina] urteko ikasleei zaila egiten zaie [zailtasun zehatza]. Proposatu galdetegiak ez diren hiru aplikazio desberdin. Bakoitzari buruz, esadazu zer egingo luketen ikasleek, zer ikasiko luketen eta zer azaldu beharko nukeen nik aurretik. Ez idatzi koderik bat aukeratu arte.

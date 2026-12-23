@@ -1,0 +1,69 @@
+paso: 3
+titulo: L'aplicació, a l'ordinador
+entrada: Per a persones que ja tenen alguna aplicació i volen guardar-la al seu ordinador i continuar millorant-la. Cal instal·lar un programa, però no es fa servir el terminal.
+
+## Treballar amb una carpeta
+
+{{selector-escritorio}}
+
+::: paso
+### Preparar la carpeta
+
+Es crea una carpeta nova, per exemple «la-meva-aplicacio», i s'hi copia l'aplicació que ja es té: el [fitxer HTML](ayuda:html) del pas 1 o el contingut del ZIP del pas 2. En aquesta [carpeta](ayuda:carpeta) no hi ha d'haver res més.
+:::
+
+::: paso
+### Instal·lar el programa
+
+Es descarrega de la seva pàgina oficial i s'instal·la com qualsevol altre. La primera vegada demana entrar amb el compte.
+
+{{descargar}}
+
+Hi ha més programes d'aquest tipus; aquests són tres dels més utilitzats.
+:::
+
+::: paso
+### Obrir la carpeta
+
+{{abrir-carpeta}}
+:::
+
+::: paso
+### Demanar idees abans de canviar res
+
+Aquest prompt fa que la IA llegeixi l'aplicació, l'expliqui i proposi millores. Després només cal contestar quina es prefereix.
+
+{{prompt:paso-3-continuar}}
+
+El programa demana [permís](ayuda:permiso) abans d'executar res a l'ordinador; convé llegir què vol fer abans d'acceptar-ho.
+
+{{captura:escritorio-propuestas.webp|Antigravity explica com està organitzada l'aplicació i proposa tres millores: un botó de pista, més equacions i veure les peces que es retiren|Resposta d'Antigravity a aquest prompt amb «La balança de les equacions». Proposa tres millores i espera que se'n triï una.}}
+
+{{captura:escritorio-mejora.webp|L'aplicació de fraccions amb el botó Repasar mis 3 fallos en acabar la ronda|Una de les tres millores que va proposar Claude per a l'aplicació de fraccions: repassar només els exercicis fallats.}}
+:::
+
+::: paso {#repetir}
+{{incluir:comun-iterar}}
+:::
+
+## Què fer ara
+
+L'aplicació ja és a l'ordinador. Ara es pot [publicar](publicar.html), [crear-ne una altra de zero](#nueva) o, per deixar més feina en mans de la IA, [passar al pas següent](#siguiente).
+
+::: plegado Crear una altra aplicació de zero {#nueva}
+S'obre una carpeta nova i buida, i s'hi enganxa aquest prompt amb el tema i l'edat.
+
+{{formulario:paso-4-crear}}
+:::
+
+::: plegado Tornar a una versió anterior
+Si s'ha demanat a la IA que guardi còpies, només cal dir-li: «torna a la versió anterior a l'últim canvi». Amb [GitHub](github.html), totes les versions queden guardades.
+:::
+
+::: plegado Veure el codi
+No cal per crear aplicacions. Per veure'l i seguir cada canvi, es pot obrir la mateixa carpeta amb un editor com [Visual Studio Code](https://code.visualstudio.com/).
+:::
+
+::: plegado Quan convé passar al pas següent {#siguiente}
+Per a la majoria de les aplicacions, aquest pas i el 4 serveixen igual. El [pas 4](paso-4.html) interessa quan es vol que la IA treballi sola durant més temps, provi el que fa i en publiqui el resultat.
+:::

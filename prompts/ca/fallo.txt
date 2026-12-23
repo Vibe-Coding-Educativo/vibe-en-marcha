@@ -1,0 +1,1 @@
+Hi ha un error: en [què s'ha fet], passa [què ha passat], i hauria de passar [què s'esperava]. Explica la causa en poques paraules, corregeix-lo sense canviar res més i comprova que la resta continua funcionant.

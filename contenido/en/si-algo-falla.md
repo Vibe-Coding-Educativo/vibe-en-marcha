@@ -1,0 +1,81 @@
+paso: 0
+titulo: If something goes wrong
+entrada: The most common problems—many of them raised in the Vibe Coding Educativo group—and what to ask the AI in each case.
+
+## Describe the bug clearly
+
+Almost every bug can be fixed by telling the AI what was done, what happened and what was expected. A screenshot helps a great deal.
+
+{{prompt:fallo}}
+
+::: plegado Find the error message
+With the app open on a computer, the “Console” tab is available by pressing F12. On some laptops, the Fn key must be pressed at the same time. The messages in red are errors and can be copied into the conversation with the AI even if their meaning is unclear.
+:::
+
+## When opening the app
+
+::: plegado The page is blank {#blanco}
+This usually happens after downloading an app that depended on the chatbot or website where it was created. It also happens when directly opening a project that needs to be built first, such as those from Google AI Studio.
+
+{{prompt:blanco}}
+:::
+
+::: plegado Code appears instead of the app
+The file was saved as plain text. Its name must end in .html, not .txt or .html.txt. If it was uploaded to cloud storage such as Google Drive, it must be downloaded first: web pages do not open there. Other options for sharing it are listed in [Where to publish](publicar.html).
+:::
+
+::: plegado It works on one computer but not at school
+The school network may block the website where the app is hosted or a service it relies on. It is worth testing it at school before the lesson. A self-contained app that does not connect to external services causes fewer problems.
+:::
+
+## When using it
+
+::: plegado The AI-powered part has stopped working {#sin-ia}
+An app that requests questions or answers from an AI only works inside the platform where it was created, or with a key that must not be published. The simplest approach is to include the content inside the app itself.
+
+{{prompt:sin-ia}}
+:::
+
+::: plegado Text is unreadable in dark mode
+The background changes with the device’s theme while the text does not, or vice versa. A possible prompt is: “In dark mode some text is unreadable. Check all colours in both themes and fix any with low contrast.”
+:::
+
+::: plegado It does not look right on a mobile phone
+A screenshot from the phone can show what is cut off or too small. It helps to mention the phone model or its screen size.
+:::
+
+::: plegado It does not remember completed work
+Many apps do not save progress, and some platforms, such as Google Sites, may block storage. To keep results without collecting data, the AI can be asked for a button to download progress as a file and another to load it again.
+:::
+
+## When publishing it
+
+::: plegado It worked in Google AI Studio but not on GitHub {#estatica}
+Some apps have to be built before publishing, and others need a server. GitHub Pages only hosts ready-to-serve static pages. An AI that can work with files can help, as in [step 3](paso-3.html) or [step 4](paso-4.html):
+
+{{prompt:estatica}}
+:::
+
+::: plegado Changes do not appear on the website
+Publishing can take a few minutes, and the browser may still show the older version. The page can be tested in a private window. If the changes are still missing, the AI can check whether the latest version has been published.
+:::
+
+## When working with the AI
+
+::: plegado Fixing one thing breaks another {#atasco}
+This is a sign that it is worth going back to the last working version and asking for changes one at a time, as explained in [Best practices](buenas-practicas.html#repetir).
+
+{{prompt:atasco}}
+:::
+
+::: plegado The usage limit has been reached
+Free plans—and paid ones too—have limits that reset after a few hours or days. It is possible to wait or continue with another AI by giving it the app’s files and explaining what is left to do. That is why it pays to [save every working version](buenas-practicas.html#repetir).
+:::
+
+::: plegado The response cuts off halfway through
+The first step is to type “continue”. If the file ends up incomplete, the AI can be asked for the full file. When this happens often, the app has grown too large for a chat and it is worth moving to [step 3](paso-3.html).
+:::
+
+## If it still cannot be solved
+
+Questions can be posted in the [Vibe Coding Educativo Telegram group](https://t.me/vceduca). It helps to mention which AI built the app, what is happening and where it can be viewed.

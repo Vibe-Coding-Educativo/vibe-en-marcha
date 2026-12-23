@@ -1,0 +1,1 @@
+Engade un pé discreto á aplicación con este texto: «[Nome da autoría], [ano]. Licenza CC BY-SA 4.0. Creada con axuda de [nome da IA] e revisada pola súa autoría». Enlaza a licenza a https://creativecommons.org/licenses/by-sa/4.0/deed.es e comproba que o pé se le ben no móbil.

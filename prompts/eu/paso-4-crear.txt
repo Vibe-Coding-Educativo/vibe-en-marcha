@@ -1,0 +1,1 @@
+Egin web-aplikazio bat {edad} urteko ikasleek {tema} lantzeko. Adieraz dezala erantzun bakoitza zuzena den eta azal dezala zergatik. Konexiorik gabe funtzionatu behar du, ordenagailuan eta mugikorrean, eta ez du datu pertsonalik eskatu ez gorde behar. Probatu, konpondu aurkitzen dituzun akatsak eta ireki nabigatzailean.

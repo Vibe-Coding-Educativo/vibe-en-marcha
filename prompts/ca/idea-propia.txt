@@ -1,0 +1,1 @@
+Vull crear una aplicació senzilla per a la meva classe i necessito concretar la idea. A l'alumnat de [edat] anys li costa [dificultat concreta]. Proposa tres aplicacions diferents que no siguin un qüestionari. De cadascuna, digues-me què faria l'alumnat, què aprendria i què hauria d'explicar jo abans. No escriguis codi fins que en triï una.

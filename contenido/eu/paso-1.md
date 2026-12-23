@@ -1,0 +1,64 @@
+paso: 1
+titulo: Orri bat txatean
+entrada: Hutsetik hasteko. Nabigatzaile bat eta AAren txat bateko kontu bat bakarrik behar dira.
+
+## Lehen aplikazioa sortzea
+
+::: paso
+### Prompta prestatzea
+
+Nahikoa da gaia eta adina adieraztea. [Promptaren](ayuda:prompt) gainerakoa idatzita dago jada. Zer sortu jakin ezean, badaude [hasteko ideiak](ideas.html).
+
+{{formulario:paso-1-crear}}
+:::
+
+::: paso
+### Txatbot batean itsastea
+
+Web-orriak sor ditzakeen edozein txatbotek balio du, doako kontuarekin ere bai. Hauek dira ezagunenetako batzuk:
+
+{{chatbots}}
+
+Beste asko daude, hala nola Qwen, DeepSeek, Copilot edo Mistral. Aukeratzeko, bakoitzaren ezaugarriak kontsulta daitezke [doako txatboten konparatiban](https://jjdeharo.github.io/comparativa-chatbots/).
+
+{{captura:chat-prompt.webp|Prompta ChatGPTren koadroan idatzita|Prompta ChatGPTn, bidali aurretik.}}
+:::
+
+::: paso
+### Aplikazioa probatzea
+
+Txatbotaren arabera, aplikazioa elkarrizketaren ondoan irekitzen da edo [HTML fitxategi](ayuda:html) gisa deskargatzen da, eta klik bikoitza eginez irekitzen da. Batzuetan txatak lagin-irudi bat bakarrik erakusten du, adibide honetan bezala, eta aplikazioa deskargatzeko botoia sakatu behar da.
+
+Komeni da hainbat galderari ondo eta gaizki erantzutea, nola erantzuten duen ikusteko.
+
+{{captura:chat-resultado.webp|ChatGPTren erantzuna jardueraren lagin batekin eta Descargar página HTML botoiarekin|ChatGPTren erantzuna prompt horri. Aplikazioa «Descargar página HTML» sakatuta lortzen da.}}
+:::
+
+
+::: paso {#repetir}
+{{incluir:comun-iterar}}
+:::
+
+## Zer egin orain
+
+Aplikazioa ondo dagoenean, [ikasleekin parteka daiteke](#compartir) edo, nahikoa ez bada, [hurrengo urratsera pasatu](#siguiente).
+
+::: plegado Edukia zuzena dela egiaztatzea
+AAk huts egin dezake erantzun edo azalpen batean. Prompt honek berrikuspen bat eskatzen dio, baina irakasleak ere berrikusi egin behar du.
+
+{{prompt:revisar}}
+:::
+
+::: plegado Akats bat zuzentzea
+Hobeto funtzionatzen du aldi bakoitzean akats bakarra deskribatzeak, espero zen emaitza adierazita.
+
+{{prompt:fallo}}
+:::
+
+::: plegado Ikasleekin partekatzea {#compartir}
+Txatbotean partekatzeko botoiak esteka bat ematen du. Plataforma horren mende ez egoteko, [HTML fitxategia](ayuda:html) deskargatzen da eta [non argitaratu](publicar.html) aukeratzen da. Zabaldu aurretik, komeni da [Vibe coding arduratsuaren](https://vibe-coding-educativo.github.io/vibe-responsable/eu/guia.html) gomendioak kontsultatzea.
+:::
+
+::: plegado Noiz komeni den hurrengo urratsera pasatzea {#siguiente}
+Txata nahikoa da orri bakarreko jarduera baterako. Hainbat pantailako aplikazio baterako, erosoagoa da [2. urratsa](paso-2.html). Asko hazten bada, edo AA zati batzuk aldatzean beste batzuk hondatzen hasten bada, komeni da AAk ordenagailuko fitxategiekin lan egitea, [3. urratsean](paso-3.html) bezala.
+:::

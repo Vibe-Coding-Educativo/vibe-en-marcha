@@ -1,0 +1,1 @@
+Read the file evaluacion-vibe-responsable.md and follow its instructions to evaluate this app. Do not fix it: give me only the report, with the overall result, the score for each point and the three most important improvements. If there is anything you cannot check, say so.

@@ -1,0 +1,1 @@
+Fes una pàgina HTML, en un sol fitxer, perquè l'alumnat de {edad} anys practiqui {tema}. Que digui si cada resposta és correcta i expliqui per què. Ha de funcionar sola al navegador, a l'ordinador i al mòbil, i no demanar ni guardar dades personals.

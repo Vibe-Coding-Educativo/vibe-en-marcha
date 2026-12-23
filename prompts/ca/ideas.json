@@ -1,0 +1,113 @@
+{
+ "final": "Fes-ho com una pàgina HTML, en un sol fitxer, que funcioni sola al navegador, a l'ordinador i al mòbil, i que no demani ni guardi dades personals.",
+ "ideas": [
+  {
+   "id": "balanza",
+   "materia": "Matemàtiques",
+   "titulo": "Una balança per resoldre equacions",
+   "edad": "13 anys",
+   "que": "Simulació: es veu per què cal fer el mateix als dos costats.",
+   "prompt": "Crea una balança interactiva perquè l'alumnat de 13 anys resolgui equacions senzilles de primer grau, com 2x + 3 = 11. A cada plat es veuen les x i les unitats. Es pot sumar, restar o dividir, sempre als dos plats alhora, i la balança es manté en equilibri. En deixar una sola x, mostra la solució i els passos seguits. Inclou sis equacions amb solucions enteres positives, de menys a més dificultat.",
+   "pie": "Aplicació creada amb Claude a partir d'aquest prompt, amb correccions menors després d'avaluar-la."
+  },
+  {
+   "id": "estadistica",
+   "materia": "Matemàtiques",
+   "titulo": "Mitjana i mediana amb punts que es mouen",
+   "edad": "14 anys",
+   "que": "Exploració: es canvia una dada i s'observa què passa.",
+   "prompt": "Crea una activitat perquè l'alumnat de 14 anys compari la mitjana i la mediana. Mostra set punts sobre una recta del 0 al 20 que es poden moure amb el ratolí, el dit o el teclat, i marca la mitjana i la mediana, que canvien al moment. Proposa quatre reptes, com allunyar la mitjana sense moure la mediana, i comprova si s'han aconseguit.",
+   "pie": "Aplicació creada amb Claude a partir d'aquest prompt, sense retocs en el funcionament."
+  },
+  {
+   "id": "cadena",
+   "materia": "Ciències de la naturalesa",
+   "titulo": "L'equilibri d'una cadena alimentària",
+   "edad": "12 anys",
+   "que": "Simulació: es canvia una població i se'n segueixen les conseqüències.",
+   "prompt": "Crea una simulació perquè l'alumnat de 12 anys explori una cadena alimentària amb herba, conills i guineus. Permet triar la quantitat inicial de cada població, avançar per estacions i veure un gràfic amb l'evolució. Abans d'avançar, demana una predicció i després explica què ha passat i per què. Avisa que és un model simplificat i indica què deixa fora.",
+   "pie": "Aplicació creada amb Claude a partir d'aquest prompt, amb correccions menors després de revisar-la."
+  },
+  {
+   "id": "laboratorio",
+   "materia": "Ciències de la naturalesa",
+   "titulo": "Dissenyar un experiment",
+   "edad": "15 anys",
+   "que": "Presa de decisions: es trien les variables i s'analitza el resultat.",
+   "prompt": "Crea un laboratori virtual perquè l'alumnat de 15 anys investigui com influeix la llum en el creixement d'una planta. Cal triar quina variable es canvia, quines es mantenen iguals i quantes plantes s'utilitzen. Mostra resultats simulats amb certa variació entre plantes i assenyala els errors de disseny, com canviar dues variables alhora. Indica clarament que les dades són simulades.",
+   "pie": "Aplicació creada amb Claude a partir d'aquest prompt, sense retocs en el funcionament."
+  },
+  {
+   "id": "conectores",
+   "materia": "Llengua",
+   "titulo": "Un text que canvia amb els connectors",
+   "edad": "12 anys",
+   "que": "Pràctica: es prova cada connector i se'n llegeix l'efecte.",
+   "prompt": "Crea una activitat en castellà perquè l'alumnat de 12 anys treballi els connectors. Mostra vuit parelles de frases i deixa triar entre diversos connectors, com «porque», «aunque», «por tanto» o «sin embargo». En triar-ne un, mostra la frase completa i explica quina relació expressa i si té sentit. Si hi ha diversos connectors possibles, accepta'ls i explica la diferència de significat.",
+   "pie": "Aplicació creada amb Claude a partir d'aquest prompt, amb correccions menors després de revisar-la."
+  },
+  {
+   "id": "historia",
+   "materia": "Llengua",
+   "titulo": "Una història amb diversos finals",
+   "edad": "10 anys",
+   "que": "Narració: cada decisió porta a un camí diferent.",
+   "prompt": "Crea una història interactiva en castellà perquè l'alumnat de 10 anys practiqui la comprensió lectora. Tracta d'una expedició que busca un far abandonat. Té textos d'unes 60 paraules, sis moments de decisió i quatre finals. Per decidir bé cal haver entès les pistes del text. Al final mostra el camí seguit i permet tornar a un moment anterior.",
+   "pie": "Aplicació creada amb Claude a partir d'aquest prompt, amb correccions menors després de revisar-la."
+  },
+  {
+   "id": "dialogo",
+   "materia": "Idiomes",
+   "titulo": "Demanar en un restaurant en anglès",
+   "edad": "12 anys",
+   "que": "Diàleg: es tria què respondre i se sent com sona.",
+   "prompt": "Crea un diàleg interactiu en anglès, de nivell A2, perquè l'alumnat de 12 anys practiqui com demanar en un restaurant. En cada torn es tria entre tres respostes: una d'adequada, una de correcta però poc cortesa i una que no encaixa. Explica en castellà la diferència. Afegeix un botó per escoltar cada frase amb la veu del navegador i, si no hi ha veu en anglès, avisa sense que deixi de funcionar la resta.",
+   "pie": "Aplicació creada amb Claude a partir d'aquest prompt, amb correccions menors després de revisar-la."
+  },
+  {
+   "id": "cronologia",
+   "materia": "Geografia i Història",
+   "titulo": "Ordenar invents en el temps",
+   "edad": "11 anys",
+   "que": "Joc: es col·loquen les targetes en una línia del temps.",
+   "prompt": "Crea un joc perquè l'alumnat d'11 anys ordeni en una línia del temps la impremta de Gutenberg, la màquina de vapor de Watt, el telèfon de Bell, el primer vol dels germans Wright, l'arribada a la Lluna i la creació del web. Les targetes es col·loquen amb el ratolí, el dit o el teclat. En comprovar-ho, mostra la data de cadascuna i explica en una frase què va canviar. Si alguna data és aproximada, digues-ho.",
+   "pie": "Aplicació creada amb Claude a partir d'aquest prompt, amb correccions menors després de revisar-la."
+  },
+  {
+   "id": "ritmo",
+   "materia": "Música",
+   "titulo": "Una caixa de ritmes",
+   "edad": "10 anys",
+   "que": "Creació: es compon un ritme i s'escolta.",
+   "prompt": "Crea una caixa de ritmes perquè l'alumnat de 10 anys compongui i escolti. Té quatre sons de percussió generats pel navegador i vuit temps que s'activen o es desactiven. Inclou botons per tocar i parar, un control de velocitat i tres ritmes d'exemple. Ressalta el temps que sona i proposa quatre reptes breus d'escolta o de composició.",
+   "pie": "Aplicació creada amb ChatGPT (Codex) a partir d'aquest prompt, sense retocs en el funcionament."
+  },
+  {
+   "id": "color",
+   "materia": "Art",
+   "titulo": "Combinar colors que es llegeixin bé",
+   "edad": "14 anys",
+   "que": "Exploració: es dissenya un cartell i se'n comprova el contrast.",
+   "prompt": "Crea un taller de color perquè l'alumnat de 14 anys dissenyi un cartell senzill. Permet triar el color del fons i el del text, escriure un títol curt i veure el cartell al moment. Calcula el contrast segons les pautes WCAG i indica si es llegeix bé. Mostra també exemples de combinacions complementàries i anàlogues, i explica quan convé cadascuna.",
+   "pie": "Aplicació creada amb Claude a partir d'aquest prompt, amb correccions menors després de revisar-la."
+  },
+  {
+   "id": "calentamiento",
+   "materia": "Educació Física",
+   "titulo": "Un temporitzador per fer exercici per torns",
+   "edad": "qualsevol edat",
+   "que": "Eina per a la classe: es projecta i marca els canvis.",
+   "prompt": "Crea un temporitzador per projectar a classe d'educació física. Permet triar el nombre d'estacions, els segons d'exercici i els de descans, i escriure el nom de cada estació. Mostra el compte enrere en gran, avisa amb color, text i so en canviar i mostra quina és l'estació següent. Inclou botons per començar, posar el temporitzador en pausa i tornar al principi.",
+   "pie": "Aplicació creada amb Claude a partir d'aquest prompt, amb correccions menors després de revisar-la."
+  },
+  {
+   "id": "grupos",
+   "materia": "Per a qualsevol matèria",
+   "titulo": "Formar grups sense escriure noms",
+   "edad": "qualsevol edat",
+   "que": "Eina per a la classe: reparteix per números, sense dades personals.",
+   "prompt": "Crea una eina per projectar a classe que formi grups a l'atzar. S'indica quantes persones hi ha i de quantes ha de ser cada grup. En lloc de noms fa servir el número de cada persona. Reparteix les que sobren perquè els grups quedin tan iguals com sigui possible i mostra el resultat en gran. Permet deixar fora els números de les persones absents i repetir el repartiment.",
+   "pie": "Aplicació creada amb Claude a partir d'aquest prompt, sense retocs en el funcionament."
+  }
+ ]
+}

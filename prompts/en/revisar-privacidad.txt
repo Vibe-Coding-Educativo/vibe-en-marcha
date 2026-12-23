@@ -1,0 +1,1 @@
+Review all files in this app before publishing it. Tell me whether it contains names, email addresses, keys or other personal data, whether it stores anything in the browser and whether it connects to any external service. Do not change anything: list what you find and what you would do in each case.

@@ -1,0 +1,51 @@
+paso: 0
+titulo: Best practices
+entrada: Habits that save time and prevent problems. They apply across all four steps.
+
+## Iterate until it works well {#repetir}
+
+Hardly any app turns out right on the first try. The first version shows the idea working; the following ones turn it into something ready for the classroom. **The key is to iterate methodically.**
+
+{{ciclo}}
+
+- **Testing as students would.** This includes giving wrong answers, leaving blanks, clicking twice, going all the way to the end and opening the app on a mobile phone.
+- **Asking for one change at a time.** With five changes at once, it is hard to tell which one broke something.
+- **Describing what happens and what was expected.** “It doesn’t work” does not help; “clicking Next on the last exercise does nothing, whereas the summary should appear” does. Pasting a screenshot also helps.
+- **Saving each working version** before asking for the next change.
+- **Knowing when to stop.** The app is finished when it works for class, not when it is perfect.
+
+{{prompt:cambio}}
+
+### A real example
+
+{{ejemplo-iteracion}}
+
+### When the AI misses the mark
+
+If the bug is still there after two or three attempts, pushing the same request usually makes it worse. It is better to go back to the last working version and ask for a different approach, or start a new conversation with the app and a clear description of the problem.
+
+{{prompt:atasco}}
+
+## Before starting
+
+- **Thinking about the activity first**: what students need to learn, how much time is available and what they should see when they make a mistake.
+- **Being specific instead of assigning a role.** There is no need to start with “act as an expert”: explaining what students will do and what should happen when they get an answer wrong produces a better result.
+- **Starting small.** A small working activity is easier to expand than a large half-finished one.
+- **Checking whether one already exists.** The [resource repository](https://vibe-coding-educativo.github.io/app_edu/) may already have an app that fits or can be adapted.
+
+## While building
+
+- **Checking the content personally.** AI presents correct and incorrect information with the same confidence.
+- **Keeping student data out of both the prompt and the files.**
+- **Looking out for anything that was not requested**: sign-ups, counters or connections to external services.
+- **Checking usability** with a keyboard, with large text and without relying on colour alone.
+
+{{prompt:revisar}}
+
+## Before using it in class
+
+- **Testing the app on school devices** and on the school network, which may block certain websites.
+- **Asking someone else to try it** without explaining anything: wherever they hesitate, something is missing.
+- **Having a backup plan** in case it does not work on the day.
+- **[Evaluate it with another AI](evaluar.html)**, which checks ten aspects and suggests improvements.
+- **Checking the ten recommendations** in [Responsible Vibe Coding](https://vibe-coding-educativo.github.io/vibe-responsable/en/guia.html) before publishing it.

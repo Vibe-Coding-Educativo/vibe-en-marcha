@@ -1,0 +1,1 @@
+Change only this: when a student answers incorrectly, do not show the right answer straight away. Give a short hint with the bar diagram and let them try again. If they get it wrong a second time, explain the solution in short sentences, without cross-multiplication. Do not touch anything else. When finished, tell me what you changed so I can check it.

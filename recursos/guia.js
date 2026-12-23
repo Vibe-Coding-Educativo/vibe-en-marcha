@@ -15,11 +15,19 @@
     $$('input[data-para]').forEach(i => i.addEventListener('input', () =>
       $$(`mark[data-campo="${i.dataset.para}"]`).forEach(m => m.textContent = i.value.trim() || '…')));
 
+    // Declaración del MIAE: el nivel elegido entra en la frase
+    const niv = $('select[data-nivel]');
+    if (niv) niv.onchange = () => { const m = $('mark[data-campo=nivel]'); m.textContent = m.dataset.plantilla.replace('{n}', niv.value).replace('{nombre}', niv.selectedOptions[0].dataset.nombre); };
+    const nav = $('header nav'), aqui = nav && $('[aria-current]', nav);
+    if (aqui) nav.scrollLeft = aqui.offsetLeft - nav.offsetLeft - (nav.clientWidth - aqui.offsetWidth) / 2;
+    const idi = $('.idiomas');
+    if (idi) { document.addEventListener('click', e => { if (!idi.contains(e.target)) idi.open = false; }); idi.addEventListener('keydown', e => { if (e.key === 'Escape') { idi.open = false; $('summary', idi).focus(); } }); }
+
     $$('.copiar').forEach(b => b.onclick = async () => {
       const p = $('.texto', b.parentElement), r = $('span', b), antes = b.dataset.rotulo ||= r.textContent;
       try { await navigator.clipboard.writeText(p.textContent); }
       catch (_) { const s = getSelection(), g = document.createRange(); g.selectNodeContents(p); s.removeAllRanges(); s.addRange(g); if (!document.execCommand('copy')) return; }
-      r.textContent = 'Copiado'; b.classList.add('hecho');
+      r.textContent = document.body.dataset.copiado; b.classList.add('hecho');
       clearTimeout(b.t); b.t = setTimeout(() => { r.textContent = antes; b.classList.remove('hecho'); }, 2000);
     });
 

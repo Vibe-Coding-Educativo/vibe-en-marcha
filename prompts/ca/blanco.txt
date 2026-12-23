@@ -1,0 +1,1 @@
+En obrir l'aplicació al navegador, la pàgina surt en blanc. Busca la causa i arregla-la. Ha de funcionar en obrir el fitxer HTML amb doble clic, sense servidor, sense instal·lar res i sense dependre de la plataforma on es va crear. Lliura el fitxer complet i digues-me com comprovar-ho.

@@ -47,4 +47,5 @@ Si después de dos o tres intentos el fallo sigue, insistir con lo mismo suele e
 - **Probarla en los aparatos del centro** y con su conexión, que puede bloquear algunas webs.
 - **Pedir a otra persona que la use** sin explicarle nada: donde duda, falta algo.
 - **Tener una alternativa** por si ese día no funciona.
+- **[Evaluarla con otra IA](evaluar.html)**, que revisa diez aspectos y propone mejoras.
 - **Consultar las diez recomendaciones** de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/es/guia.html) antes de publicarla.

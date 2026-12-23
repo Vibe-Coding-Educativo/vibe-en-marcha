@@ -35,6 +35,10 @@ Este prompt hace que la IA lea la aplicación, la explique y proponga mejoras. D
 
 {{prompt:paso-3-continuar}}
 
+El programa pide [permiso](ayuda:permiso) antes de ejecutar algo en el ordenador; conviene leer qué quiere hacer antes de aceptar.
+
+{{captura:escritorio-propuestas.webp|Antigravity explica cómo está organizada la aplicación y propone tres mejoras: un botón de pista, más ecuaciones y ver las piezas que se retiran|Respuesta de Antigravity a este prompt con «La balanza de las ecuaciones». Propone tres mejoras y espera a que se elija una.}}
+
 {{captura:escritorio-mejora.webp|La aplicación de fracciones con el botón Repasar mis 3 fallos al terminar la ronda|Una de las tres mejoras que propuso Claude para la aplicación de fracciones: repasar solo los ejercicios fallados.}}
 :::
 

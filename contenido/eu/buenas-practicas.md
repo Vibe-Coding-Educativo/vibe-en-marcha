@@ -1,0 +1,51 @@
+paso: 0
+titulo: Jardunbide egokiak
+entrada: Denbora aurrezten eta arazoak saihesten dituzten ohiturak. Lau urratsetarako balio dute.
+
+## Ondo geratu arte errepikatzea {#repetir}
+
+Ia aplikazio bat ere ez da ondo geratzen lehenengoan. Lehen bertsioak ideiak nola funtzionatzen duen ikusteko balio du; hurrengoek ideia ikasgelara eramateko moduko zerbait bihurtzen dute. **Gakoa modu ordenatuan errepikatzea da.**
+
+{{ciclo}}
+
+- **Ikasleek bezala probatzea.** Gaizki erantzun, hutsuneak utzi, bitan sakatu, amaierara iritsi eta mugikorrean ireki.
+- **Aldi bakoitzean aldaketa bakarra eskatzea.** Bost aldaketa batera eskatuta, zaila da jakitea zeinek hondatu duen zerbait.
+- **Zer ikusten den eta zer espero zen esatea.** «Ez dabil» esateak ez du laguntzen; «azken ariketan Hurrengoa sakatzean ez da ezer gertatzen, eta laburpena atera beharko litzateke» esateak, bai. Pantaila-argazki bat ere itsats daiteke.
+- **Funtzionatzen duen bertsio bakoitza gordetzea**, hurrengo aldaketa eskatu aurretik.
+- **Garaiz gelditzea.** Eskolarako baliagarri denean dago amaituta, ez perfektua denean.
+
+{{prompt:cambio}}
+
+### Benetako adibide bat
+
+{{ejemplo-iteracion}}
+
+### AAk asmatzen ez duenean
+
+Bi edo hiru saiakeraren ondoren akatsak hor jarraitzen badu, gauza berarekin tematzeak okertu egin ohi du. Hobe da funtzionatzen zuen azken bertsiora itzultzea eta beste ikuspegi bat eskatzea, edo elkarrizketa berri bat hastea aplikazioarekin eta arazoaren deskribapen argi batekin.
+
+{{prompt:atasco}}
+
+## Hasi aurretik
+
+- **Lehenik jardueran pentsatzea**: zer ikasi behar duten ikasleek, zenbat denbora dagoen eta zer ikusiko duten huts egitean.
+- **Rol bat esleitu beharrean, zehaztea.** Ez da beharrezkoa «jokatu aditu baten moduan» esanez hastea: emaitza gehiago hobetzen du ikasleek zer egingo duten eta huts egitean zer gertatu behar den azaltzeak.
+- **Gutxitik hastea.** Funtzionatzen duen jarduera txiki bat hobeto zabaltzen da erdizka dagoen handi bat baino.
+- **Lehendik badagoen bilatzea.** [Baliabideen biltegian](https://vibe-coding-educativo.github.io/app_edu/) baliagarri izan edo egokitu daitekeen bat egon daiteke.
+
+## Sortzen den bitartean
+
+- **Edukiak norberak berrikustea.** AAk segurtasun berarekin idazten du zuzena dena eta okerra dena.
+- **Ikasleen daturik ez idaztea**, ez promptean ez fitxategietan.
+- **Eskatu ez denaz ez fidatzea**: erregistroak, kontagailuak edo beste zerbitzuekiko konexioak.
+- **Erabil daitekeela egiaztatzea**: teklatuarekin, letra handiarekin eta kolorearen mende bakarrik egon gabe.
+
+{{prompt:revisar}}
+
+## Ikasgelara eraman aurretik
+
+- **Ikastetxeko gailuetan probatzea**, hango konexioarekin, webgune batzuk blokea baititzake.
+- **Beste pertsona bati erabiltzeko eskatzea** ezer azaldu gabe: zalantza sortzen zaion tokian zerbait falta da.
+- **Alternatiba bat izatea**, egun horretan funtzionatzen ez badu erabiltzeko.
+- **[Beste AA batekin ebaluatzea](evaluar.html)**, hamar alderdi berrikusi eta hobekuntzak proposatzen baititu.
+- **[Vibe coding arduratsuaren](https://vibe-coding-educativo.github.io/vibe-responsable/eu/guia.html) hamar gomendioak kontsultatzea** argitaratu aurretik.

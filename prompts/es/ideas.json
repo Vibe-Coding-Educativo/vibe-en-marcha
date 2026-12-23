@@ -8,7 +8,7 @@
    "edad": "13 años",
    "que": "Simulación: se ve por qué hay que hacer lo mismo en los dos lados.",
    "prompt": "Crea una balanza interactiva para que alumnado de 13 años resuelva ecuaciones sencillas de primer grado, como 2x + 3 = 11. En cada plato se ven las x y las unidades. Se puede sumar, restar o dividir, siempre en los dos platos a la vez, y la balanza se mantiene en equilibrio. Al dejar una sola x, muestra la solución y los pasos seguidos. Incluye seis ecuaciones con soluciones enteras positivas, de menor a mayor dificultad.",
-   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con Claude a partir de este prompt, con correcciones menores tras evaluarla."
   },
   {
    "id": "estadistica",
@@ -17,7 +17,7 @@
    "edad": "14 años",
    "que": "Exploración: se cambia un dato y se observa qué ocurre.",
    "prompt": "Crea una actividad para que alumnado de 14 años compare la media y la mediana. Muestra siete puntos sobre una recta del 0 al 20 que se pueden mover con el ratón, el dedo o el teclado, y marca la media y la mediana, que cambian al momento. Propón cuatro retos, como alejar la media sin mover la mediana, y comprueba si se han conseguido.",
-   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques en su funcionamiento."
   },
   {
    "id": "cadena",
@@ -35,7 +35,7 @@
    "edad": "15 años",
    "que": "Toma de decisiones: se eligen las variables y se analiza el resultado.",
    "prompt": "Crea un laboratorio virtual para que alumnado de 15 años investigue cómo influye la luz en el crecimiento de una planta. Hay que elegir qué variable se cambia, cuáles se mantienen iguales y cuántas plantas se utilizan. Muestra resultados simulados con cierta variación entre plantas y señala los errores de diseño, como cambiar dos variables a la vez. Indica claramente que los datos son simulados.",
-   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques en su funcionamiento."
   },
   {
    "id": "conectores",
@@ -80,7 +80,7 @@
    "edad": "10 años",
    "que": "Creación: se compone un ritmo y se escucha.",
    "prompt": "Crea una caja de ritmos para que alumnado de 10 años componga y escuche. Tiene cuatro sonidos de percusión generados por el navegador y ocho tiempos que se activan o se desactivan. Incluye botones para tocar y parar, un control de velocidad y tres ritmos de ejemplo. Resalta el tiempo que suena y propone cuatro retos breves de escucha o de composición.",
-   "pie": "Aplicación creada con ChatGPT (Codex) a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con ChatGPT (Codex) a partir de este prompt, sin retoques en su funcionamiento."
   },
   {
    "id": "color",
@@ -107,7 +107,7 @@
    "edad": "cualquier edad",
    "que": "Herramienta para la clase: reparte por números, sin datos personales.",
    "prompt": "Crea una herramienta para proyectar en clase que forme grupos al azar. Se indica cuántas personas hay y de cuántas debe ser cada grupo. En lugar de nombres utiliza el número de cada persona. Reparte a las que sobran para que los grupos queden lo más iguales posible y muestra el resultado en grande. Permite dejar fuera los números de las personas ausentes y repetir el reparto.",
-   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques en su funcionamiento."
   }
  ]
 }

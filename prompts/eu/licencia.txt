@@ -1,0 +1,1 @@
+Gehitu oin labur eta diskretu bat aplikazioari, testu honekin: «[Egilearen izena], [urtea]. CC BY-SA 4.0 lizentzia. [AAren izena] tresnaren laguntzarekin sortua eta egileak berrikusia». Lotu lizentzia https://creativecommons.org/licenses/by-sa/4.0/deed.es helbidera eta egiaztatu oina ondo irakurtzen dela mugikorrean.

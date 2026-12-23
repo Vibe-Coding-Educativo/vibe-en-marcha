@@ -1,0 +1,1 @@
+Fes una aplicació web perquè l'alumnat de {edad} anys practiqui {tema}. Que digui si cada resposta és correcta i expliqui per què. Ha de funcionar sense connexió, a l'ordinador i al mòbil, i no demanar ni guardar dades personals. Prova-la, corregeix els errors que trobis i obre-la al navegador.

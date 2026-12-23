@@ -1,0 +1,1 @@
+Revisa tots els fitxers d'aquesta aplicació abans de publicar-la. Digues-me si conté noms, correus, claus o altres dades personals, si guarda alguna cosa al navegador i si es connecta a algun servei extern. No canviïs res: fes una llista amb el que trobis i què faries en cada cas.

@@ -1,0 +1,51 @@
+paso: 0
+titulo: Boas prácticas
+entrada: Costumes que aforran tempo e evitan problemas. Serven para os catro pasos.
+
+## Repetir ata que quede ben {#repetir}
+
+Case ningunha aplicación queda ben á primeira. A primeira versión serve para ver a idea funcionando; as seguintes convértena en algo que se pode levar á aula. **A clave está en repetir con orde.**
+
+{{ciclo}}
+
+- **Probar como o alumnado.** Responder mal, deixar ocos, premer dúas veces, chegar ao final e abrila nun móbil.
+- **Pedir un cambio cada vez.** Con cinco cambios xuntos, é difícil saber cal estragou algo.
+- **Dicir qué se ve e qué se esperaba.** «Non funciona» non axuda; «ao premer Seguinte no último exercicio non pasa nada, e debería saír o resumo», si. Tamén se pode pegar unha captura de pantalla.
+- **Gardar cada versión que funciona**, antes de pedir o cambio seguinte.
+- **Parar a tempo.** Está rematada cando serve para a clase, non cando é perfecta.
+
+{{prompt:cambio}}
+
+### Un exemplo real
+
+{{ejemplo-iteracion}}
+
+### Cando a IA non acerta
+
+Se despois de dous ou tres intentos o fallo segue, insistir co mesmo adoita empeoralo. É mellor volver á última versión que funcionaba e pedir outro enfoque, ou comezar unha conversa nova coa aplicación e unha descrición clara do problema.
+
+{{prompt:atasco}}
+
+## Antes de comezar
+
+- **Pensar primeiro na actividade**: que ten que aprender o alumnado, canto tempo hai e que verá ao equivocarse.
+- **Concretar en lugar de asignar un papel.** Non fai falta comezar con «actúa como un experto»: mellora máis o resultado explicar que fará o alumnado e que debe ocorrer cando falle.
+- **Comezar por pouco.** Unha actividade pequena que funciona amplíase mellor ca unha grande a medias.
+- **Buscar se xa existe.** No [repositorio de recursos](https://vibe-coding-educativo.github.io/app_edu/) pode haber unha que sirva ou que se poida adaptar.
+
+## Mentres se crea
+
+- **Revisar os contidos en persoa.** A IA escribe coa mesma seguridade o correcto e o erróneo.
+- **Non escribir datos do alumnado**, nin no prompt nin nos ficheiros.
+- **Desconfiar do que non se pediu**: rexistros, contadores ou conexións con outros servizos.
+- **Comprobar que se pode usar** co teclado, con letra grande e sen depender só da cor.
+
+{{prompt:revisar}}
+
+## Antes de levala á aula
+
+- **Probala nos aparellos do centro** e coa súa conexión, que pode bloquear algunhas webs.
+- **Pedirlle a outra persoa que a use** sen explicarlle nada: onde dubida, falta algo.
+- **Ter unha alternativa** por se ese día non funciona.
+- **[Avaliala con outra IA](evaluar.html)**, que revisa dez aspectos e propón melloras.
+- **Consultar as dez recomendacións** de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/gl/guia.html) antes de publicala.

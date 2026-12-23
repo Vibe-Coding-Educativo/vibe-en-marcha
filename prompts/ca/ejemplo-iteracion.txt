@@ -1,0 +1,1 @@
+Canvia només això: quan l'alumnat falli, no mostris encara la resposta correcta. Dona una pista curta amb el dibuix de les barres i deixa que ho intenti una altra vegada. Si torna a fallar, explica la solució amb frases curtes, sense productes en creu. No toquis res més. Quan acabis, digues-me què has canviat perquè pugui comprovar-ho.

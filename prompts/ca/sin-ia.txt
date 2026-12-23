@@ -1,0 +1,1 @@
+Aquesta aplicació utilitza una IA mentre funciona i vull que deixi de necessitar-la. Substitueix aquesta part per continguts inclosos en la mateixa aplicació: prepara almenys 30 preguntes variades sobre el mateix tema, amb la seva explicació. No ha de demanar claus ni connectar-se a cap servei. La resta ha de continuar igual.

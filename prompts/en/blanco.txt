@@ -1,0 +1,1 @@
+The page is blank when the app is opened in the browser. Find the cause and fix it. It must work by double-clicking the HTML file, without a server, without installing anything and without depending on the platform where it was created. Provide the complete file and tell me how to test it.

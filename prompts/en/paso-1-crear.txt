@@ -1,0 +1,1 @@
+Create a single-file HTML page for students aged {edad} to practise {tema}. It should state whether each answer is right and explain why. It must work on its own in the browser, on both a computer and a mobile phone, and neither ask for nor store personal data.

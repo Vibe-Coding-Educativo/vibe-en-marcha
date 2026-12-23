@@ -45,7 +45,7 @@ La aplicación queda en la cuenta de la plataforma. Google AI Studio permite des
 :::
 
 ::: plegado Qué datos no hay que escribir
-En el plan gratuito, Google puede utilizar lo que se escribe para mejorar sus productos. No se deben incluir nombres, notas ni ningún otro dato del alumnado, ni en el prompt ni en la aplicación.
+Para utilizar Google AI Studio hay que tener 18 años. Fuera del Espacio Económico Europeo, Suiza y el Reino Unido, Google puede utilizar lo que se escribe en el plan gratuito para mejorar sus productos. En ningún caso se deben incluir nombres, notas ni ningún otro dato del alumnado, ni en el prompt ni en la aplicación.
 :::
 
 ::: plegado Corregir un fallo

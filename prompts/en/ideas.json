@@ -1,0 +1,113 @@
+{
+ "final": "Build it as a single-file HTML page that works on its own in the browser, on both a computer and a mobile phone, and neither asks for nor stores personal data.",
+ "ideas": [
+  {
+   "id": "balanza",
+   "materia": "Mathematics",
+   "titulo": "A balance scale for solving equations",
+   "edad": "Age 13",
+   "que": "Simulation: shows why the same operation must be applied to both sides.",
+   "prompt": "Create an interactive balance scale for 13-year-old students to solve simple linear equations, such as 2x + 3 = 11. Each pan shows the x weights and the units. Students can add, subtract or divide—always on both pans at the same time—and the scale stays balanced. Once a single x remains, display the solution and the steps taken. Include six equations with positive integer solutions, ordered from easiest to hardest.",
+   "pie": "App created with Claude from this prompt, with minor fixes after evaluating it."
+  },
+  {
+   "id": "estadistica",
+   "materia": "Mathematics",
+   "titulo": "Mean and median with movable points",
+   "edad": "Age 14",
+   "que": "Exploration: changing one value shows what happens.",
+   "prompt": "Create an activity for 14-year-old students to compare the mean and the median. Show seven points on a number line from 0 to 20 that can be moved with a mouse, touch or keyboard, and mark the mean and the median so they update immediately. Include four challenges—such as moving the mean away without changing the median—and check whether each has been solved.",
+   "pie": "App created with Claude from this prompt, with no changes to how it works."
+  },
+  {
+   "id": "cadena",
+   "materia": "Science",
+   "titulo": "The balance of a food chain",
+   "edad": "Age 12",
+   "que": "Simulation: the effects of changing one population can be traced.",
+   "prompt": "Create a simulation for 12-year-old students to explore a food chain with grass, rabbits and foxes. Let them choose the starting size of each population, step forward season by season and view a graph of how they change. Before advancing, ask for a prediction, and afterwards explain what happened and why. Include a note stating that this is a simplified model and listing what it leaves out.",
+   "pie": "App created with Claude from this prompt, with minor fixes after reviewing it."
+  },
+  {
+   "id": "laboratorio",
+   "materia": "Science",
+   "titulo": "Design an experiment",
+   "edad": "Age 15",
+   "que": "Decision-making: students choose the variables and analyse the results.",
+   "prompt": "Create a virtual lab for 15-year-old students to investigate how light affects plant growth. Students must choose which variable to change, which ones to keep constant and how many plants to use. Display simulated results with some variation between plants and point out design flaws, such as changing two variables at once. Clearly state that the data are simulated.",
+   "pie": "App created with Claude from this prompt, with no changes to how it works."
+  },
+  {
+   "id": "conectores",
+   "materia": "Language",
+   "titulo": "A text that changes with linking words",
+   "edad": "Age 12",
+   "que": "Practice: students try each linking word and read how it changes the meaning.",
+   "prompt": "Create an activity in Spanish for 12-year-old students to practise linking words. Show eight pairs of sentences and let students choose from several linking words, such as “porque”, “aunque”, “por tanto” or “sin embargo”. When one is selected, display the full sentence and explain what relationship it expresses and whether it makes sense. If more than one linking word works, accept them all and explain the difference in meaning.",
+   "pie": "App created with Claude from this prompt, with minor fixes after reviewing it."
+  },
+  {
+   "id": "historia",
+   "materia": "Language",
+   "titulo": "A story with multiple endings",
+   "edad": "Age 10",
+   "que": "Storytelling: each decision leads down a different path.",
+   "prompt": "Create an interactive story in Spanish for 10-year-old students to practise reading comprehension. It is about an expedition searching for an abandoned lighthouse. It has passages of around 60 words, six decision points and four endings. Making the right choice requires understanding the clues in the text. At the end, show the path taken and let students go back to an earlier point.",
+   "pie": "App created with Claude from this prompt, with minor fixes after reviewing it."
+  },
+  {
+   "id": "dialogo",
+   "materia": "Languages",
+   "titulo": "Ordering in a restaurant in English",
+   "edad": "Age 12",
+   "que": "Dialogue: students choose how to reply and hear how it sounds.",
+   "prompt": "Create an interactive A2-level dialogue in English for 12-year-old students to practise ordering in a restaurant. At each turn, they choose from three replies: an appropriate one, a correct but impolite one, and one that does not fit. Explain the difference in Spanish. Add a button to listen to each sentence using the browser’s text-to-speech feature and, if no English voice is available, display a notice without breaking the rest.",
+   "pie": "App created with Claude from this prompt, with minor fixes after reviewing it."
+  },
+  {
+   "id": "cronologia",
+   "materia": "Geography and History",
+   "titulo": "Place inventions in chronological order",
+   "edad": "Age 11",
+   "que": "Game: students arrange cards along a timeline.",
+   "prompt": "Create a game for 11-year-old students to arrange Gutenberg’s printing press, Watt’s steam engine, Bell’s telephone, the Wright brothers’ first flight, the Moon landing and the creation of the Web on a timeline. Cards can be placed with a mouse, touch or keyboard. When students check their answers, show the date of each event and explain in one sentence what it changed. If a date is approximate, say so.",
+   "pie": "App created with Claude from this prompt, with minor fixes after reviewing it."
+  },
+  {
+   "id": "ritmo",
+   "materia": "Music",
+   "titulo": "A drum machine",
+   "edad": "Age 10",
+   "que": "Creation: students compose a rhythm and listen to it.",
+   "prompt": "Create a drum machine for 10-year-old students to compose and listen to rhythms. It has four percussion sounds generated by the browser and eight beats that can be toggled on or off. Include play and stop buttons, a tempo control and three sample rhythms. Highlight the active beat as it plays and offer four short listening or composition challenges.",
+   "pie": "App created with ChatGPT (Codex) from this prompt, with no changes to how it works."
+  },
+  {
+   "id": "color",
+   "materia": "Art",
+   "titulo": "Choose colour combinations that make text easy to read",
+   "edad": "Age 14",
+   "que": "Exploration: students design a poster and check its contrast.",
+   "prompt": "Create a colour workshop for 14-year-old students to design a simple poster. Let them choose background and text colours, enter a short title and see the poster update immediately. Calculate the contrast according to WCAG guidelines and indicate whether it is readable. Also show examples of complementary and analogous colour combinations, and explain when each works best.",
+   "pie": "App created with Claude from this prompt, with minor fixes after reviewing it."
+  },
+  {
+   "id": "calentamiento",
+   "materia": "Physical Education",
+   "titulo": "A timer for circuit training",
+   "edad": "Any age",
+   "que": "Classroom tool: projected on screen to mark each changeover.",
+   "prompt": "Create a timer to project during Physical Education lessons. Let the user choose the number of stations, the exercise and rest durations in seconds, and enter a name for each station. Show the countdown in large type, signal each change with colour, text and sound, and display which station comes next. Include start, pause and reset buttons.",
+   "pie": "App created with Claude from this prompt, with minor fixes after reviewing it."
+  },
+  {
+   "id": "grupos",
+   "materia": "For any subject",
+   "titulo": "Form groups without entering names",
+   "edad": "Any age",
+   "que": "Classroom tool: assigns people to groups by number, with no personal data.",
+   "prompt": "Create a tool to project in class that forms random groups. Enter the total number of people and the desired group size. Use each person’s number instead of names. Assign any remaining people so the groups are as even as possible and display the result in large type. Let users exclude the numbers of absent people and reshuffle the groups.",
+   "pie": "App created with Claude from this prompt, with no changes to how it works."
+  }
+ ]
+}

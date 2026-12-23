@@ -1,0 +1,1 @@
+This folder contains an app that already works. Read it and explain in a few lines what it does and how it is organised. Then suggest three useful improvements for students, without changing anything yet. Once I choose one, save a copy of the current version first, make the change, test it and verify that everything else still works.
