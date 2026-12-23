@@ -394,7 +394,7 @@ DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos"}
 
 
 def portada():
-    p = "".join(f'<li class="p{n}"><a href="{u}"><span class="parada">{dibujo(f"parada-{n}")}</span><span class="cuenta"><span class="num">{T("Paso")} {n}</span><b>{T("«")}{e(T(t))}{T("»")}</b><span class="desc">{e(T(d))}</span>'
+    p = "".join(f'<li class="p{n}"><a href="{u}"><span class="dice"><span class="num">{T("Paso")} {n}</span><b>{T("«")}{e(T(t))}{T("»")}</b></span><span class="parada">{dibujo(f"parada-{n}")}</span><span class="cuenta"><span class="desc">{e(T(d))}</span>'
                 f'<span class="ir">{T(r)}{icono("arrow-right")}</span></span></a></li>' for n, t, d, r, u in PASOS)
     s = "".join(f'<li><a href="{a}.html">{dibujo(DIBUJOS.get(a, a))}<span><b>{T(t)}</b>{T(d)}</span></a></li>' for a, t, d in SECCIONES)
     marco("index.html", NOMBRE, f"""<section class="portada"><div class="ancho"><div>

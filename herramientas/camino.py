@@ -2,8 +2,8 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Dibuja las cuatro paradas del camino de la portada (recursos/dibujos/parada-N.svg).
 
-Cada parada mide 300 x 360 y su suelo empieza donde acaba el de la anterior: juntas son una sola montaña, y en el
-móvil cada una va encima de su texto. El suelo toma el color del paso (var(--t)); lo demás es fijo.
+Cada parada mide 300 x 236 y su suelo empieza donde acaba el de la anterior: juntas son una sola montaña, y en el
+móvil cada una va entre su frase y su explicación. El suelo toma el color del paso (var(--t)); lo demás es fijo.
 """
 from pathlib import Path
 
@@ -63,8 +63,10 @@ def cartel(x, y, n): return rr(x - 3, y - 40, 6, 41, "#a8734a", 1, 2.5) + fig(f"
 def ventana(x, y, w, h, c): return rr(x, y, w, h, W, 5) + fig(f"M{x} {y + 11}V{y + 5}a5 5 0 0 1 5-5h{w - 10}a5 5 0 0 1 5 5v6z", c)
 
 
-SUELO = {1: "M0 316C20 306 34 304 60 304H215C250 304 268 298 300 284", 2: "M0 284C30 270 44 256 78 254H232C262 254 274 246 300 232",
-         3: "M0 232C28 214 42 202 74 200H246C268 200 280 192 300 178", 4: "M0 178C30 158 50 142 84 140H222C250 140 268 150 300 170"}
+SUELO = {1: "M0 311C20 306 34 304 60 304H215C250 304 268 303 300 298", 2: "M0 298C30 294 44 292 78 292H232C262 292 274 290 300 286",
+         3: "M0 286C28 282 42 280 74 280H246C268 280 280 278 300 274", 4: "M0 274C30 270 50 268 84 268H222C250 268 268 270 300 276"}
+# Los dibujos se hicieron para una cuesta mayor: se bajan hasta su suelo
+BAJA = {1: 0, 2: 38, 3: 80, 4: 128}
 
 
 def suelo(n):
@@ -87,8 +89,8 @@ p2 = (pino(28, 272, 104) + pino(58, 260, 66, "#3a9c70") + suelo(2) + cartel(92, 
       + sentada(138, 254, B, "#7a4b8c", PIEL[0], "melena", "#a8562c", (36, 62))
       + ll("M184 252l8-52M246 252l-8-52", I, 6) + rr(172, 192, 86, 9, "#d69c68", 3)
       + fig("M178 191h34l0-2h-34z", I) + fig("M208 190l10-32h34l-9 32z", "#cfe0ea") + ll("M178 190h36", I, 5)
-      + ventana(140, 62, 48, 36, B) + ventana(212, 46, 48, 36, Y) + ventana(228, 104, 48, 36, K) + ll("M192 76l14-6M206 70l-7-3M206 70l-4 6M242 86l5 12M247 98l-7-4M247 98l2-8", I, 3)
-      + ll("M149 80h28M149 88h16", "#c4d2da", 4) + cc(236, 67, 7, K, 2.5) + ll("M241 122l7 7 13-14", G, 4.5)
+      + '<g transform="translate(0 19)">' + ventana(140, 62, 48, 36, B) + ventana(212, 46, 48, 36, Y) + ventana(228, 104, 48, 36, K) + ll("M192 76l14-6M206 70l-7-3M206 70l-4 6M242 86l5 12M247 98l-7-4M247 98l2-8", I, 3)
+      + ll("M149 80h28M149 88h16", "#c4d2da", 4) + cc(236, 67, 7, K, 2.5) + ll("M241 122l7 7 13-14", G, 4.5) + "</g>"
       + hierba((270, 250), (110, 253)) + flor(284, 243, K) + flor(18, 278, W))
 # 3. Un taller: los archivos en estanterías y el ordenador en la mesa
 p3 = (arbol(280, 194, 78, "#5fb884") + suelo(3) + cartel(44, 213, 3)
@@ -108,4 +110,5 @@ p4 = (pino(16, 172, 60) + suelo(4) + cartel(58, 151, 4)
 sube = lambda x, y, *a: de_pie(x, y, *a)
 p1 += sube(252, 301, W, "#6a4a3a", PIEL[2], "gorro", K, [(12, 58, 22, 62)], 9, B) + ll("M276 246v52", "#8a5a3c", 4)
 for n, p in enumerate((p1, p2, p3, p4), 1):
-    (R / f"parada-{n}.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -30 300 390">{p}</svg>\n', encoding="utf-8")
+    detras, delante = (f'<g transform="translate(0 {BAJA[n]})">{x}</g>' for x in p.split(suelo(n)))
+    (R / f"parada-{n}.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 96 300 236">{detras}{suelo(n)}{delante}</svg>\n', encoding="utf-8")

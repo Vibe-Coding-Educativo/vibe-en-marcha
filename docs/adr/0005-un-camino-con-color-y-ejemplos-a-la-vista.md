@@ -10,6 +10,7 @@ La primera versión era casi toda texto sobre fondo claro. Juanjo la vio «muy s
 
 - **La portada enseña lo que se consigue**: el principio de un prompt y la aplicación que salió de él, con cinco ejemplos.
 - **Los cuatro pasos son un camino de montaña** con una parada por paso y alguien trabajando en ella. De la Escuela se toma la idea de un lugar con gente al que se entra; el camino sale del nombre de la guía. Lo dibuja `herramientas/camino.py`: el suelo de cada parada empieza donde acaba el de la anterior.
+- **Los cuatro pasos se ven sin desplazarse** en una pantalla de portátil: la presentación y la muestra ocupan poco alto, la cuesta es suave y la frase de cada paso es un bocadillo encima de su dibujo. La primera versión ocupaba toda la pantalla y tapaba lo importante.
 - **Un color y un dibujo por página.** Los de los pasos son los de siempre, más vivos. El tema claro es claro entero; el oscuro tiene luna y estrellas.
 - **Las ideas son una galería** con la imagen de cada aplicación.
 - **Las infografías se hacen con HTML**, no con imágenes: se traducen con el resto, se leen en el móvil y con lector de pantalla. Son el recorrido de la primera aplicación, el ciclo de mejora, GitHub y el reparto de tareas entre la IA y la persona.
