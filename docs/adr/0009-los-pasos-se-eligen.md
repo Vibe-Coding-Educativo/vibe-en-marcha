@@ -12,7 +12,7 @@ La portada presentaba los cinco pasos como una progresión, y cada uno terminaba
 - **Cada bocadillo lleva el lugar donde se trabaja** (en el chat, en una web, en el ordenador, en la terminal, con agentes) y una frase con lo que se quiere, sin dar por hecho el paso anterior. Los números siguen en los carteles del camino, en el menú y en la página de cada paso.
 - **Los pasos 1 a 3 terminan con «Si se necesita algo más»**: para qué sirve cada opción y que no hace falta pasar por una para llegar a otra.
 - **Los agentes van después de la terminal.** Se dice que conviene conocerla antes, no que sea obligatorio.
-- **La portada se queda con el título, los pasos y una línea del grupo.** Se retiran la muestra de aplicaciones, que está en Ideas, los atajos y «Para cada momento», que repetía el menú. Cambia en esto el [ADR 5](0005-un-camino-con-color-y-ejemplos-a-la-vista.md).
+- **La portada se queda con el título, una frase que dice que la guía es viva y se actualiza con agentes, los pasos y una línea del grupo.** Se retiran la muestra de aplicaciones, que está en Ideas, los atajos y «Para cada momento», que repetía el menú. Cambia en esto el [ADR 5](0005-un-camino-con-color-y-ejemplos-a-la-vista.md).
 
 ## Alternativas descartadas
 

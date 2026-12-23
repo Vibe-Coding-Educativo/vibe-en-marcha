@@ -492,6 +492,7 @@ def portada():
     marco("index.html", NOMBRE, f"""<section class="portada breve"><div class="ancho"><div>
 <h1>{T("Crear una aplicación educativa hablando con la IA")}</h1>
 <p class="entrada">{T("Para docentes, sin saber programar.")}</p>
+<p class="viva"><b>{T("Una guía viva:")}</b> {T("se actualiza a sí misma con agentes de IA para estar siempre al día.")}</p>
 <p class="botones"><a class="boton" href="paso-1.html">{T("Crear la primera")}{icono("arrow-right")}</a><a class="boton claro" href="ideas.html">{T("Ver las doce ideas")}</a></p></div></div></section>
 <section class="eleccion"><i class="astro" aria-hidden="true"></i><div class="camino libre">
 <div class="grupo-1"><h2>{T("La primera vez")}</h2><p>{T("Se empieza por aquí.")}</p></div><ul>{una(*PASOS[0])}</ul>

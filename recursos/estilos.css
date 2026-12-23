@@ -241,6 +241,7 @@ article > .tarjetas { max-width: none; } .tarjetas { list-style: none; margin: 0
 }
 @media (min-width: 60rem) and (max-height: 62rem) { .libre [class^=grupo-] { margin-block: 0 .5rem; } }
 
-@media (min-width: 60rem) { .portada.breve .ancho { display: block; } .portada.breve .ancho > div { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 2rem; } .portada.breve .botones { grid-area: 1 / 2 / 3 / 3; margin: 0; } }
+@media (min-width: 60rem) { .portada.breve .ancho { display: block; } .portada.breve .ancho > div { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 2rem; } .portada.breve .botones { grid-area: 1 / 2 / 4 / 3; margin: 0; } }
 .libre .dice .num { font-size: 1rem; }
 .grupo.breve { padding-block: 1rem; } .grupo.breve .ancho { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem; } .grupo.breve img { width: 4.2rem; height: 4.2rem; } .grupo.breve p { flex: 1 1 14rem; margin: 0; } .grupo.breve .boton { text-decoration: none; }
+.portada .viva { max-width: none; margin: .15rem 0 0; font-size: 1.03rem; line-height: 1.4; }
