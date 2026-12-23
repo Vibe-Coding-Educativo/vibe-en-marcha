@@ -1,6 +1,6 @@
 paso: 3
 titulo: La aplicación, en el ordenador
-entrada: Para personas que ya tienen alguna aplicación y quieren guardarla en su ordenador y seguir mejorándola. Hay que instalar un programa, pero no se utiliza la terminal.
+entrada: Para tener las aplicaciones en el ordenador, mejorarlas o crear otras nuevas. Hay que instalar un programa, pero no se utiliza la terminal.
 
 ## Trabajar con una carpeta
 
@@ -48,7 +48,7 @@ El programa pide [permiso](ayuda:permiso) antes de ejecutar algo en el ordenador
 
 ## Qué hacer ahora
 
-La aplicación ya está en el ordenador. Ahora se puede [publicar](publicar.html), [crear otra desde cero](#nueva) o, para dejar más trabajo en manos de la IA, [pasar al paso siguiente](#siguiente).
+La aplicación ya está en el ordenador. Ahora se puede [publicar](publicar.html), [crear otra desde cero](#nueva) o, para dejar más trabajo en manos de la IA, [ver otras opciones](#siguiente).
 
 ::: plegado Crear otra aplicación desde cero {#nueva}
 Se abre una carpeta nueva y vacía, y se pega este prompt con el tema y la edad.
@@ -70,6 +70,6 @@ Si se ha pedido a la IA que guarde copias, basta con decirle: «vuelve a la vers
 No hace falta para crear aplicaciones. Para verlo y seguir cada cambio, se puede abrir la misma carpeta con un editor como [Visual Studio Code](https://code.visualstudio.com/).
 :::
 
-::: plegado Cuándo conviene pasar al paso siguiente {#siguiente}
-Para la mayoría de las aplicaciones, este paso y el 4 sirven igual. El [paso 4](paso-4.html) interesa a quien prefiere la terminal, trabaja en un servidor o quiere automatizar tareas con órdenes. Con cualquiera de los dos se puede [crear un agente que trabaje solo](paso-5.html).
+::: plegado Si se necesita algo más {#siguiente}
+Para la mayoría de las aplicaciones, este paso es suficiente, y el [paso 4](paso-4.html) sirve igual. Interesa a quien prefiere la terminal, trabaja en un servidor o quiere automatizar tareas con órdenes. También conviene conocerlo antes de [crear agentes](paso-5.html).
 :::

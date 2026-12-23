@@ -1,6 +1,6 @@
 paso: 2
 titulo: Unha aplicación con varias pantallas
-entrada: Para persoas que xa crearon algunha páxina no chat e queren algo máis completo. Tampouco hai que instalar nada.
+entrada: Para crear unha aplicación con varias pantallas desde o navegador, sen instalar nada.
 
 ## Crear a aplicación
 
@@ -38,7 +38,7 @@ A aplicación tarda uns minutos en aparecer. Hai que percorrela enteira, como o 
 
 ## Que facer agora
 
-Coa aplicación xa probada, pódese [compartir ou publicar](publicar.html), [gardar unha copia](#guardar) ou, se medra moito, [pasar ao paso seguinte](#siguiente).
+Coa aplicación xa probada, pódese [compartir ou publicar](publicar.html), [gardar unha copia](#guardar) ou, se medra moito, [ver outras opcións](#siguiente).
 
 ::: plegado Gardar unha copia {#guardar}
 A aplicación queda na conta da plataforma. Google AI Studio permite descargar o código nun ficheiro ZIP ou levalo a [GitHub](ayuda:github). Convén facelo ao rematar, para non depender de que a web siga funcionando igual. O ZIP contén o proxecto, que non se abre con dobre clic: para utilizalo fóra hai que [preparalo antes](si-algo-falla.html#estatica).
@@ -48,6 +48,6 @@ A aplicación queda na conta da plataforma. Google AI Studio permite descargar o
 Para utilizar Google AI Studio hai que ter 18 anos. Fóra do Espazo Económico Europeo, de Suíza e do Reino Unido, Google pode utilizar o que se escribe no plan gratuíto para mellorar os seus produtos. En ningún caso se deben incluír nomes, notas nin ningún outro dato do alumnado, nin no prompt nin na aplicación.
 :::
 
-::: plegado Cando convén pasar ao paso seguinte {#siguiente}
-Cando se quere traballar cos ficheiros no propio ordenador, manter varias aplicacións ou non depender dunha web. Explícase no [paso 3](paso-3.html).
+::: plegado Se se necesita algo máis {#siguiente}
+Para traballar cos ficheiros no propio ordenador, manter varias aplicacións ou non depender dunha web, o [paso 3](paso-3.html) ou, se se prefire o terminal, o [4](paso-4.html). Se non se necesita nada disto, pódese seguir aquí.
 :::

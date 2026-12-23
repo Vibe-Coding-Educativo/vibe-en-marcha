@@ -1,0 +1,30 @@
+# 9. Los pasos se eligen; solo el primero es para empezar
+
+Fecha: 2026-12-23 · Estado: aceptado
+
+## Contexto
+
+La portada presentaba los cinco pasos como una progresión, y cada uno terminaba con «Cuándo conviene pasar al paso siguiente». La progresión es correcta, pero parecía necesaria: quien solo quiere una actividad en el chat, o rechaza la consola, podía entender que se quedaba a medias. Además, la portada repetía el menú en seis apartados y tenía más de lo necesario.
+
+## Decisión
+
+- **Dos grupos en la portada**: «La primera vez», con el paso 1, y «Después, solo si hace falta», con los otros cuatro.
+- **Cada bocadillo lleva el lugar donde se trabaja** (en el chat, en una web, en el ordenador, en la terminal, con agentes) y una frase con lo que se quiere, sin dar por hecho el paso anterior. Los números siguen en los carteles del camino, en el menú y en la página de cada paso.
+- **Los pasos 1 a 3 terminan con «Si se necesita algo más»**: para qué sirve cada opción y que no hace falta pasar por una para llegar a otra.
+- **Los agentes van después de la terminal.** Se dice que conviene conocerla antes, no que sea obligatorio.
+- **La portada se queda con el título, los pasos y una línea del grupo.** Se retiran la muestra de aplicaciones, que está en Ideas, los atajos y «Para cada momento», que repetía el menú. Cambia en esto el [ADR 5](0005-un-camino-con-color-y-ejemplos-a-la-vista.md).
+
+## Alternativas descartadas
+
+- Quitar los números, el camino y la palabra «paso» de toda la guía: la progresión existe y ayuda a orientarse; solo sobraba que pareciera necesaria.
+- Decir que los agentes no se pueden crear con los programas de escritorio: no es cierto.
+
+## Evidencia (23-12-2026)
+
+- [Claude](https://code.claude.com/docs/en/desktop): los equipos de agentes están «available in the CLI, not in Desktop»; los subagentes sí funcionan en el escritorio. Las tareas locales necesitan [la aplicación abierta](https://code.claude.com/docs/en/desktop-scheduled-tasks).
+- [Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents): los subagentes están en la aplicación, la consola y la extensión. Una tarea con archivos locales necesita [la aplicación en marcha](https://learn.chatgpt.com/docs/automations).
+- [Antigravity](https://antigravity.google/docs/subagents): subagentes en paralelo y [tareas programadas](https://antigravity.google/docs/commands/automation) en la aplicación. No se ha encontrado si debe estar abierta.
+
+## Riesgos y limitaciones
+
+Sigue sin probarse una tarea programada en las tres aplicaciones de escritorio. La portada ya no enseña ninguna aplicación hecha: hay que entrar en Ideas para verlas.

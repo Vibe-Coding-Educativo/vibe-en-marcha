@@ -1,6 +1,6 @@
 # 5. Un camino con color y ejemplos a la vista
 
-Fecha: 2026-12-23 · Estado: aceptado, a la espera de que Juanjo vea el resultado
+Fecha: 2026-12-23 · Estado: aceptado; la muestra de la portada y el orden de los pasos cambian en el [ADR 9](0009-los-pasos-se-eligen.md)
 
 ## Contexto
 

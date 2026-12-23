@@ -67,7 +67,7 @@ If the code appears instead of the app, the solution is in [If something goes wr
 
 ## What to do next
 
-Once the app works well, the options are to [share it with students](#compartir) or, if it feels too limited, [move on to the next step](#siguiente).
+Once the app works well, the options are to [share it with students](#compartir) or, if it feels too limited, [see other options](#siguiente).
 
 ::: plegado Check that the content is accurate
 AI can get an answer or an explanation wrong. This prompt asks it to review the content, though it does not replace a teacher’s check.
@@ -83,6 +83,6 @@ In Claude, for example, the app is saved as an artifact, then “Compartir” (S
 {{captura:chat-compartir.webp|Claude share window, in Spanish, with the options for invited people only and for anyone with the link|Sharing in Claude, with the interface in Spanish. With the first option, the link does not open outside the author's own account.}}
 :::
 
-::: plegado When to move on to the next step {#siguiente}
-A chat is enough for a single-page activity. For a multi-screen app, [step 2](paso-2.html) is more convenient. If it grows large, or the AI starts breaking one part when changing another, it is better to have it work with files on the computer, as in [step 3](paso-3.html).
+::: plegado If something more is needed {#siguiente}
+For many activities, a chat is enough. For several screens with nothing to install, there is [step 2](paso-2.html). To keep the files on the computer, or if the AI starts breaking one part when changing another, there is [step 3](paso-3.html) or, for those who prefer the terminal, [step 4](paso-4.html). There is no need to go through one step to reach another.
 :::

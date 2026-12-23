@@ -1,6 +1,6 @@
 paso: 2
 titulo: Una aplicació amb diverses pantalles
-entrada: Per a persones que ja han creat alguna pàgina al xat i volen una eina més completa. Tampoc no cal instal·lar res.
+entrada: Per crear una aplicació amb diverses pantalles des del navegador, sense instal·lar res.
 
 ## Crear l'aplicació
 
@@ -38,7 +38,7 @@ L'aplicació triga uns minuts a aparèixer. Cal recórrer-la sencera, com ho far
 
 ## Què fer ara
 
-Amb l'aplicació ja provada, es pot [compartir o publicar](publicar.html), [guardar-ne una còpia](#guardar) o, si creix molt, [passar al pas següent](#siguiente).
+Amb l'aplicació ja provada, es pot [compartir o publicar](publicar.html), [guardar-ne una còpia](#guardar) o, si creix molt, [veure altres opcions](#siguiente).
 
 ::: plegado Guardar-ne una còpia {#guardar}
 L'aplicació queda al compte de la plataforma. Google AI Studio permet descarregar el codi en un fitxer ZIP o portar-lo a [GitHub](ayuda:github). Convé fer-ho en acabar, per no dependre que la web continuï funcionant igual. El ZIP conté el projecte, que no s'obre amb doble clic: per utilitzar-lo fora cal [preparar-lo abans](si-algo-falla.html#estatica).
@@ -48,6 +48,6 @@ L'aplicació queda al compte de la plataforma. Google AI Studio permet descarreg
 Per utilitzar Google AI Studio cal tenir 18 anys. Fora de l'Espai Econòmic Europeu, Suïssa i el Regne Unit, Google pot fer servir el que s'escriu en el pla gratuït per millorar els seus productes. En cap cas no s'han d'incloure noms, notes ni cap altra dada de l'alumnat, ni al prompt ni a l'aplicació.
 :::
 
-::: plegado Quan convé passar al pas següent {#siguiente}
-Quan es vol treballar amb els fitxers a l'ordinador propi, mantenir diverses aplicacions o no dependre d'una web. S'explica al [pas 3](paso-3.html).
+::: plegado Si cal alguna cosa més {#siguiente}
+Per treballar amb els fitxers a l'ordinador propi, mantenir diverses aplicacions o no dependre d'un web, el [pas 3](paso-3.html) o, si es prefereix el terminal, el [4](paso-4.html). Si no es necessita res d'això, es pot continuar aquí.
 :::

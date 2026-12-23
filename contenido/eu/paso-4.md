@@ -1,6 +1,6 @@
 paso: 4
 titulo: AAk ordenagailuan lan egiten du
-entrada: Aplikazioren bat sortu duten eta ordenagailuan programak instala ditzaketen pertsonentzat. Lehen aldian errazagoa da [1. urratsetik](paso-1.html) hastea.
+entrada: Terminalarekin lan egitea nahiago duten eta ordenagailuan programak instala ditzaketen pertsonentzat. Lehen aldian errazagoa da [1. urratsetik](paso-1.html) hastea.
 
 ## Kontsolatik aplikazio bat sortzea
 

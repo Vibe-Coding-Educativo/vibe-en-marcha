@@ -1,6 +1,6 @@
 paso: 3
 titulo: A aplicación, no ordenador
-entrada: Para persoas que xa teñen algunha aplicación e queren gardala no seu ordenador e seguir mellorándoa. Hai que instalar un programa, pero non se utiliza a terminal.
+entrada: Para ter as aplicacións no ordenador, melloralas ou crear outras novas. Hai que instalar un programa, pero non se utiliza o terminal.
 
 ## Traballar cun cartafol
 
@@ -48,7 +48,7 @@ O programa pide [permiso](ayuda:permiso) antes de executar algo no ordenador; co
 
 ## Que facer agora
 
-A aplicación xa está no ordenador. Agora pódese [publicar](publicar.html), [crear outra desde cero](#nueva) ou, para deixar máis traballo en mans da IA, [pasar ao paso seguinte](#siguiente).
+A aplicación xa está no ordenador. Agora pódese [publicar](publicar.html), [crear outra desde cero](#nueva) ou, para deixar máis traballo en mans da IA, [ver outras opcións](#siguiente).
 
 ::: plegado Crear outra aplicación desde cero {#nueva}
 Ábrese un cartafol novo e baleiro, e pégase este prompt co tema e a idade.
@@ -70,6 +70,6 @@ Se se lle pediu á IA que garde copias, abonda con dicirlle: «volve á versión
 Non fai falta para crear aplicacións. Para velo e seguir cada cambio, pódese abrir o mesmo cartafol cun editor como [Visual Studio Code](https://code.visualstudio.com/).
 :::
 
-::: plegado Cando convén pasar ao paso seguinte {#siguiente}
-Para a maioría das aplicacións, este paso e o 4 serven igual. O [paso 4](paso-4.html) interesa a quen prefire o terminal, traballa nun servidor ou quere automatizar tarefas con ordes. Con calquera dos dous pódese [crear un axente que traballe só](paso-5.html).
+::: plegado Se se necesita algo máis {#siguiente}
+Para a maioría das aplicacións, este paso é suficiente, e o [paso 4](paso-4.html) serve igual. Interesa a quen prefire o terminal, traballa nun servidor ou quere automatizar tarefas con ordes. Tamén convén coñecelo antes de [crear axentes](paso-5.html).
 :::

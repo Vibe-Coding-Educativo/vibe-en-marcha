@@ -67,7 +67,7 @@ Aplikazioaren ordez kodea ikusten bada, konponbidea [Zerbait gaizki badoa](si-al
 
 ## Zer egin orain
 
-Aplikazioa ondo dagoenean, [ikasleekin parteka daiteke](#compartir) edo, nahikoa ez bada, [hurrengo urratsera pasatu](#siguiente).
+Aplikazioa ondo dagoenean, [ikasleekin parteka daiteke](#compartir) edo, nahikoa ez bada, [beste aukera batzuk ikusi](#siguiente).
 
 ::: plegado Edukia zuzena dela egiaztatzea
 AAk huts egin dezake erantzun edo azalpen batean. Prompt honek berrikuspen bat eskatzen dio, baina irakasleak ere berrikusi egin behar du.
@@ -83,6 +83,6 @@ Clauden, adibidez, artefaktu gisa gordetzen da, «Compartir» sakatzen da eta «
 {{captura:chat-compartir.webp|Clauderen partekatzeko leihoa, Solo personas invitadas eta Cualquier persona con el enlace aukerekin|Clauden partekatzea. Lehen aukerarekin, esteka ez da norberaren kontutik kanpo irekitzen.}}
 :::
 
-::: plegado Noiz komeni den hurrengo urratsera pasatzea {#siguiente}
-Txata nahikoa da orri bakarreko jarduera baterako. Hainbat pantailako aplikazio baterako, erosoagoa da [2. urratsa](paso-2.html). Asko hazten bada, edo AA zati batzuk aldatzean beste batzuk hondatzen hasten bada, komeni da AAk ordenagailuko fitxategiekin lan egitea, [3. urratsean](paso-3.html) bezala.
+::: plegado Beste zerbait behar bada {#siguiente}
+Jarduera askotarako, nahikoa da txata. Hainbat pantailatarako, ezer instalatu gabe, [2. urratsa](paso-2.html). Fitxategiak ordenagailuan izateko, edo AA zati batzuk aldatzean beste batzuk hondatzen hasten bada, [3. urratsa](paso-3.html) edo, terminala nahiago bada, [4.a](paso-4.html). Ez da beharrezkoa batetik igarotzea bestera iristeko.
 :::

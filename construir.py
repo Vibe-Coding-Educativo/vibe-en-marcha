@@ -29,11 +29,11 @@ NOMBRE = "Vibe coding en marcha"
 LEMA = "Crear aplicaciones educativas con inteligencia artificial, desde el primer día"
 DATOS = json.loads((RAIZ / "datos/consolas.json").read_text(encoding="utf-8"))
 PASOS = [
-    (1, "Nunca he creado una aplicación", "Se hace una actividad sencilla en un chat de IA. No hay que instalar nada.", "Empezar aquí", "paso-1.html"),
-    (2, "Ya he hecho alguna en el chat y quiero algo más completo", "Se crea una aplicación con varias pantallas, también desde el navegador.", "Ir al paso 2", "paso-2.html"),
-    (3, "Mis aplicaciones crecen y quiero tenerlas en mi ordenador", "Se instala un programa que crea y cambia los archivos.", "Ir al paso 3", "paso-3.html"),
-    (4, "Quiero trabajar con la IA desde la terminal", "Se trabaja con una consola, escribiendo como en un chat.", "Ir al paso 4", "paso-4.html"),
-    (5, "Quiero que la IA trabaje sola y me entregue el resultado", "Se le encarga un trabajo, aprende de lo ya hecho y puede formar un equipo.", "Ir al paso 5", "paso-5.html"),
+    (1, "En el chat", "Nunca he creado una aplicación", "Sin instalar nada. Para una sola página es suficiente.", "Empezar aquí", "paso-1.html"),
+    (2, "En una web", "Quiero varias pantallas sin instalar nada", "Con Google AI Studio u otra parecida.", "Ver cómo", "paso-2.html"),
+    (3, "En el ordenador", "Quiero tener los archivos en mi ordenador", "Con un programa de ventanas y botones, sin terminal.", "Ver cómo", "paso-3.html"),
+    (4, "En la terminal", "Me gusta trabajar con la terminal", "Sirve para lo mismo que el programa del ordenador.", "Ver cómo", "paso-4.html"),
+    (5, "Con agentes", "Quiero que la IA haga sola un trabajo", "Conviene conocer antes la terminal.", "Ver cómo", "paso-5.html"),
 ]
 CHATBOTS = [("Gemini", "https://gemini.google.com/"), ("ChatGPT", "https://chatgpt.com/"), ("Claude", "https://claude.ai/")]
 e = html.escape
@@ -336,23 +336,12 @@ def ideas():
     return '<div class="ideas">' + "".join(map(una, d["ideas"])) + "</div>"
 
 
-MUESTRA = ("ritmo", "balanza", "grupos", "color", "calentamiento")
-
-
-def muestra():
-    """La portada enseña lo que se consigue: el principio de un prompt y la aplicación que salió de él."""
-    todas = {i["id"]: i for i in las_ideas()["ideas"]}
-    op = [todas[k] for k in MUESTRA]
-    frase = lambda i: re.match(r".+?[.!?](?= |$)", i["prompt"]).group(0)
-    minis = "".join(f'<button type="button" aria-pressed="{"true" if n == 0 else "false"}" aria-label="{e(i["titulo"])}" title="{e(i["titulo"])}" data-prompt="{e(frase(i))}" data-app="../aplicaciones/es/{i["id"]}.html">{mini(i)}</button>' for n, i in enumerate(op))
-    grande = mini(op[0], op[0]["titulo"]).replace(' loading="lazy"', "")
-    return (f'<div class="muestra"><p class="globo">{e(frase(op[0]))}</p><a class="obra" target="_blank" rel="noopener" href="../aplicaciones/es/{op[0]["id"]}.html">{grande}'
-            f'<span>{T("Abrir la aplicación")}</span></a><div class="minis" role="group" aria-label="{T("Ver otra aplicación")}">{minis}</div></div>')
-
-
-def grupo():
-    """La comunidad, al pie de todas las páginas: con dudas o con una aplicación hecha, se sigue allí."""
+def grupo(breve=False):
+    """La comunidad, al pie de todas las páginas: con dudas o con una aplicación hecha, se sigue allí. En la portada, en una línea."""
     f = "recursos/vibe-coding-educativo.webp"
+    if breve:
+        return (f'<section class="grupo breve"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><p>{T("Dudas, aplicaciones y novedades, en el grupo de Telegram Vibe Coding Educativo.")}</p>'
+                f'<a class="boton telegram" target="_blank" rel="noopener" href="{GRUPO}">{icono("send")}{T("Entrar en el grupo")}</a></div></section>')
     return (f'<section class="grupo"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><div><h2>{T("El grupo de Telegram")}</h2>'
             f'<p>{T("Vibe Coding Educativo reúne a docentes que crean aplicaciones con IA. En su grupo de Telegram se resuelven dudas, se enseñan aplicaciones y se comentan las novedades. Está abierto a cualquier docente, también sin experiencia.")}</p>'
             f'<p class="botones"><a class="boton telegram" target="_blank" rel="noopener" href="{GRUPO}">{icono("send")}{T("Entrar en el grupo")}</a>'
@@ -482,7 +471,7 @@ def marco(archivo, titulo, contenido, paso=0):
 </div><nav aria-label="{T("Secciones")}"><div class="ancho">{enl}</div></nav></header>
 <main id="contenido">
 {contenido}
-{grupo()}
+{grupo(archivo == "index.html")}
 </main>
 <footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. {T("Contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. {T("Creado con ayuda de IA.")} <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p>{sello()}</div></footer>
 <dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">{T("Ayuda")}</h2><button type="button" class="cerrar" aria-label="{T("Cerrar la ayuda")}">{icono("x")}</button></div><div class="fichas">{ay}</div></dialog>
@@ -494,26 +483,19 @@ def marco(archivo, titulo, contenido, paso=0):
     (RAIZ / IDIOMA / archivo).write_text(pag, encoding="utf-8")
 
 
-SECCIONES = [("ideas", "Ideas", "Doce aplicaciones con su prompt, para probarlas y adaptarlas."), ("sistemas", "Sistemas", "Los programas más usados, comparados."),
-             ("evaluar", "Evaluar", "Si la aplicación es adecuada para el aula y cuánto ha hecho la IA."), ("publicar", "Publicar", "Dónde ponerla para que se abra con un enlace."),
-             ("buenas-practicas", "Buenas prácticas", "Cómo conversar con la IA y otras costumbres útiles."), ("si-algo-falla", "Si algo falla", "Qué decirle a la IA en cada caso.")]
 DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos"}
 
 
 def portada():
-    p = "".join(f'<li class="p{n}"><a href="{u}"><span class="dice"><span class="num">{T("Paso")} {n}</span><b>{T("«")}{e(T(t))}{T("»")}</b></span><span class="parada">{dibujo(f"parada-{n}")}</span><span class="cuenta"><span class="desc">{e(T(d))}</span>'
-                f'<span class="ir">{T(r)}{icono("arrow-right")}</span></span></a></li>' for n, t, d, r, u in PASOS)
-    s = "".join(f'<li><a href="{a}.html">{dibujo(DIBUJOS.get(a, a))}<span><b>{T(t)}</b>{T(d)}</span></a></li>' for a, t, d in SECCIONES)
-    marco("index.html", NOMBRE, f"""<section class="portada"><div class="ancho"><div>
+    una = lambda n, s, t, d, r, u: (f'<li class="p{n}"><a href="{u}"><span class="dice"><span class="num">{T(s)}</span><b>{T("«")}{e(T(t))}{T("»")}</b></span><span class="parada">{dibujo(f"parada-{n}")}</span><span class="cuenta"><span class="desc">{e(T(d))}</span>'
+                f'<span class="ir">{T(r)}{icono("arrow-right")}</span></span></a></li>')
+    marco("index.html", NOMBRE, f"""<section class="portada breve"><div class="ancho"><div>
 <h1>{T("Crear una aplicación educativa hablando con la IA")}</h1>
-<p class="entrada">{T("Para docentes que quieren hacer sus propias actividades interactivas sin saber programar. Se cuenta la idea, se prueba y se habla hasta que sirva.")}</p>
-<p class="botones"><a class="boton" href="paso-1.html">{T("Crear la primera")}{icono("arrow-right")}</a><a class="boton claro" href="ideas.html">{T("Ver las doce ideas")}</a></p></div>
-{muestra()}</div></section>
-<section class="eleccion"><div class="ancho"><h2>{T("Elegir por dónde empezar")}</h2>
-<p class="entrada">{T("La primera vez, por el paso 1. Con alguna aplicación ya hecha, basta con elegir la frase que mejor describa la situación de cada persona.")}</p>
-<p class="atajos">{T("Con una aplicación ya hecha:")} <a href="ideas.html#adaptar">{T("Adaptarla")}</a> <a href="publicar.html#enlace">{T("Compartirla")}</a> <a href="si-algo-falla.html">{T("Arreglar un fallo")}</a></p>
-</div><i class="astro" aria-hidden="true"></i><ol class="camino">{p}</ol></section>
-<section class="ancho momentos"><h2>{T("Para cada momento")}</h2><ul class="secciones">{s}</ul></section>""")
+<p class="entrada">{T("Para docentes, sin saber programar.")}</p>
+<p class="botones"><a class="boton" href="paso-1.html">{T("Crear la primera")}{icono("arrow-right")}</a><a class="boton claro" href="ideas.html">{T("Ver las doce ideas")}</a></p></div></div></section>
+<section class="eleccion"><i class="astro" aria-hidden="true"></i><div class="camino libre">
+<div class="grupo-1"><h2>{T("La primera vez")}</h2><p>{T("Se empieza por aquí.")}</p></div><ul>{una(*PASOS[0])}</ul>
+<div class="grupo-2"><h2>{T("Después, solo si hace falta")}</h2><p>{T("Se elige lo que interese, sin pasar por todo. Para los agentes, conviene conocer antes la terminal.")}</p></div><ul>{"".join(una(*p) for p in PASOS[1:])}</ul></div></section>""")
 
 
 def pagina(a):

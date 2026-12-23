@@ -1,6 +1,6 @@
 paso: 4
 titulo: AI works on the computer
-entrada: For anyone who has already created an app and can install programs on their computer. For a first attempt, it is easier to start at [step 1](paso-1.html).
+entrada: For anyone who prefers working with the terminal and can install programs on their computer. For a first attempt, it is easier to start at [step 1](paso-1.html).
 
 ## Create an app from the console
 

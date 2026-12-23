@@ -1,6 +1,6 @@
 paso: 4
 titulo: A IA traballa no ordenador
-entrada: Para persoas que xa crearon algunha aplicación e poden instalar programas no seu ordenador. A primeira vez é máis doado comezar polo [paso 1](paso-1.html).
+entrada: Para quen prefire traballar co terminal e pode instalar programas no seu ordenador. A primeira vez é máis doado comezar polo [paso 1](paso-1.html).
 
 ## Crear unha aplicación desde a consola
 

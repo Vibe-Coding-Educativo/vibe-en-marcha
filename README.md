@@ -1,6 +1,6 @@
 # Vibe coding en marcha
 
-Guía para que docentes de cualquier país creen su primera aplicación educativa con inteligencia artificial y sigan después hasta donde necesiten. Está organizada en cinco pasos, del chat a la consola, y se puede empezar por cualquiera.
+Guía para que docentes de cualquier país creen su primera aplicación educativa con inteligencia artificial y sigan después hasta donde necesiten. Está organizada en cinco pasos, del chat a la consola, y no hace falta seguirlos todos: el primero es para empezar y los demás se eligen según lo que se necesite.
 
 **Web:** https://vibe-coding-educativo.github.io/vibe-en-marcha/
 

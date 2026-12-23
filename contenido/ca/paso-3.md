@@ -1,6 +1,6 @@
 paso: 3
 titulo: L'aplicació, a l'ordinador
-entrada: Per a persones que ja tenen alguna aplicació i volen guardar-la al seu ordinador i continuar millorant-la. Cal instal·lar un programa, però no es fa servir el terminal.
+entrada: Per tenir les aplicacions a l'ordinador, millorar-les o crear-ne de noves. Cal instal·lar un programa, però no es fa servir el terminal.
 
 ## Treballar amb una carpeta
 
@@ -48,7 +48,7 @@ El programa demana [permís](ayuda:permiso) abans d'executar res a l'ordinador; 
 
 ## Què fer ara
 
-L'aplicació ja és a l'ordinador. Ara es pot [publicar](publicar.html), [crear-ne una altra de zero](#nueva) o, per deixar més feina en mans de la IA, [passar al pas següent](#siguiente).
+L'aplicació ja és a l'ordinador. Ara es pot [publicar](publicar.html), [crear-ne una altra de zero](#nueva) o, per deixar més feina en mans de la IA, [veure altres opcions](#siguiente).
 
 ::: plegado Crear una altra aplicació de zero {#nueva}
 S'obre una carpeta nova i buida, i s'hi enganxa aquest prompt amb el tema i l'edat.
@@ -70,6 +70,6 @@ Si s'ha demanat a la IA que guardi còpies, només cal dir-li: «torna a la vers
 No cal per crear aplicacions. Per veure'l i seguir cada canvi, es pot obrir la mateixa carpeta amb un editor com [Visual Studio Code](https://code.visualstudio.com/).
 :::
 
-::: plegado Quan convé passar al pas següent {#siguiente}
-Per a la majoria de les aplicacions, aquest pas i el 4 serveixen igual. El [pas 4](paso-4.html) interessa a qui prefereix el terminal, treballa en un servidor o vol automatitzar tasques amb ordres. En tots dos passos es pot [crear un agent que treballi sol](paso-5.html).
+::: plegado Si cal alguna cosa més {#siguiente}
+Per a la majoria de les aplicacions, aquest pas és suficient, i el [pas 4](paso-4.html) serveix igual. Interessa a qui prefereix el terminal, treballa en un servidor o vol automatitzar tasques amb ordres. També convé conèixer-lo abans de [crear agents](paso-5.html).
 :::

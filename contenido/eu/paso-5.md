@@ -1,6 +1,8 @@
 paso: 5
 titulo: AAk bere kabuz lan egiten du
-entrada: Dagoeneko [3. urratseko](paso-3.html) programaren bat edo [4. urratseko](paso-4.html) kontsolaren bat erabiltzen dutenentzat. Agenteak sortzea da vibe codingeko teknikarik aurreratuena, eta AArekin hitz eginez egiten da, gainerako guztia bezala.
+entrada: Dagoeneko [terminalarekin](paso-4.html) lan egiten dutenentzat. Agenteak sortzea da vibe codingeko teknikarik aurreratuena, eta AArekin hitz eginez egiten da, gainerako guztia bezala.
+
+Agente soil bat [ordenagailuko programarekin](paso-3.html) ere sor daiteke, baina, oro har, aplikazioa irekita dagoen bitartean bakarrik egiten du lan. Beti bere kabuz arituko den talde baterako, egokiagoa da terminala.
 
 {{etapas}}
 

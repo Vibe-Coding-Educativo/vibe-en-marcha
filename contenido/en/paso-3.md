@@ -1,6 +1,6 @@
 paso: 3
 titulo: An app on the computer
-entrada: For anyone who already has an app and wants to keep it on their computer and continue improving it. A program needs to be installed, but the terminal is not used.
+entrada: For keeping apps on the computer, improving them or creating new ones. A program needs to be installed, but the terminal is not used.
 
 ## Work with a folder
 
@@ -48,7 +48,7 @@ The program asks for [permission](ayuda:permiso) before running anything on the 
 
 ## What to do next
 
-The app is now on the computer. The options are to [publish it](publicar.html), [create another one from scratch](#nueva) or, to let the AI handle more of the work, [move on to the next step](#siguiente).
+The app is now on the computer. The options are to [publish it](publicar.html), [create another one from scratch](#nueva) or, to let the AI handle more of the work, [see other options](#siguiente).
 
 ::: plegado Create another app from scratch {#nueva}
 The prompt is completed with the topic and age, then pasted into the AI tool after a new, empty folder has been opened.
@@ -70,6 +70,6 @@ If the AI was asked to keep copies, a request such as “go back to the version 
 This is not necessary to create apps. To inspect the code and follow every change, the same folder can be opened in an editor such as [Visual Studio Code](https://code.visualstudio.com/).
 :::
 
-::: plegado When to move on to the next step {#siguiente}
-For most apps, this step and step 4 work equally well. [Step 4](paso-4.html) suits anyone who prefers the terminal, works on a server or wants to automate tasks with commands. Either step can be used to [create an agent that works on its own](paso-5.html).
+::: plegado If something more is needed {#siguiente}
+For most apps, this step is enough, and [step 4](paso-4.html) works equally well. It suits anyone who prefers the terminal, works on a server or wants to automate tasks with commands. It is also worth getting familiar with the terminal before [creating agents](paso-5.html).
 :::

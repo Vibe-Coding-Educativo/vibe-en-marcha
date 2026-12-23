@@ -67,7 +67,7 @@ Se se ve o código en lugar da aplicación, a solución está en [Se algo falla]
 
 ## Que facer agora
 
-Cando a aplicación estea ben, pódese [compartir co alumnado](#compartir) ou, se queda curta, [pasar ao paso seguinte](#siguiente).
+Cando a aplicación estea ben, pódese [compartir co alumnado](#compartir) ou, se queda curta, [ver outras opcións](#siguiente).
 
 ::: plegado Comprobar que o contido é correcto
 A IA pode equivocarse nunha resposta ou nunha explicación. Este prompt pídelle unha revisión, que non substitúe a do docente.
@@ -83,6 +83,6 @@ En Claude, por exemplo, gárdase como artefacto, prémese «Compartir» e cámbi
 {{captura:chat-compartir.webp|Ventá de compartir de Claude coas opcións Solo personas invitadas e Cualquier persona con el enlace|Compartir en Claude. Coa primeira opción, a ligazón non se abre fóra da propia conta.}}
 :::
 
-::: plegado Cando convén pasar ao paso seguinte {#siguiente}
-O chat resulta suficiente para unha actividade dunha páxina. Para unha aplicación con varias pantallas é máis cómodo o [paso 2](paso-2.html). Se medra moito, ou a IA comeza a estragar unhas partes ao cambiar outras, convén que traballe cos ficheiros do ordenador, como no [paso 3](paso-3.html).
+::: plegado Se se necesita algo máis {#siguiente}
+Para moitas actividades, o chat é suficiente. Para varias pantallas sen instalar nada, o [paso 2](paso-2.html). Para ter os ficheiros no ordenador, ou se a IA comeza a estragar unhas partes ao cambiar outras, o [paso 3](paso-3.html) ou, se se prefire o terminal, o [4](paso-4.html). Non fai falta pasar por un para chegar a outro.
 :::

@@ -1,6 +1,6 @@
 paso: 3
 titulo: Aplikazioa, ordenagailuan
-entrada: Aplikazioren bat duten eta ordenagailuan gorde eta hobetzen jarraitu nahi duten pertsonentzat. Programa bat instalatu behar da, baina ez da terminala erabiltzen.
+entrada: Aplikazioak ordenagailuan izateko, hobetzeko edo berriak sortzeko. Programa bat instalatu behar da, baina ez da terminala erabiltzen.
 
 ## Karpeta batekin lan egitea
 
@@ -48,7 +48,7 @@ Programak [baimena](ayuda:permiso) eskatzen du ordenagailuan zerbait exekutatu a
 
 ## Zer egin orain
 
-Aplikazioa ordenagailuan dago jada. Orain [argitara daiteke](publicar.html), [beste bat hutsetik sortu](#nueva) edo, lan gehiago AAren esku uzteko, [hurrengo urratsera pasatu](#siguiente).
+Aplikazioa ordenagailuan dago jada. Orain [argitara daiteke](publicar.html), [beste bat hutsetik sortu](#nueva) edo, lan gehiago AAren esku uzteko, [beste aukera batzuk ikusi](#siguiente).
 
 ::: plegado Beste aplikazio bat hutsetik sortzea {#nueva}
 Karpeta berri eta huts bat irekitzen da, eta gaia eta adina zehaztuta itsasten da prompt hau.
@@ -70,6 +70,6 @@ AAri kopiak gordetzeko eskatu bazaio, nahikoa da hau esatea: «itzuli azken alda
 Ez da beharrezkoa aplikazioak sortzeko. Ikusteko eta aldaketa bakoitzari jarraitzeko, karpeta bera ireki daiteke [Visual Studio Code](https://code.visualstudio.com/) bezalako editore batekin.
 :::
 
-::: plegado Noiz komeni den hurrengo urratsera pasatzea {#siguiente}
-Aplikazio gehienetarako, urrats honek eta 4.ak berdin balio dute. [4. urratsa](paso-4.html) interesgarria da terminala nahiago duenarentzat, zerbitzari batean lan egiten duenarentzat edo zereginak aginduen bidez automatizatu nahi dituenarentzat. Bi urratsetako edozeinekin [bere kabuz lan egiten duen agente bat sor daiteke](paso-5.html).
+::: plegado Beste zerbait behar bada {#siguiente}
+Aplikazio gehienetarako, urrats hau nahikoa da, eta [4. urratsak](paso-4.html) berdin balio du. Interesgarria da terminala nahiago duenarentzat, zerbitzari batean lan egiten duenarentzat edo zereginak aginduen bidez automatizatu nahi dituenarentzat. Komeni da, halaber, [agenteak sortu](paso-5.html) aurretik ezagutzea.
 :::

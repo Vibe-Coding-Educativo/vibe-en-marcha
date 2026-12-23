@@ -1,6 +1,6 @@
 paso: 2
 titulo: Una aplicación con varias pantallas
-entrada: Para personas que ya han creado alguna página en el chat y quieren algo más completo. Tampoco hay que instalar nada.
+entrada: Para crear una aplicación con varias pantallas desde el navegador, sin instalar nada.
 
 ## Crear la aplicación
 
@@ -38,7 +38,7 @@ La aplicación tarda unos minutos en aparecer. Hay que recorrerla entera, como l
 
 ## Qué hacer ahora
 
-Con la aplicación ya probada, se puede [compartir o publicar](publicar.html), [guardar una copia](#guardar) o, si crece mucho, [pasar al paso siguiente](#siguiente).
+Con la aplicación ya probada, se puede [compartir o publicar](publicar.html), [guardar una copia](#guardar) o, si crece mucho, [ver otras opciones](#siguiente).
 
 ::: plegado Guardar una copia {#guardar}
 La aplicación queda en la cuenta de la plataforma. Google AI Studio permite descargar el código en un archivo ZIP o llevarlo a [GitHub](ayuda:github). Conviene hacerlo al terminar, para no depender de que la web siga funcionando igual. El ZIP contiene el proyecto, que no se abre con doble clic: para utilizarlo fuera hay que [prepararlo antes](si-algo-falla.html#estatica).
@@ -48,6 +48,6 @@ La aplicación queda en la cuenta de la plataforma. Google AI Studio permite des
 Para utilizar Google AI Studio hay que tener 18 años. Fuera del Espacio Económico Europeo, Suiza y el Reino Unido, Google puede utilizar lo que se escribe en el plan gratuito para mejorar sus productos. En ningún caso se deben incluir nombres, notas ni ningún otro dato del alumnado, ni en el prompt ni en la aplicación.
 :::
 
-::: plegado Cuándo conviene pasar al paso siguiente {#siguiente}
-Cuando se quiere trabajar con los archivos en el propio ordenador, mantener varias aplicaciones o no depender de una web. Se explica en el [paso 3](paso-3.html).
+::: plegado Si se necesita algo más {#siguiente}
+Para trabajar con los archivos en el propio ordenador, mantener varias aplicaciones o no depender de una web, el [paso 3](paso-3.html) o, si se prefiere la terminal, el [4](paso-4.html). Si no se necesita nada de esto, se puede seguir aquí.
 :::

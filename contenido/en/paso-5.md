@@ -1,6 +1,8 @@
 paso: 5
 titulo: AI works on its own
-entrada: For anyone already using a program from [step 3](paso-3.html) or a console from [step 4](paso-4.html). Creating agents is the most advanced vibe coding technique, and it starts with a conversation with the AI, just like any other task.
+entrada: For anyone who already works with the [terminal](paso-4.html). Creating agents is the most advanced vibe coding technique. Like everything else, it is done by talking to the AI.
+
+A simple agent can also be created with the [program on the computer](paso-3.html), but it generally works only while the app is open. For a team that always runs on its own, the terminal is a better choice.
 
 {{etapas}}
 

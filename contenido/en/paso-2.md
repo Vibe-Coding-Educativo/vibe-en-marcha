@@ -1,6 +1,6 @@
 paso: 2
 titulo: A multi-screen app
-entrada: For anyone who has already created a page in a chat and wants something more complete. Still no installation required.
+entrada: For creating an app with several screens from the browser, with nothing to install.
 
 ## Create the app
 
@@ -38,7 +38,7 @@ The app takes a few minutes to appear. It should be tested just as students woul
 
 ## What to do next
 
-Once the app has been tested, the options are to [share or publish it](publicar.html), [save a copy](#guardar) or, if it grows large, [move on to the next step](#siguiente).
+Once the app has been tested, the options are to [share or publish it](publicar.html), [save a copy](#guardar) or, if it grows large, [see other options](#siguiente).
 
 ::: plegado Save a copy {#guardar}
 The app stays in the platform account. Google AI Studio lets users download the code as a ZIP file or export it to [GitHub](ayuda:github). It is worth doing this when finished, so the work does not depend on the website staying the same. The ZIP contains the project, which will not run with a double click. To use it elsewhere, it is necessary to [prepare it first](si-algo-falla.html#estatica).
@@ -48,6 +48,6 @@ The app stays in the platform account. Google AI Studio lets users download the 
 Google AI Studio requires users to be at least 18 years old. Outside the European Economic Area, Switzerland and the United Kingdom, Google may use what is entered on the free plan to improve its products. Under no circumstances should names, grades or any other student data be included, either in the prompt or in the app.
 :::
 
-::: plegado When to move on to the next step {#siguiente}
-This is useful when working with local files, maintaining several apps or avoiding dependence on a website. This is covered in [step 3](paso-3.html).
+::: plegado If something more is needed {#siguiente}
+To work with files on the computer, maintain several apps or avoid depending on a website, there is [step 3](paso-3.html) or, for those who prefer the terminal, [step 4](paso-4.html). If none of this is needed, it is fine to stay here.
 :::

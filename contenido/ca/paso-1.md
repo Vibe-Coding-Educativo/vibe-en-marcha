@@ -67,7 +67,7 @@ Si es veu el codi en lloc de l'aplicació, la solució és a [Si alguna cosa fal
 
 ## Què fer ara
 
-Quan l'aplicació estigui bé, es pot [compartir amb l'alumnat](#compartir) o, si queda curta, [passar al pas següent](#siguiente).
+Quan l'aplicació estigui bé, es pot [compartir amb l'alumnat](#compartir) o, si queda curta, [veure altres opcions](#siguiente).
 
 ::: plegado Comprovar que el contingut és correcte
 La IA es pot equivocar en una resposta o en una explicació. Aquest prompt li demana una revisió, que no substitueix la del docent.
@@ -83,6 +83,6 @@ A Claude, per exemple, es desa com a artefacte, es prem «Compartir» i es canvi
 {{captura:chat-compartir.webp|Finestra de compartir de Claude amb les opcions Solo personas invitadas i Cualquier persona con el enlace|Compartir a Claude. Amb la primera opció, l'enllaç no s'obre fora del compte propi.}}
 :::
 
-::: plegado Quan convé passar al pas següent {#siguiente}
-El xat resulta suficient per a una activitat d'una pàgina. Per a una aplicació amb diverses pantalles és més còmode el [pas 2](paso-2.html). Si creix molt, o la IA comença a espatllar unes parts en canviar-ne d'altres, convé que treballi amb els fitxers de l'ordinador, com al [pas 3](paso-3.html).
+::: plegado Si cal alguna cosa més {#siguiente}
+Per a moltes activitats, el xat és suficient. Per a diverses pantalles sense instal·lar res, el [pas 2](paso-2.html). Per tenir els fitxers a l'ordinador, o si la IA comença a espatllar unes parts en canviar-ne d'altres, el [pas 3](paso-3.html) o, si es prefereix el terminal, el [4](paso-4.html). No cal passar per un per arribar a un altre.
 :::

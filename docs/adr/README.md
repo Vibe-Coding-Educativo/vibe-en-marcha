@@ -10,3 +10,4 @@
 | [6](0006-version-y-novedades-a-la-vista.md) | Versión y novedades a la vista | aceptado |
 | [7](0007-los-agentes-son-el-paso-5.md) | Los agentes son el paso 5 | aceptado |
 | [8](0008-el-dialogo-antes-que-los-prompts.md) | El diálogo, antes que los prompts | aceptado |
+| [9](0009-los-pasos-se-eligen.md) | Los pasos se eligen; solo el primero es para empezar | aceptado |
