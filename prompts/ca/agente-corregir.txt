@@ -1,0 +1,1 @@
+Hi ha una cosa que no em va bé: {correccion}. Corregeix-ho, explica'm per què ha sortit així i anota-ho perquè no es repeteixi la pròxima vegada.

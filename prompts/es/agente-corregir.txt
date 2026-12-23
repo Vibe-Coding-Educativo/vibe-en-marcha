@@ -1,0 +1,1 @@
+Hay algo que no me sirve: {correccion}. Corrígelo, explícame por qué ha salido así y apúntalo para que no se repita la próxima vez.

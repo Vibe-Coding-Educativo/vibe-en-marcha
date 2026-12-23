@@ -1,44 +1,40 @@
 paso: 5
 titulo: Build a team
-entrada: A team of agents, each with a specific job, can handle a long task better than a single agent. It helps to have [a working agent](paso-5.html) first.
+entrada: When one agent is no longer enough, the work can be shared among several. The team grows gradually as gaps become apparent.
 
 {{etapas}}
 
-## Start with two agents: one does the work, the other reviews it {#dos}
+## Each problem shows what to add {#crecer}
 
-People tend to accept their own work as correct, and AI does the same. A second agent that has not seen how the work was done may catch mistakes the first one missed.
+A newsroom of agents writes the [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) every night. It started with seven agents and grew to 18 in seven weeks. These are some of the problems that prompted it to grow.
 
-{{prompt:agente-equipo}}
+- **An illustration had black blotches and nobody had checked it.** The newsroom added [an agent to review illustrations](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0005-revision-de-dibujos.md), along with a program to check colours and labels.
+- **Nobody checked compliance with the style guide**, because the fact checker already had enough to do. The newsroom added [a copy editor](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0083-revision-de-estilo-cada-noche-con-programa-y-con-corrector.md).
+- **A failure could mean missing an issue.** The newsroom prepared [backup articles](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0021-ningun-dia-sin-numero.md).
+- **Overnight failures had to wait for someone to fix them.** The newsroom added [an agent to handle repairs](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0087-un-agente-reparador-para-cualquier-fallo.md).
 
-Adding a deliberate error matters. A reviewer that never finds anything may be skipping the checks.
+The same rule applies to any task. Once a problem becomes apparent, decide whether it calls for another agent, a program that works without AI or a change to the instructions.
 
-## How to divide the work {#reparto}
-
-- **One job per agent.** If the job takes two sentences to describe, it probably needs two agents.
-- **Pass work along in files.** Each agent saves its result in the folder for the next one to read.
-- **Use a separate reviewer.** The reviewer goes back to the sources and flags problems. The agent that did the work fixes them.
-- **Set a maximum number of rounds.** Without a limit, agents can spend hours going back and forth over one detail.
-- **Match the model to the task.** Fast models work well for sorting and classifying. More capable models suit writing and reviewing.
-- **Use AI where it is needed.** Counting, copying or checking a date is better handled by a program that the AI can write.
-- **Keep decisions about publishing and changes to the rules with a person.**
-
-## A full team: the newsroom of a daily publication {#diario}
-
-A newsroom of 18 agents writes the [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) every night. Each has a specific job, and all work is reviewed independently. An article goes through these stages:
+An article now goes through these stages.
 
 {{info:equipo}}
 
-Three practices from that newsroom apply to any team:
+## Start with a separate reviewer {#dos}
 
-- **Anything that fails review is left out.** The rest is published as usual.
-- **Some work is prepared in advance** in case the whole process fails.
-- **A person oversees the process and takes responsibility** for what is published.
+A second agent reviews the work by going back to the original sources and checking the claims independently.
 
-## Design a team {#propio}
+{{formulario:agente-equipo}}
 
-This prompt asks for a plan before anything is created. Two or three agents are usually enough to start. Another can be added when it becomes clear what is missing.
+In the test, the AI marked a working link as broken. The reviewing agent was unaware of the error, opened the original page and caught it.
 
-{{formulario:agente-plan}}
+## What to agree with the AI {#reparto}
+
+- **What happens when something fails review.** At the newspaper, a claim that cannot be confirmed is removed, and an unclear illustration is sent back.
+- **How many times work can be sent back** so it does not get stuck going round in circles.
+- **What a program can do without AI.** Counting, measuring, checking links and publishing can all be done without an agent.
+- **Which model each agent uses.** When this guide is updated, a lightweight model filters changes, another makes corrections and the most capable model checks the result.
+- **How much usage the team can consume.** Each new agent uses more of the allowance, so it is worth [measuring usage](agentes-cuidados.html#credito).
+- **Which decisions always belong to a person.** These include what gets published and what changes the rules.
 
 ## What to do next
 

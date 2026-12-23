@@ -1,44 +1,40 @@
 paso: 5
 titulo: Formar un equipo
-entrada: Varios agentes, cada uno con un oficio, hacen mejor un trabajo largo que uno solo. Conviene tener antes [un agente que funcione](paso-5.html).
+entrada: Cuando un agente se queda corto, el trabajo se reparte entre varios. El equipo crece poco a poco, a medida que se ve qué falta.
 
 {{etapas}}
 
-## Empezar por dos: uno hace y otro revisa {#dos}
+## Cada problema indica qué añadir {#crecer}
 
-Quien ha hecho un trabajo tiende a darlo por bueno, y a la IA le pasa lo mismo. Un segundo agente, que no sabe cómo se hizo, puede ver fallos que al primero se le pasan.
+El [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) lo escribe cada noche una redacción de agentes. Empezó con siete y, siete semanas después, tiene 18. Estos son algunos de los problemas que la hicieron crecer:
 
-{{prompt:agente-equipo}}
+- **Un dibujo salió con manchas negras y nadie lo había mirado.** Se añadió [un agente que revisa los dibujos](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0005-revision-de-dibujos.md), además de un programa que comprueba los colores y los rótulos.
+- **Nadie vigilaba las normas de estilo**, porque quien revisaba los datos ya tenía bastante. Se añadió [un corrector](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0083-revision-de-estilo-cada-noche-con-programa-y-con-corrector.md).
+- **Un fallo podía dejar un día sin diario.** Se prepararon [artículos de reserva](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0021-ningun-dia-sin-numero.md).
+- **Los fallos de madrugada esperaban a que alguien los arreglara.** Se añadió [un agente que los repara](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0087-un-agente-reparador-para-cualquier-fallo.md).
 
-El fallo puesto a propósito es importante: un revisor que nunca encuentra nada puede no estar revisando.
+La regla vale para cualquier trabajo: primero se ve el problema y después se decide si lo resuelve otro agente, un programa sin IA o un cambio en las instrucciones.
 
-## Cómo se reparte el trabajo {#reparto}
-
-- **Un oficio por agente.** Si para explicar lo que hace se necesitan dos frases, probablemente son dos agentes.
-- **Se pasan archivos, no conversaciones.** Cada uno deja su resultado en la carpeta y el siguiente lo lee.
-- **Nadie revisa su propio trabajo.** El que revisa vuelve a las fuentes y señala; el que lo hizo corrige.
-- **Un número máximo de vueltas.** Sin ese límite, pueden pasar horas discutiendo un detalle.
-- **Cada tarea, con el modelo que necesita.** Los rápidos sirven para ordenar y clasificar; los más capaces, para escribir y revisar.
-- **La IA, solo donde hace falta.** Contar, copiar o comprobar una fecha lo hace mejor un programa, que la propia IA puede escribir.
-- **La persona decide** lo que se publica y lo que cambia las normas.
-
-## Un equipo completo: la redacción de un diario {#diario}
-
-El [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) lo escribe cada noche una redacción de 18 agentes. Cada uno tiene su oficio y ninguno revisa su propio trabajo. Este es el recorrido de un artículo:
+Este es hoy el recorrido de un artículo:
 
 {{info:equipo}}
 
-Tres decisiones de ese equipo sirven para cualquier otro:
+## Empezar por quien revisa {#dos}
 
-- **Si algo no supera la revisión, se queda fuera** y el resto sale igual.
-- **Hay trabajo hecho de antemano** para el día en que falle todo.
-- **Una persona supervisa y responde** de lo que se publica.
+El agente que revisa no es el que ha hecho el trabajo, y vuelve a las fuentes en lugar de fiarse de lo escrito.
 
-## Diseñar un equipo propio {#propio}
+{{formulario:agente-equipo}}
 
-Este prompt pide el plan antes de crear nada. Lo normal es empezar con dos o tres agentes y añadir otro solo cuando se vea qué falta.
+Al probarlo, la IA puso como roto un enlace que funcionaba. El agente que revisaba, sin saberlo, abrió la página original y encontró el error.
 
-{{formulario:agente-plan}}
+## Qué conviene acordar con la IA {#reparto}
+
+- **Qué ocurre con lo que no supera la revisión.** En el diario, un dato que no se puede confirmar se quita, y un dibujo que no se entiende se devuelve.
+- **Cuántas veces puede volver atrás** un trabajo, para que no se quede dando vueltas.
+- **Qué parte puede hacer un programa sin IA.** Contar, medir, comprobar enlaces y publicar no necesitan un agente.
+- **Qué modelo utiliza cada uno.** En el mantenimiento de esta guía, uno ligero filtra los cambios, otro los corrige y el más capaz comprueba.
+- **Cuánto puede gastar.** Cada agente que se añade gasta más: conviene [medirlo](agentes-cuidados.html#credito).
+- **Qué decide siempre la persona**: lo que se publica y lo que cambia las normas.
 
 ## Qué hacer ahora
 

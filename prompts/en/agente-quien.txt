@@ -1,0 +1,1 @@
+Which agents are involved in this task? Tell me what each one does, which model it uses, what a program handles without AI and which decisions are mine.

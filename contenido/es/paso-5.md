@@ -1,47 +1,51 @@
 paso: 5
 titulo: La IA trabaja sola
-entrada: Para personas que ya utilizan un programa del [paso 3](paso-3.html) o una consola del [paso 4](paso-4.html). Crear agentes es la técnica más avanzada del vibe coding, y se le pide a la IA igual que lo demás.
+entrada: Para personas que ya utilizan un programa del [paso 3](paso-3.html) o una consola del [paso 4](paso-4.html). Crear agentes es la técnica más avanzada del vibe coding, y se hace hablando con la IA, como todo lo demás.
 
 {{etapas}}
 
-## Crear el primer agente
+## Pedir un trabajo que se haga solo
 
-Hasta aquí, la IA hace una tarea cuando se le pide. Un [agente](ayuda:agente) tiene un trabajo: lo empieza a su hora, lo comprueba y deja el resultado. Funciona en el propio ordenador, sin servidor ni claves.
+No hay que saber cómo se monta un [agente](ayuda:agente), ni siquiera pedirlo con ese nombre. Se cuenta qué se quiere conseguir, y la IA propone cómo hacerlo y lo prepara.
 
-{{info:agente}}
+{{info:conversacion}}
 
-::: paso
-### Elegir un trabajo que se repita
-
-El primero, pequeño y fácil de comprobar. No debe utilizar datos del alumnado. En [Ideas de agentes](#ideas) hay más.
-:::
-
-::: paso
-### Abrir una carpeta nueva
-
-Se crea una carpeta para el agente, por ejemplo «mi-agente», y se copian dentro los archivos con los que va a trabajar. Después se abre con el programa de escritorio o con la consola.
-:::
+Los prompts de esta página se han probado seguidos, en una misma conversación con Codex, con dos materiales que tenían dos enlaces rotos puestos a propósito.
 
 ::: paso {#pedir}
-### Pedir el agente
+### Contar qué se quiere conseguir
+
+Se escribe en una conversación nueva. Si el programa pide una carpeta, se elige la que contiene los materiales.
 
 {{formulario:agente-crear}}
 
-La IA pregunta lo que le falta saber. Con las respuestas escribe las instrucciones del agente y hace una primera prueba.
-
-{{captura:agente-informe.webp|Informe del agente: dos enlaces no funcionan, el material en que está cada uno y qué hacer|Informe real de un agente creado con este prompt en Codex. Encontró los dos enlaces rotos que se habían puesto para probarlo.}}
+En la prueba, la IA contestó con una propuesta corta, tres preguntas y la advertencia de que el ordenador tenía que estar encendido. Es el momento de preguntar dudas y de cambiar lo que no convenza.
 :::
 
 ::: paso
-### Comprobar el resultado
+### Pedir una prueba
 
-Se compara con lo que se habría hecho a mano. Si algo no está bien, se le explica y se le pide que lo corrija también en sus instrucciones, para que no vuelva a pasar.
+Cuando la propuesta convence, la IA hace el trabajo una vez.
+
+{{prompt:agente-prueba}}
+
+En la prueba creó por su cuenta una carpeta con un programa, sus instrucciones y un informe, y encontró los dos enlaces rotos.
+:::
+
+::: paso {#corregir}
+### Decir qué no sirve, y por qué
+
+{{formulario:agente-corregir}}
+
+La IA puso los enlaces rotos al principio, resumió los demás en una línea y apuntó ese criterio para los informes siguientes. Se repite hasta que el resultado se pueda utilizar.
+
+{{captura:agente-informe.webp|Informe breve: primero los dos enlaces rotos, con el material en que está cada uno, y al final el recuento|El informe de la prueba, después de la corrección.}}
 :::
 
 ::: paso {#programar}
-### Ponerle un horario
+### Dejarlo funcionando solo
 
-Cuando el resultado es bueno dos o tres veces seguidas, puede empezar solo.
+El horario se pone al final, cuando el trabajo ya sale bien.
 
 {{prompt:agente-programar}}
 
@@ -49,23 +53,47 @@ Cuando el resultado es bueno dos o tres veces seguidas, puede empezar solo.
 
 {{programar}}
 
-El ordenador tiene que estar encendido a esa hora. Las consolas no siempre tienen horario propio; en ese caso, la IA utiliza el del sistema operativo.
+El ordenador tiene que estar encendido a esa hora. Las consolas no siempre tienen horario propio; en ese caso, la IA puede utilizar el del sistema operativo.
 :::
+
+## Qué ha creado la IA {#dentro}
+
+Según el trabajo, la IA prepara todas o algunas de estas piezas. No es necesario tocarlas, pero conviene saber que existen.
+
+{{info:agente}}
+
+Siempre se le puede preguntar:
+
+{{prompt:agente-quien}}
+
+## Reglas para cualquier trabajo {#reglas}
+
+- **Contar el resultado que se quiere**, y dejar que la IA proponga cómo conseguirlo.
+- **Hablar antes de hacer.** Una propuesta se cambia con un mensaje.
+- **Ver una prueba antes de aprobar.**
+- **Corregir con el motivo**, para que sirva también la próxima vez.
+- **Automatizar solo lo que ya sale bien.**
+- **Partir de lo que ya se ha hecho.** [Los trabajos anteriores son el modelo](agentes-memoria.html#modelo) de los nuevos.
+- **Añadir agentes cuando algo falla**, no antes. [Cada problema indica qué falta](agentes-equipo.html#crecer).
+- **Controlar el crédito.** Un agente puede [gastar el que necesitan los demás](agentes-cuidados.html#credito).
+- **Decidir siempre** qué se publica, qué se borra y qué datos se utilizan.
+
+## Trabajos que ya se hacen así {#ideas}
+
+Todos funcionan hoy en el [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) o en esta guía, con agentes o con programas que ha escrito la IA:
+
+- **Revisar los enlaces** de lo publicado y avisar de los que han dejado de existir.
+- **Comprobar que los datos siguen siendo ciertos**, abriendo la página oficial de cada uno.
+- **Leer cada documento nuevo** de una biblioteca y explicar en un artículo qué contiene.
+- **Traducir** a otras lenguas lo que se publica.
+- **Probar los prompts** de esta guía una vez al mes y comprobar que las aplicaciones que salen funcionan.
+
+Corregir o calificar al alumnado queda fuera: exige darle sus datos y es una decisión de la persona.
 
 ## Qué hacer ahora
 
-El agente ya trabaja solo. El siguiente paso es [darle memoria](agentes-memoria.html), para que aprenda de lo que se le corrige, y después [formar un equipo](agentes-equipo.html).
-
-## Ideas de agentes {#ideas}
-
-- **Revisar enlaces**: abre los de los materiales y avisa de los que ya no funcionan.
-- **Probar aplicaciones publicadas**: las utiliza como el alumnado y describe los fallos.
-- **Preparar una actividad cada semana**: la crea a partir de la programación y la deja lista para revisar.
-- **Seguir las novedades de una materia**: busca en las páginas que se le indican y las resume con su enlace.
-- **Mantener una colección**: ordena los recursos de una carpeta y propone qué actualizar.
-
-Preparar el trabajo, sí; corregir o calificar al alumnado, no: exige darle sus datos y es una decisión de la persona.
+El trabajo ya se hace solo. Lo siguiente es [que aprenda de lo ya hecho](agentes-memoria.html).
 
 ::: plegado Qué diferencia hay con un chatbot o un bot
-Un chatbot contesta cuando se le escribe. Un bot es un programa que responde en otro sitio, como Telegram, y puede llevar IA o no. Un agente recibe un objetivo, decide los pasos, utiliza archivos y programas, y comprueba lo que ha hecho. El programa del paso 3 o 4 ya es un agente general; aquí se le da un oficio propio.
+Un chatbot contesta cuando se le escribe. Un bot es un programa que responde en otro sitio, como Telegram, y puede llevar IA o no. Un agente recibe un objetivo, decide los pasos, utiliza archivos y programas, y comprueba lo que ha hecho. El programa del paso 3 o 4 ya es un agente general; aquí se le encarga un trabajo propio.
 :::

@@ -1,44 +1,40 @@
 paso: 5
 titulo: Formar un equip
-entrada: Diversos agents, cadascun amb el seu ofici, resolen millor una feina llarga que un de sol. Convé tenir abans [un agent que funcioni](paso-5.html).
+entrada: Quan amb un sol agent no n'hi ha prou, es reparteix la feina entre diversos agents. L'equip creix de mica en mica, a mesura que es veu què falta.
 
 {{etapas}}
 
-## Començar per dos: un fa la feina i l'altre la revisa {#dos}
+## Cada problema indica què cal afegir {#crecer}
 
-Qui ha fet una feina tendeix a donar-la per bona, i a la IA li passa el mateix. Un segon agent, que no sap com s'ha fet, pot detectar errors que al primer li passen per alt.
+Cada nit, una redacció d'agents escriu el [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html). Va començar amb set agents i, set setmanes després, en té 18. Aquests són alguns dels problemes que la van fer créixer:
 
-{{prompt:agente-equipo}}
+- **Un dibuix va sortir amb taques negres i ningú no se l'havia mirat.** Es va afegir [un agent que revisa els dibuixos](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0005-revision-de-dibujos.md), a més d'un programa que comprova els colors i els rètols.
+- **Ningú no vetllava pel compliment de les normes d'estil**, perquè qui revisava les dades ja tenia prou feina. Es va afegir [un corrector](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0083-revision-de-estilo-cada-noche-con-programa-y-con-corrector.md).
+- **Una fallada podia deixar un dia sense diari.** Es van preparar [articles de reserva](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0021-ningun-dia-sin-numero.md).
+- **Les incidències de matinada quedaven pendents fins que algú les resolia.** Es va afegir [un agent que les resol](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0087-un-agente-reparador-para-cualquier-fallo.md).
 
-L'error introduït expressament és important: si l'agent revisor no troba mai res, pot ser que no estigui revisant la feina.
+La regla serveix per a qualsevol feina: primer es detecta el problema i després es decideix si el pot resoldre un altre agent, un programa sense IA o un canvi en les instruccions.
 
-## Com es reparteix la feina {#reparto}
-
-- **Un ofici per agent.** Si calen dues frases per explicar què fa, probablement calen dos agents.
-- **Es passen fitxers.** Cadascun deixa el resultat a la carpeta i el següent el llegeix. No cal compartir les converses.
-- **Cadascú revisa la feina d'un altre.** Qui revisa torna a les fonts i assenyala els errors; qui ha fet la feina els corregeix.
-- **Un màxim de rondes.** Sense aquest límit, poden passar hores discutint un detall.
-- **Un model adequat a cada tasca.** Els ràpids serveixen per ordenar i classificar; els més capaços, per escriure i revisar.
-- **La IA, només quan cal.** Comptar, copiar o comprovar una data ho fa millor un programa, que la mateixa IA pot escriure.
-- **La persona decideix** què es publica i quins canvis es fan a les normes.
-
-## Un equip complet: la redacció d'un diari {#diario}
-
-Cada nit, una redacció de 18 agents escriu el [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html). Cadascun té el seu ofici i cap no revisa la seva pròpia feina. Aquest és el recorregut d'un article:
+Aquest és el recorregut que segueix avui un article:
 
 {{info:equipo}}
 
-Tres decisions d'aquest equip poden servir a qualsevol altre:
+## Començar per qui revisa {#dos}
 
-- **Si alguna cosa no supera la revisió, queda fora** i la resta es publica igualment.
-- **Hi ha feina feta per endavant** per al dia que tot falli.
-- **Una persona supervisa el que es publica i se'n fa responsable.**
+La revisió la fa un altre agent, que torna a les fonts en comptes de refiar-se del que s'ha escrit.
 
-## Dissenyar un equip propi {#propio}
+{{formulario:agente-equipo}}
 
-Aquest prompt demana el pla abans de crear res. Se sol començar amb dos o tres agents i afegir-ne un altre només quan es veu què falta.
+A la prova, la IA va marcar com a trencat un enllaç que funcionava. L'agent que revisava, sense saber-ho, va obrir la pàgina original i va trobar l'error.
 
-{{formulario:agente-plan}}
+## Què convé acordar amb la IA {#reparto}
+
+- **Què es fa amb el que no supera la revisió.** Al diari, si una dada no es pot confirmar, es treu, i si un dibuix no s'entén, es retorna.
+- **Quantes vegades es pot retornar una feina**, per evitar que entri en un bucle.
+- **Quina part pot fer un programa sense IA.** Per comptar, prendre mesures, comprovar enllaços i publicar no cal cap agent.
+- **Quin model fa servir cadascú.** Per mantenir aquesta guia al dia, un model lleuger filtra els canvis, un altre els corregeix i el més capaç els comprova.
+- **Quant es pot gastar.** Cada agent que s'afegeix fa augmentar el consum: convé [mesurar-lo](agentes-cuidados.html#credito).
+- **Què decideix sempre la persona**: què es publica i quins canvis es fan a les normes.
 
 ## Què fer ara
 

@@ -1,47 +1,51 @@
 paso: 5
 titulo: AAk bere kabuz lan egiten du
-entrada: Dagoeneko [3. urratseko](paso-3.html) programaren bat edo [4. urratseko](paso-4.html) kontsolaren bat erabiltzen dutenentzat. Agenteak sortzea da vibe codingeko teknikarik aurreratuena, eta AAri eskatzen zaio, gainerako guztia bezala.
+entrada: Dagoeneko [3. urratseko](paso-3.html) programaren bat edo [4. urratseko](paso-4.html) kontsolaren bat erabiltzen dutenentzat. Agenteak sortzea da vibe codingeko teknikarik aurreratuena, eta AArekin hitz eginez egiten da, gainerako guztia bezala.
 
 {{etapas}}
 
-## Lehen agentea sortzea
+## Lan bat bere kabuz egiteko eskatzea
 
-Orain arte, AAk eskatzen zaionean egiten du zeregin bat. [Agente](ayuda:agente) batek lan bat du esleituta: dagokion orduan hasten da, egindakoa egiaztatzen du eta emaitza karpetan uzten du. Norberaren ordenagailuan funtzionatzen du, zerbitzaririk eta gakorik gabe.
+Ez da jakin behar [agente](ayuda:agente) bat nola sortzen den, eta ez da izen hori erabili beharrik ere. Zer lortu nahi den azaltzen da, eta AAk nola egin proposatu eta prestatu egiten du.
 
-{{info:agente}}
+{{info:conversacion}}
 
-::: paso
-### Errepikatzen den lan bat aukeratzea
-
-Lehen lanak txikia eta egiaztatzeko erraza izan behar du. Ez du ikasleen daturik erabili behar. Adibide gehiago daude [Agenteentzako ideiak](#ideas) atalean.
-:::
-
-::: paso
-### Karpeta berri bat irekitzea
-
-Agentearentzako karpeta bat sortzen da, adibidez «nire-agentea», eta barruan kopiatzen dira lanean erabiliko dituen fitxategiak. Ondoren, mahaigaineko programarekin edo kontsolarekin irekitzen da karpeta.
-:::
+Orri honetako promptak bata bestearen atzetik probatu dira Codexekin, elkarrizketa berean, nahita hautsitako bi esteka zituzten bi material erabiliz.
 
 ::: paso {#pedir}
-### Agentea sortzeko eskatzea
+### Zer lortu nahi den azaltzea
+
+Elkarrizketa berri batean idazten da. Programak karpeta bat aukeratzeko eskatzen badu, materialak dauden karpeta aukeratzen da.
 
 {{formulario:agente-crear}}
 
-AAk falta zaion informazioa eskatzen du. Erantzunak jasotakoan, agentearen argibideak idatzi eta lehen proba egiten du.
-
-{{captura:agente-informe.webp|Agentearen txostena: huts egiten duten bi estekak, bakoitza zein materialetan dagoen eta zer egin|Codexen prompt honekin sortutako agente baten benetako txostena. Proba egiteko jarritako bi esteka hautsiak aurkitu zituen.}}
+Proban, AAk proposamen labur bat eta hiru galdera egin zituen, eta ordenagailuak piztuta egon behar zuela ohartarazi zuen. Orduan argi daitezke zalantzak eta egoki iruditzen ez dena aldatu.
 :::
 
 ::: paso
-### Emaitza egiaztatzea
+### Proba bat eskatzea
 
-Eskuz egindako lanak zer emaitza emango lukeen aztertzen da, eta agentearen emaitzarekin alderatzen da. Zerbait gaizki badago, agenteari azaldu eta bere argibideetan ere zuzentzeko eskatzen zaio, berriro gerta ez dadin.
+Proposamena egokia iruditzen denean, AAk behin egiten du lana.
+
+{{prompt:agente-prueba}}
+
+Proban, bere kabuz sortu zuen karpeta bat, programa, haren argibideak eta txostena gordetzeko, eta hautsitako bi estekak aurkitu zituen.
+:::
+
+::: paso {#corregir}
+### Zer ez den baliagarria eta zergatik esatea
+
+{{formulario:agente-corregir}}
+
+AAk hautsitako estekak hasieran jarri zituen, gainerakoak lerro batean laburbildu zituen eta irizpide hori hurrengo txostenetarako jaso zuen. Emaitza erabiltzeko modukoa izan arte errepikatzen da.
+
+{{captura:agente-informe.webp|Txosten laburra: hasieran hautsitako bi estekak eta bakoitza zein materialetan dagoen, eta amaieran esteka kopurua|Probako txostena, zuzenketaren ondoren.}}
 :::
 
 ::: paso {#programar}
-### Ordutegia ezartzea
+### Bere kabuz lanean uztea
 
-Bizpahiru aldiz jarraian emaitza ona eman duenean, bere kabuz has daiteke.
+Ordutegia amaieran ezartzen da, lana ondo ateratzen denean.
 
 {{prompt:agente-programar}}
 
@@ -49,22 +53,46 @@ Bizpahiru aldiz jarraian emaitza ona eman duenean, bere kabuz has daiteke.
 
 {{programar}}
 
-Ordenagailuak piztuta egon behar du ordu horretan. Kontsolek ez dute beti zereginak programatzeko aukerarik; halakoetan, AAk sistema eragilearena erabiltzen du.
+Ordenagailuak piztuta egon behar du ordu horretan. Kontsolek ez dute beti zereginak programatzeko aukerarik; halakoetan, AAk sistema eragilearena erabil dezake.
 :::
+
+## Zer sortu du AAk? {#dentro}
+
+Lanaren arabera, AAk osagai hauek guztiak edo batzuk prestatzen ditu. Ez da zertan horietan ezer aldatu, baina komeni da hor daudela jakitea.
+
+{{info:agente}}
+
+Beti egin dakioke galdera hau:
+
+{{prompt:agente-quien}}
+
+## Edozein lanetarako arauak {#reglas}
+
+- **Zer emaitza nahi den azaldu**, eta utzi AAri hura lortzeko modua proposatzen.
+- **Egin aurretik hitz egin.** Mezu batekin alda daiteke proposamena.
+- **Onartu aurretik proba bat ikusi.**
+- **Zuzenketaren arrazoia azaldu**, hurrengoan ere balio dezan.
+- **Ondo ateratzen dena bakarrik automatizatu.**
+- **Lehendik egindakoa abiapuntu hartu.** [Aurreko lanak dira](agentes-memoria.html#modelo) lan berrien eredua.
+- **Agenteak zerbaitek huts egiten duenean gehitu.** [Arazo bakoitzak erakusten du zer falta den](agentes-equipo.html#crecer).
+- **Kreditua kontrolatu.** Agente batek [besteek behar duten kreditua agor dezake](agentes-cuidados.html#credito).
+- **Beti erabaki** zer argitaratu, zer ezabatu eta zer datu erabili.
+
+## Dagoeneko horrela egiten diren lanak {#ideas}
+
+Lan horiek guztiak gaur egun egiten dira [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) egunkarian edo gida honetan, agenteen edo AAk idatzitako programen bidez:
+
+- **Argitaratutakoaren estekak berrikustea** eta jada ez daudenen berri ematea.
+- **Datuek zuzenak izaten jarraitzen dutela egiaztatzea**, bakoitzaren orri ofiziala irekiz.
+- **Liburutegi bateko dokumentu berri bakoitza irakurtzea** eta artikulu batean zer jasotzen duen azaltzea.
+- **Argitaratutakoa beste hizkuntza batzuetara itzultzea.**
+- **Gida honetako promptak hilean behin probatzea** eta sortzen diren aplikazioek funtzionatzen dutela egiaztatzea.
+
+Ikasleen lanak zuzentzea edo ikasleak kalifikatzea kanpo geratzen da: ikasleen datuak eman beharko litzaizkioke agenteari, eta erabakia pertsonari dagokio.
 
 ## Zer egin orain
 
-Agenteak bere kabuz lan egiten du jada. Orain [memoria ematea](agentes-memoria.html) komeni da, zuzenketetatik ikas dezan, eta ondoren [talde bat osatzea](agentes-equipo.html).
-
-## Agenteentzako ideiak {#ideas}
-
-- **Estekak berrikustea**: materialetako estekak ireki eta funtzionatzeari utzi diotenen berri ematen du.
-- **Argitaratutako aplikazioak probatzea**: ikasleek bezala erabiltzen ditu eta akatsak deskribatzen ditu.
-- **Astero jarduera bat prestatzea**: programazioa oinarri hartuta sortzen du, eta berrikusteko prest uzten du.
-- **Ikasgai bateko berrikuntzen berri izatea**: adierazitako orrietan bilatzen du eta aurkitutakoa laburbiltzen du, estekak erantsita.
-- **Bilduma bat zaintzea**: karpeta bateko baliabideak antolatu eta zer eguneratu proposatzen du.
-
-Agenteak lana presta dezake, baina ez ditu ikasleen lanak zuzendu edo kalifikatu behar: ikasleen datuak eman beharko litzaizkioke, eta pertsonari dagokion erabakia da.
+Lana bere kabuz egiten da jada. Hurrengo urratsa [lehendik egindakotik ikastea](agentes-memoria.html) da.
 
 ::: plegado Zertan bereizten dira agentea, txatbota eta bota?
 Txatbotak idazten zaionean erantzuten du. Bota beste plataforma batean, Telegramen adibidez, erantzuten duen programa bat da, eta AA izan dezake edo ez. Agenteak helburu bat jasotzen du, eman beharreko urratsak erabakitzen ditu, fitxategiak eta programak erabiltzen ditu eta egindakoa egiaztatzen du. 3. edo 4. urratseko programa erabilera orokorreko agentea da jada; hemen berariazko zeregin bat esleitzen zaio.

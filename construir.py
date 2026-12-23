@@ -11,7 +11,7 @@ Marcas propias del Markdown:
   {{prompt:x}}               el prompt prompts/<idioma>/x.txt, con su botón de copiar
   {{formulario:x}}           igual, con los campos de tema y edad que lo completan
   {{captura:archivo|alt|pie}}  una imagen de imagenes/, que se amplía
-  {{info:x}}                 una infografía con texto: camino, github, reparto, agente, oficio, memoria o equipo
+  {{info:x}}                 una infografía con texto: camino, github, reparto, conversacion, agente, oficio, memoria o equipo
   {{etapas}}                 las cuatro páginas del paso 5
   {{chatbots}} {{selectores}} {{terminal}} {{instalar}} {{arrancar}} {{volver}} {{aviso}}
                              salen de datos/consolas.json
@@ -33,7 +33,7 @@ PASOS = [
     (2, "Ya he hecho alguna en el chat y quiero algo más completo", "Se crea una aplicación con varias pantallas, también desde el navegador.", "Ir al paso 2", "paso-2.html"),
     (3, "Mis aplicaciones crecen y quiero tenerlas en mi ordenador", "Se instala un programa que crea y cambia los archivos.", "Ir al paso 3", "paso-3.html"),
     (4, "Quiero trabajar con la IA desde la terminal", "Se trabaja con una consola, escribiendo como en un chat.", "Ir al paso 4", "paso-4.html"),
-    (5, "Quiero que la IA trabaje sola y me entregue el resultado", "Se crea un agente, y después un equipo, con su encargo y su horario.", "Ir al paso 5", "paso-5.html"),
+    (5, "Quiero que la IA trabaje sola y me entregue el resultado", "Se le encarga un trabajo, aprende de lo ya hecho y puede formar un equipo.", "Ir al paso 5", "paso-5.html"),
 ]
 CHATBOTS = [("Gemini", "https://gemini.google.com/"), ("ChatGPT", "https://chatgpt.com/"), ("Claude", "https://claude.ai/")]
 e = html.escape
@@ -89,15 +89,19 @@ def copiable(texto, clase="prompt", rotulo=None):
             f'<button type="button" class="copiar">{icono("copy")}<span>{rotulo}</span></button></div>')
 
 
-TRABAJOS = {"agente-crear": "revisar los enlaces de mis materiales y avisarme de los que no funcionan",
-            "agente-plan": "preparar cada semana un boletín con las novedades de mi materia y sus fuentes"}
+# Prompts del paso 5 con un hueco: su campo, el rótulo y un ejemplo
+HUECOS = {"agente-crear": ("trabajo", "Qué se quiere conseguir", "revisar cada semana los enlaces de mis materiales y avisarme de los que no funcionan"),
+          "agente-corregir": ("correccion", "Qué no sirve y por qué", "el informe es largo y lo importante no está al principio"),
+          "agente-modelo": ("modelo", "Trabajo que sirve de modelo", "el agente que revisa los enlaces de mis materiales"),
+          "agente-equipo": ("error", "Qué error se ha colado", "un enlace que funciona aparecía como roto")}
 
 
 def formulario(clave):
-    if clave in TRABAJOS:
-        v = T(TRABAJOS[clave])
-        return (f'<div class="campos"><label class="largo">{T("Trabajo del agente") if clave == "agente-crear" else T("Trabajo del equipo")} <input data-para="trabajo" value="{e(v)}" autocomplete="off"></label></div>'
-                + copiable(e(prompt(clave)).replace("{trabajo}", f'<mark data-campo="trabajo">{e(v)}</mark>')))
+    if clave in HUECOS:
+        campo, rotulo, v = HUECOS[clave]
+        v = T(v)
+        return (f'<div class="campos"><label class="largo">{T(rotulo)} <input data-para="{campo}" value="{e(v)}" autocomplete="off"></label></div>'
+                + copiable(e(prompt(clave)).replace("{" + campo + "}", f'<mark data-campo="{campo}">{e(v)}</mark>')))
     t = e(prompt(clave)).replace("{tema}", '<mark data-campo="tema">' + T("las fracciones equivalentes") + "</mark>") \
                         .replace("{edad}", '<mark data-campo="edad">11</mark>')
     return (f'<div class="campos"><label>{T("Tema que se practica")} <input data-para="tema" value="{T("las fracciones equivalentes")}" autocomplete="off"></label>'
@@ -155,7 +159,7 @@ def bloque(m):
     if n == "descargar": return "".join(f'<p data-consola="{k}"><a class="boton" target="_blank" rel="noopener" href="{v["descarga"]}">{T("Descargar")} {e(v["nombre"].split(" (")[0])}</a></p>' for k, v in DATOS["escritorio"].items())
     if n == "abrir-carpeta": return "".join(f'<p data-consola="{k}">{T(v["carpeta"])}</p>' for k, v in DATOS["escritorio"].items())
     if n == "ciclo": return ciclo()
-    if n == "info": return {"camino": camino, "github": en_github, "reparto": reparto, "agente": un_agente, "oficio": el_oficio, "memoria": la_memoria, "equipo": un_equipo}[arg]()
+    if n == "info": return {"camino": camino, "github": en_github, "reparto": reparto, "agente": un_agente, "conversacion": la_conversacion, "oficio": el_oficio, "memoria": la_memoria, "equipo": un_equipo}[arg]()
     if n == "etapas": return etapas()
     if n == "programar": return "".join(f'<p data-consola="{k}">{T(v["programar"])}</p>' for k, v in DATOS["escritorio"].items())
     if n == "sistemas": return sistemas()
@@ -199,6 +203,11 @@ def tarjetas(partes, clase=""):
     return f'<ul class="tarjetas {clase}">' + "".join(f"<li>{icono(i)}<b>{T(a)}</b><span>{T(b)}</span></li>" for i, a, b in partes) + "</ul>"
 
 
+def la_conversacion():
+    return tarjetas([("messages-square", "Contar qué se quiere", "La IA propone cómo hacerlo."), ("lightbulb", "Mirar una prueba", "La IA prepara lo necesario y hace el trabajo una vez."),
+                     ("notebook-pen", "Decir qué no sirve", "La IA lo corrige y lo apunta."), ("clock", "Dejarlo solo", "La IA pone el horario y avisa si algo falla.")], "cuatro")
+
+
 def un_agente():
     return tarjetas([("id-card", "Un oficio", "Qué trabajo hace y para quién."), ("scroll-text", "Unas normas", "Los pasos, cómo comprueba el resultado y qué no puede hacer."),
                      ("folder", "Una carpeta", "Los archivos con los que trabaja y donde deja lo que hace."), ("clock", "Un horario", "Cuándo empieza, sin que nadie se lo pida."),
@@ -212,8 +221,8 @@ def el_oficio():
 
 
 def la_memoria():
-    return tarjetas([("id-card", "Perfil", "Cómo piensa y decide la persona, y cómo quiere las cosas."), ("notebook-pen", "Notas", "Datos y soluciones que sirven en cualquier trabajo."),
-                     ("book-open", "Wiki de los proyectos", "Qué es cada proyecto y por qué se decidió cada cosa."), ("messages-square", "Conversaciones", "Lo que se habló, para buscarlo cuando haga falta.")], "cuatro")
+    return tarjetas([("id-card", "Perfil", "Cómo quiere las cosas la persona, para no tener que repetirlo."), ("notebook-pen", "Notas", "Soluciones que ya funcionaron y fallos que no hay que repetir."),
+                     ("book-open", "Wiki de los proyectos", "Cómo se hizo cada proyecto y por qué, para tomarlo como modelo."), ("messages-square", "Conversaciones", "Qué se habló y qué se corrigió, para buscarlo cuando haga falta.")], "cuatro")
 
 
 def un_equipo():
@@ -222,7 +231,7 @@ def un_equipo():
                   ("agente-traduccion", "Traducción", "Lo pasa a otras cuatro lenguas."), ("publicar", "Publicación", "Un programa sin IA lo publica a las 7:00.")], "equipo")
 
 
-ETAPAS = [("paso-5", "Crear el primero"), ("agentes-memoria", "Darles memoria"), ("agentes-equipo", "Formar un equipo"), ("agentes-cuidados", "Mantenerlos en marcha")]
+ETAPAS = [("paso-5", "Pedir un trabajo"), ("agentes-memoria", "Que aprendan"), ("agentes-equipo", "Formar un equipo"), ("agentes-cuidados", "Mantenerlos en marcha")]
 
 
 def etapas():

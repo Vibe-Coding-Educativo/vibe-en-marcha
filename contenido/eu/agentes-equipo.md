@@ -1,44 +1,40 @@
 paso: 5
 titulo: Talde bat osatzea
-entrada: Lan luze bat hobeto egiten dute hainbat agentek, bakoitzak bere zeregina duela, agente bakar batek baino. Aurretik [ondo dabilen agente bat](paso-5.html) izatea komeni da.
+entrada: Agente bakarrarekin nahikoa ez denean, lana hainbat agenteren artean banatzen da. Taldea pixkanaka hazten da, zer falta den ikusi ahala.
 
 {{etapas}}
 
-## Birekin hastea: batek lana egin eta besteak berrikusi {#dos}
+## Arazo bakoitzak erakusten du zer gehitu {#crecer}
 
-Egindako lana ontzat emateko joera izaten du egileak, eta AAri ere gauza bera gertatzen zaio. Lana nola egin den ez dakien bigarren agente batek lehenengoari oharkabean igaro zaizkion akatsak ikus ditzake.
+[Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) gauero idazten du agentez osatutako erredakzio batek. Zazpi agenterekin hasi zen, eta zazpi aste geroago 18 ditu. Hauek dira taldea handitu zuten arazoetako batzuk:
 
-{{prompt:agente-equipo}}
+- **Marrazki bat orban beltzekin atera zen, eta inork ez zuen begiratu.** [Marrazkiak berrikusten dituen agente bat](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0005-revision-de-dibujos.md) gehitu zen, baita koloreak eta errotuluak egiaztatzen dituen programa bat ere.
+- **Inork ez zuen estilo-arauak betetzen ziren begiratzen**, datuak berrikusten zituenak nahikoa lan bazuelako. [Zuzentzaile bat](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0083-revision-de-estilo-cada-noche-con-programa-y-con-corrector.md) gehitu zen.
+- **Hutsegite baten ondorioz, egunkaria egun batean argitaratu gabe gera zitekeen.** [Ordezko artikuluak](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0021-ningun-dia-sin-numero.md) prestatu ziren.
+- **Goizaldeko hutsegiteak konpondu gabe geratzen ziren norbaitek esku hartu arte.** [Konpontzen dituen agente bat](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0087-un-agente-reparador-para-cualquier-fallo.md) gehitu zen.
 
-Garrantzitsua da proban akats bat nahita sartzea: berrikusleak inoiz akatsik aurkitzen ez badu, baliteke lana behar bezala ez berrikustea.
+Arauak edozein lanetarako balio du: lehenik arazoa ikusten da, eta gero erabakitzen da beste agente batek, AArik gabeko programa batek edo argibideak aldatzeak konponduko duen.
 
-## Lana nola banatu {#reparto}
-
-- **Agente bakoitzak zeregin bat.** Agenteak egiten duena azaltzeko bi esaldi behar badira, ziurrenik bi agente behar dira.
-- **Fitxategien bidez lan egitea.** Bakoitzak emaitza karpetan uzten du eta hurrengoak irakurtzen du. Ez dute elkarrizketarik elkarri pasatzen.
-- **Nork bere lana ez berrikustea.** Berrikusleak iturrietara jo eta akatsak adierazten ditu; egileak zuzentzen ditu.
-- **Berrikuspen-txandei muga jartzea.** Mugarik gabe, orduak eman ditzakete xehetasun baten inguruan eztabaidan.
-- **Zeregin bakoitzerako eredu egokia aukeratzea.** Eredu azkarrek ordenatzeko eta sailkatzeko balio dute; gaitasun handiagoa dutenek, idazteko eta berrikusteko.
-- **AA behar denean soilik erabiltzea.** Zenbatzea, kopiatzea edo data bat egiaztatzea hobeto egiten du programa batek, eta programa hori AAk berak idatz dezake.
-- **Pertsonak erabakitzen du** zer argitaratu eta arauetan zer aldatu.
-
-## Talde oso bat: egunkari baten erredakzioa {#diario}
-
-[Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) gauero idazten du 18 agenteko erredakzio batek. Bakoitzak bere zeregina du eta inork ez du bere lana berrikusten. Hau da artikulu batek egiten duen bidea:
+Hau da gaur egun artikulu batek egiten duen bidea:
 
 {{info:equipo}}
 
-Talde horrek hartutako hiru erabakik edozein taldetarako balio dute:
+## Berrikuslearekin hastea {#dos}
 
-- **Zerbaitek berrikuspena gainditzen ez badu, kanpoan geratzen da**, eta gainerakoa berdin argitaratzen da.
-- **Lana aldez aurretik prestatuta dago**, denak huts egiten duen egunerako.
-- **Pertsona batek argitaratzen dena gainbegiratzen du eta haren ardura hartzen du.**
+Lana egin duenaz bestelako agente batek berrikusten du emaitza, eta jatorrizko iturrietara jotzen du idatzitakoaz fidatu beharrean.
 
-## Norberaren taldea diseinatzea {#propio}
+{{formulario:agente-equipo}}
 
-Prompt honek ezer sortu aurretik plana prestatzeko eskatzen du. Ohikoena bi edo hiru agenterekin hastea da, eta zer falta den ikustean soilik beste bat gehitzea.
+Proban, AAk ondo zebilen esteka bat hautsitzat jo zuen. Agente berrikusleak, horren berri izan gabe, jatorrizko orria ireki eta akatsa aurkitu zuen.
 
-{{formulario:agente-plan}}
+## Zer komeni da AArekin adostea? {#reparto}
+
+- **Zer egin berrikuspena gainditzen ez duenarekin.** Egunkarian, berretsi ezin den datua kendu egiten da, eta ulertzen ez den marrazkia itzuli.
+- **Lana zenbat aldiz itzul daitekeen aurreko urratsera**, behin eta berriro toki berean ibil ez dadin.
+- **Zer egin dezakeen AArik gabeko programa batek.** Zenbatzeko, neurtzeko, estekak egiaztatzeko eta argitaratzeko ez da agenterik behar.
+- **Bakoitzak zer eredu erabiltzen duen.** Gida hau eguneratzeko, eredu arin batek aldaketak iragazten ditu, beste batek zuzendu eta gaitasun handienekoak egiaztatu.
+- **Zenbat gastatu dezakeen.** Agente bat gehitzen den bakoitzean, gastua handitu egiten da: komeni da [neurtzea](agentes-cuidados.html#credito).
+- **Pertsonak beti zer erabakitzen duen**: zer argitaratu eta arauetan zer aldatu.
 
 ## Zer egin orain
 

@@ -1,0 +1,1 @@
+This task is similar to something we've already done: {modelo}. Before proposing anything, look at the result, what was corrected and why. Tell me what you'd reuse, what you'd change to suit this task and which mistakes to avoid repeating.

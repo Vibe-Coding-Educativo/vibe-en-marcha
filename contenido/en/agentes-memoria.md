@@ -1,37 +1,51 @@
 paso: 5
-titulo: Give agents a memory
-entrada: So agents can learn from corrections and avoid repeating mistakes. This works for a single agent or a team.
+titulo: Help agents learn from previous work
+entrada: So there is no need to start from scratch each time. The agent remembers corrections, and each new task builds on previous work.
 
 {{etapas}}
 
-## Help agents remember what they learn
+## Make each correction once
 
-Each session usually starts without any memory of the previous one. A correction made on Monday is forgotten by the following Monday. A memory file solves this: the agent reads it when it starts and updates it when it finishes.
+Each session usually starts without any memory of the previous one. The Diario de IA Educativa measured the effect. Over twenty nights, [the writing agent was corrected 234 times](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0119-la-experiencia-de-los-agentes.md), usually about the same things. The agents now record corrections and read them before starting work.
 
 {{prompt:agente-memoria}}
 
-The file is worth reading from time to time. The agent will follow a note even if it is wrong.
+Three rules came out of that experience.
 
-## Instructions, skills and memory {#oficio}
+- **Specific notes work better than general advice.** Telling the agent exactly what to look for before handing in its work reduced errors. Telling it to “explain technical terms” made no difference.
+- **Keep the notes manageable.** Merge duplicates and remove anything that no longer applies.
+- **Check whether the notes work.** If the mistake keeps recurring, revise the note.
 
-{{info:oficio}}
+## Use previous work as a model {#modelo}
 
-A method used by several agents can be saved as a [skill](ayuda:skill). Before installing someone else’s skill, it is worth reading [this warning](buenas-practicas.html#skills).
+The agents that update this guide were based on the newspaper’s agents. The guide kept the arrangement in which one agent makes corrections, another checks the work from scratch, and neither can publish on its own. The schedule changed. The newspaper is published every night, while a program monitors the guide’s data and calls in the agents only when something changes.
 
-{{prompt:agente-skill}}
+To do the same, describe the new task and add this prompt.
+
+{{formulario:agente-modelo}}
+
+In the test, the AI was asked to check images using the link check as a model. It found the notes from that task, kept the short report with problems listed first and retained the second check. It also explained what needed to change for images.
 
 ## Expanded memory {#expandida}
 
-When several agents or programs are in use, each ends up knowing different things. [Expanded memory](https://jjdeharo.github.io/memoria-expandida/en/) is a free, open system they can all share. A correction given to one agent is available to the others. It has four layers:
+To use previous work as a model, the AI needs to find it and understand why it was done that way. [Expanded memory](https://jjdeharo.github.io/memoria-expandida/en/) is a free, open system that makes this possible. All agents on the computer share it. A correction given to one helps the others, and a solution from one project can be reused in the next. It has four layers.
 
 {{info:memoria}}
 
-A daily review keeps it up to date by merging duplicate entries and updating anything that has changed. It runs locally with Claude Code, Codex and Antigravity. The AI can install it with this prompt:
+A daily review keeps it up to date. It runs locally with Claude Code, Codex and Antigravity. The AI can install it with this prompt.
 
 {{prompt:memoria-expandida}}
 
-The notes contain personal information. They should stay on the computer and be kept out of public repositories.
+The notes contain personal information. They should stay on the computer and be kept out of public repositories. They are worth reading from time to time, since agents follow notes even when they are wrong.
+
+## Save a way of working {#oficio}
+
+{{info:oficio}}
+
+A method used across several projects can be saved as a [skill](ayuda:skill). Before installing someone else’s skill, it is worth reading [this warning](buenas-practicas.html#skills).
+
+{{prompt:agente-skill}}
 
 ## What to do next
 
-Once an agent can work on its own and remember what it learns, it is possible to [build a team](agentes-equipo.html).
+When one agent is no longer enough, it is possible to [build a team](agentes-equipo.html).

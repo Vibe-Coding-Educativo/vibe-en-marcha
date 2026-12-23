@@ -1,47 +1,51 @@
 paso: 5
 titulo: La IA treballa sola
-entrada: Per a persones que ja utilitzen un programa del [pas 3](paso-3.html) o una consola del [pas 4](paso-4.html). Crear agents és la tècnica més avançada del vibe coding i es demana a la IA igual que la resta.
+entrada: Per a persones que ja utilitzen un programa del [pas 3](paso-3.html) o una consola del [pas 4](paso-4.html). Crear agents és la tècnica més avançada del vibe coding i es fa parlant amb la IA, com tota la resta.
 
 {{etapas}}
 
-## Crear el primer agent
+## Encomanar una feina que es faci sola
 
-Fins aquí, la IA fa una tasca quan se li demana. Un [agent](ayuda:agente) té una feina encomanada: la comença a l'hora prevista, comprova què ha fet i en deixa el resultat. Funciona al mateix ordinador, sense servidor ni claus.
+No cal saber com es munta un [agent](ayuda:agente), ni tan sols demanar-lo amb aquest nom. S'explica què es vol aconseguir i la IA proposa com fer-ho i ho prepara.
 
-{{info:agente}}
+{{info:conversacion}}
 
-::: paso
-### Triar una feina que es repeteixi
-
-La primera ha de ser petita i fàcil de comprovar. No ha de fer servir dades de l'alumnat. A [Idees d'agents](#ideas) n'hi ha més.
-:::
-
-::: paso
-### Obrir una carpeta nova
-
-Es crea una carpeta per a l'agent, per exemple «el-meu-agent», i s'hi copien els fitxers amb què treballarà. Després s'obre amb el programa d'escriptori o amb la consola.
-:::
+Els prompts d'aquesta pàgina s'han provat l'un darrere l'altre, en una mateixa conversa amb Codex, amb dos materials que contenien dos enllaços trencats posats expressament.
 
 ::: paso {#pedir}
-### Demanar l'agent
+### Explicar què es vol aconseguir
+
+S'escriu en una conversa nova. Si el programa demana una carpeta, es tria la que conté els materials.
 
 {{formulario:agente-crear}}
 
-La IA pregunta què li falta saber. Amb les respostes, escriu les instruccions de l'agent i fa una primera prova.
-
-{{captura:agente-informe.webp|Informe de l'agent que indica dos enllaços que no funcionen, en quin material es troba cadascun i què cal fer|Informe real d'un agent creat amb aquest prompt a Codex. Va trobar els dos enllaços trencats que s'hi havien posat per provar-lo.}}
+A la prova, la IA va respondre amb una proposta breu, tres preguntes i l'avís que l'ordinador havia d'estar encès. És el moment de plantejar els dubtes i de canviar el que no convenci.
 :::
 
 ::: paso
-### Comprovar el resultat
+### Demanar una prova
 
-Es compara amb el que s'hauria fet a mà. Si hi ha res que no va bé, se li explica i se li demana que ho corregeixi també a les seves instruccions perquè no torni a passar.
+Quan la proposta convenç, la IA fa la feina una vegada.
+
+{{prompt:agente-prueba}}
+
+A la prova va crear pel seu compte una carpeta amb un programa, les instruccions i un informe, i va trobar els dos enllaços trencats.
+:::
+
+::: paso {#corregir}
+### Dir què no va bé i per què
+
+{{formulario:agente-corregir}}
+
+La IA va posar els enllaços trencats al principi, va resumir la resta en una línia i va anotar aquest criteri per als informes següents. Es repeteix fins que el resultat es pugui fer servir.
+
+{{captura:agente-informe.webp|Informe breu: primer hi ha els dos enllaços trencats, amb el material on es troba cadascun, i al final hi ha el recompte|L'informe de la prova, un cop corregit.}}
 :::
 
 ::: paso {#programar}
-### Posar-li un horari
+### Deixar que funcioni sol
 
-Quan el resultat és bo dues o tres vegades seguides, ja pot començar sol.
+L'horari es posa al final, quan la feina ja surt bé.
 
 {{prompt:agente-programar}}
 
@@ -49,23 +53,47 @@ Quan el resultat és bo dues o tres vegades seguides, ja pot començar sol.
 
 {{programar}}
 
-L'ordinador ha d'estar encès a aquella hora. Les consoles no sempre permeten programar tasques; en aquest cas, la IA fa servir el sistema de programació de tasques del sistema operatiu.
+L'ordinador ha d'estar encès a aquella hora. Les consoles no sempre permeten programar tasques; en aquest cas, la IA pot fer servir el sistema de programació de tasques del sistema operatiu.
 :::
+
+## Què ha creat la IA {#dentro}
+
+Segons la feina, la IA prepara totes aquestes peces o només algunes. No cal tocar-les, però convé saber que hi són.
+
+{{info:agente}}
+
+Sempre se li pot preguntar:
+
+{{prompt:agente-quien}}
+
+## Regles per a qualsevol feina {#reglas}
+
+- **Explicar quin resultat es vol obtenir** i deixar que la IA proposi com aconseguir-lo.
+- **Parlar abans de fer res.** Una proposta es pot canviar amb un missatge.
+- **Veure una prova abans de donar-hi el vistiplau.**
+- **Explicar el motiu de cada correcció** perquè serveixi també la pròxima vegada.
+- **Automatitzar només el que ja surt bé.**
+- **Partir del que ja s'ha fet.** [Les feines anteriors són el model](agentes-memoria.html#modelo) de les noves.
+- **Afegir agents quan alguna cosa falla**, no abans. [Cada problema indica què falta](agentes-equipo.html#crecer).
+- **Controlar el crèdit.** Un agent pot [gastar el que necessiten els altres](agentes-cuidados.html#credito).
+- **Decidir sempre** què es publica, què s'esborra i quines dades es fan servir.
+
+## Feines que ja es fan així {#ideas}
+
+Totes es fan avui al [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) o en aquesta guia, amb agents o amb programes que ha escrit la IA:
+
+- **Revisar els enllaços** del que s'ha publicat i avisar dels que ja no funcionen.
+- **Comprovar que les dades continuen sent certes** consultant la pàgina oficial de cadascuna.
+- **Llegir cada document nou** d'una biblioteca i explicar en un article què conté.
+- **Traduir** a altres llengües el que es publica.
+- **Provar els prompts** d'aquesta guia un cop al mes i comprovar que les aplicacions que en surten funcionen.
+
+Corregir o qualificar l'alumnat en queda fora: caldria donar-ne les dades a l'agent i la decisió correspon a la persona.
 
 ## Què fer ara
 
-L'agent ja treballa sol. El pas següent és [donar-li memòria](agentes-memoria.html) perquè aprengui de les correccions i, després, [formar un equip](agentes-equipo.html).
-
-## Idees d'agents {#ideas}
-
-- **Revisar enllaços**: obre els enllaços dels materials i avisa de quins ja no funcionen.
-- **Provar aplicacions publicades**: les fa servir com ho faria l'alumnat i descriu els errors.
-- **Preparar una activitat cada setmana**: la crea a partir de la programació i la deixa a punt per revisar.
-- **Seguir les novetats d'una matèria**: les busca a les pàgines que se li indiquen i en fa un resum amb l'enllaç corresponent.
-- **Mantenir una col·lecció**: ordena els recursos d'una carpeta i proposa què cal actualitzar.
-
-L'agent pot preparar la feina, però no ha de corregir ni qualificar l'alumnat: caldria donar-li'n les dades i és una decisió de la persona.
+La feina ja es fa sola. El pas següent és [fer que l'agent aprengui del que ja ha fet](agentes-memoria.html).
 
 ::: plegado Quina diferència hi ha entre un xatbot, un bot i un agent
-Un xatbot respon quan se li escriu. Un bot és un programa que respon en un altre servei, com Telegram, i pot incorporar IA o no. Un agent rep un objectiu, decideix els passos, fa servir fitxers i programes i comprova què ha fet. El programa del pas 3 o 4 ja és un agent d'ús general; aquí se li assigna un ofici concret.
+Un xatbot respon quan se li escriu. Un bot és un programa que respon en un altre servei, com Telegram, i pot incorporar IA o no. Un agent rep un objectiu, decideix els passos, fa servir fitxers i programes i comprova què ha fet. El programa del pas 3 o 4 ja és un agent d'ús general; aquí se li encomana una feina concreta.
 :::
