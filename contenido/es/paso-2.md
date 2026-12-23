@@ -1,0 +1,57 @@
+paso: 2
+titulo: Una aplicación con varias pantallas
+entrada: Para personas que ya han creado alguna página en el chat y quieren algo más completo. Tampoco hay que instalar nada.
+
+## Crear la aplicación
+
+::: paso
+### Abrir una web para crear aplicaciones
+
+Este ejemplo utiliza Google AI Studio, que se puede probar gratis con una cuenta de Google.
+
+{{boton:Abrir Google AI Studio|https://aistudio.google.com/apps}}
+
+Hay otras parecidas, como [Lovable](https://lovable.dev/), [Replit](https://replit.com/) o [Bolt](https://bolt.new/). En todas se escribe el [prompt](ayuda:prompt) y la aplicación aparece al lado.
+:::
+
+::: paso
+### Pedir la aplicación por pantallas
+
+Conviene decir qué pantallas hacen falta y qué hay en cada una. Aquí solo se cambian el tema y la edad.
+
+{{formulario:paso-2-crear}}
+
+{{captura:web-prompt.webp|El prompt escrito en el cuadro de Google AI Studio|El prompt en Google AI Studio, antes de enviarlo.}}
+:::
+
+::: paso
+### Recorrer todas las pantallas
+
+La aplicación tarda unos minutos en aparecer. Hay que recorrerla entera, como lo haría el alumnado: empezar, fallar a propósito, llegar al final y volver al principio.
+
+{{captura:web-resultado.webp|Aplicación de fracciones equivalentes en la vista previa de Google AI Studio|Primera versión creada con Google AI Studio a partir de ese prompt.}}
+:::
+
+::: paso {#repetir}
+{{incluir:comun-iterar}}
+:::
+
+## Qué hacer ahora
+
+Con la aplicación ya probada, se puede [compartir o publicar](publicar.html), [guardar una copia](#guardar) o, si crece mucho, [pasar al paso siguiente](#siguiente).
+
+::: plegado Guardar una copia {#guardar}
+La aplicación queda en la cuenta de la plataforma. Google AI Studio permite descargar el código en un archivo ZIP o llevarlo a [GitHub](ayuda:github). Conviene hacerlo al terminar, para no depender de que la web siga funcionando igual.
+:::
+
+::: plegado Qué datos no hay que escribir
+En el plan gratuito, Google puede utilizar lo que se escribe para mejorar sus productos. No se deben incluir nombres, notas ni ningún otro dato del alumnado, ni en el prompt ni en la aplicación.
+:::
+
+::: plegado Corregir un fallo
+{{prompt:fallo}}
+:::
+
+::: plegado Cuándo conviene pasar al paso siguiente {#siguiente}
+Cuando se quiere trabajar con los archivos en el propio ordenador, mantener varias aplicaciones o no depender de una web. Se explica en el [paso 3](paso-3.html).
+:::

@@ -1,0 +1,65 @@
+paso: 3
+titulo: La aplicación, en el ordenador
+entrada: Para personas que ya tienen alguna aplicación y quieren guardarla en su ordenador y seguir mejorándola. Hay que instalar un programa, pero no se utiliza la terminal.
+
+## Trabajar con una carpeta
+
+{{selector-escritorio}}
+
+::: paso
+### Preparar la carpeta
+
+Se crea una carpeta nueva, por ejemplo «mi-aplicacion», y se copia dentro la aplicación que ya se tiene: el [archivo HTML](ayuda:html) del paso 1 o el contenido del ZIP del paso 2. En esa [carpeta](ayuda:carpeta) no debe haber nada más.
+:::
+
+::: paso
+### Instalar el programa
+
+Se descarga de su página oficial y se instala como cualquier otro. La primera vez pide entrar con la cuenta.
+
+{{descargar}}
+
+Hay más programas de este tipo; estos son tres de los más utilizados.
+:::
+
+::: paso
+### Abrir la carpeta
+
+{{abrir-carpeta}}
+:::
+
+::: paso
+### Pedir ideas antes de cambiar nada
+
+Este prompt hace que la IA lea la aplicación, la explique y proponga mejoras. Después basta con contestar cuál se prefiere.
+
+{{prompt:paso-3-continuar}}
+
+{{captura:escritorio-mejora.webp|La aplicación de fracciones con el botón Repasar mis 3 fallos al terminar la ronda|Una de las tres mejoras que propuso Claude para la aplicación de fracciones: repasar solo los ejercicios fallados.}}
+:::
+
+::: paso {#repetir}
+{{incluir:comun-iterar}}
+:::
+
+## Qué hacer ahora
+
+La aplicación ya está en el ordenador. Ahora se puede [publicar](publicar.html), [crear otra desde cero](#nueva) o, para dejar más trabajo en manos de la IA, [pasar al paso siguiente](#siguiente).
+
+::: plegado Crear otra aplicación desde cero {#nueva}
+Se abre una carpeta nueva y vacía, y se pega este prompt con el tema y la edad.
+
+{{formulario:paso-4-crear}}
+:::
+
+::: plegado Volver a una versión anterior
+Si se ha pedido a la IA que guarde copias, basta con decirle: «vuelve a la versión anterior al último cambio». Con [GitHub](github.html), todas las versiones quedan guardadas.
+:::
+
+::: plegado Ver el código
+No hace falta para crear aplicaciones. Para verlo y seguir cada cambio, se puede abrir la misma carpeta con un editor como [Visual Studio Code](https://code.visualstudio.com/).
+:::
+
+::: plegado Cuándo conviene pasar al paso siguiente {#siguiente}
+Para la mayoría de las aplicaciones, este paso y el 4 sirven igual. El [paso 4](paso-4.html) interesa cuando se quiere que la IA trabaje sola durante más tiempo, pruebe lo que hace y publique el resultado.
+:::

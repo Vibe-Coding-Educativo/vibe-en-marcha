@@ -21,3 +21,6 @@ Un servicio que guarda proyectos en internet, conserva todas sus versiones y per
 
 ## repositorio | Repositorio
 La carpeta de un proyecto dentro de GitHub, con el historial de todos sus cambios. Puede ser público o privado.
+
+## licencia | Licencia
+El permiso que explica qué pueden hacer otras personas con una obra. Con CC BY-SA 4.0 se puede utilizar, copiar y adaptar si se cita la autoría y se comparte con la misma licencia.

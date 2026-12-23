@@ -54,13 +54,13 @@ La consola puede pedir [permiso](ayuda:permiso) antes de ejecutar algo. Al termi
 {{captura:consola-resultado.webp|Aplicación de fracciones equivalentes creada desde la consola|Aplicación generada con Antigravity a partir de ese prompt.}}
 :::
 
+::: paso {#repetir}
+{{incluir:comun-iterar}}
+:::
+
 ## Qué hacer ahora
 
-La aplicación ya está en el ordenador. Ahora se puede [mejorar](#mejorar), [publicar en internet](github.html) o [cerrar y seguir otro día](#volver).
-
-::: plegado Mejorar la aplicación {#mejorar}
-Los cambios se piden en la consola, con frases corrientes y de uno en uno. Conviene acabar cada petición con «pruébalo y comprueba que lo demás sigue funcionando».
-:::
+La aplicación ya está en el ordenador. Ahora se puede [publicar](publicar.html) o [cerrar y seguir otro día](#volver).
 
 ::: plegado Volver a abrir el proyecto otro día {#volver}
 Se abre la terminal y se pega esta orden. La consola encuentra los archivos donde se dejaron.

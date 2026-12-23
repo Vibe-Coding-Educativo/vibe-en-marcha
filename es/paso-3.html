@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es" data-paso="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La aplicación, en el ordenador | Vibe coding en marcha</title>
+<meta name="description" content="Crear aplicaciones educativas con inteligencia artificial, desde el primer día.">
+<meta name="author" content="Juan José de Haro">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">
+<link rel="icon" href="../recursos/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../recursos/estilos.css?v=d9633f31">
+<script src="../recursos/guia.js?v=e9b4a251"></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header><div class="ancho">
+<a class="sitio" href="./"><img src="../recursos/logo.svg" alt="" width="30" height="30"><span>Vibe coding en marcha</span></a>
+<nav aria-label="Secciones"><a href="paso-1.html">Paso 1</a><a href="paso-2.html">Paso 2</a><a href="paso-3.html" aria-current=page>Paso 3</a><a href="paso-4.html">Paso 4</a><a href="publicar.html">Publicar</a><a href="buenas-practicas.html">Buenas prácticas</a></nav>
+<div class="utiles"><a class="abre-ayuda" href="ayuda.html">Ayuda</a>
+<button type="button" class="tema" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar entre tema claro y oscuro"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" /></svg></button></div>
+</div></header>
+<main id="contenido">
+<div class="franja"><div class="ancho"><p class=num>Paso 3</p><h1>La aplicación, en el ordenador</h1><p class="entrada">Para personas que ya tienen alguna aplicación y quieren guardarla en su ordenador y seguir mejorándola. Hay que instalar un programa, pero no se utiliza la terminal.</p></div></div><article class="ancho"><h2>Trabajar con una carpeta</h2>
+<div class="selectores"><fieldset class="selector"><legend>Programa</legend><label><input type="radio" name="consola" value="antigravity" checked><span><b>Antigravity</b><small>Plan gratuito, con límite de uso</small></span></label><label><input type="radio" name="consola" value="chatgpt"><span><b>ChatGPT (Codex)</b><small>En el plan gratuito, uso muy limitado</small></span></label><label><input type="radio" name="consola" value="claude"><span><b>Claude (Code)</b><small>Requiere una suscripción de pago</small></span></label></fieldset></div>
+<ol class="pasos">
+<li><h3>Preparar la carpeta</h3>
+<p>Se crea una carpeta nueva, por ejemplo «mi-aplicacion», y se copia dentro la aplicación que ya se tiene: el <a class="termino" href="ayuda.html#html" data-ayuda="html">archivo HTML</a> del paso 1 o el contenido del ZIP del paso 2. En esa <a class="termino" href="ayuda.html#carpeta" data-ayuda="carpeta">carpeta</a> no debe haber nada más.</p></li>
+<li><h3>Instalar el programa</h3>
+<p>Se descarga de su página oficial y se instala como cualquier otro. La primera vez pide entrar con la cuenta.</p>
+<p data-consola="antigravity"><a class="boton" target="_blank" rel="noopener" href="https://antigravity.google/download">Descargar Antigravity</a></p><p data-consola="chatgpt"><a class="boton" target="_blank" rel="noopener" href="https://chatgpt.com/download">Descargar ChatGPT</a></p><p data-consola="claude"><a class="boton" target="_blank" rel="noopener" href="https://claude.com/download">Descargar Claude</a></p>
+<p>Hay más programas de este tipo; estos son tres de los más utilizados.</p></li>
+<li><h3>Abrir la carpeta</h3>
+<p data-consola="antigravity">Se pulsa <b>New Project</b>, después <b>Add Folder</b>, se elige la carpeta y se termina con <b>Create</b>. El prompt se escribe en el cuadro de texto.</p><p data-consola="chatgpt">Se entra en la parte de <b>Codex</b> y se abre la carpeta como proyecto. El chat normal de la aplicación no trabaja con los archivos.</p><p data-consola="claude">Se entra en la pestaña <b>Code</b>. Debajo del cuadro de texto se elige <b>Local</b> y, al lado, <b>Open folder…</b> para buscar la carpeta.</p></li>
+<li><div class="con-capturas"><div><h3>Pedir ideas antes de cambiar nada</h3>
+<p>Este prompt hace que la IA lea la aplicación, la explique y proponga mejoras. Después basta con contestar cuál se prefiere.</p>
+<div class="copiable prompt"><p class="texto" tabindex="0">En esta carpeta hay una aplicación que ya funciona. Léela y explícame en pocas líneas qué hace y cómo está organizada. Después propón tres mejoras útiles para el alumnado, sin cambiar nada todavía. Cuando elija una, guarda antes una copia de la versión actual, haz el cambio, pruébalo y comprueba que lo demás sigue funcionando.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copiar el prompt</span></button></div>
+</div><div class="capturas"><figure><button type="button" class="ampliar" aria-label="Ampliar la imagen: La aplicación de fracciones con el botón Repasar mis 3 fallos al terminar la ronda"><img src="../imagenes/escritorio-mejora.webp?v=b83ffcb0" alt="La aplicación de fracciones con el botón Repasar mis 3 fallos al terminar la ronda" width="760" height="890"></button><figcaption>Una de las tres mejoras que propuso Claude para la aplicación de fracciones: repasar solo los ejercicios fallados.</figcaption></figure></div></div></li>
+<li id=repetir><h3>Repetir hasta que quede bien</h3>
+<p>Casi nunca sale bien a la primera, y no es señal de haberlo hecho mal: muchos detalles solo se descubren al usar la aplicación. Se suelen dar varias vueltas al mismo ciclo: <strong>probar, ver qué falla, pedir un solo cambio y volver a probar</strong>.</p>
+<div class="copiable prompt"><p class="texto" tabindex="0">Cambia solo esto: [el cambio]. No toques nada más. Cuando acabes, dime qué has cambiado para que pueda comprobarlo.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copiar el prompt</span></button></div>
+<p>En <a href="buenas-practicas.html#repetir">Buenas prácticas</a> se explica cómo hacerlo, con un ejemplo real, y qué hacer si la IA no acierta.</p></li>
+</ol>
+<h2>Qué hacer ahora</h2>
+<p>La aplicación ya está en el ordenador. Ahora se puede <a href="publicar.html">publicar</a>, <a href="#nueva">crear otra desde cero</a> o, para dejar más trabajo en manos de la IA, <a href="#siguiente">pasar al paso siguiente</a>.</p>
+<details id=nueva><summary>Crear otra aplicación desde cero</summary><div><p>Se abre una carpeta nueva y vacía, y se pega este prompt con el tema y la edad.</p>
+<div class="campos"><label>Tema que se practica <input data-para="tema" value="las fracciones equivalentes" autocomplete="off"></label><label class="corto">Edad <input data-para="edad" value="11" inputmode="numeric" autocomplete="off"></label></div><div class="copiable prompt"><p class="texto" tabindex="0">Haz una aplicación web para que alumnado de <mark data-campo="edad">11</mark> años practique <mark data-campo="tema">las fracciones equivalentes</mark>. Que diga si cada respuesta es correcta y explique por qué. Debe funcionar sin conexión, en el ordenador y en el móvil, y no pedir ni guardar datos personales. Pruébala, corrige los fallos que encuentres y ábrela en el navegador.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copiar el prompt</span></button></div></div></details>
+<details><summary>Volver a una versión anterior</summary><div><p>Si se ha pedido a la IA que guarde copias, basta con decirle: «vuelve a la versión anterior al último cambio». Con <a href="github.html">GitHub</a>, todas las versiones quedan guardadas.</p></div></details>
+<details><summary>Ver el código</summary><div><p>No hace falta para crear aplicaciones. Para verlo y seguir cada cambio, se puede abrir la misma carpeta con un editor como <a target="_blank" rel="noopener" href="https://code.visualstudio.com/">Visual Studio Code</a>.</p></div></details>
+<details id=siguiente><summary>Cuándo conviene pasar al paso siguiente</summary><div><p>Para la mayoría de las aplicaciones, este paso y el 4 sirven igual. El <a href="paso-4.html">paso 4</a> interesa cuando se quiere que la IA trabaje sola durante más tiempo, pruebe lo que hace y publique el resultado.</p></div></details></article>
+</main>
+<footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. Contenidos bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>. Creado con ayuda de IA. Muestra de trabajo.</p></div></footer>
+<dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">Ayuda</h2><button type="button" class="cerrar" aria-label="Cerrar la ayuda"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></svg></button></div><div class="fichas"><details data-ficha="prompt"><summary>Prompt</summary><div><p>El texto con el que se pide algo a una IA. Cuanto más concreto es, más se acerca el resultado a lo que se busca.</p></div></details><details data-ficha="html"><summary>Archivo HTML</summary><div><p>Una página web guardada en un archivo que termina en «.html». Se abre con doble clic en cualquier navegador, también sin conexión si lo lleva todo dentro.</p></div></details><details data-ficha="terminal"><summary>Terminal</summary><div><p>Una ventana del sistema en la que se escriben órdenes en lugar de pulsar botones. Ya viene instalada en Windows, Mac y Linux. Para pegar se utiliza Ctrl + V en Windows, Comando + V en Mac y Ctrl + Mayúsculas + V en Linux.</p></div></details><details data-ficha="consola"><summary>Consola de IA</summary><div><p>Un programa que funciona dentro de la terminal y permite que la IA trabaje con los archivos del ordenador. Las más utilizadas son Antigravity, Codex y Claude Code. Sus precios y condiciones se detallan en <a target="_blank" rel="noopener" href="https://educacion.bilateria.org/consolas-de-ia-en-2026-que-son-como-se-instalan-y-que-cuestan-ahora">Consolas de IA: qué son y cómo se instalan</a>.</p></div></details><details data-ficha="carpeta"><summary>Carpeta del proyecto</summary><div><p>La carpeta donde se guardan todos los archivos de una aplicación. Se utiliza una para cada proyecto, y la consola se abre siempre dentro de ella para que no trabaje con otros documentos. No debe contener datos del alumnado.</p></div></details><details data-ficha="permiso"><summary>Permisos de la consola</summary><div><p>Antes de ejecutar ciertas órdenes, la consola pregunta si puede hacerlo. Se puede aceptar una vez o para toda la sesión. Si no se entiende la petición, se le puede pedir que la explique antes de aceptar.</p></div></details><details data-ficha="github"><summary>GitHub</summary><div><p>Un servicio que guarda proyectos en internet, conserva todas sus versiones y permite publicarlos como páginas web.</p></div></details><details data-ficha="repositorio"><summary>Repositorio</summary><div><p>La carpeta de un proyecto dentro de GitHub, con el historial de todos sus cambios. Puede ser público o privado.</p></div></details><details data-ficha="licencia"><summary>Licencia</summary><div><p>El permiso que explica qué pueden hacer otras personas con una obra. Con CC BY-SA 4.0 se puede utilizar, copiar y adaptar si se cita la autoría y se comparte con la misma licencia.</p></div></details></div></dialog>
+<dialog id="visor" aria-label="Imagen ampliada"><button type="button" class="cerrar" aria-label="Cerrar la imagen"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></svg></button><img alt=""></dialog>
+</body>
+</html>

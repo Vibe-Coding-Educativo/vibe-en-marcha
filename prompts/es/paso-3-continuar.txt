@@ -1,0 +1,1 @@
+En esta carpeta hay una aplicación que ya funciona. Léela y explícame en pocas líneas qué hace y cómo está organizada. Después propón tres mejoras útiles para el alumnado, sin cambiar nada todavía. Cuando elija una, guarda antes una copia de la versión actual, haz el cambio, pruébalo y comprueba que lo demás sigue funcionando.

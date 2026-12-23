@@ -1,0 +1,1 @@
+Los cambios anteriores no han resuelto el problema. Deja de probar arreglos: vuelve a la última versión que funcionaba, explica qué crees que lo causa y propón dos soluciones distintas antes de cambiar nada.

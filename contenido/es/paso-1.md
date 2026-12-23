@@ -34,13 +34,14 @@ Conviene responder bien y mal a varias preguntas para ver cómo reacciona.
 {{captura:chat-resultado.webp|Respuesta de ChatGPT con una muestra de la actividad y el botón Descargar página HTML|Respuesta de ChatGPT a ese prompt. La aplicación se obtiene con «Descargar página HTML».}}
 :::
 
+
+::: paso {#repetir}
+{{incluir:comun-iterar}}
+:::
+
 ## Qué hacer ahora
 
-La aplicación ya funciona. Ahora se puede [mejorar](#mejorar), [compartir con el alumnado](#compartir) o, si se queda corta, [pasar al paso siguiente](#siguiente).
-
-::: plegado Mejorar la aplicación {#mejorar}
-Los cambios se piden en el mismo chat, con frases corrientes y de uno en uno: «haz los botones más grandes», «añade diez preguntas más», «pon una pista antes de cada respuesta».
-:::
+Cuando la aplicación esté bien, se puede [compartir con el alumnado](#compartir) o, si se queda corta, [pasar al paso siguiente](#siguiente).
 
 ::: plegado Comprobar que el contenido es correcto
 La IA puede equivocarse en una respuesta o en una explicación. Este prompt le pide una revisión, que no sustituye a la del docente.
@@ -55,9 +56,9 @@ Funciona mejor describir un solo fallo cada vez, con el resultado que se esperab
 :::
 
 ::: plegado Compartirla con el alumnado {#compartir}
-El botón de compartir del chatbot da un enlace. Para no depender de esa plataforma, se descarga el [archivo HTML](ayuda:html) y se publica en el aula virtual del centro o con [Visor Web-ZIP](https://visor-webzip.github.io/). Antes de difundirla conviene consultar las recomendaciones de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/es/guia.html).
+El botón de compartir del chatbot da un enlace. Para no depender de esa plataforma, se descarga el [archivo HTML](ayuda:html) y se elige [dónde publicarlo](publicar.html). Antes de difundirla conviene consultar las recomendaciones de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/es/guia.html).
 :::
 
 ::: plegado Cuándo conviene pasar al paso siguiente {#siguiente}
-El chat resulta suficiente para una actividad de una página. Para una aplicación con varias pantallas es más cómodo el paso 2, que está en preparación. Si la aplicación crece mucho, o la IA empieza a estropear unas partes al cambiar otras, conviene que trabaje con los archivos del ordenador, como en el [paso 4](paso-4.html).
+El chat resulta suficiente para una actividad de una página. Para una aplicación con varias pantallas es más cómodo el [paso 2](paso-2.html). Si crece mucho, o la IA empieza a estropear unas partes al cambiar otras, conviene que trabaje con los archivos del ordenador, como en el [paso 3](paso-3.html).
 :::

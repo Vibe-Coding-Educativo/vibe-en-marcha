@@ -1,0 +1,1 @@
+Revisa todos los archivos de esta aplicación antes de publicarla. Dime si contiene nombres, correos, claves u otros datos personales, si guarda algo en el navegador y si se conecta a algún servicio externo. No cambies nada: haz una lista con lo que encuentres y qué harías en cada caso.

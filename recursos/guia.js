@@ -26,8 +26,8 @@
     // Ordenador y consola: se muestra solo lo que corresponde a la elección
     if ($('.selectores')) {
       const ua = navigator.userAgent, s = /Windows/.test(ua) ? 'windows' : /Mac/.test(ua) ? 'mac' : /Linux/.test(ua) && !/Android/.test(ua) ? 'linux' : 'windows';
-      $(`input[name=sistema][value=${s}]`).checked = true;
-      const pinta = () => { const v = { sistema: $('input[name=sistema]:checked').value, consola: $('input[name=consola]:checked').value };
+      const is = $(`input[name=sistema][value=${s}]`); if (is) is.checked = true;
+      const pinta = () => { const v = { sistema: $('input[name=sistema]:checked')?.value, consola: $('input[name=consola]:checked').value };
         $$('main [data-sistema], main [data-consola]').forEach(x => x.hidden = ['sistema', 'consola'].some(k => x.dataset[k] && x.dataset[k] !== v[k])); };
       $$('.selectores input').forEach(i => i.onchange = pinta); pinta();
     }

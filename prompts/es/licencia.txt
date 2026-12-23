@@ -1,0 +1,1 @@
+Añade un pie discreto a la aplicación con este texto: «[Nombre de la autoría], [año]. Licencia CC BY-SA 4.0. Creada con ayuda de [nombre de la IA] y revisada por su autoría». Enlaza la licencia a https://creativecommons.org/licenses/by-sa/4.0/deed.es y comprueba que el pie se lee bien en el móvil.

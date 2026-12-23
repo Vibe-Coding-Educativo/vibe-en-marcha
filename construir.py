@@ -24,8 +24,8 @@ LEMA = "Crear aplicaciones educativas con inteligencia artificial, desde el prim
 DATOS = json.loads((RAIZ / "datos/consolas.json").read_text(encoding="utf-8"))
 PASOS = [
     (1, "Nunca he creado una aplicación", "Se hace una actividad sencilla en un chat de IA. No hay que instalar nada.", "Empezar aquí", "paso-1.html"),
-    (2, "Ya he hecho alguna en el chat y quiero algo más completo", "Se crea una aplicación con varias pantallas, también desde el navegador.", "", None),
-    (3, "Mis aplicaciones crecen y quiero tenerlas en mi ordenador", "Se instala un programa que crea y cambia los archivos.", "", None),
+    (2, "Ya he hecho alguna en el chat y quiero algo más completo", "Se crea una aplicación con varias pantallas, también desde el navegador.", "Ir al paso 2", "paso-2.html"),
+    (3, "Mis aplicaciones crecen y quiero tenerlas en mi ordenador", "Se instala un programa que crea y cambia los archivos.", "Ir al paso 3", "paso-3.html"),
     (4, "Quiero que la IA también pruebe, corrija y publique", "Se trabaja con una consola, escribiendo como en un chat.", "Ir al paso 4", "paso-4.html"),
 ]
 CHATBOTS = [("Gemini", "https://gemini.google.com/"), ("ChatGPT", "https://chatgpt.com/"), ("Claude", "https://claude.ai/")]
@@ -76,11 +76,13 @@ def variantes(f, clase=""):
     return "".join(v)
 
 
-def selectores():
+def selectores(solo=None):
     def grupo(nombre, titulo, op):
         return (f'<fieldset class="selector"><legend>{titulo}</legend>' + "".join(
             f'<label><input type="radio" name="{nombre}" value="{k}"{" checked" if i == 0 else ""}><span><b>{e(n)}</b>{f"<small>{e(d)}</small>" if d else ""}</span></label>'
             for i, (k, n, d) in enumerate(op)) + "</fieldset>")
+    if solo:
+        return '<div class="selectores">' + grupo("consola", "Programa", [(k, v["nombre"], v["coste"]) for k, v in DATOS[solo].items()]) + "</div>"
     return ('<div class="selectores">' + grupo("sistema", "Ordenador", [(k, v["nombre"], "") for k, v in DATOS["sistemas"].items()])
             + grupo("consola", "Consola", [(k, v["nombre"], v["coste"]) for k, v in DATOS["consolas"].items()]) + "</div>")
 
@@ -108,6 +110,13 @@ def bloque(m):
     if n == "chatbots":
         return '<p class="botones">' + "".join(f'<a class="boton" target="_blank" rel="noopener" href="{u}">Abrir {t}</a>' for t, u in CHATBOTS) + "</p>"
     if n == "selectores": return selectores()
+    if n == "selector-escritorio": return selectores("escritorio")
+    if n == "boton":
+        t, u = arg.split("|"); return f'<p><a class="boton" {"target=_blank rel=noopener " if u.startswith("http") else ""}href="{u}">{e(t)}</a></p>'
+    if n == "descargar": return "".join(f'<p data-consola="{k}"><a class="boton" target="_blank" rel="noopener" href="{v["descarga"]}">Descargar {e(v["nombre"].split(" (")[0])}</a></p>' for k, v in DATOS["escritorio"].items())
+    if n == "abrir-carpeta": return "".join(f'<p data-consola="{k}">{v["carpeta"]}</p>' for k, v in DATOS["escritorio"].items())
+    if n == "ciclo": return CICLO
+    if n == "ejemplo-iteracion": return ejemplo_iteracion()
     if n == "terminal": return "".join(f'<p data-sistema="{k}">{v["terminal"]}</p>' for k, v in DATOS["sistemas"].items())
     if n in ("instalar", "arrancar", "volver"): return variantes(lambda s, c: orden(s, c, n))
     if n == "aviso": return "".join(f'<p class="aviso" data-consola="{k}">{e(v["aviso"])}</p>' for k, v in DATOS["consolas"].items() if v["aviso"])
@@ -119,12 +128,23 @@ def capturas_al_lado(m):
     li, fig = m.group(0), re.findall(r"<figure>.*?</figure>", m.group(0), re.S)
     if not fig: return li
     for f in fig: li = li.replace(f, "")
-    return f'<li><div class="con-capturas"><div>{li[4:-5]}</div><div class="capturas">{"".join(fig)}</div></div></li>'
+    ini = li.index(">") + 1
+    return f'{li[:ini]}<div class="con-capturas"><div>{li[ini:-5]}</div><div class="capturas">{"".join(fig)}</div></div></li>'
+
+
+CICLO = ('<ol class="ciclo">' + "".join(f"<li><b>{t}</b><span>{d}</span></li>" for t, d in [
+    ("Probar", "como lo haría el alumnado"), ("Anotar", "qué falla y qué se esperaba"),
+    ("Pedir", "un solo cambio"), ("Guardar", "la versión que funciona")]) + '</ol><p class="vuelta">Y otra vez desde el principio, hasta que sirva para la clase.</p>')
+
+
+def ejemplo_iteracion():
+    return cuerpo((RAIZ / f"contenido/{IDIOMA}/ejemplo-iteracion.md").read_text(encoding="utf-8"))
 
 
 def cuerpo(md):
     """Convierte por partes para que las marcas no pasen por pandoc."""
     guardado = []
+    md = re.sub(r"\{\{incluir:(.+?)\}\}", lambda m: (RAIZ / f"contenido/{IDIOMA}/{m.group(1)}.md").read_text(encoding="utf-8"), md)
     def aparta(m):
         guardado.append(bloque(m)); return f"\n\nBLOQUE{len(guardado) - 1}FIN\n\n"
     md = re.sub(r"\{\{(.+?)\}\}", aparta, md)
@@ -132,7 +152,9 @@ def cuerpo(md):
     for t in re.split(r"(^:::.*?^:::$)", md, flags=re.M | re.S):
         if t.startswith("::: paso"):
             if not abierto: sal.append('<ol class="pasos">'); abierto = True
-            sal.append("<li>" + pandoc(t[8:-3]) + "</li>")
+            cab, _, r = t[8:-3].partition("\n")
+            ancla = re.search(r"\{#(.+?)\}", cab)
+            sal.append(f"<li{f' id={ancla[1]}' if ancla else ''}>" + pandoc(r) + "</li>")
         elif t.startswith("::: plegado"):
             tit, _, r = t[11:-3].partition("\n")
             tit, _, ancla = tit.strip().partition(" {#")
@@ -143,7 +165,7 @@ def cuerpo(md):
     if abierto: sal.append("</ol>")
     h = "\n".join(sal)
     h = re.sub(r"(?:<p>)?BLOQUE(\d+)FIN(?:</p>)?", lambda m: guardado[int(m.group(1))], h)
-    return re.sub(r"<li><h3>.*?</li>", capturas_al_lado, h, flags=re.S)
+    return re.sub(r"<li(?: id=\w+)?><h3>.*?</li>(?=\s*(?:<li|</ol>))", capturas_al_lado, h, flags=re.S)
 
 
 def fichas():
@@ -152,8 +174,8 @@ def fichas():
 
 
 def marco(archivo, titulo, contenido, paso=0):
-    nav = [(u, f"Paso {n}") for n, *_, u in PASOS] + [("github.html", "Publicar")]
-    enl = "".join(f'<a href="{a}"{" aria-current=page" if a == archivo else ""}>{n}</a>' if a else f'<span title="En preparación">{n}</span>' for a, n in nav)
+    nav = [(u, f"Paso {n}") for n, *_, u in PASOS] + [("publicar.html", "Publicar"), ("buenas-practicas.html", "Buenas prácticas")]
+    enl = "".join(f'<a href="{a}"{" aria-current=page" if a == archivo or (a, archivo) == ("publicar.html", "github.html") else ""}>{n}</a>' if a else f'<span title="En preparación">{n}</span>' for a, n in nav)
     ay = "".join(f'<details data-ficha="{k}"><summary>{e(t)}</summary><div>{c}</div></details>' for k, t, c in fichas())
     pag = f"""<!DOCTYPE html>
 <html lang="{IDIOMA}" data-paso="{paso}">
@@ -197,15 +219,15 @@ def portada():
         for n, t, d, r, u in PASOS)
     marco("index.html", NOMBRE, f"""<section class="portada ancho">
 <h1>Crear una aplicación educativa hablando con la IA</h1>
-<p class="entrada">Esta guía es para docentes que quieren hacer sus propias actividades interactivas sin saber programar. <strong>La primera vez, se empieza por el paso 1.</strong> Con alguna aplicación ya hecha, basta con elegir la frase que mejor describa la situación de cada persona.</p>
+<p class="entrada">Esta guía es para docentes que quieren hacer sus propias actividades interactivas sin saber programar. <strong>La primera vez, se empieza por el paso 1.</strong> Con alguna aplicación ya hecha, basta con elegir la frase que mejor describa la situación de cada persona. En todos los pasos se trabaja igual: se pide, se prueba y se corrige las veces que haga falta.</p>
 <ol class="escalera">{p}</ol>
-<p class="tras">Si la aplicación ya está hecha, se puede <a href="github.html">publicar en internet con GitHub</a>.</p>
+<p class="tras">Con la aplicación ya hecha, se puede ver <a href="publicar.html">dónde publicarla</a>. Para que salga mejor, conviene leer las <a href="buenas-practicas.html">buenas prácticas</a>.</p>
 </section>""")
 
 
 def main():
     portada()
-    for a in ("paso-1", "paso-4", "github"):
+    for a in ("paso-1", "paso-2", "paso-3", "paso-4", "publicar", "github", "buenas-practicas"):
         cab, _, md = (RAIZ / f"contenido/{IDIOMA}/{a}.md").read_text(encoding="utf-8").partition("\n\n")
         d = dict(l.split(": ", 1) for l in cab.splitlines())
         n = int(d["paso"])

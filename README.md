@@ -2,7 +2,7 @@
 
 Guía para que docentes de cualquier país creen su primera aplicación educativa con inteligencia artificial y sigan después hasta donde necesiten. Está organizada en cuatro pasos, del chat a la consola, y se puede empezar por cualquiera.
 
-**Estado:** muestra de trabajo, solo en castellano. Están hechos la portada, el paso 1, el paso 4, la publicación con GitHub y la Ayuda.
+**Estado:** muestra de trabajo, solo en castellano. Están hechos la portada, los cuatro pasos, dónde publicar, la publicación con GitHub, las buenas prácticas y la Ayuda.
 
 ## Generar la web
 

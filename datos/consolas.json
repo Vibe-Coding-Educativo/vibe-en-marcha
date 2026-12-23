@@ -1,29 +1,75 @@
 {
   "comprobado": "2026-12-23",
   "sistemas": {
-    "windows": {"nombre": "Windows", "terminal": "Pulsar la tecla de Windows, escribir <b>PowerShell</b> y abrir el programa."},
-    "mac": {"nombre": "Mac", "terminal": "Pulsar Comando + Espacio, escribir <b>Terminal</b> y abrir el programa."},
-    "linux": {"nombre": "Linux", "terminal": "Buscar <b>Terminal</b> en el menú de aplicaciones y abrir el programa."}
+    "windows": {
+      "nombre": "Windows",
+      "terminal": "Pulsar la tecla de Windows, escribir <b>PowerShell</b> y abrir el programa."
+    },
+    "mac": {
+      "nombre": "Mac",
+      "terminal": "Pulsar Comando + Espacio, escribir <b>Terminal</b> y abrir el programa."
+    },
+    "linux": {
+      "nombre": "Linux",
+      "terminal": "Buscar <b>Terminal</b> en el menú de aplicaciones y abrir el programa."
+    }
   },
   "consolas": {
     "antigravity": {
-      "nombre": "Antigravity", "empresa": "Google", "coste": "Plan gratuito, con límite de uso", "orden": "agy",
+      "nombre": "Antigravity",
+      "empresa": "Google",
+      "coste": "Plan gratuito, con límite de uso",
+      "orden": "agy",
       "unix": "curl -fsSL https://antigravity.google/cli/install.sh | bash",
       "windows": "irm https://antigravity.google/cli/install.ps1 | iex",
       "aviso": "La primera vez, Antigravity muestra marcada la casilla que permite a Google recoger y utilizar los datos de las conversaciones. Se desmarca con la tecla Intro antes de continuar.",
       "fuente": "https://antigravity.google/docs/cli"
     },
     "codex": {
-      "nombre": "Codex", "empresa": "OpenAI", "coste": "Plan gratuito, con uso muy limitado", "orden": "codex",
+      "nombre": "Codex",
+      "empresa": "OpenAI",
+      "coste": "Plan gratuito, con uso muy limitado",
+      "orden": "codex",
       "unix": "curl -fsSL https://chatgpt.com/codex/install.sh | sh",
       "windows": "irm https://chatgpt.com/codex/install.ps1 | iex",
-      "aviso": "", "fuente": "https://developers.openai.com/codex/cli"
+      "aviso": "",
+      "fuente": "https://developers.openai.com/codex/cli"
     },
     "claude": {
-      "nombre": "Claude Code", "empresa": "Anthropic", "coste": "Requiere una suscripción de pago", "orden": "claude",
+      "nombre": "Claude Code",
+      "empresa": "Anthropic",
+      "coste": "Requiere una suscripción de pago",
+      "orden": "claude",
       "unix": "curl -fsSL https://claude.ai/install.sh | bash",
       "windows": "irm https://claude.ai/install.ps1 | iex",
-      "aviso": "", "fuente": "https://code.claude.com/docs/en/setup"
+      "aviso": "",
+      "fuente": "https://code.claude.com/docs/en/setup"
+    }
+  },
+  "escritorio": {
+    "antigravity": {
+      "nombre": "Antigravity",
+      "empresa": "Google",
+      "coste": "Plan gratuito, con límite de uso",
+      "descarga": "https://antigravity.google/download",
+      "carpeta": "Se pulsa <b>New Project</b>, después <b>Add Folder</b>, se elige la carpeta y se termina con <b>Create</b>. El prompt se escribe en el cuadro de texto.",
+      "fuente": "https://antigravity.google/docs"
+    },
+    "chatgpt": {
+      "nombre": "ChatGPT (Codex)",
+      "empresa": "OpenAI",
+      "coste": "En el plan gratuito, uso muy limitado",
+      "descarga": "https://chatgpt.com/download",
+      "carpeta": "Se entra en la parte de <b>Codex</b> y se abre la carpeta como proyecto. El chat normal de la aplicación no trabaja con los archivos.",
+      "fuente": "https://learn.chatgpt.com/docs/app"
+    },
+    "claude": {
+      "nombre": "Claude (Code)",
+      "empresa": "Anthropic",
+      "coste": "Requiere una suscripción de pago",
+      "descarga": "https://claude.com/download",
+      "carpeta": "Se entra en la pestaña <b>Code</b>. Debajo del cuadro de texto se elige <b>Local</b> y, al lado, <b>Open folder…</b> para buscar la carpeta.",
+      "fuente": "https://code.claude.com/docs/en/desktop-quickstart"
     }
   }
 }
