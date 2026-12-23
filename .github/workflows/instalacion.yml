@@ -1,0 +1,40 @@
+# Prueba en ordenadores limpios las órdenes de instalación que muestra la guía (datos/consolas.json).
+name: Instalación de las consolas
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"
+  push:
+    paths: [datos/consolas.json, .github/workflows/instalacion.yml]
+permissions:
+  contents: read
+jobs:
+  probar:
+    strategy:
+      fail-fast: false
+      matrix:
+        sistema: [ubuntu-latest, macos-latest, windows-latest]
+        consola: [antigravity, codex, claude]
+    runs-on: ${{ matrix.sistema }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar y arrancar (Mac y Linux)
+        if: runner.os != 'Windows'
+        run: |
+          orden=$(jq -r '.consolas["${{ matrix.consola }}"].unix' datos/consolas.json)
+          programa=$(jq -r '.consolas["${{ matrix.consola }}"].orden' datos/consolas.json)
+          echo "$orden"; bash -c "$orden" </dev/null
+          # En una ventana nueva, como dice la guía
+          if [ "$RUNNER_OS" = macOS ]; then zsh -lic "$programa --version"; else bash -ic "$programa --version"; fi
+      - name: Instalar y arrancar (Windows)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $c = (Get-Content datos/consolas.json -Raw -Encoding UTF8 | ConvertFrom-Json).consolas.'${{ matrix.consola }}'
+          Write-Host $c.windows
+          Invoke-Expression $c.windows
+          # En una ventana nueva, como dice la guía: el PATH se lee otra vez del sistema
+          $env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User')
+          & $c.orden --version
+          if ($LASTEXITCODE) { exit 1 }
