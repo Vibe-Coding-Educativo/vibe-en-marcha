@@ -32,6 +32,11 @@
       $$('.selectores input').forEach(i => i.onchange = pinta); pinta();
     }
 
+    // Un enlace a un apartado plegado también lo abre
+    const abre = () => { const d = location.hash && document.getElementById(location.hash.slice(1)); if (d?.tagName === 'DETAILS') { d.open = true; d.scrollIntoView({ block: 'nearest' }); } };
+    addEventListener('hashchange', abre); abre();
+    $$('main a[href^="#"]').forEach(a => a.addEventListener('click', () => setTimeout(abre)));
+
     const cierra = d => { d.classList.add('sale'); setTimeout(() => { d.classList.remove('sale'); d.close(); }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 200); };
     $$('dialog').forEach(d => { $('.cerrar', d).onclick = () => cierra(d);
       d.addEventListener('cancel', e => { e.preventDefault(); cierra(d); });

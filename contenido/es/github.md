@@ -1,6 +1,6 @@
 paso: 0
 titulo: Publicar con GitHub
-entrada: GitHub guarda el proyecto, conserva todas sus versiones y lo publica como página web. No hace falta aprender a utilizarlo: se le pide a la IA.
+entrada: Para aplicaciones creadas en los pasos 3 y 4. GitHub guarda el proyecto, conserva todas sus versiones y lo publica como página web. No hace falta aprender a utilizarlo: se le pide a la IA.
 
 ## Publicar la aplicación
 
@@ -15,7 +15,7 @@ Es la única parte que no puede hacer la IA. La cuenta gratuita es suficiente.
 ::: paso
 ### Pedir a la IA que la publique
 
-Se abre la [consola](paso-4.html) en la carpeta del proyecto y se pega este prompt.
+Se abre la consola en la carpeta del proyecto y se pega este prompt.
 
 {{prompt:github-publicar}}
 :::

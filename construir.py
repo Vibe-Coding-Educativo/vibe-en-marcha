@@ -23,10 +23,10 @@ NOMBRE = "Vibe coding en marcha"
 LEMA = "Crear aplicaciones educativas con inteligencia artificial, desde el primer día"
 DATOS = json.loads((RAIZ / "datos/consolas.json").read_text(encoding="utf-8"))
 PASOS = [
-    (1, "Una página en el chat", "Una actividad de una sola página, creada en la web de un chatbot. No se instala nada.", "paso-1.html"),
-    (2, "Una aplicación de varias pantallas", "Se crea y se publica en una misma web, como Google AI Studio.", None),
-    (3, "Los archivos, en el ordenador", "Una aplicación de escritorio crea y cambia los archivos del proyecto.", None),
-    (4, "La IA trabaja en el ordenador", "Desde la consola, la IA crea la aplicación, la prueba y corrige sus errores.", "paso-4.html"),
+    (1, "Nunca he creado una aplicación", "Se hace una actividad sencilla en un chat de IA. No hay que instalar nada.", "Empezar aquí", "paso-1.html"),
+    (2, "Ya he hecho alguna en el chat y quiero algo más completo", "Se crea una aplicación con varias pantallas, también desde el navegador.", "", None),
+    (3, "Mis aplicaciones crecen y quiero tenerlas en mi ordenador", "Se instala un programa que crea y cambia los archivos.", "", None),
+    (4, "Quiero que la IA también pruebe, corrija y publique", "Se trabaja con una consola, escribiendo como en un chat.", "Ir al paso 4", "paso-4.html"),
 ]
 CHATBOTS = [("Gemini", "https://gemini.google.com/"), ("ChatGPT", "https://chatgpt.com/"), ("Claude", "https://claude.ai/")]
 e = html.escape
@@ -135,7 +135,8 @@ def cuerpo(md):
             sal.append("<li>" + pandoc(t[8:-3]) + "</li>")
         elif t.startswith("::: plegado"):
             tit, _, r = t[11:-3].partition("\n")
-            sal.append(f"<details><summary>{e(tit.strip())}</summary><div>{pandoc(r)}</div></details>")
+            tit, _, ancla = tit.strip().partition(" {#")
+            sal.append(f"<details{f' id={ancla[:-1]}' if ancla else ''}><summary>{e(tit)}</summary><div>{pandoc(r)}</div></details>")
         elif t.strip():
             if abierto: sal.append("</ol>"); abierto = False
             sal.append(pandoc(t))
@@ -151,8 +152,8 @@ def fichas():
 
 
 def marco(archivo, titulo, contenido, paso=0):
-    nav = [("paso-1.html", "Chat"), ("paso-4.html", "Consola"), ("github.html", "GitHub")]
-    enl = "".join(f'<a href="{a}"{" aria-current=page" if a == archivo else ""}>{n}</a>' for a, n in nav)
+    nav = [(u, f"Paso {n}") for n, *_, u in PASOS] + [("github.html", "Publicar")]
+    enl = "".join(f'<a href="{a}"{" aria-current=page" if a == archivo else ""}>{n}</a>' if a else f'<span title="En preparación">{n}</span>' for a, n in nav)
     ay = "".join(f'<details data-ficha="{k}"><summary>{e(t)}</summary><div>{c}</div></details>' for k, t, c in fichas())
     pag = f"""<!DOCTYPE html>
 <html lang="{IDIOMA}" data-paso="{paso}">
@@ -191,12 +192,12 @@ def marco(archivo, titulo, contenido, paso=0):
 def portada():
     p = "".join(
         f'<li class="p{n}">' + (f'<a href="{u}">' if u else '<div class="pendiente">') +
-        f'<span class="num">Paso {n}</span><b>{e(t)}</b><span class="desc">{e(d)}</span>'
-        f'<span class="ir">{"Crear la primera aplicación" + icono("arrow-right") if u else "En preparación"}</span>' + ("</a>" if u else "</div>") + "</li>"
-        for n, t, d, u in PASOS)
+        f'<span class="num">Paso {n}</span><b>«{e(t)}»</b><span class="desc">{e(d)}</span>'
+        f'<span class="ir">{r + icono("arrow-right") if u else "En preparación"}</span>' + ("</a>" if u else "</div>") + "</li>"
+        for n, t, d, r, u in PASOS)
     marco("index.html", NOMBRE, f"""<section class="portada ancho">
 <h1>Crear una aplicación educativa hablando con la IA</h1>
-<p class="entrada">Esta guía es para docentes que quieren hacer sus propias actividades interactivas sin saber programar. Se puede empezar por cualquiera de los cuatro pasos, y en todos se crea una aplicación desde el principio.</p>
+<p class="entrada">Esta guía es para docentes que quieren hacer sus propias actividades interactivas sin saber programar. <strong>La primera vez, se empieza por el paso 1.</strong> Con alguna aplicación ya hecha, basta con elegir la frase que mejor describa la situación de cada persona.</p>
 <ol class="escalera">{p}</ol>
 <p class="tras">Si la aplicación ya está hecha, se puede <a href="github.html">publicar en internet con GitHub</a>.</p>
 </section>""")
@@ -208,7 +209,7 @@ def main():
         cab, _, md = (RAIZ / f"contenido/{IDIOMA}/{a}.md").read_text(encoding="utf-8").partition("\n\n")
         d = dict(l.split(": ", 1) for l in cab.splitlines())
         n = int(d["paso"])
-        marco(a + ".html", d["titulo"], f'<div class="franja"><div class="ancho">{f"<p class=num>Paso {n}</p>" if n else ""}<h1>{e(d["titulo"])}</h1><p class="entrada">{e(d["entrada"])}</p></div></div>'
+        marco(a + ".html", d["titulo"], f'<div class="franja"><div class="ancho">{f"<p class=num>Paso {n}</p>" if n else ""}<h1>{e(d["titulo"])}</h1><p class="entrada">{pandoc(d["entrada"])[3:-4]}</p></div></div>'
               f'<article class="ancho">{cuerpo(md)}</article>', n)
     marco("ayuda.html", "Ayuda", '<div class="franja"><div class="ancho"><h1>Ayuda</h1></div></div><article class="ancho">'
           + "".join(f'<section id="{k}"><h2>{e(t)}</h2>{c}</section>' for k, t, c in fichas()) + "</article>")

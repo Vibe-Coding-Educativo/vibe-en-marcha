@@ -8,7 +8,7 @@ La guía se dirige a docentes con experiencia muy distinta. Quien llega nuevo ti
 
 ## Decisión
 
-La portada lleva a cuatro pasos independientes, los de la infografía «¿En qué paso estás?». Cada uno empieza por las acciones necesarias para tener una aplicación, con un prompt que se completa con el tema y la edad. Las ampliaciones van plegadas y las definiciones, en una Ayuda que se abre sin salir de la página. Las tareas técnicas se resuelven con un prompt para la IA.
+La portada lleva a cuatro pasos independientes, los de la infografía «¿En qué paso estás?». Cada tarjeta empieza por la situación de la persona, en primera persona, y no por la herramienta; la portada dice que la primera vez se empieza por el paso 1, y cada paso indica para quién es y qué hacer al acabar. Cada uno empieza por las acciones necesarias para tener una aplicación, con un prompt que se completa con el tema y la edad. Las ampliaciones van plegadas y las definiciones, en una Ayuda que se abre sin salir de la página. Las tareas técnicas se resuelven con un prompt para la IA.
 
 ## Alternativas descartadas
 

@@ -1,8 +1,10 @@
 paso: 4
 titulo: La IA trabaja en el ordenador
-entrada: En la consola, la IA crea los archivos, prueba la aplicación y corrige sus errores. Se le escribe igual que en un chat.
+entrada: Para personas que ya han creado alguna aplicación y pueden instalar programas en su ordenador. La primera vez es más fácil empezar por el [paso 1](paso-1.html).
 
-## Crear la primera aplicación
+## Crear una aplicación desde la consola
+
+La [consola](ayuda:consola) es un programa en el que se le escribe a la IA igual que en un chat. La diferencia es que crea los archivos, prueba la aplicación y corrige sus errores.
 
 {{selectores}}
 
@@ -52,16 +54,18 @@ La consola puede pedir [permiso](ayuda:permiso) antes de ejecutar algo. Al termi
 {{captura:consola-resultado.webp|Aplicación de fracciones equivalentes creada desde la consola|Aplicación generada con Antigravity a partir de ese prompt.}}
 :::
 
-## Seguir con la aplicación
+## Qué hacer ahora
 
-::: plegado Volver a abrir el proyecto otro día
+La aplicación ya está en el ordenador. Ahora se puede [mejorar](#mejorar), [publicar en internet](github.html) o [cerrar y seguir otro día](#volver).
+
+::: plegado Mejorar la aplicación {#mejorar}
+Los cambios se piden en la consola, con frases corrientes y de uno en uno. Conviene acabar cada petición con «pruébalo y comprueba que lo demás sigue funcionando».
+:::
+
+::: plegado Volver a abrir el proyecto otro día {#volver}
 Se abre la terminal y se pega esta orden. La consola encuentra los archivos donde se dejaron.
 
 {{volver}}
-:::
-
-::: plegado Publicarla en internet
-También lo hace la IA. Se explica en [Publicar con GitHub](github.html).
 :::
 
 ::: plegado Corregir un fallo
