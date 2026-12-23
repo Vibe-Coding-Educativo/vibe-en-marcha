@@ -1,6 +1,6 @@
 paso: 0
 titulo: Jardunbide egokiak
-entrada: Denbora aurrezten eta arazoak saihesten dituzten ohiturak. Lau urratsetarako balio dute.
+entrada: Denbora aurrezten eta arazoak saihesten dituzten ohiturak. Bost urratsetarako balio dute.
 
 ## Ondo geratu arte errepikatzea {#repetir}
 
@@ -49,7 +49,7 @@ Bi edo hiru saiakeraren ondoren akatsak hor jarraitzen badu, gauza berarekin tem
 - **Ikasleen daturik ez idaztea**, ez promptean ez fitxategietan.
 - **Eskatu ez denaz ez fidatzea**: erregistroak, kontagailuak edo beste zerbitzuekiko konexioak.
 - **Erabil daitekeela egiaztatzea**: teklatuarekin, letra handiarekin eta kolorearen mende bakarrik egon gabe.
-- **Konfiantzazko gehigarriak bakarrik instalatzea.** «Skill» direlakoak AAri gehitzen zaizkion argibideak dira, eta AAk besterik gabe betetzen ditu. Batzuk faltsuak dira: 2026ko abenduan, JFrog segurtasun-enpresak [10.000 inguru aurkitu zituen](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/), Windowsen pasahitzak lapurtzeko eginak. Komeni da egilearen webgunetik instalatzea, deskarga kopuruaz fidatu gabe, eta instalatzean zerbait exekutatzeko eskatzen dutenak baztertzea.
+- [**Konfiantzazko gehigarriak bakarrik instalatzea.**]{#skills} «Skill» direlakoak AAri gehitzen zaizkion argibideak dira, eta AAk besterik gabe betetzen ditu. Batzuk faltsuak dira: 2026ko abenduan, JFrog segurtasun-enpresak [10.000 inguru aurkitu zituen](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/), Windowsen pasahitzak lapurtzeko eginak. Komeni da egilearen webgunetik instalatzea, deskarga kopuruaz fidatu gabe, eta instalatzean zerbait exekutatzeko eskatzen dutenak baztertzea.
 
 {{prompt:revisar}}
 

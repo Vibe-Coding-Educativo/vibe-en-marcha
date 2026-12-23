@@ -1,0 +1,1 @@
+Monta en este ordenador el sistema Memoria expandida y adáptalo a mí. Descarga https://jjdeharo.github.io/memoria-expandida/memoria-expandida.zip, descomprímelo en una carpeta nueva, lee entero el archivo MONTAJE.md y sigue sus pasos. Revisa el programa antes de ejecutarlo y pregúntame solo los datos que no puedas saber.

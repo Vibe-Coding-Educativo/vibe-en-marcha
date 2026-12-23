@@ -8,6 +8,7 @@ entrada: Zerekin sor daitekeen aplikazio bat, aukera bakoitzak zer eskaintzen du
 - **Hainbat pantaila behar dira**: aplikazioak sortzeko webgune bat. [2. urratsa](paso-2.html).
 - **Aplikazioa hazten ari da eta fitxategiak edukitzea komeni da**: mahaigaineko aplikazio bat edo editore bat. [3. urratsa](paso-3.html).
 - **AAk probatu, zuzendu eta argitaratu behar du**: mahaigaineko aplikazio bat ([3. urratsa](paso-3.html)) edo kontsola bat ([4. urratsa](paso-4.html)).
+- **AAk bere kabuz lan egin behar du, ordutegi jakin bati jarraituz**: agente bat. [5. urratsa](paso-5.html).
 
 Sistemaz aldatzea erraza da: aplikazioa fitxategi multzo bat da, eta beste AA batek fitxategiak irakurri eta lanean jarrai dezake.
 

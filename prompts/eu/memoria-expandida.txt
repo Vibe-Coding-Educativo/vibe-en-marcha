@@ -1,0 +1,1 @@
+Instalatu Memoria expandida sistema ordenagailu honetan eta egokitu nire beharretara. Deskargatu https://jjdeharo.github.io/memoria-expandida/memoria-expandida.zip, deskonprimitu karpeta berri batean, irakurri MONTAJE.md fitxategia osorik eta jarraitu bertako urratsei. Berrikusi programa exekutatu aurretik, eta eskatu zeure kabuz jakin ezin dituzun datuak soilik.

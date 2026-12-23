@@ -8,6 +8,7 @@ entrada: Con qué se puede crear una aplicación, qué ofrece cada opción y par
 - **Hacen falta varias pantallas**: una web para crear aplicaciones. [Paso 2](paso-2.html).
 - **La aplicación crece y conviene tener los archivos**: una aplicación de escritorio o un editor. [Paso 3](paso-3.html).
 - **La IA tiene que probar, corregir y publicar**: una aplicación de escritorio ([paso 3](paso-3.html)) o una consola ([paso 4](paso-4.html)).
+- **La IA tiene que trabajar sola, con un horario**: un agente. [Paso 5](paso-5.html).
 
 Cambiar de sistema es fácil: la aplicación es un conjunto de archivos que otra IA puede leer y continuar.
 

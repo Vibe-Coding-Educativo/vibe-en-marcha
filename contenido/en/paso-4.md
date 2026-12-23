@@ -62,7 +62,7 @@ The console may ask for [permission](ayuda:permiso) before running a command. Wh
 
 ## What to do next
 
-The app is now on the computer. It can be [published](publicar.html) or [closed and resumed another day](#volver).
+The app is now on the computer. It can be [published](publicar.html) or [closed and resumed another day](#volver). Another option is to [create an agent that works on its own](paso-5.html).
 
 ::: plegado Reopen the project another day {#volver}
 This command is pasted into the terminal. The console finds the files where they were left.

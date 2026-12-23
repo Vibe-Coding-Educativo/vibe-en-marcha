@@ -11,7 +11,8 @@ Marcas propias del Markdown:
   {{prompt:x}}               el prompt prompts/<idioma>/x.txt, con su botón de copiar
   {{formulario:x}}           igual, con los campos de tema y edad que lo completan
   {{captura:archivo|alt|pie}}  una imagen de imagenes/, que se amplía
-  {{info:x}}                 una infografía con texto: camino, github o reparto
+  {{info:x}}                 una infografía con texto: camino, github, reparto, agente, oficio, memoria o equipo
+  {{etapas}}                 las cuatro páginas del paso 5
   {{chatbots}} {{selectores}} {{terminal}} {{instalar}} {{arrancar}} {{volver}} {{aviso}}
                              salen de datos/consolas.json
 """
@@ -21,6 +22,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).parent
 IDIOMA = "es"
+PAGINA = ""
 IDIOMAS = {"es": "Español", "ca": "Català", "gl": "Galego", "eu": "Euskara", "en": "English"}
 USADOS = {}
 NOMBRE = "Vibe coding en marcha"
@@ -31,6 +33,7 @@ PASOS = [
     (2, "Ya he hecho alguna en el chat y quiero algo más completo", "Se crea una aplicación con varias pantallas, también desde el navegador.", "Ir al paso 2", "paso-2.html"),
     (3, "Mis aplicaciones crecen y quiero tenerlas en mi ordenador", "Se instala un programa que crea y cambia los archivos.", "Ir al paso 3", "paso-3.html"),
     (4, "Quiero trabajar con la IA desde la terminal", "Se trabaja con una consola, escribiendo como en un chat.", "Ir al paso 4", "paso-4.html"),
+    (5, "Quiero que la IA trabaje sola y me entregue el resultado", "Se crea un agente, y después un equipo, con su encargo y su horario.", "Ir al paso 5", "paso-5.html"),
 ]
 CHATBOTS = [("Gemini", "https://gemini.google.com/"), ("ChatGPT", "https://chatgpt.com/"), ("Claude", "https://claude.ai/")]
 e = html.escape
@@ -86,7 +89,15 @@ def copiable(texto, clase="prompt", rotulo=None):
             f'<button type="button" class="copiar">{icono("copy")}<span>{rotulo}</span></button></div>')
 
 
+TRABAJOS = {"agente-crear": "revisar los enlaces de mis materiales y avisarme de los que no funcionan",
+            "agente-plan": "preparar cada semana un boletín con las novedades de mi materia y sus fuentes"}
+
+
 def formulario(clave):
+    if clave in TRABAJOS:
+        v = T(TRABAJOS[clave])
+        return (f'<div class="campos"><label class="largo">{T("Trabajo del agente") if clave == "agente-crear" else T("Trabajo del equipo")} <input data-para="trabajo" value="{e(v)}" autocomplete="off"></label></div>'
+                + copiable(e(prompt(clave)).replace("{trabajo}", f'<mark data-campo="trabajo">{e(v)}</mark>')))
     t = e(prompt(clave)).replace("{tema}", '<mark data-campo="tema">' + T("las fracciones equivalentes") + "</mark>") \
                         .replace("{edad}", '<mark data-campo="edad">11</mark>')
     return (f'<div class="campos"><label>{T("Tema que se practica")} <input data-para="tema" value="{T("las fracciones equivalentes")}" autocomplete="off"></label>'
@@ -144,7 +155,9 @@ def bloque(m):
     if n == "descargar": return "".join(f'<p data-consola="{k}"><a class="boton" target="_blank" rel="noopener" href="{v["descarga"]}">{T("Descargar")} {e(v["nombre"].split(" (")[0])}</a></p>' for k, v in DATOS["escritorio"].items())
     if n == "abrir-carpeta": return "".join(f'<p data-consola="{k}">{T(v["carpeta"])}</p>' for k, v in DATOS["escritorio"].items())
     if n == "ciclo": return ciclo()
-    if n == "info": return {"camino": camino, "github": en_github, "reparto": reparto}[arg]()
+    if n == "info": return {"camino": camino, "github": en_github, "reparto": reparto, "agente": un_agente, "oficio": el_oficio, "memoria": la_memoria, "equipo": un_equipo}[arg]()
+    if n == "etapas": return etapas()
+    if n == "programar": return "".join(f'<p data-consola="{k}">{T(v["programar"])}</p>' for k, v in DATOS["escritorio"].items())
     if n == "sistemas": return sistemas()
     if n == "niveles": return niveles()
     if n == "declaracion": return declaracion()
@@ -174,11 +187,47 @@ def ciclo():
         + f'</ol><p class="vuelta">{T("Y otra vez desde el principio, hasta que sirva para la clase.")}</p>')
 
 
-def flujo(partes):
+def flujo(partes, clase=""):
     """Infografía de un recorrido: cada parada con su dibujo, unidas por flechas."""
-    return '<ol class="flujo">' + "".join(
+    return f'<ol class="flujo {clase}">'.replace(' ">', '">') + "".join(
         f'<li>{dibujo(d)}<b>{T(a)}</b><span>{T(b)}</span>{f"""<i class="flecha">{icono("arrow-right")}</i>""" if i < len(partes) - 1 else ""}</li>'
         for i, (d, a, b) in enumerate(partes)) + "</ol>"
+
+
+def tarjetas(partes, clase=""):
+    """Las piezas de algo, sin orden: cada una con su icono."""
+    return f'<ul class="tarjetas {clase}">' + "".join(f"<li>{icono(i)}<b>{T(a)}</b><span>{T(b)}</span></li>" for i, a, b in partes) + "</ul>"
+
+
+def un_agente():
+    return tarjetas([("id-card", "Un oficio", "Qué trabajo hace y para quién."), ("scroll-text", "Unas normas", "Los pasos, cómo comprueba el resultado y qué no puede hacer."),
+                     ("folder", "Una carpeta", "Los archivos con los que trabaja y donde deja lo que hace."), ("clock", "Un horario", "Cuándo empieza, sin que nadie se lo pida."),
+                     ("bell", "Un aviso", "Qué ha hecho, qué ha fallado y qué hay que decidir.")], "cinco")
+
+
+def el_oficio():
+    return tarjetas([("scroll-text", "Instrucciones", "Lo que ese agente debe hacer siempre. Las lee al abrir su carpeta (AGENTS.md o CLAUDE.md)."),
+                     ("puzzle", "«Skill»", "Una forma de hacer algo que sirve en varios proyectos. La utiliza cuando hace falta."),
+                     ("notebook-pen", "Memoria", "Lo que ha aprendido trabajando. La escribe él y cambia con el tiempo.")], "tres")
+
+
+def la_memoria():
+    return tarjetas([("id-card", "Perfil", "Cómo piensa y decide la persona, y cómo quiere las cosas."), ("notebook-pen", "Notas", "Datos y soluciones que sirven en cualquier trabajo."),
+                     ("book-open", "Wiki de los proyectos", "Qué es cada proyecto y por qué se decidió cada cosa."), ("messages-square", "Conversaciones", "Lo que se habló, para buscarlo cuando haga falta.")], "cuatro")
+
+
+def un_equipo():
+    return flujo([("agente-redaccion", "Redacción", "Escribe el artículo con lo que se habló el día anterior."), ("agente-fuentes", "Revisión", "Abre cada fuente y quita lo que no puede confirmar."),
+                  ("agente-ilustracion", "Ilustración", "Dibuja lo que explica el artículo."), ("agente-dibujos", "Revisión de dibujos", "Mira cada dibujo y decide si se entiende."),
+                  ("agente-traduccion", "Traducción", "Lo pasa a otras cuatro lenguas."), ("publicar", "Publicación", "Un programa sin IA lo publica a las 7:00.")], "equipo")
+
+
+ETAPAS = [("paso-5", "Crear el primero"), ("agentes-memoria", "Darles memoria"), ("agentes-equipo", "Formar un equipo"), ("agentes-cuidados", "Mantenerlos en marcha")]
+
+
+def etapas():
+    return (f'<nav class="etapas" aria-label="{T("Páginas de este paso")}"><ol>'
+            + "".join(f'<li><a href="{u}.html"{" aria-current=page" if u == PAGINA else ""}>{T(t)}</a></li>' for u, t in ETAPAS) + "</ol></nav>")
 
 
 def camino():
@@ -191,15 +240,16 @@ def en_github():
                   ("publicar", "En la web", "GitHub la publica con su propia dirección."), ("movil", "En clase", "El alumnado abre el enlace, sin cuenta.")])
 
 
-REPARTO = [("Escribir el código", "IA", "IA", "IA", "IA"), ("Guardar los archivos", "Persona", "La web", "IA", "IA"),
-           ("Buscar fallos", "Persona", "Persona", "IA y persona", "IA y persona"), ("Publicar", "Persona", "Persona", "IA", "IA"),
-           ("Decidir y dar el visto bueno", "Persona", "Persona", "Persona", "Persona")]
+REPARTO = [("Escribir el código", "IA", "IA", "IA", "IA", "IA"), ("Guardar los archivos", "Persona", "La web", "IA", "IA", "IA"),
+           ("Buscar fallos", "Persona", "Persona", "IA y persona", "IA y persona", "IA y persona"), ("Publicar", "Persona", "Persona", "IA", "IA", "IA"),
+           ("Empezar el trabajo", "Persona", "Persona", "Persona", "Persona", "IA"),
+           ("Decidir y dar el visto bueno", "Persona", "Persona", "Persona", "Persona", "Persona")]
 
 
 def reparto():
     """Quién hace cada cosa en cada paso: se ve que la IA va asumiendo tareas y que decidir no cambia de manos."""
     clase = {"IA": "ia", "Persona": "pe", "La web": "we", "IA y persona": "am"}
-    cab = "".join(f'<th scope="col" class="p{n}"><span class="pal">{T("Paso")} </span>{n}</th>' for n in range(1, 5))
+    cab = "".join(f'<th scope="col" class="p{n}"><span class="pal">{T("Paso")} </span>{n}</th>' for n in range(1, 6))
     fil = "".join(f'<tr><th scope="row">{T(q)}</th>' + "".join(f'<td class="{clase[v]}"><span>{T(v)}</span></td>' for v in vs) + "</tr>" for q, *vs in REPARTO)
     return f'<table class="reparto"><thead><tr><td></td>{cab}</tr></thead><tbody>{fil}</tbody></table>'
 
@@ -371,7 +421,7 @@ MENU = [("ideas", "lightbulb", "Ideas"), ("sistemas", "layout-grid", "Sistemas")
 def marco(archivo, titulo, contenido, paso=0):
     # El archivo de evaluación se descarga: abierto como texto en el navegador, no se sabe cómo adjuntarlo
     contenido = re.sub(r'<a (?:target="_blank" rel="noopener" )?(href="[^"]*evaluacion-vibe-responsable\.md")', r'<a download \1', contenido)
-    aqui = lambda u: " aria-current=page" if u == archivo or (u, archivo) == ("publicar.html", "github.html") else ""
+    aqui = lambda u: " aria-current=page" if u == archivo or (u, archivo) == ("publicar.html", "github.html") or (u == "paso-5.html" and archivo.startswith("agentes-")) else ""
     pasos = "".join(f'<li><a class="p{n}" href="{u}"{aqui(u)}><span class="oculto">{T("Paso")} </span>{n}</a></li>' for n, *_, u in PASOS)
     secciones = "".join(f'<li><a href="{u}.html"{aqui(u + ".html")}>{icono(i)}{T(n)}</a></li>' for u, i, n in MENU)
     enl = f'<ul class="n-pasos"><li aria-hidden="true">{T("Paso")}</li>{pasos}</ul><ul class="n-mas">{secciones}</ul>'
@@ -450,6 +500,8 @@ def portada():
 
 
 def pagina(a):
+    global PAGINA
+    PAGINA = a
     cab, _, md = (RAIZ / f"contenido/{IDIOMA}/{a}.md").read_text(encoding="utf-8").partition("\n\n")
     d = dict(l.split(": ", 1) for l in cab.splitlines())
     n = int(d["paso"])
@@ -458,7 +510,7 @@ def pagina(a):
           f'<article class="ancho">{cuerpo(md)}</article>', n)
 
 
-PAGINAS = ("paso-1", "paso-2", "paso-3", "paso-4", "publicar", "github", "ideas", "sistemas", "evaluar", "buenas-practicas", "si-algo-falla")
+PAGINAS = ("paso-1", "paso-2", "paso-3", "paso-4", "paso-5", "agentes-memoria", "agentes-equipo", "agentes-cuidados", "publicar", "github", "ideas", "sistemas", "evaluar", "buenas-practicas", "si-algo-falla")
 LISTOS = [k for k in IDIOMAS if k == "es" or (RAIZ / f"textos/{k}.json").exists()]
 
 

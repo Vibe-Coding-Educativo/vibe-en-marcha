@@ -62,7 +62,7 @@ Kontsolak [baimena](ayuda:permiso) eska dezake zerbait exekutatu aurretik. Amait
 
 ## Zer egin orain
 
-Aplikazioa ordenagailuan dago jada. Orain [argitara daiteke](publicar.html) edo [itxi eta beste egun batean jarraitu](#volver).
+Aplikazioa ordenagailuan dago jada. Orain [argitara daiteke](publicar.html), [itxi eta beste egun batean jarraitu](#volver) edo [bere kabuz lan egiten duen agente bat sortu](paso-5.html).
 
 ::: plegado Proiektua beste egun batean berriro irekitzea {#volver}
 Terminala irekitzen da eta agindu hau itsasten da. Kontsolak utzitako tokian aurkitzen ditu fitxategiak.

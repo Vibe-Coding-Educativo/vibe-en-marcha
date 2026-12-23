@@ -54,7 +54,10 @@
       "coste": "Plan gratuito, con límite de uso",
       "descarga": "https://antigravity.google/download",
       "carpeta": "Se pulsa <b>New Project</b>, después <b>Add Folder</b>, se elige la carpeta y se termina con <b>Create</b>. El prompt se escribe en el cuadro de texto.",
-      "fuente": "https://antigravity.google/docs"
+      "fuente": "https://antigravity.google/docs",
+      "programar": "Se escribe <b>/automation</b> y se acepta la prueba que propone, que sirve para conceder los permisos. La tarea queda en pausa hasta que se activa en la pestaña <b>Automations</b>.",
+      "fuente_programar": "https://antigravity.google/docs/automations",
+      "cita_programar": "New automations start under Paused in the Automations tab until you turn them on"
     },
     "chatgpt": {
       "nombre": "ChatGPT (Codex)",
@@ -62,7 +65,10 @@
       "coste": "En el plan gratuito, uso muy limitado",
       "descarga": "https://chatgpt.com/download",
       "carpeta": "Se entra en la parte de <b>Codex</b> y se abre la carpeta como proyecto. El chat normal de la aplicación no trabaja con los archivos.",
-      "fuente": "https://learn.chatgpt.com/docs/app"
+      "fuente": "https://learn.chatgpt.com/docs/app",
+      "programar": "Las tareas se ven y se detienen en <b>Scheduled</b>. La aplicación tiene que estar abierta.",
+      "fuente_programar": "https://learn.chatgpt.com/docs/automations",
+      "cita_programar": "Keep the computer on and the app running when a scheduled task needs local files"
     },
     "claude": {
       "nombre": "Claude (Code)",
@@ -70,7 +76,10 @@
       "coste": "Requiere una suscripción de pago",
       "descarga": "https://claude.com/download",
       "carpeta": "Se entra en la pestaña <b>Code</b>. Debajo del cuadro de texto se elige <b>Local</b> y, al lado, <b>Open folder…</b> para buscar la carpeta.",
-      "fuente": "https://code.claude.com/docs/en/desktop-quickstart"
+      "fuente": "https://code.claude.com/docs/en/desktop-quickstart",
+      "programar": "Las tareas se ven en <b>Scheduled</b>, dentro de la pestaña <b>Code</b>. Con <b>Run now</b> se hace una prueba para conceder los permisos. La aplicación tiene que estar abierta.",
+      "fuente_programar": "https://code.claude.com/docs/en/desktop-scheduled-tasks",
+      "cita_programar": "Tasks only run while the desktop app is running and your computer is awake"
     }
   }
 }

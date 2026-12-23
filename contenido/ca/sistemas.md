@@ -8,6 +8,7 @@ entrada: Amb què es pot crear una aplicació, què ofereix cada opció i per a 
 - **Calen diverses pantalles**: una web per crear aplicacions. [Pas 2](paso-2.html).
 - **L'aplicació creix i convé tenir els fitxers**: una aplicació d'escriptori o un editor. [Pas 3](paso-3.html).
 - **La IA ha de provar, corregir i publicar**: una aplicació d'escriptori ([pas 3](paso-3.html)) o una consola ([pas 4](paso-4.html)).
+- **La IA ha de treballar sola, amb un horari**: un agent. [Pas 5](paso-5.html).
 
 Canviar de sistema és fàcil: l'aplicació és un conjunt de fitxers que una altra IA pot llegir per continuar treballant-hi.
 

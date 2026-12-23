@@ -24,3 +24,9 @@ La carpeta d'un projecte dins de GitHub, amb l'historial de tots els seus canvis
 
 ## licencia | Llicència
 El permís que explica què poden fer altres persones amb una obra. Amb CC BY-SA 4.0 es pot utilitzar, copiar i adaptar si se cita l'autoria i es comparteix amb la mateixa llicència.
+
+## agente | Agent
+Una IA a la qual s'encarrega una feina, més enllà de respondre una pregunta. Decideix els passos, fa servir fitxers i programes i comprova què ha fet. Si té un horari, pot començar sense que ningú l'hi demani. Se n'explica el funcionament al [pas 5](paso-5.html).
+
+## skill | «Skill»
+Un conjunt d'instruccions guardades que ensenyen a la IA a fer una tasca concreta sempre de la mateixa manera. Es pot fer servir en diversos projectes.

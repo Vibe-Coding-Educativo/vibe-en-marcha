@@ -1,0 +1,1 @@
+Set up Memoria expandida on this computer and tailor it to me. Download https://jjdeharo.github.io/memoria-expandida/memoria-expandida.zip, extract it into a new folder, read all of MONTAJE.md and follow the steps there. Review the program before running it and only ask me for information you can’t find yourself.

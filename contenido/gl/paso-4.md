@@ -62,7 +62,7 @@ A consola pode pedir [permiso](ayuda:permiso) antes de executar algo. Ao rematar
 
 ## Que facer agora
 
-A aplicación xa está no ordenador. Agora pódese [publicar](publicar.html) ou [pechar e seguir outro día](#volver).
+A aplicación xa está no ordenador. Agora pódese [publicar](publicar.html), [pechar e seguir outro día](#volver) ou [crear un axente que traballe só](paso-5.html).
 
 ::: plegado Volver abrir o proxecto outro día {#volver}
 Ábrese a terminal e pégase esta orde. A consola atopa os ficheiros onde se deixaron.

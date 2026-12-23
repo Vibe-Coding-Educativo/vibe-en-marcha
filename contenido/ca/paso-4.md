@@ -62,7 +62,7 @@ La consola pot demanar [permís](ayuda:permiso) abans d'executar alguna acció. 
 
 ## Què fer ara
 
-L'aplicació ja és a l'ordinador. Ara es pot [publicar](publicar.html) o [tancar i seguir un altre dia](#volver).
+L'aplicació ja és a l'ordinador. Ara es pot [publicar](publicar.html), [tancar i seguir un altre dia](#volver) o [crear un agent que treballi sol](paso-5.html).
 
 ::: plegado Tornar a obrir el projecte un altre dia {#volver}
 S'obre el terminal i s'enganxa aquesta ordre. La consola troba els fitxers allà on es van deixar.

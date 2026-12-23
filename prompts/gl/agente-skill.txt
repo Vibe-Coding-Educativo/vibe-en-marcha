@@ -1,0 +1,1 @@
+Converte o que fixemos hoxe nunha skill para poder repetilo noutros proxectos. Ponlle un nome claro, di nunha frase cando se debe utilizar e escribe os pasos, as comprobacións e os erros que debe evitar. Non inclúas datos persoais nin nada que só sirva para este cartafol. Gárdaa onde este programa busca as súas skills, dime onde está e próbaa cun exemplo distinto.

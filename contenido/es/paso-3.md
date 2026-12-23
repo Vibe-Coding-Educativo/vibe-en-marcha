@@ -71,5 +71,5 @@ No hace falta para crear aplicaciones. Para verlo y seguir cada cambio, se puede
 :::
 
 ::: plegado Cuándo conviene pasar al paso siguiente {#siguiente}
-Para la mayoría de las aplicaciones, este paso y el 4 sirven igual. El [paso 4](paso-4.html) interesa a quien prefiere la terminal, trabaja en un servidor o quiere automatizar tareas con órdenes.
+Para la mayoría de las aplicaciones, este paso y el 4 sirven igual. El [paso 4](paso-4.html) interesa a quien prefiere la terminal, trabaja en un servidor o quiere automatizar tareas con órdenes. Con cualquiera de los dos se puede [crear un agente que trabaje solo](paso-5.html).
 :::

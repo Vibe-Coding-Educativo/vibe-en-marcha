@@ -24,3 +24,9 @@ A project folder on GitHub, complete with the history of all its changes. It can
 
 ## licencia | Licence
 Permission that specifies how others may use a work. Under CC BY-SA 4.0, anyone may use, copy and adapt it provided the author is credited and any adaptation is shared under the same licence.
+
+## agente | Agent
+An AI given a job to do. It decides what steps to take, uses files and programs, and checks its work. With a schedule, it can start on its own. See [step 5](paso-5.html).
+
+## skill | Skill
+A set of saved instructions that teaches the AI how to do a specific task consistently. A skill can be used in several projects.
