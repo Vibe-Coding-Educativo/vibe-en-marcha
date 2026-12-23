@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El faro de Aurora · Historia interactiva</title>
+<style>
+  :root {
+    --fondo: #eaf4f8; --papel: #ffffff; --texto: #17252f; --suave: #4d626f;
+    --acento: #0b5d7a; --sobre-acento: #ffffff; --borde: #b9d3de;
+    --bien: #1d6b35; --mal: #a3341f;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fondo: #0e1a22; --papel: #172731; --texto: #e8f1f5; --suave: #a9c0cc;
+      --acento: #7fd0ee; --sobre-acento: #06222e; --borde: #36505e;
+      --bien: #7ddc99; --mal: #ffa48f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--fondo); color: var(--texto);
+    font-family: Verdana, system-ui, sans-serif; line-height: 1.7;
+    font-size: 1.1rem;
+  }
+  main { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+  header { display: flex; align-items: center; gap: .8rem; margin-bottom: .8rem; }
+  header svg { flex: none; }
+  header p { margin: 0; font-weight: bold; font-size: 1.3rem; line-height: 1.3; }
+  .tarjeta {
+    background: var(--papel); border: 2px solid var(--borde);
+    border-radius: 1rem; padding: 1.2rem; overflow-wrap: break-word;
+  }
+  h1 { font-size: 1.35rem; line-height: 1.35; margin: 0 0 .6rem; }
+  h1:focus { outline: none; }
+  h2 { font-size: 1.15rem; margin: 1.6rem 0 .6rem; }
+  .paso { color: var(--suave); font-size: .9rem; margin: 0 0 .3rem; }
+  .pregunta { font-weight: bold; }
+  button {
+    font: inherit; cursor: pointer; border-radius: .7rem;
+    border: 2px solid var(--acento); min-height: 3rem; padding: .7rem 1rem;
+  }
+  .opcion {
+    display: block; width: 100%; text-align: left; margin-top: .7rem;
+    background: var(--papel); color: var(--texto);
+  }
+  .opcion:hover { background: var(--fondo); }
+  .principal { background: var(--acento); color: var(--sobre-acento); font-weight: bold; margin-top: .8rem; }
+  .volver { background: transparent; color: var(--acento); font-size: .95rem; }
+  button:focus-visible, summary:focus-visible { outline: 3px solid var(--texto); outline-offset: 3px; }
+  details { margin-top: 1.2rem; }
+  summary { cursor: pointer; color: var(--acento); padding: .4rem 0; }
+  details p { border-left: 4px solid var(--borde); padding-left: .8rem; font-size: 1rem; }
+  ol { list-style: none; padding: 0; margin: 0; }
+  li { border-top: 2px solid var(--borde); padding: .9rem 0; }
+  li p { margin: .2rem 0 .5rem; }
+  .bien { color: var(--bien); font-weight: bold; }
+  .mal { color: var(--mal); font-weight: bold; }
+  .nota { color: var(--suave); font-size: .85rem; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg width="48" height="60" viewBox="0 0 48 60" aria-hidden="true">
+      <path d="M16 20h16l5 34H11z" fill="#fff" stroke="#17252f" stroke-width="2"/>
+      <path d="M14.500 31h19l1.500 10h-22z" fill="#c8432d"/>
+      <rect x="17" y="11" width="14" height="9" fill="#ffd54a" stroke="#17252f" stroke-width="2"/>
+      <path d="M14 11 24 3l10 8z" fill="#c8432d" stroke="#17252f" stroke-width="2"/>
+      <path d="M3 56q7-5 14 0t14 0 14 0" fill="none" stroke="#2b8fb3" stroke-width="3"/>
+    </svg>
+    <p>El faro de Aurora</p>
+  </header>
+  <div class="tarjeta" id="pantalla" aria-live="polite"></div>
+  <noscript><p>Para jugar a esta historia hay que activar JavaScript en el navegador.</p></noscript>
+  <p class="nota">Esta página no pide ni guarda datos. Si la cierras, la historia empieza de nuevo.</p>
+</main>
+
+<script>
+"use strict";
+
+// Cada momento: texto, pregunta, pista (frase que permite acertar) y opciones.
+// Una opción sin "tropiezo" es la correcta.
+const MOMENTOS = [
+  {
+    titulo: "El puerto",
+    texto: "Formas parte de la expedición del barco Gaviota. Buscáis el faro donde vivió Aurora, abandonado hace muchos años. En su viejo cuaderno se lee: «Salid solo con el agua muy alta. Con el mar bajo, las rocas del puerto rompen cualquier barco». Son las ocho. Un cartel indica: marea baja a las ocho de la mañana; marea alta a las dos.",
+    pregunta: "¿Cuándo zarpáis?",
+    pista: "«Salid solo con el agua muy alta» y el cartel: marea alta a las dos.",
+    opciones: [
+      { texto: "Ahora mismo, para aprovechar todo el día.",
+        tropiezo: "La Gaviota apenas avanza cuando se oye un «¡crac!». Con tan poca agua, el casco ha rozado una roca. La capitana Vega vuelve al muelle y tapa la grieta durante horas. Cuando por fin termina, el mar ha subido y cubre las piedras. Ahora sí podéis salir, pero habéis perdido un tiempo muy valioso." },
+      { texto: "Hacia las dos de la tarde." }
+    ]
+  },
+  {
+    titulo: "Las tres islas",
+    texto: "Ya en mar abierto aparecen tres islas. Vega lee otra página: «Mi isla no tiene árboles. La rodean aves blancas y, al norte, se levanta una chimenea de roca». Tu amigo Bruno mira con los prismáticos. La primera isla tiene pinos y gaviotas. La segunda, piedras peladas, gaviotas y una columna de piedra. La tercera, arena y una chimenea de ladrillos.",
+    pregunta: "¿Hacia qué isla navegáis?",
+    pista: "Sin árboles, con aves blancas y una «chimenea de roca», es decir, una columna de piedra.",
+    opciones: [
+      { texto: "Hacia la primera isla.",
+        tropiezo: "Desembarcáis entre pinos tan juntos que casi no se ve el cielo. Buscáis y buscáis, pero allí no hay faro ni casa, solo piñas y gaviotas enfadadas. Bruno vuelve a leer el cuaderno y se da una palmada en la frente. Regresáis a la Gaviota y ponéis rumbo a la isla correcta. El sol sigue bajando." },
+      { texto: "Hacia la segunda isla." },
+      { texto: "Hacia la tercera isla.",
+        tropiezo: "La chimenea de ladrillos resulta ser de una antigua fábrica de sal. Entre montones de arena encontráis una carretilla oxidada y un cangrejo muy curioso, pero ningún faro. Vega repite despacio las palabras «chimenea de roca». Todos entendéis el error. Volvéis al barco y buscáis la isla correcta, mientras la tarde avanza." }
+    ]
+  },
+  {
+    titulo: "El desembarco",
+    texto: "Os acercáis a la isla. Hay una playa al sur y dos escaleras talladas en el acantilado: una al este y otra al oeste. El cuaderno avisa: «La playa queda cubierta al atardecer y puedes perder la barca. De las dos escaleras, la segura mira hacia donde sale el sol». Recuerdas que esta mañana amaneció justo detrás del muelle, por el este.",
+    pregunta: "¿Por dónde subís?",
+    pista: "La escalera segura mira hacia donde sale el sol, y el sol salió por el este.",
+    opciones: [
+      { texto: "Por la escalera del oeste.",
+        tropiezo: "A mitad de la subida faltan cinco escalones enteros. Debajo solo se ve espuma. Con mucho cuidado, bajáis otra vez hasta la barca y rodeáis el acantilado remando. Los brazos os pesan cuando por fin llegáis a la escalera del este. Desde allí conseguís subir sin problemas, aunque bastante más tarde de lo previsto." },
+      { texto: "Por la escalera del este." },
+      { texto: "Por la playa del sur.",
+        tropiezo: "La playa parece perfecta, pero la marea empieza a cubrirla. Las olas levantan la barca y se la llevan flotando. Bruno corre, se empapa y logra atrapar la cuerda. Después remáis hasta la escalera del este para dejar la barca bien atada. Nadie se ha hecho daño, pero habéis perdido mucho rato." }
+    ]
+  },
+  {
+    titulo: "Los senderos",
+    texto: "Arriba empiezan tres senderos y el cartel está roto. El cuaderno ayuda: «No sigáis las flores moradas, porque crecen sobre barro blando. Yo regresaba a mi faro con el ruido de las olas siempre a mi izquierda». Observáis con atención. El primer sendero está lleno de flores moradas. En el segundo, las olas suenan a la derecha. En el tercero, a la izquierda.",
+    pregunta: "¿Qué sendero elegís?",
+    pista: "Hay que evitar las flores moradas y caminar con las olas a la izquierda.",
+    opciones: [
+      { texto: "El primer sendero.",
+        tropiezo: "Las flores son preciosas, pero a los pocos pasos las botas se hunden. ¡Chof! Bruno queda atrapado en el barro hasta las rodillas. Entre todos tiráis de sus brazos hasta que sale, sin una bota. Cuando la recuperáis, volvéis al cruce y tomáis el sendero donde las olas suenan a la izquierda." },
+      { texto: "El segundo sendero.",
+        tropiezo: "Camináis un buen rato con las olas a la derecha. El sendero da una gran vuelta y termina en un corral de piedra sin tejado. Vega mira su brújula, resopla y relee la frase de Aurora. Hay que regresar al cruce y probar el camino donde el mar se oye al otro lado." },
+      { texto: "El tercer sendero." }
+    ]
+  },
+  {
+    titulo: "La puerta",
+    texto: "¡Por fin veis el faro! La puerta está cerrada y, bajo una maceta, aparecen tres llaves. El cuaderno explica: «La dorada brilla mucho, pero solo abre un baúl. La de hierro se partió hace años. La que abre mi casa tiene el color del mar en un día tranquilo y lleva atado un hilo». La cerradura está oxidada: conviene no equivocarse.",
+    pregunta: "¿Qué llave pruebas?",
+    pista: "La llave de la casa tiene el color del mar tranquilo (azul) y un hilo atado.",
+    opciones: [
+      { texto: "La llave dorada.",
+        tropiezo: "La llave dorada entra a medias y se queda atascada. Tiras, giras y vuelves a tirar. Vega tiene que echar aceite en la cerradura y esperar un buen rato. Cuando consigue sacarla, Bruno señala la llave azul del hilo. La probáis con suavidad y la puerta se abre con un largo chirrido." },
+      { texto: "La llave azul con un hilo." },
+      { texto: "La llave de hierro.",
+        tropiezo: "Solo tienes media llave, así que la parte rota se queda dentro de la cerradura. Vega intenta sacarla con un alambre, con unas pinzas y con mucha paciencia. Pasa casi una hora hasta que lo consigue. Entonces probáis la llave azul del hilo. La vieja puerta se abre y deja salir olor a humedad." }
+    ]
+  },
+  {
+    titulo: "La escalera de caracol",
+    texto: "Dentro, una escalera de caracol sube hasta la gran lámpara. Aurora dejó un último aviso en la pared: «Cuenta los peldaños. El séptimo está podrido: pasa por encima sin tocarlo. Sube junto a la pared, porque la barandilla está suelta». Bruno ya tiene un pie en el primer escalón y quiere correr. Le pides que espere y lea contigo.",
+    pregunta: "¿Cómo subís?",
+    pista: "Junto a la pared, contando, y sin tocar el séptimo peldaño.",
+    opciones: [
+      { texto: "Junto a la pared, pisando con cuidado todos los peldaños.",
+        tropiezo: "Contáis cinco, seis, siete… ¡crac! La madera podrida se rompe bajo tu zapato. Vega te sujeta a tiempo y todo queda en un buen susto. Ahora hay que colocar una tabla sobre el hueco para que nadie tropiece. Buscarla y ajustarla lleva bastante rato. Después seguís subiendo, siempre junto a la pared." },
+      { texto: "Por el lado de la barandilla, saltando el séptimo peldaño.",
+        tropiezo: "Apenas apoyas la mano, la barandilla se balancea y un trozo cae al suelo con gran estruendo. Os quedáis quietos como estatuas. Vega os hace bajar, comprueba que todo está bien y vuelve a leer el aviso. Empezáis otra vez, ahora junto a la pared. El susto os ha costado un buen rato." },
+      { texto: "Junto a la pared, pasando del sexto peldaño al octavo." }
+    ]
+  }
+];
+
+// El final depende del número de tropiezos: cada uno hace perder tiempo.
+const FINALES = [
+  { hasta: 0, titulo: "La luz de Aurora",
+    texto: "Llegáis arriba con el sol todavía alto. Limpiáis los cristales, ponéis aceite en los engranajes y dais cuerda al mecanismo. Al anochecer, la gran lámpara se enciende y empieza a girar. A lo lejos, un barco toca la sirena para saludar. Habéis leído cada pista con atención y el viejo faro vuelve a brillar." },
+  { hasta: 2, titulo: "Una luz pequeña",
+    texto: "Llegáis arriba cuando empieza a oscurecer. Ya no queda tiempo para arreglar la gran lámpara, pero encontráis el farol de Aurora y lo encendéis junto a la ventana. Desde una barca, alguien responde con su linterna. Vega sonríe y apunta la fecha en el cuaderno: pronto volveréis para despertar el faro del todo." },
+  { hasta: 4, titulo: "El cuaderno secreto",
+    texto: "Cuando llegáis arriba ya es de noche y no se puede reparar nada a oscuras. Bajo la lámpara apagada descubrís una caja con dibujos de Aurora y un plano del mecanismo. Dormís envueltos en mantas y volvéis a casa al amanecer. El faro sigue apagado, pero ahora sabéis cómo arreglarlo en otra expedición." },
+  { hasta: 6, titulo: "Rescate a medianoche",
+    texto: "Tras tantos percances, llegáis arriba muy tarde, con hambre, frío y las pilas casi gastadas. La lámpara tendrá que esperar. Vega hace señales con la última linterna y un pesquero viene a recogeros. En el viaje de vuelta, Bruno abre el cuaderno: «La próxima vez leeremos cada frase hasta el final», promete." }
+];
+
+const pantalla = document.getElementById("pantalla");
+let elecciones = [];       // índice de la opción elegida en cada momento
+let enTropiezo = false;
+
+function crear(etiqueta, texto, clase) {
+  const e = document.createElement(etiqueta);
+  if (texto) e.textContent = texto;
+  if (clase) e.className = clase;
+  return e;
+}
+
+function boton(texto, clase, accion) {
+  const b = crear("button", texto, clase);
+  b.type = "button";
+  b.addEventListener("click", accion);
+  return b;
+}
+
+const tropiezoDe = (i) => MOMENTOS[i].opciones[elecciones[i]].tropiezo;
+
+function mostrar(moverFoco = true) {
+  pantalla.replaceChildren();
+  if (enTropiezo) verTropiezo();
+  else if (elecciones.length < MOMENTOS.length) verMomento();
+  else verFinal();
+  if (moverFoco) {
+    pantalla.querySelector("h1").focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }
+}
+
+function titulo(texto) {
+  const h = crear("h1", texto);
+  h.tabIndex = -1;
+  return h;
+}
+
+function verMomento() {
+  const n = elecciones.length;
+  const m = MOMENTOS[n];
+  pantalla.append(
+    crear("p", "Decisión " + (n + 1) + " de " + MOMENTOS.length, "paso"),
+    titulo(m.titulo),
+    crear("p", m.texto),
+    crear("p", m.pregunta, "pregunta")
+  );
+  m.opciones.forEach((o, i) => {
+    pantalla.append(boton(o.texto, "opcion", () => {
+      elecciones.push(i);
+      enTropiezo = Boolean(o.tropiezo);
+      mostrar();
+    }));
+  });
+  if (n > 0) {
+    const d = crear("details");
+    d.append(crear("summary", "Releer lo anterior"));
+    for (let i = 0; i < n; i++) {
+      d.append(crear("p", MOMENTOS[i].texto));
+    }
+    pantalla.append(d);
+  }
+}
+
+function verTropiezo() {
+  const n = elecciones.length - 1;
+  pantalla.append(
+    titulo("¡Vaya tropiezo!"),
+    crear("p", tropiezoDe(n)),
+    boton("Seguir la expedición", "principal", () => {
+      enTropiezo = false;
+      mostrar();
+    })
+  );
+}
+
+function verFinal() {
+  const errores = elecciones.filter((_, i) => tropiezoDe(i)).length;
+  const numero = FINALES.findIndex((f) => errores <= f.hasta);
+  const final = FINALES[numero];
+  const aciertos = MOMENTOS.length - errores;
+
+  pantalla.append(
+    crear("p", "Final " + (numero + 1) + " de " + FINALES.length, "paso"),
+    titulo(final.titulo),
+    crear("p", final.texto),
+    crear("p", "Decisiones acertadas: " + aciertos + " de " + MOMENTOS.length + ".", "pregunta"),
+    crear("h2", "El camino que has seguido")
+  );
+
+  const lista = crear("ol");
+  MOMENTOS.forEach((m, i) => {
+    const mal = Boolean(tropiezoDe(i));
+    const li = crear("li");
+    li.append(
+      crear("p", (i + 1) + ". " + m.titulo, "pregunta"),
+      crear("p", "Elegiste: " + m.opciones[elecciones[i]].texto),
+      crear("p", mal ? "✘ Hubo un tropiezo" : "✔ Buena decisión", mal ? "mal" : "bien"),
+      crear("p", "La pista: " + m.pista),
+      boton("Volver a este momento", "volver", () => {
+        elecciones = elecciones.slice(0, i);
+        mostrar();
+      })
+    );
+    lista.append(li);
+  });
+
+  pantalla.append(lista, boton("Empezar de nuevo", "principal", () => {
+    elecciones = [];
+    mostrar();
+  }));
+}
+
+mostrar(false);
+</script>
+</body>
+</html>

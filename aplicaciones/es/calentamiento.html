@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Temporizador de circuito</title>
+<style>
+  :root { color-scheme: light dark; --fondo:#f4f5f7; --caja:#fff; --texto:#16181d; --borde:#8a909c; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fondo:#14161a; --caja:#20242b; --texto:#f2f3f5; --borde:#6b7280; }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin:0; font-family: system-ui, sans-serif; background:var(--fondo); color:var(--texto); }
+
+  /* Ajustes */
+  #ajustes { max-width: 46rem; margin: 0 auto; padding: 1.2rem; }
+  h1 { font-size: 1.6rem; margin: .4rem 0 1.2rem; }
+  h2 { font-size: 1.15rem; margin: 1.6rem 0 .6rem; }
+  .numeros { display:grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .8rem; }
+  label { display:block; font-weight:600; }
+  input { display:block; width:100%; margin-top:.3rem; padding:.6rem .7rem; font: inherit; font-size:1.1rem;
+          color:var(--texto); background:var(--caja); border:2px solid var(--borde); border-radius:.5rem; }
+  #nombres { display:grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .7rem; }
+  #total { margin: 1.2rem 0; }
+  button { font: inherit; font-weight:700; font-size:1.15rem; min-height:3.2rem; padding:.6rem 1.3rem;
+           border-radius:.6rem; border:2px solid currentColor; background:transparent; color:inherit; cursor:pointer; }
+  button:focus-visible, input:focus-visible { outline: 4px solid #f59e0b; outline-offset: 2px; }
+  #preparar { width:100%; background:#12703a; border-color:#12703a; color:#fff; font-size:1.3rem; }
+
+  /* Reloj */
+  #reloj { height: 100vh; height: 100dvh; display:flex; flex-direction:column; text-align:center;
+           padding: max(.6rem, env(safe-area-inset-top)) max(.8rem, env(safe-area-inset-right))
+                    max(.6rem, env(safe-area-inset-bottom)) max(.8rem, env(safe-area-inset-left));
+           background:#2b2f38; color:#fff; }
+  #reloj[data-fase="preparacion"] { background:#ffc233; color:#111; }
+  #reloj[data-fase="ejercicio"]   { background:#12703a; }
+  #reloj[data-fase="descanso"]    { background:#14529f; }
+  #reloj[data-fase="fin"]         { background:#5b2a86; }
+  #reloj.destello { animation: destello .35s ease-in-out 3; }
+  @keyframes destello { 50% { filter: invert(1); } }
+  @media (prefers-reduced-motion: reduce) { #reloj.destello { animation:none; } }
+
+  .centro { flex:1; min-height:0; display:flex; flex-direction:column; justify-content:center; align-items:center; }
+  #contador { font-size: min(4vw, 4vh); font-weight:600; }
+  #fase { font-size: min(10vw, 8vh); font-weight:900; line-height:1.1; text-transform:uppercase; }
+  #estacion { font-size: min(8vw, 7vh); font-weight:700; line-height:1.15; overflow-wrap:anywhere; max-width:100%; }
+  #tiempo { font-size: min(42vw, 40vh); font-weight:900; line-height:1; font-variant-numeric: tabular-nums; }
+  #tiempo.largo { font-size: min(31vw, 40vh); }
+  #siguiente { font-size: min(6vw, 5.5vh); font-weight:600; overflow-wrap:anywhere; max-width:100%;
+               border-top: .15em solid currentColor; padding-top:.3em; }
+  .botones { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; padding-top:.6rem; }
+  @media (max-height: 500px) {
+    button { min-height:2.6rem; font-size:1rem; padding:.3rem .9rem; }
+    #tiempo { font-size: min(30vw, 34vh); }
+  }
+</style>
+</head>
+<body>
+
+<main id="ajustes">
+  <h1>Temporizador de circuito</h1>
+  <form id="formulario">
+    <div class="numeros">
+      <label>Número de estaciones
+        <input id="numero" type="number" min="1" max="30" step="1" value="6" inputmode="numeric" required>
+      </label>
+      <label>Segundos de ejercicio
+        <input id="ejercicio" type="number" min="5" max="3600" step="1" value="40" inputmode="numeric" required>
+      </label>
+      <label>Segundos de descanso
+        <input id="descanso" type="number" min="0" max="3600" step="1" value="20" inputmode="numeric" required>
+      </label>
+    </div>
+    <h2>Nombre de cada estación</h2>
+    <div id="nombres"></div>
+    <p id="total" aria-live="polite"></p>
+    <button id="preparar" type="submit">Preparar el circuito</button>
+  </form>
+</main>
+
+<section id="reloj" data-fase="lista" hidden>
+  <div class="centro">
+    <div id="contador"></div>
+    <div id="fase" aria-live="assertive"></div>
+    <div id="estacion"></div>
+    <div id="tiempo"></div>
+    <div id="siguiente"></div>
+  </div>
+  <div class="botones">
+    <button id="marcha" type="button">Empezar</button>
+    <button id="reiniciar" type="button">Volver al principio</button>
+    <button id="volver" type="button">Ajustes</button>
+    <button id="completa" type="button">Pantalla completa</button>
+  </div>
+</section>
+
+<script>
+(function () {
+  "use strict";
+  var PREPARACION = 5;
+  var $ = function (id) { return document.getElementById(id); };
+  var nombres = [];          // solo en memoria: no se guarda nada
+  var fases = [], estaciones = [];
+  var corriendo = false, acumulado = 0, inicio = 0, reloj = null;
+  var faseActual = -1, ultimoSegundo = null;
+  var audio = null, bloqueo = null;
+
+  function entero(id, porDefecto) {
+    var campo = $(id);
+    var v = parseInt(campo.value, 10);
+    if (isNaN(v)) v = porDefecto;
+    return Math.min(+campo.max, Math.max(+campo.min, v));
+  }
+
+  function pintarNombres() {
+    var n = entero("numero", 6);
+    var caja = $("nombres");
+    while (caja.children.length > n) caja.removeChild(caja.lastChild);
+    for (var i = caja.children.length; i < n; i++) {
+      var etiqueta = document.createElement("label");
+      etiqueta.textContent = "Estación " + (i + 1);
+      var campo = document.createElement("input");
+      campo.type = "text";
+      campo.maxLength = 40;
+      campo.autocomplete = "off";
+      campo.placeholder = "Por ejemplo: sentadillas";
+      campo.value = nombres[i] || "";
+      campo.dataset.indice = i;
+      etiqueta.appendChild(campo);
+      caja.appendChild(etiqueta);
+    }
+  }
+
+  function formato(s) {
+    if (s < 100) return String(s);
+    var r = s % 60;
+    return Math.floor(s / 60) + ":" + (r < 10 ? "0" : "") + r;
+  }
+
+  function pintarTotal() {
+    var n = entero("numero", 6);
+    var s = n * entero("ejercicio", 40) + (n - 1) * entero("descanso", 20);
+    var m = Math.floor(s / 60), r = s % 60;
+    $("total").textContent = "Duración del circuito: " + (m ? m + " min " : "") + (r ? r + " s" : "") + ", más " + PREPARACION + " s de preparación";
+  }
+
+  function construirFases() {
+    var n = entero("numero", 6), ej = entero("ejercicio", 40), de = entero("descanso", 20);
+    estaciones = [];
+    fases = [{ tipo: "preparacion", i: 0, dur: PREPARACION }];
+    for (var i = 0; i < n; i++) {
+      estaciones.push((nombres[i] || "").trim() || "Estación " + (i + 1));
+      fases.push({ tipo: "ejercicio", i: i, dur: ej });
+      // Durante el descanso, i es la estación a la que hay que ir
+      if (i < n - 1 && de > 0) fases.push({ tipo: "descanso", i: i + 1, dur: de });
+    }
+  }
+
+  /* Sonido */
+  function activarSonido() {
+    var Contexto = window.AudioContext || window.webkitAudioContext;
+    if (!Contexto) return;
+    if (navigator.audioSession) navigator.audioSession.type = "playback";
+    if (!audio) audio = new Contexto();
+    if (audio.state !== "running") audio.resume();
+  }
+
+  function pitido(frecuencia, retraso, duracion) {
+    if (!audio) return;
+    var t = audio.currentTime + retraso;
+    var osc = audio.createOscillator(), vol = audio.createGain();
+    osc.type = "square";
+    osc.frequency.value = frecuencia;
+    vol.gain.setValueAtTime(0.0001, t);
+    vol.gain.exponentialRampToValueAtTime(0.5, t + 0.02);
+    vol.gain.exponentialRampToValueAtTime(0.0001, t + duracion);
+    osc.connect(vol);
+    vol.connect(audio.destination);
+    osc.start(t);
+    osc.stop(t + duracion);
+  }
+
+  function sonar(tipo) {
+    if (tipo === "ejercicio") { pitido(880, 0, 0.25); pitido(1320, 0.3, 0.6); }
+    else if (tipo === "descanso") { pitido(660, 0, 0.35); pitido(440, 0.4, 0.7); }
+    else if (tipo === "fin") { pitido(880, 0, 0.3); pitido(1100, 0.35, 0.3); pitido(1320, 0.7, 1.2); }
+    else if (tipo === "tic") { pitido(700, 0, 0.12); }
+  }
+
+  /* Pantalla siempre encendida mientras corre */
+  function mantenerPantalla() {
+    if (!("wakeLock" in navigator)) return;
+    navigator.wakeLock.request("screen").then(function (b) {
+      if (bloqueo || !corriendo) b.release();
+      else {
+        bloqueo = b;
+        b.addEventListener("release", function () { if (bloqueo === b) bloqueo = null; });
+      }
+    }).catch(function () {});
+  }
+  function soltarPantalla() {
+    if (bloqueo) { bloqueo.release().catch(function () {}); bloqueo = null; }
+  }
+
+  /* Reloj */
+  function transcurrido() {
+    return acumulado + (corriendo ? Date.now() - inicio : 0);
+  }
+
+  function destello() {
+    var r = $("reloj");
+    r.classList.remove("destello");
+    void r.offsetWidth;
+    r.classList.add("destello");
+  }
+
+  function pintar() {
+    var t = transcurrido() / 1000, k = 0;
+    while (k < fases.length && t >= fases[k].dur) { t -= fases[k].dur; k++; }
+
+    if (k === fases.length) { terminar(k); return; }
+
+    var f = fases[k];
+    var resto = Math.ceil(f.dur - t);
+    var sinEmpezar = !corriendo && acumulado === 0;
+
+    if (k !== faseActual) {
+      if (corriendo && faseActual !== -1) { sonar(f.tipo); destello(); }
+      faseActual = k;
+      ultimoSegundo = resto;
+    } else if (resto !== ultimoSegundo) {
+      if (corriendo && resto <= 3) sonar("tic");
+      ultimoSegundo = resto;
+    }
+
+    var titulos = { preparacion: "Prepárate", ejercicio: "Ejercicio", descanso: "Descanso" };
+    $("reloj").dataset.fase = sinEmpezar ? "lista" : f.tipo;
+    $("contador").textContent = "Estación " + (f.i + 1) + " de " + estaciones.length;
+    $("fase").textContent = sinEmpezar ? "Listos" : (corriendo ? titulos[f.tipo] : "En pausa");
+    $("estacion").textContent = f.tipo === "descanso" ? "" : estaciones[f.i];
+    var segundos = sinEmpezar ? fases[1].dur : resto;
+    $("tiempo").textContent = formato(segundos);
+    $("tiempo").classList.toggle("largo", segundos >= 100);
+
+    var despues;
+    if (f.tipo === "ejercicio") {
+      despues = f.i + 1 < estaciones.length ? "Siguiente: " + estaciones[f.i + 1] : "Última estación";
+    } else if (f.tipo === "descanso") {
+      despues = "Siguiente: " + estaciones[f.i];
+    } else {
+      despues = estaciones.length > 1 ? "Después: " + estaciones[1] : "Una sola estación";
+    }
+    $("siguiente").textContent = despues;
+    $("marcha").textContent = corriendo ? "Pausar" : (sinEmpezar ? "Empezar" : "Continuar");
+    $("marcha").hidden = false;
+  }
+
+  function terminar(k) {
+    if (faseActual !== k) {
+      faseActual = k;
+      sonar("fin");
+      destello();
+    }
+    parar();
+    $("reloj").dataset.fase = "fin";
+    $("contador").textContent = estaciones.length + " de " + estaciones.length;
+    $("fase").textContent = "¡Terminado!";
+    $("estacion").textContent = "Buen trabajo";
+    $("tiempo").textContent = "0";
+    $("tiempo").classList.remove("largo");
+    $("siguiente").textContent = "Fin del circuito";
+    $("marcha").hidden = true;
+  }
+
+  function parar() {
+    if (corriendo) { acumulado += Date.now() - inicio; corriendo = false; }
+    clearInterval(reloj);
+    soltarPantalla();
+  }
+
+  function alternar() {
+    if ($("marcha").hidden) return;
+    activarSonido();
+    if (corriendo) {
+      parar();
+    } else {
+      var primeraVez = acumulado === 0;
+      corriendo = true;
+      inicio = Date.now();
+      reloj = setInterval(pintar, 100);
+      mantenerPantalla();
+      if (primeraVez) sonar("tic");
+    }
+    pintar();
+  }
+
+  function reiniciar() {
+    parar();
+    acumulado = 0;
+    faseActual = -1;
+    $("reloj").classList.remove("destello");
+    pintar();
+  }
+
+  /* Controles */
+  $("numero").addEventListener("input", function () {
+    if (this.value !== "") pintarNombres();
+  });
+  $("formulario").addEventListener("input", pintarTotal);
+  $("nombres").addEventListener("input", function (e) {
+    nombres[+e.target.dataset.indice] = e.target.value;
+  });
+  $("formulario").addEventListener("submit", function (e) {
+    e.preventDefault();
+    pintarNombres();
+    construirFases();
+    $("ajustes").hidden = true;
+    $("reloj").hidden = false;
+    reiniciar();
+    window.scrollTo(0, 0);
+  });
+  $("marcha").addEventListener("click", alternar);
+  $("reiniciar").addEventListener("click", reiniciar);
+  $("volver").addEventListener("click", function () {
+    if (transcurrido() > 0 && !$("marcha").hidden &&
+        !window.confirm("El circuito está a medias. ¿Quieres dejarlo y volver a los ajustes?")) return;
+    parar();
+    if (document.fullscreenElement) document.exitFullscreen();
+    $("reloj").hidden = true;
+    $("ajustes").hidden = false;
+  });
+
+  if (!document.documentElement.requestFullscreen) $("completa").hidden = true;
+  $("completa").addEventListener("click", function () {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else document.documentElement.requestFullscreen().catch(function () {});
+  });
+  document.addEventListener("fullscreenchange", function () {
+    $("completa").textContent = document.fullscreenElement ? "Salir de pantalla completa" : "Pantalla completa";
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.code === "Space" && !e.repeat && !$("reloj").hidden && e.target.tagName !== "BUTTON") {
+      e.preventDefault();
+      alternar();
+    }
+  });
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden && corriendo) { mantenerPantalla(); activarSonido(); }
+  });
+
+  pintarNombres();
+  pintarTotal();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caja de ritmos</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23221b36'/%3E%3Cpath d='M8 21V12m8 13V7m8 14V12' stroke='%23d2ff90' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+* { box-sizing: border-box }
+:root { color-scheme: light; --paper:#f5f2fb; --ink:#241c38; --muted:#514763; --card:#fff; --edge:#e0d9eb }
+@media(prefers-color-scheme:dark) {
+  :root { color-scheme:dark; --paper:#171223; --ink:#faf6ff; --muted:#d0c6df; --card:#251d36; --edge:#473958 }
+}
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.5 system-ui,sans-serif }
+main { width:min(940px,calc(100% - 32px)); margin:clamp(22px,5vw,54px) auto 24px }
+header { display:flex; align-items:center; gap:18px; margin-bottom:22px }
+.mark { flex:none; width:60px; height:60px; display:flex; justify-content:center; align-items:center; gap:5px; background:#d2ff90; border-radius:17px }
+.mark i { width:5px; height:18px; border-radius:5px; background:#241c38 }
+.mark i:nth-child(2) { height:32px }
+h1,h2,p { margin:0 }
+h1 { font-size:clamp(1.7rem,5.5vw,3rem); letter-spacing:-.05em; line-height:1.04 }
+header p { color:var(--muted); margin-top:7px }
+.machine { color:#fff; background:#221b36; border-radius:22px; padding:clamp(12px,3vw,26px); box-shadow:0 12px 25px #21163524 }
+.toolbar,.examples,.transport { display:flex; align-items:center; gap:8px; flex-wrap:wrap }
+.toolbar { justify-content:space-between; margin-bottom:18px; gap:14px }
+button { font:inherit; font-weight:700; cursor:pointer; touch-action:manipulation; border:0 }
+button:disabled { cursor:default; opacity:.5 }
+button:focus-visible,input:focus-visible { outline:3px solid #fff; outline-offset:2px }
+.command { min-height:44px; padding:0 16px; border-radius:10px; background:#433658; color:#fff }
+#play { background:#d2ff90; color:#1e2730 }
+.tempo { display:flex; align-items:center; gap:9px; font-size:.88rem }
+.tempo input { width:clamp(80px,15vw,150px); min-height:30px; margin:0; accent-color:#d2ff90 }
+output { min-width:7ch; font-variant-numeric:tabular-nums }
+.board { display:grid; gap:6px; grid-template-columns:minmax(61px,1.35fr) repeat(8,minmax(0,1fr)); align-items:stretch }
+.number { text-align:center; font-size:.84rem; font-weight:750; color:#d5c9e8; border-radius:6px; padding:3px 0 }
+.number.now { background:#fff; color:#221b36 }
+.instrument { align-self:center; font-size:.9rem; font-weight:750; color:var(--sound) }
+.pad { position:relative; min-width:0; min-height:48px; background:#362b4c; border-radius:9px; color:#b8a8cf; box-shadow:inset 0 -3px #0003; padding:0 }
+.pad::before { content:""; position:absolute; inset:0; margin:auto; width:5px; height:5px; background:currentColor; border-radius:50% }
+.pad[aria-pressed=true] { background:var(--sound); color:#221b36 }
+.pad[aria-pressed=true]::before { width:38%; height:5px; border-radius:8px }
+.pad.now { box-shadow:inset 0 0 0 2px #fff, inset 0 -4px #0004 }
+.kick { --sound:#c7fa85 }
+.snare { --sound:#ffadbe }
+.hat { --sound:#94ddff }
+.clap { --sound:#ffda8a }
+.examples { border-top:1px solid #504264; margin-top:18px; padding-top:14px }
+.examples span { color:#ded3ec; font-size:.9rem; margin-right:4px }
+.examples button { min-height:40px; padding:0 12px; font-size:.85rem }
+.examples .clear { margin-left:auto; background:transparent; box-shadow:inset 0 0 0 1px #8b799f }
+@media(hover:hover) { button:hover:not(:disabled) { filter:brightness(1.16) } }
+#status:empty { display:none }
+#status { margin-top:10px }
+.challenges { margin-top:22px }
+h2 { font-size:1.3rem; margin-bottom:10px; letter-spacing:-.02em }
+.cards { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; list-style:none; margin:0; padding:0 }
+.cards li { background:var(--card); border:1px solid var(--edge); border-top:3px solid #9979cf; border-radius:12px; padding:11px 13px; font-size:.92rem }
+.cards li:nth-child(2) { border-top-color:#ee839b }
+.cards li:nth-child(3) { border-top-color:#60b9d8 }
+.cards li:nth-child(4) { border-top-color:#d7a648 }
+.cards strong { display:block; margin-bottom:3px }
+.cards p, footer { color:var(--muted) }
+footer { margin-top:16px; font-size:.8rem }
+@media(max-width:620px) {
+  main { width:calc(100% - 20px) }
+  header { gap:11px; margin-bottom:16px }
+  .mark { width:44px; height:44px; border-radius:12px }
+  header p { font-size:.89rem }
+  .board { gap:3px }
+  .instrument { font-size:.76rem }
+  .pad { border-radius:6px }
+  .cards { grid-template-columns:repeat(2,1fr) }
+}
+@media(max-width:360px) {
+  .examples span { width:100% }
+  .examples .clear { margin-left:0 }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="mark" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div><h1>Caja de ritmos</h1><p>Toca las casillas para encender o apagar golpes. Pulsa Tocar para escuchar tu ritmo.</p></div>
+</header>
+<section class="machine" aria-label="Componer un ritmo">
+  <div class="toolbar">
+    <div class="transport">
+      <button class="command" id="play"><span aria-hidden="true">▶</span> Tocar</button>
+      <button class="command" id="stop" disabled><span aria-hidden="true">■</span> Parar</button>
+    </div>
+    <div class="tempo">
+      <label for="speed">Velocidad</label>
+      <input id="speed" type="range" min="60" max="160" value="100" step="1">
+      <output for="speed" id="bpm">100 ppm</output>
+    </div>
+  </div>
+  <div class="board" id="board" role="group" aria-label="Cuatro instrumentos y ocho tiempos"></div>
+  <div class="examples" role="group" aria-label="Ritmos de ejemplo">
+    <span>Ejemplos</span>
+    <button class="command" data-pattern="marcha">Marcha</button>
+    <button class="command" data-pattern="rebote">Rebote</button>
+    <button class="command" data-pattern="fiesta">Fiesta</button>
+    <button class="command clear" id="clear">Vaciar</button>
+  </div>
+  <p id="status" role="status"></p>
+</section>
+<section class="challenges" aria-labelledby="challenges">
+  <h2 id="challenges">Retos de ritmo</h2>
+  <ul class="cards">
+    <li><strong>Sigue la marcha</strong><p>Pon Marcha y da una palmada cada vez que oigas la caja.</p></li>
+    <li><strong>El mismo ritmo</strong><p>Escucha Rebote despacio y después rápido. ¿Qué cambia? ¿Qué sigue igual?</p></li>
+    <li><strong>Un tiempo en silencio</strong><p>En Fiesta, apaga todas las casillas del tiempo 8. Escucha el hueco antes de volver al 1.</p></li>
+    <li><strong>Tu ritmo en dos mitades</strong><p>Vacía la caja. Crea un ritmo que repita los mismos golpes en los tiempos 1–4 y 5–8.</p></li>
+  </ul>
+</section>
+<footer>Funciona sin conexión y no pide ni guarda datos personales.</footer>
+</main>
+<script>
+'use strict';
+const instruments = [
+  {name:'Bombo', style:'kick'},
+  {name:'Caja', style:'snare'},
+  {name:'Platillo', style:'hat'},
+  {name:'Palmas', style:'clap'}
+];
+const patterns = {
+  marcha:[[1,5],[3,7],[1,2,3,4,5,6,7,8],[]],
+  rebote:[[1,4,6],[3,7],[2,4,6,8],[8]],
+  fiesta:[[1,4,5],[3,7],[1,3,5,7,8],[2,6,8]]
+};
+const board = document.querySelector('#board');
+const play = document.querySelector('#play');
+const stop = document.querySelector('#stop');
+const speed = document.querySelector('#speed');
+const status = document.querySelector('#status');
+const headers = [];
+const columns = Array.from({length:8}, () => []);
+board.append(document.createElement('span'));
+for (let time = 0; time < 8; time++) {
+  const number = document.createElement('span');
+  number.className = 'number';
+  number.textContent = time + 1;
+  board.append(number);
+  headers.push(number);
+  columns[time].push(number);
+}
+const pads = instruments.map(({name, style}) => {
+  const label = document.createElement('span');
+  label.className = 'instrument ' + style;
+  label.textContent = name;
+  board.append(label);
+  return columns.map((column, time) => {
+    const pad = document.createElement('button');
+    pad.className = 'pad ' + style;
+    pad.setAttribute('aria-label', name + ', tiempo ' + (time + 1));
+    pad.addEventListener('click', () => {
+      pad.setAttribute('aria-pressed', String(!isOn(pad)));
+    });
+    column.push(pad);
+    board.append(pad);
+    return pad;
+  });
+});
+function isOn(pad) {
+  return pad.getAttribute('aria-pressed') === 'true';
+}
+function load(pattern) {
+  pads.forEach((row, drum) => row.forEach((pad, time) => {
+    pad.setAttribute('aria-pressed', String(pattern[drum].includes(time + 1)));
+  }));
+}
+load(patterns.marcha);
+document.querySelectorAll('[data-pattern]').forEach(button => {
+  button.addEventListener('click', () => load(patterns[button.dataset.pattern]));
+});
+document.querySelector('#clear').addEventListener('click', () => load([[],[],[],[]]));
+speed.addEventListener('input', () => {
+  document.querySelector('#bpm').textContent = speed.value + ' ppm';
+  speed.setAttribute('aria-valuetext', speed.value + ' pulsos por minuto');
+});
+speed.dispatchEvent(new Event('input'));
+
+let audio, noise, output, timer, frame, nextTime, step, running = false;
+let visibleStep = -1;
+const pending = [];
+
+function highlight(time) {
+  if (visibleStep >= 0) {
+    columns[visibleStep].forEach(cell => cell.classList.remove('now'));
+    headers[visibleStep].removeAttribute('aria-current');
+  }
+  visibleStep = time;
+  if (time >= 0) {
+    columns[time].forEach(cell => cell.classList.add('now'));
+    headers[time].setAttribute('aria-current', 'step');
+  }
+}
+
+function tone(time, duration, level, high, low) {
+  const oscillator = audio.createOscillator();
+  oscillator.frequency.setValueAtTime(high, time);
+  oscillator.frequency.exponentialRampToValueAtTime(low, time + duration * .65);
+  voice(oscillator, output, time, duration, level);
+}
+
+function burst(time, duration, level, filterType, frequency) {
+  const source = audio.createBufferSource();
+  source.buffer = noise;
+  const filter = audio.createBiquadFilter();
+  filter.type = filterType;
+  filter.frequency.value = frequency;
+  filter.Q.value = .7;
+  voice(source, filter, time, duration, level);
+  filter.connect(output);
+  source.addEventListener('ended', () => filter.disconnect(), {once:true});
+}
+
+function voice(source, destination, time, duration, level) {
+  const envelope = audio.createGain();
+  envelope.gain.setValueAtTime(.0001, time);
+  envelope.gain.exponentialRampToValueAtTime(level, time + .004);
+  envelope.gain.exponentialRampToValueAtTime(.0001, time + duration);
+  source.connect(envelope).connect(destination);
+  source.start(time);
+  source.stop(time + duration);
+  source.addEventListener('ended', () => {
+    source.disconnect();
+    envelope.disconnect();
+  }, {once:true});
+}
+
+const sounds = [
+  time => tone(time, .23, .62, 145, 44),
+  time => {
+    tone(time, .09, .18, 194, 110);
+    burst(time, .16, .55, 'highpass', 1150);
+  },
+  time => burst(time, .075, .30, 'highpass', 6500),
+  time => {
+    burst(time, .024, .62, 'bandpass', 1350);
+    burst(time + .014, .03, .57, 'bandpass', 1450);
+    burst(time + .028, .12, .66, 'bandpass', 1550);
+  }
+];
+
+function schedule() {
+  const now = audio.currentTime;
+  if (nextTime < now) nextTime = now + .01;
+  while (nextTime < now + .065) {
+    pads.forEach((row, drum) => {
+      if (isOn(row[step])) sounds[drum](nextTime);
+    });
+    pending.push({time:nextTime, step});
+    step = (step + 1) % 8;
+    nextTime += 30 / Number(speed.value);
+  }
+}
+
+function animate() {
+  let latest;
+  while (pending.length && pending[0].time <= audio.currentTime) latest = pending.shift();
+  if (latest) highlight(latest.step);
+  frame = requestAnimationFrame(animate);
+}
+
+play.addEventListener('click', async () => {
+  play.disabled = true;
+  status.textContent = '';
+  try {
+    if (!audio) {
+      const Context = window.AudioContext || window.webkitAudioContext;
+      audio = new Context();
+      noise = audio.createBuffer(1, Math.ceil(audio.sampleRate * .25), audio.sampleRate);
+      const samples = noise.getChannelData(0);
+      for (let i = 0; i < samples.length; i++) samples[i] = Math.random() * 2 - 1;
+    }
+    await audio.resume();
+    output = audio.createGain();
+    output.gain.value = .48;
+    output.connect(audio.destination);
+    running = true;
+    stop.disabled = false;
+    step = 0;
+    nextTime = audio.currentTime + .025;
+    schedule();
+    timer = setInterval(schedule, 20);
+    animate();
+  } catch {
+    halt();
+    status.textContent = 'No se ha podido iniciar el sonido. Vuelve a pulsar Tocar.';
+  }
+});
+
+function halt() {
+  clearInterval(timer);
+  cancelAnimationFrame(frame);
+  pending.length = 0;
+  highlight(-1);
+  if (running) output.disconnect();
+  running = false;
+  stop.disabled = true;
+  play.disabled = false;
+}
+stop.addEventListener('click', halt);
+window.addEventListener('pagehide', halt);
+</script>
+</body>
+</html>

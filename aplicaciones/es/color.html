@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller de color: diseña tu cartel</title>
+<link rel="icon" href="data:,">
+<style>
+  :root{
+    color-scheme: light dark;
+    --pagina:#f4f4f6; --caja:#ffffff; --tinta:#1c1c22; --suave:#55555f; --borde:#d4d4dc; --marca:#3b35c4;
+    --bien:#146c2e; --regular:#8a5300; --mal:#b3261e;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --pagina:#141418; --caja:#202027; --tinta:#eeeef2; --suave:#b4b4c0; --borde:#3a3a46; --marca:#a9a5ff;
+      --bien:#6fd68b; --regular:#f2b95c; --mal:#ff8a80; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--pagina);color:var(--tinta);font:1rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{max-width:68rem;margin:0 auto;padding:1rem}
+  h1{font-size:1.6rem;margin:.2rem 0}
+  h2{font-size:1.2rem;margin:0 0 .5rem}
+  p{margin:.4rem 0}
+  .intro{color:var(--suave);margin-bottom:1rem}
+  .caja{background:var(--caja);border:1px solid var(--borde);border-radius:.8rem;padding:1rem;margin-bottom:1rem}
+
+  .vista{position:sticky;top:0;z-index:2;background:var(--pagina);padding:.4rem 0 .6rem}
+  #cartel{height:32vh;min-height:10rem;border-radius:.6rem;border:1px solid var(--borde);display:flex;align-items:center;justify-content:center;padding:1rem;overflow:hidden}
+  #titulo-cartel{margin:0;text-align:center;font-weight:800;line-height:1.1;overflow-wrap:anywhere;max-width:100%}
+  #resumen{margin:.4rem 0 0;font-weight:700;text-align:center}
+
+  label{font-weight:600;display:block;margin-bottom:.25rem}
+  input[type=text]{font:inherit;color:var(--tinta);background:var(--caja);border:1px solid #80808c;border-radius:.5rem;padding:.55rem .6rem;width:100%}
+  .colores{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:.8rem}
+  .par{display:flex;gap:.4rem}
+  input[type=color]{flex:0 0 3rem;width:3rem;height:2.9rem;padding:2px;border:1px solid #80808c;border-radius:.5rem;background:var(--caja);cursor:pointer}
+  .par input[type=text]{min-width:0;font-family:ui-monospace,monospace}
+  input[aria-invalid=true]{border:2px solid var(--mal)}
+  button{font:inherit;cursor:pointer;color:var(--tinta);background:var(--caja);border:1px solid #80808c;border-radius:.5rem;padding:.5rem .8rem;min-height:2.75rem}
+  button:hover{border-color:var(--marca)}
+  :focus-visible{outline:3px solid var(--marca);outline-offset:2px}
+  #intercambiar{margin-top:.8rem}
+  #aviso-hex{color:var(--mal);margin:.4rem 0 0}
+
+  #ratio{font-size:2.2rem;font-weight:800;line-height:1.1}
+  #veredicto{font-weight:700;font-size:1.1rem}
+  .bien{color:var(--bien)} .regular{color:var(--regular)} .mal{color:var(--mal)}
+  table{border-collapse:collapse;width:100%;margin-top:.6rem;font-size:.95rem}
+  th,td{text-align:left;padding:.35rem .4rem;border-bottom:1px solid var(--borde)}
+  td.res{font-weight:700;white-space:nowrap}
+  details{margin-top:.6rem}
+  summary{cursor:pointer;font-weight:600}
+
+  .cabecera{display:flex;gap:1rem;align-items:center}
+  .rueda{flex:0 0 5.5rem;width:5.5rem;height:5.5rem}
+  .rueda-fondo{position:relative;width:100%;height:100%;border-radius:50%;background:conic-gradient(red,#ff0,#0f0,#0ff,#00f,#f0f,red)}
+  .rueda-fondo::after{content:"";position:absolute;inset:28%;border-radius:50%;background:var(--caja)}
+  .punto{position:absolute;width:.9rem;height:.9rem;border-radius:50%;background:#fff;border:3px solid #000;transform:translate(-50%,-50%);z-index:1}
+  .ejemplos{display:grid;grid-template-columns:repeat(auto-fill,minmax(10.5rem,1fr));gap:.7rem;margin-top:.8rem}
+  .ejemplo{padding:0;overflow:hidden;text-align:left;display:flex;flex-direction:column}
+  .muestra{display:block;padding:1.1rem .5rem;text-align:center;font-weight:800;font-size:1.4rem}
+  .tira{display:flex;height:.8rem}
+  .tira span{flex:1}
+  .datos{display:block;padding:.4rem .6rem;font-size:.9rem}
+
+  @media (min-width:52rem){
+    main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:1.2rem;align-items:start}
+    header{grid-column:1/-1}
+    .vista{grid-column:1;grid-row:2/span 4;top:.5rem}
+    #cartel{height:auto;aspect-ratio:3/4;max-height:calc(100vh - 5rem);width:100%}
+    main>section{grid-column:2}
+  }
+  @media (max-height:32rem){ .vista{position:static} }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Taller de color</h1>
+    <p class="intro">Diseña un cartel que llame la atención <strong>y que se lea bien</strong>. No se guarda nada: si cierras o recargas la página, empiezas de nuevo.</p>
+  </header>
+
+  <div class="vista">
+    <div id="cartel" role="img"><p id="titulo-cartel"></p></div>
+    <p id="resumen"></p>
+  </div>
+
+  <section class="caja" aria-labelledby="h-disena">
+    <h2 id="h-disena">1. Diseña tu cartel</h2>
+    <label for="titulo">Título (corto: máximo 40 letras)</label>
+    <input type="text" id="titulo" maxlength="40" value="Fiesta de primavera" autocomplete="off">
+    <div class="colores">
+      <div>
+        <label for="fondo">Color del fondo</label>
+        <div class="par">
+          <input type="color" id="fondo" value="#1f2a6b">
+          <input type="text" id="fondo-hex" aria-label="Código del color del fondo" maxlength="7" spellcheck="false" autocomplete="off">
+        </div>
+      </div>
+      <div>
+        <label for="texto">Color del texto</label>
+        <div class="par">
+          <input type="color" id="texto" value="#ffe45c">
+          <input type="text" id="texto-hex" aria-label="Código del color del texto" maxlength="7" spellcheck="false" autocomplete="off">
+        </div>
+      </div>
+    </div>
+    <p id="aviso-hex" role="alert" hidden>El código lleva 6 cifras o letras de la A a la F, por ejemplo #ff8800.</p>
+    <button type="button" id="intercambiar">⇄ Intercambiar fondo y texto</button>
+  </section>
+
+  <section class="caja" aria-labelledby="h-lee">
+    <h2 id="h-lee">2. ¿Se lee bien?</h2>
+    <div aria-live="polite">
+      <div id="ratio"></div>
+      <div id="veredicto"></div>
+      <p id="consejo"></p>
+    </div>
+    <table>
+      <thead><tr><th>Para…</th><th>Mínimo</th><th>Tu cartel</th></tr></thead>
+      <tbody id="niveles"></tbody>
+    </table>
+    <details>
+      <summary>¿Qué significan estos números?</summary>
+      <p>El <strong>contraste</strong> compara lo claro que es un color con lo claro que es el otro. Va de <strong>1:1</strong> (los dos igual de claros: apenas se distinguen) a <strong>21:1</strong> (negro sobre blanco).</p>
+      <p>Las <strong>WCAG</strong> son las pautas internacionales de accesibilidad para la web. Para el contraste del texto se usan dos niveles: <strong>AA</strong> (el habitual) y <strong>AAA</strong> (el más exigente). En la web, «texto grande» es el que mide al menos 24 píxeles, o unos 19 si está en negrita.</p>
+      <p>Que dos colores sean muy distintos no basta: un rojo y un verde pueden ser igual de claros y leerse fatal. Además, muchas personas con daltonismo los confunden.</p>
+      <p>En un cartel impreso o proyectado, comprueba también que se lee desde lejos.</p>
+    </details>
+  </section>
+
+  <section class="caja" aria-labelledby="h-comp">
+    <div class="cabecera">
+      <div class="rueda" role="img" aria-label="Rueda de color con dos puntos opuestos"><div class="rueda-fondo" data-angulos="50,230"></div></div>
+      <div>
+        <h2 id="h-comp">3. Colores complementarios</h2>
+        <p>Están <strong>enfrente</strong> en la rueda de color.</p>
+      </div>
+    </div>
+    <p><strong>Cuándo convienen:</strong> cuando quieres que algo <strong>destaque mucho</strong>: una fiesta, un concurso, una oferta, un aviso.</p>
+    <p><strong>Cuidado:</strong> usa uno muy oscuro y el otro muy claro. Si los dos son igual de intensos, las letras parecen «vibrar» y cansan la vista.</p>
+    <div class="ejemplos" id="complementarios"></div>
+  </section>
+
+  <section class="caja" aria-labelledby="h-ana">
+    <div class="cabecera">
+      <div class="rueda" role="img" aria-label="Rueda de color con tres puntos vecinos"><div class="rueda-fondo" data-angulos="180,210,240"></div></div>
+      <div>
+        <h2 id="h-ana">4. Colores análogos</h2>
+        <p>Son <strong>vecinos</strong> en la rueda de color.</p>
+      </div>
+    </div>
+    <p><strong>Cuándo convienen:</strong> cuando buscas un aspecto <strong>tranquilo y armonioso</strong>: naturaleza, lectura, una exposición, una campaña de convivencia.</p>
+    <p><strong>Cuidado:</strong> como se parecen, contrastan poco. Para que se lea, pon mucha diferencia entre claro y oscuro.</p>
+    <div class="ejemplos" id="analogos"></div>
+    <p><small>Esta rueda es la de la luz (la de las pantallas). En la rueda de pintura que quizá conozcas, las parejas cambian un poco: por ejemplo, el complementario del rojo es el verde y aquí es el cian.</small></p>
+  </section>
+</main>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+
+function luminancia(hex){
+  const [r,g,b] = [1,3,5].map(i => {
+    const c = parseInt(hex.slice(i,i+2),16)/255;
+    return c <= 0.04045 ? c/12.92 : ((c+0.055)/1.055) ** 2.4;
+  });
+  return 0.2126*r + 0.7152*g + 0.0722*b;
+}
+function contraste(a,b){
+  const [claro,oscuro] = [luminancia(a),luminancia(b)].sort((x,y) => y-x);
+  return (claro+0.05)/(oscuro+0.05);
+}
+// Se recorta, no se redondea: un 4,499 no debe mostrarse como 4,50
+const cifra = r => (Math.floor(r*100)/100).toLocaleString("es-ES",{maximumFractionDigits:2}) + ":1";
+
+function valorar(r){
+  if (r >= 7)   return {clase:"bien", icono:"✅", frase:"Se lee muy bien", consejo:"Supera el nivel más exigente. Sirve para el título y también para la letra pequeña."};
+  if (r >= 4.5) return {clase:"bien", icono:"✅", frase:"Se lee bien", consejo:"Sirve para el título y para la letra pequeña."};
+  if (r >= 3)   return {clase:"regular", icono:"⚠️", frase:"Solo para letras grandes", consejo:"El título se puede leer, pero no pongas la fecha o el lugar en letra pequeña con estos colores."};
+  return {clase:"mal", icono:"❌", frase:"No se lee bien", consejo:"Haz que un color sea mucho más oscuro o el otro mucho más claro."};
+}
+
+const niveles = [
+  ["Texto grande (AA)",3], ["Texto normal (AA)",4.5],
+  ["Texto grande (AAA)",4.5], ["Texto normal (AAA)",7]
+];
+
+function ajustarTitulo(){
+  const caja = $("cartel"), t = $("titulo-cartel");
+  const estilo = getComputedStyle(caja);
+  const alto = caja.clientHeight - parseFloat(estilo.paddingTop) - parseFloat(estilo.paddingBottom);
+  let px = Math.min(72, caja.clientWidth/6);
+  t.style.fontSize = px+"px";
+  // Primero sin partir palabras; solo se parten si ni a 24 px caben
+  t.style.overflowWrap = "normal";
+  while (px > 24 && (t.scrollWidth > t.clientWidth || t.offsetHeight > alto)) t.style.fontSize = (--px)+"px";
+  t.style.overflowWrap = "anywhere";
+  while (px > 12 && t.offsetHeight > alto) t.style.fontSize = (--px)+"px";
+}
+
+function pintar(){
+  const fondo = $("fondo").value, texto = $("texto").value;
+  const titulo = $("titulo").value.trim() || "Escribe un título";
+  $("cartel").style.background = fondo;
+  $("cartel").setAttribute("aria-label", "Vista del cartel: " + titulo);
+  $("titulo-cartel").style.color = texto;
+  $("titulo-cartel").textContent = titulo;
+  for (const id of ["fondo","texto"]){
+    if (document.activeElement !== $(id+"-hex")) {
+      $(id+"-hex").value = $(id).value;
+      $(id+"-hex").removeAttribute("aria-invalid");
+    }
+  }
+  $("aviso-hex").hidden = !document.querySelector("[aria-invalid]");
+
+  const r = contraste(fondo,texto), v = valorar(r);
+  $("ratio").textContent = cifra(r);
+  $("veredicto").textContent = v.icono+" "+v.frase;
+  $("veredicto").className = v.clase;
+  $("consejo").textContent = v.consejo;
+  $("resumen").textContent = v.icono+" "+v.frase+" · "+cifra(r);
+  $("resumen").className = v.clase;
+  $("niveles").innerHTML = niveles.map(([nombre,min]) =>
+    `<tr><td>${nombre}</td><td>${min.toLocaleString("es-ES")}:1</td><td class="res ${r>=min?"bien":"mal"}">${r>=min?"✓ Cumple":"✗ No cumple"}</td></tr>`).join("");
+  ajustarTitulo();
+}
+
+$("titulo").addEventListener("input", pintar);
+for (const id of ["fondo","texto"]){
+  $(id).addEventListener("input", pintar);
+  $(id+"-hex").addEventListener("input", e => {
+    const valor = "#" + e.target.value.trim().replace(/^#/,"");
+    if (/^#[0-9a-f]{6}$/i.test(valor)) { $(id).value = valor.toLowerCase(); e.target.removeAttribute("aria-invalid"); pintar(); }
+  });
+  $(id+"-hex").addEventListener("change", e => {
+    const valido = /^#?[0-9a-f]{6}$/i.test(e.target.value.trim());
+    e.target.setAttribute("aria-invalid", !valido);
+    if (valido) e.target.removeAttribute("aria-invalid");
+    $("aviso-hex").hidden = !document.querySelector("[aria-invalid]");
+  });
+  $(id+"-hex").addEventListener("blur", e => { if (!e.target.hasAttribute("aria-invalid")) e.target.value = $(id).value; });
+}
+$("intercambiar").addEventListener("click", () => {
+  [$("fondo").value, $("texto").value] = [$("texto").value, $("fondo").value];
+  pintar();
+});
+
+// [nombre, fondo, texto, tercer color]
+const ejemplos = {
+  complementarios: [
+    ["Azul y amarillo", "#14215c", "#ffe14d"],
+    ["Morado y lima", "#3d1466", "#d9ff66"],
+    ["Cian y rojo", "#c9fbff", "#8f0a0a"],
+    ["Trampa: rojo y cian", "#e02020", "#108282"]
+  ],
+  analogos: [
+    ["Mar", "#0b2f57", "#bff4ff", "#1c7fa6"],
+    ["Bosque", "#163d1f", "#eaffb0", "#2f8f6b"],
+    ["Atardecer", "#fff0b8", "#8a1c12", "#f28c28"],
+    ["Trampa: todo azul", "#2a5bd7", "#6a5ae0", "#2a8fd7"]
+  ]
+};
+for (const [grupo, lista] of Object.entries(ejemplos)){
+  for (const [nombre, fondo, texto, tercero] of lista){
+    const v = valorar(contraste(fondo,texto));
+    const boton = document.createElement("button");
+    boton.type = "button";
+    boton.className = "ejemplo";
+    const colores = tercero ? [fondo,tercero,texto] : [fondo,texto];
+    boton.innerHTML =
+      `<span class="muestra" style="background:${fondo};color:${texto}">¡Ven!</span>
+       <span class="tira" aria-hidden="true">${colores.map(c => `<span style="background:${c}"></span>`).join("")}</span>
+       <span class="datos"><strong>${nombre}</strong><br><span class="${v.clase}">${v.icono} ${cifra(contraste(fondo,texto))}</span><br>Probar en mi cartel</span>`;
+    boton.addEventListener("click", () => {
+      $("fondo").value = fondo; $("texto").value = texto; pintar();
+    });
+    $(grupo).append(boton);
+  }
+}
+
+for (const rueda of document.querySelectorAll(".rueda-fondo")){
+  for (const grados of rueda.dataset.angulos.split(",")){
+    const rad = grados*Math.PI/180, p = document.createElement("span");
+    p.className = "punto";
+    p.style.left = (50 + 39*Math.sin(rad))+"%";
+    p.style.top = (50 - 39*Math.cos(rad))+"%";
+    rueda.append(p);
+  }
+}
+
+new ResizeObserver(ajustarTitulo).observe($("cartel"));
+pintar();
+</script>
+</body>
+</html>

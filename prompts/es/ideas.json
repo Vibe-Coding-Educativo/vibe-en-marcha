@@ -71,7 +71,7 @@
    "edad": "11 años",
    "que": "Juego: se colocan las tarjetas en una línea del tiempo.",
    "prompt": "Crea un juego para que alumnado de 11 años ordene en una línea del tiempo la imprenta de Gutenberg, la máquina de vapor de Watt, el teléfono de Bell, el primer vuelo de los hermanos Wright, la llegada a la Luna y la creación de la Web. Las tarjetas se colocan con el ratón, el dedo o el teclado. Al comprobar, muestra la fecha de cada una y explica en una frase qué cambió. Si alguna fecha es aproximada, dilo.",
-   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con Claude a partir de este prompt, con correcciones menores tras revisarla."
   },
   {
    "id": "ritmo",
@@ -89,7 +89,7 @@
    "edad": "14 años",
    "que": "Exploración: se diseña un cartel y se comprueba el contraste.",
    "prompt": "Crea un taller de color para que alumnado de 14 años diseñe un cartel sencillo. Permite elegir el color del fondo y el del texto, escribir un título corto y ver el cartel al momento. Calcula el contraste según las pautas WCAG e indica si se lee bien. Muestra también ejemplos de combinaciones complementarias y análogas, y explica cuándo conviene cada una.",
-   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con Claude a partir de este prompt, con correcciones menores tras revisarla."
   },
   {
    "id": "calentamiento",
@@ -98,7 +98,7 @@
    "edad": "cualquier edad",
    "que": "Herramienta para la clase: se proyecta y marca los cambios.",
    "prompt": "Crea un temporizador para proyectar en clase de Educación Física. Permite elegir el número de estaciones, los segundos de ejercicio y los de descanso, y escribir el nombre de cada estación. Muestra la cuenta atrás en grande, avisa con color, texto y sonido al cambiar y enseña cuál es la estación siguiente. Incluye botones para empezar, pausar y volver al principio.",
-   "pie": "Aplicación creada con Claude a partir de este prompt, sin retoques."
+   "pie": "Aplicación creada con Claude a partir de este prompt, con correcciones menores tras revisarla."
   },
   {
    "id": "grupos",

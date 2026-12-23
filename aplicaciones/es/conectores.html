@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Une las ideas: los conectores</title>
+<style>
+:root{--fondo:#f5f4ef;--caja:#fff;--texto:#1d2330;--suave:#555e6e;--borde:#7c8494;--marca:#2247a8;--marca-t:#fff;
+--bien:#e3f3e6;--bien-b:#23703a;--mal:#fdeceb;--mal-b:#a8322a}
+@media (prefers-color-scheme:dark){:root{--fondo:#14171e;--caja:#1e232d;--texto:#eceef3;--suave:#b4bbc9;--borde:#79829a;
+--marca:#9db8ff;--marca-t:#10131a;--bien:#17301f;--bien-b:#7fd293;--mal:#3a1d1c;--mal-b:#ff9d94}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:1.05rem/1.5 system-ui,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1rem}
+h1{font-size:1.6rem;margin:.5rem 0}
+h2{font-size:1rem;margin:0 0 .5rem;color:var(--suave)}
+.caja{background:var(--caja);border:1px solid var(--borde);border-radius:.8rem;padding:1rem;margin:1rem 0}
+.frases p{margin:.3rem 0;font-size:1.15rem}
+.frases .hueco{color:var(--suave);text-align:center}
+.opciones,.nav,.pasos{display:flex;flex-wrap:wrap;gap:.5rem}
+button{font:inherit;color:var(--texto);background:var(--caja);border:2px solid var(--borde);border-radius:.6rem;padding:.55rem .9rem;min-height:2.9rem;cursor:pointer}
+button:focus-visible{outline:3px solid var(--marca);outline-offset:2px}
+button[aria-pressed="true"],.pasos button[aria-current="step"],.principal{background:var(--marca);border-color:var(--marca);color:var(--marca-t)}
+button:disabled{opacity:.4;cursor:default}
+.pasos button{min-width:2.9rem;padding:.4rem}
+.nav{justify-content:space-between;margin:1rem 0}
+#resultado:empty{display:none}
+#resultado{border-radius:.8rem;border:2px solid;padding:1rem;margin:1rem 0}
+#resultado.si{background:var(--bien);border-color:var(--bien-b)}
+#resultado.no{background:var(--mal);border-color:var(--mal-b)}
+#resultado p{margin:.4rem 0}
+.completa{font-size:1.2rem}
+mark{background:none;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+[hidden]{display:none!important}
+li{margin:.6rem 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Une las ideas</h1>
+<p>Un <strong>conector</strong> une dos ideas y dice qué relación hay entre ellas. Elige uno, lee la frase que queda y comprueba si tiene sentido. A veces hay <strong>más de una respuesta buena</strong>: prueba también las demás.</p>
+<noscript><p><strong>Para hacer esta actividad hay que activar JavaScript.</strong></p></noscript>
+
+<nav class="pasos" id="pasos" aria-label="Parejas de frases"></nav>
+
+<section id="ejercicio">
+  <div class="caja frases">
+    <h2 id="titulo" tabindex="-1"></h2>
+    <p id="a"></p>
+    <p class="hueco" aria-label="hueco para el conector">· · · ? · · ·</p>
+    <p id="b"></p>
+  </div>
+  <div class="opciones" id="opciones" role="group" aria-label="Conectores"></div>
+  <div id="resultado" aria-live="polite"></div>
+  <div class="nav">
+    <button type="button" id="ant">← Anterior</button>
+    <button type="button" id="sig" class="principal">Siguiente →</button>
+  </div>
+</section>
+
+<section id="final" class="caja" hidden>
+  <h2 id="tfinal" tabindex="-1">Repaso final</h2>
+  <p id="resumen"></p>
+  <ul>
+    <li><strong>porque</strong>: lo que viene detrás es la <strong>causa</strong>.</li>
+    <li><strong>por tanto, así que</strong>: lo que viene detrás es la <strong>consecuencia</strong>.</li>
+    <li><strong>aunque, pero, sin embargo</strong>: las ideas <strong>contrastan</strong>; pasa algo que no esperábamos o que va en otra dirección.</li>
+    <li><strong>además, y</strong>: se <strong>añade</strong> otra idea.</li>
+    <li><strong>mientras</strong>: las dos cosas ocurren <strong>a la vez</strong>.</li>
+    <li><strong>si</strong>: pone una <strong>condición</strong>.</li>
+    <li><strong>para que</strong>: indica una <strong>finalidad</strong>, lo que se quiere conseguir.</li>
+  </ul>
+  <p><strong>Ahora tú:</strong> escribe en tu cuaderno dos ideas y únelas con un conector. Cambia el conector: ¿qué cambia en el significado?</p>
+  <button type="button" id="otra" class="principal">Empezar de nuevo</button>
+</section>
+</main>
+
+<script>
+// Cada opción: [conector, 1 si tiene sentido, frase completa (el conector va entre *), relación, explicación]
+const P = [
+{a:"Hoy llevo paraguas.", b:"Está lloviendo.", o:[
+ ["porque",1,"Hoy llevo paraguas *porque* está lloviendo.","Causa","La lluvia es el motivo de llevar paraguas."],
+ ["aunque",0,"Hoy llevo paraguas *aunque* está lloviendo.","Concesión (contraste)","Presenta la lluvia como un motivo para NO llevar paraguas. Solo tendría sentido en una situación muy especial."],
+ ["por tanto",0,"Hoy llevo paraguas; *por tanto*, está lloviendo.","Consecuencia","Dice que llueve como resultado de que llevas paraguas, y tu paraguas no hace llover. (Solo valdría como deducción de alguien que te ve.)"],
+ ["para que",0,"Hoy llevo paraguas *para que* está lloviendo.","Finalidad","«Para que» indica lo que quieres conseguir y pide otra forma del verbo («para que llueva»). Y no llevas paraguas para hacer llover."]]},
+{a:"He estudiado mucho.", b:"El examen me ha salido mal.", o:[
+ ["pero",1,"He estudiado mucho, *pero* el examen me ha salido mal.","Contraste","El resultado es distinto de lo que se esperaba."],
+ ["sin embargo",1,"He estudiado mucho; *sin embargo*, el examen me ha salido mal.","Contraste","Significa casi lo mismo que «pero», es más formal y suele ir después de punto o de punto y coma, seguido de coma."],
+ ["porque",0,"He estudiado mucho *porque* el examen me ha salido mal.","Causa","Diría que estudiaste a causa de un resultado que todavía no conocías."],
+ ["por tanto",0,"He estudiado mucho; *por tanto*, el examen me ha salido mal.","Consecuencia","Diría que estudiar hace que salga mal, y lo normal es lo contrario."]]},
+{a:"Mi perro estaba cansado.", b:"Quería seguir jugando.", o:[
+ ["aunque",0,"Mi perro estaba cansado *aunque* quería seguir jugando.","Concesión (contraste)","La frase está bien construida, pero presenta las ganas de jugar como un obstáculo para cansarse. Lo natural sería: «*Aunque* estaba cansado, quería seguir jugando»."],
+ ["pero",1,"Mi perro estaba cansado, *pero* quería seguir jugando.","Contraste","Del cansancio se esperaría que parase, y no es así."],
+ ["sin embargo",1,"Mi perro estaba cansado; *sin embargo*, quería seguir jugando.","Contraste","Como «pero», con un tono más formal y una pausa más marcada."],
+ ["así que",0,"Mi perro estaba cansado, *así que* quería seguir jugando.","Consecuencia","Estar cansado no suele dar ganas de seguir jugando."]]},
+{a:"El museo cierra los lunes.", b:"Iremos el martes.", o:[
+ ["por tanto",1,"El museo cierra los lunes; *por tanto*, iremos el martes.","Consecuencia","El cierre del lunes explica la decisión de ir el martes."],
+ ["así que",1,"El museo cierra los lunes, *así que* iremos el martes.","Consecuencia","La misma relación que «por tanto», dicha de una forma más habitual al hablar."],
+ ["porque",0,"El museo cierra los lunes *porque* iremos el martes.","Causa","Diría que el museo cierra los lunes por culpa de nuestra visita."],
+ ["sin embargo",0,"El museo cierra los lunes; *sin embargo*, iremos el martes.","Contraste","No hay contraste: el martes el museo no está cerrado."]]},
+{a:"Ir en bicicleta no contamina el aire.", b:"Es un buen ejercicio.", o:[
+ ["además",1,"Ir en bicicleta no contamina el aire. *Además*, es un buen ejercicio.","Adición","Suma una segunda ventaja y la destaca."],
+ ["y",1,"Ir en bicicleta no contamina el aire *y* es un buen ejercicio.","Adición","También suma, pero junta las dos ventajas sin destacar la segunda."],
+ ["aunque",0,"Ir en bicicleta no contamina el aire *aunque* es un buen ejercicio.","Concesión (contraste)","Presenta el ejercicio como una pega, cuando es otra ventaja."],
+ ["por tanto",0,"Ir en bicicleta no contamina el aire; *por tanto*, es un buen ejercicio.","Consecuencia","Es buen ejercicio porque hay que pedalear, no porque no contamine."]]},
+{a:"Yo pongo la mesa.", b:"Mi hermano prepara la ensalada.", o:[
+ ["mientras",1,"Yo pongo la mesa *mientras* mi hermano prepara la ensalada.","Tiempo (a la vez)","Las dos tareas se hacen al mismo tiempo."],
+ ["y",1,"Yo pongo la mesa *y* mi hermano prepara la ensalada.","Adición","Cuenta las dos tareas, pero no asegura que se hagan a la vez."],
+ ["pero",1,"Yo pongo la mesa, *pero* mi hermano prepara la ensalada.","Contraste","Vale si quieres comparar las dos tareas, por ejemplo para quejarte de que el reparto no es justo."],
+ ["porque",0,"Yo pongo la mesa *porque* mi hermano prepara la ensalada.","Causa","Así cuesta entenderlo. Habría que explicar que hay un reparto: «porque mi hermano ya se encarga de la ensalada»."]]},
+{a:"Iremos de excursión.", b:"Mañana hace buen tiempo.", o:[
+ ["si",1,"Iremos de excursión *si* mañana hace buen tiempo.","Condición","La excursión todavía no es segura: depende del tiempo."],
+ ["porque",1,"Iremos de excursión *porque* mañana hace buen tiempo.","Causa","Damos por hecho que hará buen tiempo y ese es el motivo. Con «si» había duda; con «porque», no."],
+ ["aunque",0,"Iremos de excursión *aunque* mañana hace buen tiempo.","Concesión (contraste)","Presenta el buen tiempo como un problema para ir de excursión."],
+ ["para que",0,"Iremos de excursión *para que* mañana hace buen tiempo.","Finalidad","Una excursión no sirve para cambiar el tiempo. Además, «para que» pide «haga»."]]},
+{a:"Hablaré más alto.", b:"… me oigan desde el fondo.", o:[
+ ["para que",1,"Hablaré más alto *para que* me oigan desde el fondo.","Finalidad","Dice lo que quieres conseguir al levantar la voz."],
+ ["aunque",1,"Hablaré más alto *aunque* me oigan desde el fondo.","Concesión (contraste)","Cambia mucho el sentido: puede que ya te oigan y, aun así, piensas subir la voz."],
+ ["si",0,"Hablaré más alto *si* me oigan desde el fondo.","Condición","Después de este «si» no se usa «oigan». Habría que decir «si me oyen», y aun así sería raro subir la voz cuando ya te oyen."],
+ ["por tanto",0,"Hablaré más alto; *por tanto*, me oigan desde el fondo.","Consecuencia","La idea se entiende, pero la frase no está bien: habría que decir «por tanto, me oirán»."]]}
+];
+
+const $ = id => document.getElementById(id);
+const marca = t => t.replace(/\*([^*]+)\*/g, "<mark>$1</mark>");
+let n = 0, elegidas, hallados;
+
+function reiniciar(){ elegidas = P.map(()=>null); hallados = P.map(()=>new Set()); n = 0; pintar(); }
+
+function pintarPaso(b, i){
+  const hecho = hallados[i].size > 0;
+  b.textContent = (i+1) + (hecho ? " ✓" : "");
+  b.setAttribute("aria-label", "Pareja " + (i+1) + (hecho ? ", resuelta" : ""));
+}
+
+function pintar(){
+  const fin = n === P.length;
+  $("ejercicio").hidden = fin;
+  $("final").hidden = !fin;
+  $("pasos").innerHTML = "";
+  P.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    pintarPaso(b, i);
+    if (i === n) b.setAttribute("aria-current", "step");
+    b.onclick = () => ir(i);
+    $("pasos").append(b);
+  });
+  if (fin){
+    const r = hallados.filter(s => s.size).length;
+    $("resumen").textContent = "Has encontrado un conector adecuado en " + r + " de " + P.length + " parejas." +
+      (r < P.length ? " Puedes volver a las que faltan con los números de arriba." : "");
+    return;
+  }
+  const p = P[n];
+  $("titulo").textContent = "Pareja " + (n+1) + " de " + P.length;
+  $("a").textContent = p.a;
+  $("b").textContent = p.b;
+  $("opciones").innerHTML = "";
+  p.o.forEach((o, i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = o[0];
+    b.setAttribute("aria-pressed", elegidas[n] === i);
+    b.onclick = () => elegir(i);
+    $("opciones").append(b);
+  });
+  $("ant").disabled = n === 0;
+  $("sig").textContent = n === P.length-1 ? "Ver el repaso →" : "Siguiente →";
+  explicar();
+}
+
+function elegir(i){
+  elegidas[n] = i;
+  if (P[n].o[i][1]) hallados[n].add(i);
+  // No se redibujan los botones, para no perder el foco del teclado
+  [...$("opciones").children].forEach((b, j) => b.setAttribute("aria-pressed", i === j));
+  pintarPaso($("pasos").children[n], n);
+  explicar();
+}
+
+function explicar(){
+  const r = $("resultado"), i = elegidas[n];
+  if (i === null){ r.className = ""; r.innerHTML = ""; return; }
+  const [, bien, frase, relacion, por] = P[n].o[i];
+  const total = P[n].o.filter(o => o[1]).length, van = hallados[n].size;
+  r.className = bien ? "si" : "no";
+  r.innerHTML = `<p class="completa">${marca(frase)}</p>
+    <p><strong>${bien ? "✓ Tiene sentido" : "✗ Aquí no funciona bien"}</strong></p>
+    <p><strong>Relación que expresa:</strong> ${relacion}.</p>
+    <p>${marca(por)}</p>` +
+    (total > 1 ? `<p><em>En esta pareja valen ${total} conectores. Has encontrado ${van}.</em></p>` : "");
+}
+
+function ir(i){
+  n = i; pintar();
+  $(n === P.length ? "tfinal" : "titulo").focus();
+}
+
+$("ant").onclick = () => ir(n-1);
+$("sig").onclick = () => ir(n+1);
+$("otra").onclick = () => { reiniciar(); $("titulo").focus(); };
+reiniciar();
+</script>
+</body>
+</html>

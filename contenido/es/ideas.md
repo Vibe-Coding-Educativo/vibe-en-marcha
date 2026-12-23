@@ -6,6 +6,8 @@ entrada: Para cuando no se sabe qué crear. Cada idea tiene un prompt completo, 
 
 Se copia el prompt y se pega en un chatbot, como en el [paso 1](paso-1.html), o en cualquiera de los otros pasos. Después, como siempre, toca [probar y repetir](buenas-practicas.html#repetir).
 
+Cada idea incluye la aplicación que se obtuvo con ese prompt, para probarla antes. Con otra IA, o al repetirlo, el resultado será distinto.
+
 {{ideas}}
 
 ## Encontrar una idea propia

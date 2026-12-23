@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hierba, conejos y zorros: una cadena alimentaria</title>
+<link rel="icon" href="data:,">
+<style>
+:root{
+  --fondo:#f6f5ef; --panel:#fff; --texto:#1f2620; --suave:#59635a; --borde:#d8d8cc;
+  --acento:#1d5c8f; --sobre-acento:#fff; --hierba:#2e7d32; --conejo:#7b4bb3; --zorro:#b34b05; --aviso:#fff4d6;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --fondo:#141815; --panel:#1f2521; --texto:#eceee8; --suave:#adb6ad; --borde:#3a433c;
+    --acento:#8cc4f0; --sobre-acento:#0d1b26; --hierba:#7fd184; --conejo:#c9a6f2; --zorro:#ffa25c; --aviso:#3a321a;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:1.05rem/1.5 system-ui,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:1rem}
+h1{font-size:1.6rem;line-height:1.2;margin:.5rem 0}
+h2{font-size:1.2rem;margin:0 0 .6rem}
+section,details{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin:1rem 0}
+.aviso{background:var(--aviso)}
+summary{cursor:pointer;font-weight:600}
+[hidden]{display:none!important}
+button{font:inherit;color:var(--texto);background:var(--panel);border:2px solid var(--borde);border-radius:10px;min-height:2.75rem;padding:.4rem .9rem;cursor:pointer}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+button.principal{background:var(--acento);border-color:var(--acento);color:var(--sobre-acento);font-weight:600;width:100%}
+button:disabled{opacity:.45;cursor:default}
+.control{margin:.8rem 0}
+.control label{display:flex;justify-content:space-between;gap:1rem;font-weight:600}
+input[type=range]{width:100%;height:2.2rem;accent-color:var(--acento)}
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;text-align:center}
+.cifras div{border:1px solid var(--borde);border-top:5px solid;border-radius:8px;padding:.4rem}
+.cifras b{display:block;font-size:1.6rem}
+.h{color:var(--hierba)} .c{color:var(--conejo)} .z{color:var(--zorro)}
+.cifras .h{border-top-color:var(--hierba)} .cifras .c{border-top-color:var(--conejo)} .cifras .z{border-top-color:var(--zorro)}
+.cifras span{color:var(--texto)}
+fieldset{border:0;padding:0;margin:.8rem 0;min-width:0}
+legend{font-weight:600;padding:0;margin-bottom:.3rem}
+.opciones{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem}
+.opciones button{padding:.4rem .2rem}
+.opciones button[aria-pressed=true]{background:var(--acento);border-color:var(--acento);color:var(--sobre-acento);font-weight:700}
+svg{display:block;width:100%;height:auto}
+svg text{fill:var(--suave);font:12px system-ui,sans-serif}
+.bloque{border-left:5px solid;padding:.1rem 0 .1rem .8rem;margin:1rem 0}
+.bloque.h{border-color:var(--hierba)} .bloque.c{border-color:var(--conejo)} .bloque.z{border-color:var(--zorro)}
+.bloque>*{color:var(--texto);margin:.25rem 0}
+.tabla{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border-bottom:1px solid var(--borde);padding:.3rem .4rem;text-align:right}
+th:first-child,td:first-child{text-align:left}
+.suave{color:var(--suave);font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+<h1>🌿 Hierba, 🐇 conejos y 🦊 zorros</h1>
+<p>En este prado, los conejos comen hierba y los zorros cazan conejos. Eso es una <strong>cadena alimentaria</strong>: hierba → conejo → zorro (la flecha quiere decir «sirve de alimento a»). ¿Qué pasará con cada población?</p>
+
+<section class="aviso">
+<h2>⚠️ Esto es un modelo simplificado</h2>
+<p style="margin:0">Sirve para pensar cómo se relacionan tres seres vivos, pero <strong>no predice lo que pasará en un campo de verdad</strong>.</p>
+<details style="background:none;border:0;padding:.5rem 0 0;margin:0">
+<summary>¿Qué deja fuera?</summary>
+<ul>
+<li>Otros animales y plantas: los zorros también comen ratones, pájaros, insectos y fruta, y a los conejos los cazan además águilas y otros depredadores.</li>
+<li>Las enfermedades, que en los conejos reales pueden ser muy importantes.</li>
+<li>El tiempo de cada año (sequías, heladas, incendios): aquí todas las primaveras son iguales.</li>
+<li>Las personas: caza, carreteras, agricultura, construcción.</li>
+<li>Que los animales entren y salgan del prado.</li>
+<li>La edad y el sexo de cada animal.</li>
+<li>Los descomponedores (hongos, bacterias…), que devuelven los nutrientes al suelo.</li>
+<li>El azar: con las mismas cantidades iniciales, siempre pasa lo mismo.</li>
+</ul>
+<p class="suave">Las cifras están elegidas para que se vean bien los cambios; no son medidas tomadas en la naturaleza.</p>
+</details>
+</section>
+
+<section id="inicio">
+<h2>1. Elige cómo empieza el prado</h2>
+<div class="control"><label for="ih"><span class="h">🌿 Hierba (montones)</span><output id="oh" for="ih"></output></label><input type="range" id="ih" min="0" max="1000" step="20" value="600"></div>
+<div class="control"><label for="ic"><span class="c">🐇 Conejos</span><output id="oc" for="ic"></output></label><input type="range" id="ic" min="0" max="200" step="2" value="60"></div>
+<div class="control"><label for="iz"><span class="z">🦊 Zorros</span><output id="oz" for="iz"></output></label><input type="range" id="iz" min="0" max="30" step="1" value="6"></div>
+<button type="button" class="principal" id="empezar">Empezar</button>
+</section>
+
+<div id="juego" hidden>
+<section>
+<h2 id="momento" tabindex="-1"></h2>
+<div class="cifras">
+<div class="h"><span>🌿 Hierba</span><b id="vh"></b></div>
+<div class="c"><span>🐇 Conejos</span><b id="vc"></b></div>
+<div class="z"><span>🦊 Zorros</span><b id="vz"></b></div>
+</div>
+</section>
+
+<section id="explicacion" hidden aria-live="polite"></section>
+
+<section>
+<h2 id="preguntaTitulo">2. Haz tu predicción</h2>
+<p class="suave">«Igual» quiere decir que casi no cambia (un 5 % como mucho, o un solo animal).</p>
+<div id="preguntas"></div>
+<button type="button" class="principal" id="avanzar" disabled>Avanzar una estación</button>
+<p class="suave" id="marcador"></p>
+</section>
+
+<section>
+<h2>Evolución</h2>
+<p class="suave">Cada gráfico tiene su propia escala: fíjate en los números de la izquierda.</p>
+<svg id="grafico" role="img" aria-label="Gráfico de la evolución de hierba, conejos y zorros. Los datos están también en la tabla de debajo."></svg>
+<details style="border:0;padding:0;margin:.5rem 0 0">
+<summary>Ver los datos en una tabla</summary>
+<div class="tabla"><table><thead><tr><th>Momento</th><th>Hierba</th><th>Conejos</th><th>Zorros</th></tr></thead><tbody id="datos"></tbody></table></div>
+</details>
+</section>
+
+<button type="button" id="reiniciar">↺ Empezar de nuevo con otras cantidades</button>
+</div>
+
+<details>
+<summary>Retos para investigar</summary>
+<ol>
+<li>¿Qué pasa si no hay zorros? Avanza al menos 8 estaciones.</li>
+<li>¿Qué pasa si empiezas con muchísimos zorros?</li>
+<li>Empieza sin conejos. ¿Por qué les afecta a los zorros, si no comen hierba?</li>
+<li>Busca unas cantidades con las que las tres poblaciones sigan vivas después de 5 años.</li>
+</ol>
+<p class="suave">Cambia solo una cantidad cada vez: así sabrás qué ha causado la diferencia.</p>
+</details>
+
+<p class="suave">Esta página no pide ni guarda datos. Si la cierras o la recargas, la partida se borra.</p>
+</main>
+
+<script>
+/* MODELO */
+const CAPACIDAD = 1000;
+const ESTACIONES = [
+  {nombre:"Primavera", icono:"🌸", brote:1.6,  crias:1.4,  zorritos:1.1},
+  {nombre:"Verano",    icono:"☀️", brote:0.8,  crias:0.9,  zorritos:0},
+  {nombre:"Otoño",     icono:"🍂", brote:0.9,  crias:0.4,  zorritos:0},
+  {nombre:"Invierno",  icono:"❄️", brote:0.25, crias:0.05, zorritos:0}
+];
+
+// Calcula una estación en 10 pasos pequeños. Devuelve cantidades enteras que cuadran entre sí.
+function simular(antes, est){
+  const PASOS = 10;
+  let h = antes.h, c = antes.c, z = antes.z;
+  const f = {brote:0, comida:0, nacenC:0, cazados:0, hambreC:0, otrasC:0, nacenZ:0, mueren:0};
+  let sumaHierba = 0, sumaPresas = 0;
+  for(let i=0;i<PASOS;i++){
+    const saciadoC = h/(h+150);                 // cuánta hierba encuentra cada conejo (0 a 1)
+    const saciadoZ = c*c/(c*c+2500);            // con pocos conejos, a un zorro le cuesta mucho encontrarlos
+    const brote  = (est.brote*h*Math.max(0,1-h/CAPACIDAD) + 8*est.brote*Math.max(0,1-h/CAPACIDAD))/PASOS;
+    const comida = Math.min(h+brote, 2*c*saciadoC/PASOS);
+    const nacenC = est.crias*c*saciadoC/PASOS;
+    const cazados= Math.min(c, 6*z*saciadoZ/PASOS);
+    const hambreC= c*0.9*Math.max(0,0.6-saciadoC)/PASOS;
+    const otrasC = c*0.08/PASOS;
+    const nacenZ = est.zorritos*z*saciadoZ/PASOS;
+    const mueren = z*(0.03 + 0.18*(1-saciadoZ) + 0.004*z)/PASOS;
+    h += brote-comida;
+    c  = Math.max(0, c+nacenC-cazados-hambreC-otrasC);
+    z  = Math.max(0, z+nacenZ-mueren);
+    f.brote+=brote; f.comida+=comida; f.nacenC+=nacenC; f.cazados+=cazados;
+    f.hambreC+=hambreC; f.otrasC+=otrasC; f.nacenZ+=nacenZ; f.mueren+=mueren;
+    sumaHierba+=saciadoC; sumaPresas+=saciadoZ;
+  }
+  for(const k in f) f[k] = Math.round(f[k]);
+  // Sin comida, cada estación muere al menos un zorro (si no, el redondeo los haría eternos)
+  if(antes.c===0 && antes.z>0) f.mueren = Math.max(1, f.mueren);
+
+  const ahora = {};
+  ahora.h = Math.min(CAPACIDAD, Math.max(0, antes.h + f.brote - f.comida));
+  f.brote = ahora.h - antes.h + f.comida;
+
+  // Nunca pueden morir más conejos de los que hay
+  let disponibles = antes.c + f.nacenC;
+  for(const k of ["cazados","hambreC","otrasC"]){ f[k] = Math.min(f[k], disponibles); disponibles -= f[k]; }
+  ahora.c = disponibles;
+  f.mueren = Math.min(f.mueren, antes.z + f.nacenZ);
+  ahora.z = antes.z + f.nacenZ - f.mueren;
+
+  // Un animal solo no puede tener crías
+  f.soloC = ahora.c === 1; if(f.soloC){ f.otrasC++; ahora.c = 0; }
+  f.soloZ = ahora.z === 1; if(f.soloZ){ f.mueren++; ahora.z = 0; }
+
+  f.saciadoC = sumaHierba/PASOS; f.saciadoZ = sumaPresas/PASOS;
+  return {ahora, f};
+}
+/* FIN DEL MODELO */
+
+const $ = id => document.getElementById(id);
+const POB = [
+  {k:"h", icono:"🌿", nombre:"La hierba",   color:"--hierba", titulo:"Hierba"},
+  {k:"c", icono:"🐇", nombre:"Los conejos", color:"--conejo", titulo:"Conejos"},
+  {k:"z", icono:"🦊", nombre:"Los zorros",  color:"--zorro",  titulo:"Zorros"}
+];
+const OPCIONES = [["sube","⬆ Subirá"],["igual","➡ Igual"],["baja","⬇ Bajará"]];
+let historia, prediccion, aciertos, preguntas;
+
+const turno = () => historia.length-1;
+const estacion = n => ESTACIONES[n%4];
+const nombreMomento = n => `${estacion(n).nombre}, año ${Math.floor(n/4)+1}`;
+
+function tendencia(a,b){
+  if(Math.abs(b-a) <= Math.max(a*0.05, a>0?1:0)) return "igual";
+  return b>a ? "sube" : "baja";
+}
+
+for(const [i,o] of [["ih","oh"],["ic","oc"],["iz","oz"]]){
+  const pinta = () => $(o).textContent = $(i).value;
+  $(i).addEventListener("input", pinta); pinta();
+}
+
+$("empezar").onclick = () => {
+  const n = id => Number($(id).value);
+  historia = [{h:n("ih"), c:n("ic"), z:n("iz")}];
+  aciertos = 0; preguntas = 0;
+  $("inicio").hidden = true; $("juego").hidden = false;
+  $("explicacion").hidden = true; $("marcador").textContent = "";
+  pintar(); $("momento").focus();
+};
+$("reiniciar").onclick = () => {
+  $("juego").hidden = true; $("inicio").hidden = false;
+  $("inicio").scrollIntoView();
+};
+
+function pintar(){
+  const e = historia[turno()], est = estacion(turno());
+  $("momento").textContent = `${est.icono} Ahora empieza: ${nombreMomento(turno()).toLowerCase()}`;
+  $("vh").textContent = e.h; $("vc").textContent = e.c; $("vz").textContent = e.z;
+  $("preguntaTitulo").textContent = `¿Qué pasará durante ${est.nombre==="Primavera"?"la primavera":"el "+est.nombre.toLowerCase()}?`;
+
+  prediccion = {};
+  const cont = $("preguntas"); cont.textContent = "";
+  for(const p of POB){
+    // Sin conejos o sin zorros no puede haber crías: no hay nada que predecir
+    if(p.k!=="h" && e[p.k]===0){
+      const t = document.createElement("p");
+      t.textContent = `${p.icono} No quedan ${p.titulo.toLowerCase()} en el prado.`;
+      cont.append(t); continue;
+    }
+    prediccion[p.k] = null;
+    const fs = document.createElement("fieldset");
+    fs.innerHTML = `<legend>${p.icono} ${p.nombre}…</legend><div class="opciones"></div>`;
+    for(const [v,texto] of OPCIONES){
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = texto; b.setAttribute("aria-pressed","false");
+      b.onclick = () => {
+        prediccion[p.k] = v;
+        for(const o of b.parentNode.children) o.setAttribute("aria-pressed", o===b);
+        $("avanzar").disabled = Object.values(prediccion).includes(null);
+      };
+      fs.lastChild.append(b);
+    }
+    cont.append(fs);
+  }
+  $("avanzar").disabled = Object.values(prediccion).includes(null);
+  pintarGrafico(); pintarTabla();
+}
+
+$("avanzar").onclick = () => {
+  const n = turno(), antes = historia[n], est = estacion(n);
+  const {ahora, f} = simular(antes, est);
+  const dicho = {...prediccion};
+  historia.push(ahora);
+  explicar(n, antes, ahora, f, dicho);
+  pintar();
+  $("explicacion").scrollIntoView();
+};
+
+function explicar(n, antes, ahora, f, dicho){
+  const est = estacion(n);
+  const verbo = {sube:"ha subido", igual:"se ha quedado casi igual", baja:"ha bajado"};
+  const verbos = {sube:"han subido", igual:"se han quedado casi igual", baja:"han bajado"};
+  const prev = {sube:"subirá", igual:"igual", baja:"bajará"};
+
+  const resultado = p => {
+    const real = tendencia(antes[p.k], ahora[p.k]);
+    const frase = `<p><strong>${p.icono} ${p.nombre} ${(p.k==="h"?verbo:verbos)[real]}: ${antes[p.k]} → ${ahora[p.k]}</strong></p>`;
+    if(!(p.k in dicho)) return frase;
+    preguntas++;
+    if(dicho[p.k]===real){ aciertos++; return frase + `<p>✅ ¡Lo has predicho!</p>`; }
+    return frase + `<p>🤔 Tu predicción era «${prev[dicho[p.k]]}». Mira por qué ha sido distinto.</p>`;
+  };
+
+  // Hierba
+  let porH = {
+    Primavera:"En primavera hay lluvia y temperaturas suaves: la hierba crece muy deprisa.",
+    Verano:"En verano hace calor y falta agua: la hierba crece más despacio.",
+    "Otoño":"En otoño vuelven las lluvias y la hierba crece algo más.",
+    Invierno:"En invierno, con frío y poca luz, la hierba apenas crece."
+  }[est.nombre];
+  if(f.comida > f.brote) porH += " Los conejos se han comido más de la que ha brotado.";
+  else if(f.brote > f.comida) porH += " Ha brotado más de la que se han comido los conejos.";
+  if(antes.h > 850) porH += " Además, el prado estaba casi lleno y quedaba poco sitio para crecer.";
+  if(antes.h < 100 && ahora.h < 300) porH += " Quedaba muy poca hierba, así que había pocas plantas capaces de rebrotar.";
+
+  // Conejos
+  let porC;
+  if(antes.c===0) porC = "Sin conejos no puede nacer ninguno.";
+  else {
+    porC = f.saciadoC < 0.5 ? "Había poca hierba: muchos han pasado hambre y han nacido menos crías."
+         : f.saciadoC < 0.7 ? "La comida no sobraba."
+         : "Han tenido hierba suficiente.";
+    if(est.nombre==="Primavera") porC += " La primavera es la época en que más crían.";
+    if(est.nombre==="Invierno") porC += " En invierno casi no nacen crías, pero siguen muriendo conejos.";
+    if(f.cazados > f.nacenC) porC += " Los zorros han cazado más conejos de los que han nacido.";
+    if(antes.z===0) porC += " No hay zorros que los cacen.";
+    else if(antes.c < 40) porC += " Como quedaban pocos, a los zorros les costaba encontrarlos.";
+    if(f.soloC) porC += " Solo quedaba un conejo, que no puede tener crías: en este modelo, la población desaparece.";
+  }
+
+  // Zorros
+  let porZ;
+  if(antes.z===0) porZ = "Sin zorros no puede nacer ninguno.";
+  else {
+    porZ = antes.c===0 ? "No hay conejos, así que no tienen comida."
+         : f.saciadoZ < 0.35 ? "Les ha costado mucho encontrar conejos: con hambre, mueren más."
+         : f.saciadoZ < 0.6 ? "Han encontrado conejos, pero no de sobra."
+         : "Había muchos conejos: han comido bien.";
+    porZ += est.zorritos ? " En primavera nacen los cachorros, más cuantos mejor han comido."
+                         : " En esta estación no nacen cachorros (nacen en primavera), así que su número no puede subir.";
+    if(antes.z >= 15) porZ += " Son muchos y compiten entre ellos por el territorio.";
+    if(f.soloZ) porZ += " Solo quedaba un zorro, que no puede tener crías: en este modelo, la población desaparece.";
+  }
+
+  // La idea de cadena
+  let cadena = "Fíjate en la cadena: cuanta más hierba, más conejos pueden vivir; cuantos más conejos, más zorros. Y al revés: los zorros frenan a los conejos, y eso da un respiro a la hierba. Estos efectos pueden tardar varias estaciones en notarse.";
+  if(ahora.c===0 && ahora.z>0) cadena = "Se ha roto la cadena: sin conejos, los zorros se quedan sin comida, aunque haya hierba de sobra.";
+  else if(ahora.z===0 && ahora.c>0) cadena = "Sin zorros, lo que más limita a los conejos es la hierba. Sigue avanzando y observa las dos líneas.";
+  else if(ahora.c===0 && ahora.z===0) cadena = "Ya solo queda hierba. Sin conejos que se la coman, puede crecer hasta llenar el prado.";
+
+  $("explicacion").hidden = false;
+  $("explicacion").innerHTML = `
+    <h2>Qué ha pasado: ${nombreMomento(n).toLowerCase()}</h2>
+    <div class="bloque h">${resultado(POB[0])}
+      <p>Han brotado ${f.brote} montones y los conejos han comido ${f.comida}.</p><p>${porH}</p></div>
+    <div class="bloque c">${resultado(POB[1])}
+      <p>Nacidos: ${f.nacenC}. Cazados por zorros: ${f.cazados}. Muertos de hambre: ${f.hambreC}. Muertos por otras causas: ${f.otrasC}.</p><p>${porC}</p></div>
+    <div class="bloque z">${resultado(POB[2])}
+      <p>Nacidos: ${f.nacenZ}. Muertos: ${f.mueren}.</p><p>${porZ}</p></div>
+    <p>🔗 ${cadena}</p>`;
+  $("marcador").textContent = `Predicciones acertadas: ${aciertos} de ${preguntas}. Fallar también sirve: ayuda a descubrir cómo funciona el prado.`;
+}
+
+function pintarGrafico(){
+  const svg = $("grafico");
+  const W = Math.max(240, Math.round(svg.parentNode.clientWidth - 34));
+  const alto = 110, hueco = 30, izq = 40, der = 10;
+  const H = 3*(alto+hueco) + 22;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const ult = Math.max(4, turno());
+  const x = i => izq + i*(W-izq-der)/ult;
+  let s = "";
+  POB.forEach((p,j) => {
+    const y0 = j*(alto+hueco) + 20;
+    const tope = Math.max({h:1000,c:100,z:10}[p.k], ...historia.map(e=>e[p.k]));
+    const paso = {h:100,c:20,z:2}[p.k];
+    const max = Math.ceil(tope/paso)*paso;
+    const y = v => y0 + alto - v/max*alto;
+    s += `<text x="${izq}" y="${y0-7}" style="fill:var(${p.color});font-weight:700">${p.titulo}</text>`;
+    for(const v of [0,max/2,max])
+      s += `<line x1="${izq}" x2="${W-der}" y1="${y(v)}" y2="${y(v)}" stroke="var(--borde)"/><text x="${izq-5}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+    for(let a=4;a<=ult;a+=4)
+      s += `<line x1="${x(a)}" x2="${x(a)}" y1="${y0}" y2="${y0+alto}" stroke="var(--borde)" stroke-dasharray="3 3"/>`;
+    s += `<polyline fill="none" stroke="var(${p.color})" stroke-width="3" points="${historia.map((e,i)=>x(i)+","+y(e[p.k])).join(" ")}"/>`;
+    const u = historia[turno()];
+    s += `<circle cx="${x(turno())}" cy="${y(u[p.k])}" r="5" fill="var(${p.color})"/>`;
+  });
+  // Años en el eje horizontal, sin que se amontonen
+  const salto = Math.max(1, Math.ceil((ult/4) / ((W-izq)/60)));
+  for(let a=0; a*4<=ult; a+=salto)
+    s += `<text x="${x(a*4)}" y="${H-6}" text-anchor="${a===0?"start":a*4===ult?"end":"middle"}">Año ${a+1}</text>`;
+  svg.innerHTML = s;
+}
+
+function pintarTabla(){
+  $("datos").innerHTML = historia.map((e,i) =>
+    `<tr><td>${nombreMomento(i)}</td><td>${e.h}</td><td>${e.c}</td><td>${e.z}</td></tr>`).join("");
+}
+
+addEventListener("resize", () => { if(!$("juego").hidden) pintarGrafico(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>La línea del tiempo de los inventos</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --fondo: #f5f3ee; --panel: #ffffff; --texto: #1d2430; --suave: #525b6b;
+    --borde: #8a909c; --marca: #1f5fbf; --marca-texto: #ffffff; --elegida: #ffe58a; --elegida-texto: #1d2430;
+    --bien: #1b6e36; --mal: #a8321f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fondo: #14171d; --panel: #222732; --texto: #eef0f4; --suave: #b8bfcc;
+      --borde: #737c8c; --marca: #8ab8ff; --marca-texto: #10141b; --elegida: #f3d35b; --elegida-texto: #14171d;
+      --bien: #76d492; --mal: #ff9d8a;
+    }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font: 1rem/1.4 system-ui, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: .8rem; }
+  h1 { font-size: 1.35rem; margin: .2rem 0 .4rem; }
+  h2 { font-size: .95rem; margin: 0 0 .5rem; }
+  p { margin: .3rem 0 .7rem; }
+  .tablero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .6rem; align-items: start; }
+  ul, ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+  .hueco { display: grid; grid-template-columns: 1.4rem minmax(0, 1fr); align-items: center; gap: .3rem; }
+  .num { font-weight: 700; text-align: center; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  button:focus-visible { outline: 3px solid var(--marca); outline-offset: 2px; }
+  .carta, .vacio { width: 100%; min-height: 4rem; border-radius: .6rem; }
+  .carta {
+    display: flex; align-items: center; gap: .35rem; padding: .3rem .3rem .3rem .45rem; text-align: left;
+    background: var(--panel); border: 2px solid var(--borde); line-height: 1.2; font-size: .9rem;
+    touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  }
+  .carta .icono { font-size: 1.3rem; }
+  .carta .nombre { flex: 1; overflow-wrap: anywhere; }
+  .asa { touch-action: none; color: var(--suave); align-self: stretch; display: flex; align-items: center; padding: 0 .35rem; cursor: grab; }
+  .carta[aria-pressed="true"] { background: var(--elegida); color: var(--elegida-texto); border-color: var(--texto); box-shadow: 0 0 0 2px var(--texto); }
+  .carta[aria-pressed="true"] .asa { color: var(--elegida-texto); }
+  .vacio { background: transparent; border: 2px dashed var(--borde); color: var(--suave); font-size: .85rem; }
+  .destino { outline: 3px solid var(--marca); outline-offset: 1px; }
+  .fantasma { position: fixed; z-index: 10; pointer-events: none; opacity: .9; box-shadow: 0 8px 20px #0006; }
+  .extremo { margin: .3rem 0 .3rem 1.7rem; font-size: .8rem; color: var(--suave); }
+  .accion {
+    background: var(--marca); color: var(--marca-texto); border: 0; border-radius: .6rem;
+    padding: .7rem 1.2rem; font-weight: 700; min-height: 2.8rem;
+  }
+  .accion:disabled { opacity: .45; cursor: default; }
+  #devolver { width: 100%; margin-top: .4rem; }
+  .acciones { display: flex; gap: .6rem; flex-wrap: wrap; justify-content: center; margin: .9rem 0; }
+  .solucion { border-left: 4px solid var(--marca); margin-left: .3rem; padding-left: .7rem; gap: .7rem; }
+  .solucion li { background: var(--panel); border: 2px solid var(--borde); border-radius: .6rem; padding: .6rem .7rem; }
+  .solucion h3 { margin: 0; font-size: 1rem; }
+  .fecha { font-size: 1.15rem; font-weight: 800; margin: 0; }
+  .solucion p { margin: .25rem 0; }
+  .nota { color: var(--suave); font-size: .9rem; }
+  .bien { color: var(--bien); font-weight: 700; }
+  .mal { color: var(--mal); font-weight: 700; }
+  .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  footer { font-size: .8rem; color: var(--suave); text-align: center; margin-top: 1rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>La línea del tiempo de los inventos</h1>
+  <noscript><p>Para jugar hay que activar JavaScript en el navegador.</p></noscript>
+
+  <section id="juego">
+    <p>Ordena las seis tarjetas, de la <strong>más antigua</strong> (1) a la <strong>más reciente</strong> (6).
+       Toca una tarjeta y después su hueco, o arrástrala (con el dedo, desde ⠿).</p>
+    <details>
+      <summary>Cómo jugar con el teclado</summary>
+      <p>Muévete con <kbd>Tab</kbd>. Elige una tarjeta con <kbd>Intro</kbd>, ve a un hueco y pulsa <kbd>Intro</kbd>.
+         También puedes pulsar del <kbd>1</kbd> al <kbd>6</kbd> para colocar la tarjeta, mover con <kbd>↑</kbd> <kbd>↓</kbd>
+         la que ya está colocada y devolverla con <kbd>Supr</kbd>. <kbd>Esc</kbd> suelta la tarjeta elegida.</p>
+    </details>
+    <div class="tablero">
+      <section aria-labelledby="t-monton">
+        <h2 id="t-monton">Tarjetas</h2>
+        <ul id="monton"></ul>
+        <button type="button" id="devolver" class="vacio" hidden>Dejar aquí</button>
+      </section>
+      <section aria-labelledby="t-linea">
+        <h2 id="t-linea">Línea del tiempo</h2>
+        <p class="extremo">▲ Más antiguo</p>
+        <ol id="linea"></ol>
+        <p class="extremo">▼ Más reciente</p>
+      </section>
+    </div>
+    <div class="acciones">
+      <button type="button" id="comprobar" class="accion" disabled>Comprobar</button>
+    </div>
+  </section>
+
+  <section id="resultado" hidden>
+    <h2 id="marcador" tabindex="-1"></h2>
+    <p>Este es el orden correcto:</p>
+    <ol id="solucion" class="solucion"></ol>
+    <div class="acciones">
+      <button type="button" id="otra" class="accion">Jugar otra vez</button>
+    </div>
+  </section>
+
+  <p id="aviso" class="oculto" aria-live="polite"></p>
+  <footer>Este juego no pide ni guarda ningún dato.</footer>
+</main>
+
+<script>
+"use strict";
+// El orden de esta lista es el orden correcto.
+const HITOS = [
+  { icono: "📖", nombre: "La imprenta de Gutenberg", fecha: "Hacia 1450",
+    cambio: "Se pudieron hacer muchas copias de un libro en mucho menos tiempo que a mano, y las ideas llegaron a más gente.",
+    nota: "Fecha aproximada: no se sabe el año exacto." },
+  { icono: "⚙️", nombre: "La máquina de vapor de Watt", fecha: "1769",
+    cambio: "Las fábricas fueron dejando de depender de la fuerza de personas, animales, agua o viento, y eso impulsó la Revolución Industrial.",
+    nota: "Watt no inventó la máquina de vapor: la mejoró mucho. 1769 es el año de su patente (el derecho a impedir, durante un tiempo, que otras personas fabriquen o vendan un invento sin permiso)." },
+  { icono: "☎️", nombre: "El teléfono de Bell", fecha: "1876",
+    cambio: "Por primera vez se pudo hablar con alguien que estaba lejos y oír su voz.",
+    nota: "1876 es el año de la patente de Bell; otras personas, como Antonio Meucci, habían trabajado antes en la misma idea." },
+  { icono: "🛩️", nombre: "El primer vuelo de los hermanos Wright", fecha: "17 de diciembre de 1903",
+    cambio: "Se demostró que una máquina con motor, más pesada que el aire, podía volar controlada por una persona.",
+    nota: "" },
+  { icono: "🌕", nombre: "La llegada a la Luna", fecha: "20 de julio de 1969",
+    cambio: "Por primera vez hubo personas que pisaron otro mundo distinto de la Tierra.",
+    nota: "Es la fecha del alunizaje. El primer paso se dio unas horas después: en buena parte del mundo, también en España, ya era día 21." },
+  { icono: "🌐", nombre: "La creación de la Web", fecha: "1989-1991",
+    cambio: "Cualquiera con conexión a internet pudo empezar a consultar y publicar páginas enlazadas entre sí.",
+    nota: "No nació en un solo día: Tim Berners-Lee la propuso en 1989 y se abrió al público en 1991. La Web no es lo mismo que internet, que es anterior." }
+];
+
+const $ = id => document.getElementById(id);
+let monton = [];              // tarjetas sin colocar
+let huecos = [];              // tarjeta de cada hueco, o null
+let elegida = null;
+let arrastre = null;
+let ignorarClic = false;
+
+function empezar() {
+  monton = HITOS.map((_, i) => i);
+  do {
+    for (let i = monton.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [monton[i], monton[j]] = [monton[j], monton[i]];
+    }
+  } while (monton.every((v, i) => v === i));
+  huecos = HITOS.map(() => null);
+  elegida = null;
+  $("juego").hidden = false;
+  $("resultado").hidden = true;
+  pintar();
+}
+
+function avisar(texto) { $("aviso").textContent = texto; }
+
+function crearCarta(id) {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "carta";
+  b.dataset.carta = id;
+  b.setAttribute("aria-pressed", String(elegida === id));
+  for (const [clase, texto] of [["icono", HITOS[id].icono], ["nombre", HITOS[id].nombre], ["asa", "⠿"]]) {
+    const s = document.createElement("span");
+    s.className = clase;
+    s.textContent = texto;
+    if (clase !== "nombre") s.setAttribute("aria-hidden", "true");
+    b.append(s);
+  }
+  return b;
+}
+
+function pintar(foco) {
+  $("monton").replaceChildren(...monton.map(id => {
+    const li = document.createElement("li");
+    li.append(crearCarta(id));
+    return li;
+  }));
+  $("linea").replaceChildren(...huecos.map((id, pos) => {
+    const li = document.createElement("li");
+    li.className = "hueco";
+    li.dataset.hueco = pos;
+    const num = document.createElement("span");
+    num.className = "num";
+    num.textContent = pos + 1;
+    li.append(num);
+    if (id === null) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "vacio";
+      b.textContent = elegida === null ? "Vacío" : "Colocar aquí";
+      b.setAttribute("aria-label", "Hueco " + (pos + 1) + ", vacío");
+      li.append(b);
+    } else {
+      li.append(crearCarta(id));
+    }
+    return li;
+  }));
+  $("devolver").hidden = elegida === null || !huecos.includes(elegida);
+  $("comprobar").disabled = huecos.includes(null);
+  if (foco !== undefined) {
+    const el = document.querySelector('[data-carta="' + foco + '"]');
+    if (el) el.focus();
+  }
+}
+
+// destino: número de hueco, o -1 para el montón
+function mover(id, destino) {
+  const desde = huecos.indexOf(id);
+  const enMonton = monton.indexOf(id);
+  if (destino === -1) {
+    if (desde !== -1) { huecos[desde] = null; monton.push(id); }
+  } else if (destino !== desde) {
+    const otra = huecos[destino];
+    huecos[destino] = id;
+    if (desde !== -1) huecos[desde] = otra;
+    else if (otra !== null) monton[enMonton] = otra;
+    else monton.splice(enMonton, 1);
+  }
+  elegida = null;
+  pintar(id);
+  avisar(HITOS[id].nombre + (destino === -1 ? ": devuelta a las tarjetas." : ": colocada en el hueco " + (destino + 1) + "."));
+}
+
+$("juego").addEventListener("click", e => {
+  if (ignorarClic) return;
+  const carta = e.target.closest(".carta");
+  const hueco = e.target.closest(".hueco");
+  if (e.target.closest("#devolver")) { mover(elegida, -1); return; }
+  if (carta) {
+    const id = Number(carta.dataset.carta);
+    if (elegida !== null && elegida !== id && hueco) { mover(elegida, Number(hueco.dataset.hueco)); return; }
+    elegida = elegida === id ? null : id;
+    pintar(id);
+    avisar(elegida === null ? "Tarjeta soltada." : HITOS[id].nombre + " elegida. Ahora elige un hueco.");
+  } else if (hueco && elegida !== null) {
+    mover(elegida, Number(hueco.dataset.hueco));
+  }
+});
+
+document.addEventListener("keydown", e => {
+  if ($("juego").hidden || e.ctrlKey || e.metaKey || e.altKey) return;
+  const carta = document.activeElement.closest(".carta");
+  const numero = /^[1-6]$/.test(e.key);
+  const id = carta && !(numero && elegida !== null) ? Number(carta.dataset.carta) : elegida;
+  if (e.key === "Escape" && elegida !== null) {
+    const anterior = elegida;
+    elegida = null;
+    pintar(anterior);
+    return;
+  }
+  if (id === null) return;
+  const pos = huecos.indexOf(id);
+  if (/^[1-6]$/.test(e.key)) {
+    e.preventDefault();
+    mover(id, Number(e.key) - 1);
+  } else if ((e.key === "Delete" || e.key === "Backspace") && pos !== -1) {
+    e.preventDefault();
+    mover(id, -1);
+  } else if ((e.key === "ArrowUp" || e.key === "ArrowDown") && carta && pos !== -1) {
+    e.preventDefault();
+    const nueva = pos + (e.key === "ArrowUp" ? -1 : 1);
+    if (nueva >= 0 && nueva < HITOS.length) mover(id, nueva);
+  }
+});
+
+// Arrastre con ratón, dedo o lápiz
+function destinoEn(x, y) {
+  const el = document.elementFromPoint(x, y);
+  if (!el) return null;
+  return el.closest(".hueco") || el.closest("[aria-labelledby='t-monton']");
+}
+function quitarMarca() {
+  document.querySelectorAll(".destino").forEach(el => el.classList.remove("destino"));
+}
+function acabarArrastre() {
+  if (arrastre && arrastre.copia) arrastre.copia.remove();
+  arrastre = null;
+  quitarMarca();
+}
+
+document.addEventListener("pointerdown", e => {
+  const carta = e.target.closest(".carta");
+  if (!carta || arrastre || e.button !== 0) return;
+  const r = carta.getBoundingClientRect();
+  arrastre = { carta, puntero: e.pointerId, x: e.clientX, y: e.clientY,
+               dx: e.clientX - r.left, dy: e.clientY - r.top, ancho: r.width, copia: null };
+});
+
+document.addEventListener("pointermove", e => {
+  if (!arrastre || e.pointerId !== arrastre.puntero) return;
+  if (!arrastre.copia) {
+    if (Math.hypot(e.clientX - arrastre.x, e.clientY - arrastre.y) < 8) return;
+    arrastre.copia = arrastre.carta.cloneNode(true);
+    arrastre.copia.classList.add("fantasma");
+    arrastre.copia.style.width = arrastre.ancho + "px";
+    document.body.append(arrastre.copia);
+  }
+  arrastre.copia.style.left = (e.clientX - arrastre.dx) + "px";
+  arrastre.copia.style.top = (e.clientY - arrastre.dy) + "px";
+  if (e.clientY < 50) window.scrollBy(0, -12);
+  else if (e.clientY > window.innerHeight - 50) window.scrollBy(0, 12);
+  quitarMarca();
+  const destino = destinoEn(e.clientX, e.clientY);
+  if (destino) destino.classList.add("destino");
+});
+
+document.addEventListener("pointerup", e => {
+  if (!arrastre || e.pointerId !== arrastre.puntero) return;
+  const { carta, copia } = arrastre;
+  const destino = copia ? destinoEn(e.clientX, e.clientY) : null;
+  acabarArrastre();
+  if (!copia) return;                     // ha sido un toque o un clic
+  ignorarClic = true;
+  setTimeout(() => { ignorarClic = false; }, 50);
+  if (destino) {
+    mover(Number(carta.dataset.carta),
+          destino.classList.contains("hueco") ? Number(destino.dataset.hueco) : -1);
+  }
+});
+document.addEventListener("pointercancel", acabarArrastre);
+document.addEventListener("dragstart", e => e.preventDefault());
+
+$("comprobar").addEventListener("click", () => {
+  if (huecos.includes(null)) return;
+  const aciertos = huecos.filter((id, pos) => id === pos).length;
+  $("marcador").textContent = aciertos === HITOS.length
+    ? "¡Muy bien! Las 6 tarjetas están en su sitio."
+    : "Tarjetas en su sitio: " + aciertos + " de 6.";
+  $("solucion").replaceChildren(...HITOS.map((h, id) => {
+    const li = document.createElement("li");
+    const puesta = huecos.indexOf(id);
+    const parrafo = (etiqueta, clase, texto) => {
+      const el = document.createElement(etiqueta);
+      el.className = clase;
+      el.textContent = texto;
+      li.append(el);
+    };
+    parrafo("p", "fecha", h.fecha);
+    parrafo("h3", "", (id + 1) + ". " + h.icono + " " + h.nombre);
+    parrafo("p", puesta === id ? "bien" : "mal",
+      puesta === id ? "✔ La pusiste en su sitio." : "✘ La pusiste en el hueco " + (puesta + 1) + " y va en el " + (id + 1) + ".");
+    parrafo("p", "", h.cambio);
+    if (h.nota) parrafo("p", "nota", h.nota);
+    return li;
+  }));
+  $("juego").hidden = true;
+  $("resultado").hidden = false;
+  window.scrollTo(0, 0);
+  $("marcador").focus();
+});
+
+$("otra").addEventListener("click", () => {
+  empezar();
+  window.scrollTo(0, 0);
+  document.querySelector(".carta").focus();
+});
+
+empezar();
+</script>
+</body>
+</html>

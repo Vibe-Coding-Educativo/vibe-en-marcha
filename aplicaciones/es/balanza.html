@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La balanza de las ecuaciones</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%96%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<style>
+:root {
+  --fondo: #f4f5f9; --panel: #fff; --texto: #1d2233; --suave: #5a6075; --borde: #d5d8e3;
+  --x: #2f62d9; --u: #f2b632; --u-texto: #3a2a00; --acento: #2f62d9; --ok: #1e7d46; --ok-fondo: #e3f5ea;
+  --metal: #6b7287; --aviso: #8a4b00; --aviso-fondo: #fdf0dc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #14161d; --panel: #1e212b; --texto: #eceef5; --suave: #a9aec0; --borde: #373b4a;
+    --x: #5b86ee; --acento: #8fb0ff; --ok: #79d69d; --ok-fondo: #17331f;
+    --metal: #9aa0b5; --aviso: #ffd08a; --aviso-fondo: #3a2a12;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.4 system-ui, sans-serif; background: var(--fondo); color: var(--texto); }
+main { max-width: 760px; margin: 0 auto; padding: 12px; }
+h1 { font-size: 1.35rem; margin: 4px 0 8px; text-align: center; }
+h2 { font-size: 1.05rem; margin: 0 0 8px; }
+button {
+  font: inherit; font-weight: 600; min-height: 44px; min-width: 44px; padding: 6px 12px; cursor: pointer;
+  border: 2px solid var(--borde); border-radius: 10px; background: var(--panel); color: var(--texto);
+  touch-action: manipulation;
+}
+button:hover:not(:disabled) { border-color: var(--acento); }
+button:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+button:disabled { opacity: .4; cursor: default; }
+.niveles { display: flex; gap: 6px; justify-content: center; }
+.niveles button { flex: 1; max-width: 64px; padding: 4px 0; }
+.niveles button[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: var(--panel); }
+.ecuacion { text-align: center; font-size: 2rem; font-weight: 700; margin: 10px 0 2px; }
+.ecuacion i, .pasos i { font-family: Georgia, serif; }
+
+/* Balanza: dos platos con su soporte, apoyados en la misma viga horizontal */
+.balanza { display: grid; grid-template-columns: 1fr 36px 1fr; align-items: end; }
+.plato { min-width: 0; display: flex; flex-direction: column; justify-content: flex-end; min-height: 150px; margin-bottom: 22px; }
+.piezas { display: flex; flex-wrap: wrap-reverse; justify-content: center; align-content: flex-start; gap: 4px; padding: 4px; }
+.base { height: 10px; background: var(--metal); border-radius: 3px 3px 40px 40px; position: relative; }
+.base::after { content: ""; position: absolute; top: 100%; left: calc(50% - 4px); width: 8px; height: 22px; background: var(--metal); }
+.pieza { display: grid; place-items: center; animation: entra .3s; }
+.pieza.x { width: 40px; height: 40px; background: var(--x); color: #fff; border-radius: 7px; font: italic 700 1.5rem Georgia, serif; }
+.pieza.u { width: 24px; height: 24px; background: var(--u); color: var(--u-texto); border-radius: 50%; font-size: .8rem; font-weight: 700; }
+@keyframes entra { from { transform: translateY(-14px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .pieza { animation: none; } }
+.viga { height: 10px; background: var(--metal); border-radius: 5px; margin: 0 8%; }
+.pie { width: 0; height: 0; margin: 0 auto; border-left: 28px solid transparent; border-right: 28px solid transparent; border-bottom: 40px solid var(--metal); }
+.igual { grid-column: 2; grid-row: 1; align-self: end; text-align: center; font-size: 2rem; font-weight: 700; padding-bottom: 22px; }
+
+.panel { background: var(--panel); border: 1px solid var(--borde); border-radius: 14px; padding: 12px; margin-top: 12px; }
+.fila { display: grid; grid-template-columns: 7.5em 1fr; gap: 8px; align-items: center; margin-bottom: 8px; }
+.fila > span { font-weight: 700; }
+.fila div { display: flex; flex-wrap: wrap; gap: 6px; }
+#mensaje { min-height: 3em; margin: 8px 0; padding: 8px 12px; border-radius: 10px; text-align: center; }
+#mensaje.aviso { background: var(--aviso-fondo); color: var(--aviso); }
+.herramientas { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+#solucion { background: var(--ok-fondo); border: 2px solid var(--ok); text-align: center; }
+#solucion p { margin: 4px 0 10px; }
+#solucion .grande { font-size: 2rem; font-weight: 700; color: var(--ok); }
+.pasos { list-style: none; margin: 0; padding: 0; }
+.pasos li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; padding: 6px 0; border-top: 1px solid var(--borde); }
+.pasos li:first-child { border-top: 0; }
+.pasos b { font-size: 1.15rem; }
+.pasos span { color: var(--suave); }
+[hidden] { display: none !important; }
+@media (max-width: 420px) {
+  .fila { grid-template-columns: 1fr; gap: 4px; }
+  .fila div { flex-wrap: nowrap; }
+  .fila button { flex: 1; padding: 6px 2px; }
+  .pieza.x { width: 34px; height: 34px; }
+  .pieza.u { width: 21px; height: 21px; font-size: .7rem; }
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>La balanza de las ecuaciones</h1>
+  <nav class="niveles" id="niveles" aria-label="Elige la ecuación"></nav>
+  <p class="ecuacion" id="ecuacion" aria-live="polite"></p>
+
+  <div class="balanza">
+    <div class="plato" id="platoIzq"><div class="piezas"></div><div class="base"></div></div>
+    <div class="igual" aria-hidden="true">=</div>
+    <div class="plato" id="platoDer"><div class="piezas"></div><div class="base"></div></div>
+  </div>
+  <div class="viga"></div>
+  <div class="pie" aria-hidden="true"></div>
+
+  <p id="mensaje" role="status"></p>
+
+  <section class="panel" id="solucion" hidden tabindex="-1">
+    <h2>¡Ecuación resuelta!</h2>
+    <p class="grande" id="valor"></p>
+    <p id="comprobacion"></p>
+    <button type="button" id="siguiente"></button>
+  </section>
+
+  <section class="panel" id="controles">
+    <h2>Haz lo mismo en los dos platos</h2>
+    <div class="fila"><span>Sumar</span><div id="sumar"></div></div>
+    <div class="fila"><span>Restar</span><div id="restar"></div></div>
+    <div class="fila"><span>Dividir entre</span><div id="dividir"></div></div>
+  </section>
+
+  <p class="herramientas">
+    <button type="button" id="deshacer">↶ Deshacer</button>
+    <button type="button" id="reiniciar">Empezar de nuevo</button>
+  </p>
+
+  <section class="panel">
+    <h2>Pasos seguidos</h2>
+    <ol class="pasos" id="pasos"></ol>
+  </section>
+</main>
+
+<script>
+"use strict";
+// Cada ecuación es [a, b, c, d]:  a·x + b = c·x + d
+const ECUACIONES = [
+  [1, 3, 0, 8],    // x + 3 = 8        → 5
+  [3, 0, 0, 12],   // 3x = 12          → 4
+  [2, 3, 0, 11],   // 2x + 3 = 11      → 4
+  [4, 5, 0, 29],   // 4x + 5 = 29      → 6
+  [3, 2, 1, 10],   // 3x + 2 = x + 10  → 4
+  [5, 3, 2, 18]    // 5x + 3 = 2x + 18 → 5
+];
+const MAXIMO = 40; // unidades o x por plato, para que se puedan ver
+
+const $ = id => document.getElementById(id);
+let nivel = 0, estado, historia; // estado = {a, b, c, d}
+const resueltas = new Set(); // solo en memoria: no se guarda nada
+
+function lado(x, u) {
+  const partes = [];
+  if (x) partes.push((x === 1 ? "" : x) + "<i>x</i>");
+  if (u || !x) partes.push(u);
+  return partes.join(" + ");
+}
+const texto = e => lado(e.a, e.b) + " = " + lado(e.c, e.d);
+const resuelta = e => (e.a === 1 && e.b === 0 && e.c === 0) || (e.c === 1 && e.d === 0 && e.a === 0);
+
+// Devuelve el nuevo estado, o un texto que explica por qué no se puede
+function operar(op, n, esX) {
+  const e = { ...estado };
+  if (op === "dividir") {
+    if (Object.values(e).some(v => v % n))
+      return `No se puede repartir en ${n} grupos iguales sin partir piezas. Prueba antes otra operación.`;
+    for (const k in e) e[k] /= n;
+    return e;
+  }
+  const claves = esX ? ["a", "c"] : ["b", "d"];
+  const signo = op === "sumar" ? 1 : -1;
+  const que = esX ? "x" : (n === 1 ? "unidad" : "unidades");
+  for (const [i, k] of claves.entries()) {
+    e[k] += signo * n;
+    const plato = i ? "derecho" : "izquierdo";
+    if (e[k] < 0) return `En el plato ${plato} no hay ${n} ${que} para quitar.`;
+    if (e[k] > MAXIMO) return `El plato ${plato} está lleno: ya no caben más piezas.`;
+  }
+  return e;
+}
+
+function aplicar(op, n, esX) {
+  const nuevo = operar(op, n, esX);
+  if (typeof nuevo === "string") return mensaje(nuevo, true);
+  estado = nuevo;
+  const cosa = esX ? "<i>x</i>" : n;
+  const accion = op === "dividir" ? `Dividir entre ${n}` : `${op === "sumar" ? "Sumar" : "Restar"} ${cosa}`;
+  historia.push({ accion, estado });
+  mensaje(`${accion} en los dos platos: la balanza sigue en equilibrio.`);
+  if (resuelta(estado)) resueltas.add(nivel);
+  pintar();
+  if (resuelta(estado)) {
+    $("solucion").focus({ preventScroll: true });
+    $("solucion").scrollIntoView({ block: "nearest" });
+  }
+}
+
+function mensaje(t, aviso) {
+  $("mensaje").innerHTML = t;
+  $("mensaje").className = aviso ? "aviso" : "";
+}
+
+function pintarPlato(id, x, u) {
+  const caja = $(id).firstElementChild;
+  caja.innerHTML = '<span class="pieza x">x</span>'.repeat(x) + '<span class="pieza u">1</span>'.repeat(u);
+  caja.setAttribute("role", "img");
+  caja.setAttribute("aria-label", `Plato ${id === "platoIzq" ? "izquierdo" : "derecho"}: ${x} x y ${u} unidades`);
+}
+
+function pintar() {
+  const fin = resuelta(estado);
+  $("ecuacion").innerHTML = texto(estado);
+  pintarPlato("platoIzq", estado.a, estado.b);
+  pintarPlato("platoDer", estado.c, estado.d);
+
+  [...$("niveles").children].forEach((b, i) => {
+    b.setAttribute("aria-pressed", i === nivel);
+    b.textContent = resueltas.has(i) ? `${i + 1} ✓` : i + 1;
+    b.setAttribute("aria-label", `Ecuación ${i + 1}${resueltas.has(i) ? ", resuelta" : ""}`);
+  });
+
+  $("solucion").hidden = !fin;
+  $("controles").hidden = fin;
+  if (fin) {
+    const sol = estado.a ? estado.d : estado.b;
+    const [a, b, c, d] = ECUACIONES[nivel];
+    const sustituido = (k, n) => {
+      const partes = [];
+      if (k) partes.push(k === 1 ? sol : `${k} · ${sol}`);
+      if (n || !k) partes.push(n);
+      return partes.join(" + ");
+    };
+    $("valor").innerHTML = `<i>x</i> = ${sol}`;
+    $("comprobacion").innerHTML =
+      `Comprobación en ${texto({ a, b, c, d })}:<br>` +
+      `plato izquierdo: ${sustituido(a, b)} = <b>${a * sol + b}</b><br>` +
+      `plato derecho: ${c ? sustituido(c, d) + " = " : ""}<b>${c * sol + d}</b> ✓`;
+    $("siguiente").textContent = nivel < ECUACIONES.length - 1 ? "Siguiente ecuación →" : "Volver a la primera";
+    mensaje("");
+  }
+
+  $("pasos").innerHTML = historia.map((p, i) =>
+    `<li><b>${texto(p.estado)}</b><span>${i ? i + ". " + p.accion : "Ecuación inicial"}</span></li>`).join("");
+  $("deshacer").disabled = historia.length === 1;
+  $("reiniciar").disabled = historia.length === 1;
+}
+
+function cargar(i) {
+  nivel = i;
+  const [a, b, c, d] = ECUACIONES[i];
+  estado = { a, b, c, d };
+  historia = [{ estado }];
+  mensaje("Tu objetivo: dejar <b>una sola <i>x</i></b> en un plato y solo unidades en el otro.");
+  pintar();
+}
+
+function boton(padre, html, etiqueta, accion) {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.innerHTML = html;
+  if (etiqueta) b.setAttribute("aria-label", etiqueta);
+  b.onclick = accion;
+  $(padre).append(b);
+}
+
+ECUACIONES.forEach((_, i) => boton("niveles", i + 1, "", () => cargar(i)));
+for (const [op, signo, nombre] of [["sumar", "+", "Sumar"], ["restar", "−", "Restar"]]) {
+  for (const n of [1, 5]) boton(op, signo + n, `${nombre} ${n}`, () => aplicar(op, n, false));
+  boton(op, signo + "<i>x</i>", `${nombre} x`, () => aplicar(op, 1, true));
+}
+for (const n of [2, 3, 4, 5]) boton("dividir", "÷" + n, `Dividir entre ${n}`, () => aplicar("dividir", n));
+
+$("deshacer").onclick = () => {
+  historia.pop();
+  estado = historia[historia.length - 1].estado;
+  mensaje("Has deshecho el último paso.");
+  pintar();
+};
+$("reiniciar").onclick = () => cargar(nivel);
+$("siguiente").onclick = () => {
+  cargar((nivel + 1) % ECUACIONES.length);
+  scrollTo(0, 0);
+};
+
+cargar(0);
+</script>
+</body>
+</html>

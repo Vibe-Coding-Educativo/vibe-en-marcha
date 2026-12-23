@@ -5,7 +5,7 @@
 - **Fuentes**: textos en `contenido/<idioma>/`, prompts en `prompts/<idioma>/`, consolas, aplicaciones de escritorio, precios y órdenes de instalación en `datos/consolas.json`. `es/` e `index.html` se generan con `python3 construir.py` y no se editan a mano.
 - **Hacer antes que leer**: cada paso empieza por crear una aplicación; lo demás va plegado o en la Ayuda. Lo técnico (GitHub, publicar, volver atrás) se le pide a la IA con un prompt, no se explica a mano.
 - **Repetir**: casi nada sale bien a la primera. Todos los pasos terminan con el mismo fragmento, `contenido/<idioma>/comun-iterar.md`, que se inserta con `{{incluir:comun-iterar}}`; el detalle y el ejemplo real están en `buenas-practicas.md`.
-- **Ideas**: están en `prompts/<idioma>/ideas.json`; cada una lleva una captura de la aplicación que salió de su prompt (`imagenes/idea-<id>.webp`). Si se cambia un prompt, se prueba otra vez y se rehace la captura.
+- **Ideas**: están en `prompts/<idioma>/ideas.json`; cada una lleva una captura de la aplicación que salió de su prompt (`imagenes/idea-<id>.webp`). La aplicación está en `aplicaciones/<idioma>/<id>.html`, tal como salió del prompt; si se corrige un error, se dice en su `pie`. Si se cambia un prompt, se prueba otra vez y se rehacen la aplicación y la captura.
 - **Si algo falla**: los casos salen de las consultas reales del grupo; los nuevos se añaden cuando se repiten allí.
 - **Orientar**: una persona nueva tiene que saber qué paso es el suyo (portada y primera línea de cada paso) y qué hacer al terminar. Los programas se citan como ejemplos, sin dar a entender que son los únicos.
 - **Público universal**: ni cursos ni instituciones de un país; edades («alumnado de 11 años»).
@@ -16,6 +16,12 @@
 
 ## Pendiente
 
-- **Mantenimiento automático** (acordado el 23-12-2026): programa diario sin IA que vigila enlaces y páginas oficiales; revisión semanal con Claude en el NAS, con modelos según la dificultad (Haiku filtra, Sonnet corrige y traduce, Opus comprueba y repara); prueba mensual de los prompts; instalación en Windows, Mac y Linux con las máquinas de GitHub. Sin nadie delante: ninguna orden puede quedarse esperando una confirmación.
-- **Vilamussol**: cuando el mantenimiento funcione en el NAS, añadir allí sus agentes como vecinos (norma del pueblo: solo sale lo que existe). Forman parte de la comunidad y cumplen sus reglas, como los demás: están en el censo, sus fallos pasan antes por el Mochuelo, participan en la vecindad y el concejo, respetan el límite de uso compartido y sus ADR salen entre las leyes. Antes de montarlos, leer el `AGENTS.md` y los ADR 0004, 0005, 0010 y 0026 de `vilamussol`.
-- **Idiomas**: catalán, gallego, euskera e inglés, con los cuatro pasos terminados en castellano.
+- **Contenidos**: evaluación con VCER y MIAE, y los sistemas más usados, con capturas.
+- **Idiomas**: catalán, gallego, euskera e inglés, cuando el castellano esté terminado. Las aplicaciones de ejemplo se quedan en castellano.
+- **Mantenimiento**: revisión periódica de enlaces, precios, instrucciones y prompts. Ninguna orden automática puede quedarse esperando una confirmación.
+
+## Publicar
+
+Mientras no esté lista, las páginas llevan `noindex` (en `marco()`, `construir.py`) y no se enlazan desde la web de Vibe Coding Educativo. Al terminar, se quita y se enlaza, con el visto bueno de Juanjo.
+
+La web es GitHub Pages, desde la raíz de `main`: cada commit subido queda publicado. Por eso se regenera y se prueba antes de subir.

@@ -29,6 +29,7 @@ Si después de dos o tres intentos el fallo sigue, insistir con lo mismo suele e
 ## Antes de empezar
 
 - **Pensar primero en la actividad**: qué tiene que aprender el alumnado, cuánto tiempo hay y qué verá al equivocarse.
+- **Concretar en lugar de asignar un papel.** No hace falta empezar con «actúa como un experto»: mejora más el resultado explicar qué hará el alumnado y qué debe ocurrir cuando falle.
 - **Empezar por poco.** Una actividad pequeña que funciona se amplía mejor que una grande a medias.
 - **Buscar si ya existe.** En el [repositorio de recursos](https://vibe-coding-educativo.github.io/app_edu/) puede haber una que sirva o que se pueda adaptar.
 

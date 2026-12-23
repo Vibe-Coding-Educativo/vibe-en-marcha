@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media y mediana: mueve los puntos</title>
+<style>
+:root{
+  color-scheme: light dark;
+  --fondo:#f5f6f8; --caja:#ffffff; --texto:#1c2330; --suave:#566072; --borde:#c9ced8;
+  --punto:#3d4a66; --punto-texto:#ffffff; --media:#b4430a; --mediana:#0b6bcb;
+  --bien:#14703a; --bien-fondo:#e3f4e9; --marcado:#1c2330; --marcado-texto:#ffffff;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --fondo:#12151b; --caja:#1b1f28; --texto:#e8ebf2; --suave:#a9b2c3; --borde:#3b4252;
+    --punto:#d5dbe8; --punto-texto:#12151b; --media:#ff9d5c; --mediana:#6db8ff;
+    --bien:#7ddb9f; --bien-fondo:#173324; --marcado:#e8ebf2; --marcado-texto:#12151b;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:1rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:52rem;margin:0 auto;padding:.75rem}
+h1{font-size:1.45rem;margin:.25rem 0}
+h2{font-size:1.15rem;margin:0 0 .5rem}
+p{margin:.4rem 0}
+section{background:var(--caja);border:1px solid var(--borde);border-radius:.6rem;padding:.75rem;margin:.75rem 0}
+.valores{display:flex;gap:.5rem;flex-wrap:wrap}
+.valor{flex:1 1 9rem;border:2px solid;border-radius:.5rem;padding:.3rem .6rem}
+.valor strong{display:block;font-size:1.6rem}
+.valor.media{border-color:var(--media);color:var(--media)}
+.valor.mediana{border-color:var(--mediana);color:var(--mediana);border-style:dashed}
+#grafico{display:block;width:100%;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#grafico text{fill:var(--texto);font-size:12px;pointer-events:none}
+.punto{cursor:grab;outline:none}
+.punto circle{fill:var(--punto);stroke:var(--caja);stroke-width:1}
+.punto text{font-weight:700;text-anchor:middle}
+#grafico .punto text{fill:var(--punto-texto)}
+.punto.elegido circle{stroke:var(--texto);stroke-width:3}
+.punto:focus-visible circle{stroke:var(--mediana);stroke-width:4}
+.controles{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin-top:.5rem}
+button{font:inherit;color:var(--texto);background:var(--caja);border:1px solid var(--borde);border-radius:.45rem;min-height:2.75rem;min-width:2.75rem;padding:.25rem .6rem;cursor:pointer}
+button[aria-pressed="true"]{background:var(--marcado);color:var(--marcado-texto);border-color:var(--marcado)}
+button:focus-visible{outline:3px solid var(--mediana);outline-offset:2px}
+.nota{color:var(--suave);font-size:.9rem}
+.cuarto{font-weight:700;color:var(--mediana);border:2px dashed var(--mediana);border-radius:.3rem;padding:0 .3rem}
+ul#condiciones{list-style:none;padding:0;margin:.5rem 0}
+#resultado:not(:empty){background:var(--bien-fondo);border-left:4px solid var(--bien);padding:.5rem .75rem;border-radius:.3rem}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+</style>
+</head>
+<body>
+<main>
+  <h1>Media y mediana: mueve los puntos</h1>
+  <p>Cada punto es un dato entre 0 y 20. Arrástralos y observa qué les pasa a la <b>media</b> y a la <b>mediana</b>.</p>
+  <noscript><p><b>Para usar esta actividad hay que activar JavaScript.</b></p></noscript>
+
+  <section aria-label="Recta con los siete datos">
+    <div class="valores">
+      <div class="valor media">▲ Media <strong id="v-media"></strong></div>
+      <div class="valor mediana">┆ Mediana <strong id="v-mediana"></strong></div>
+    </div>
+    <svg id="grafico" role="group" aria-label="Siete puntos sobre una recta del 0 al 20"></svg>
+    <div class="controles" id="selector" role="group" aria-label="Elegir un punto"></div>
+    <div class="controles">
+      <button type="button" id="menos">◀ Restar 1</button>
+      <button type="button" id="mas">Sumar 1 ▶</button>
+    </div>
+    <p class="nota">Con el teclado: tabulador para elegir un punto y flechas para moverlo (Inicio va al 0 y Fin, al 20).</p>
+    <p id="aviso" class="oculto" aria-live="polite"></p>
+  </section>
+
+  <section>
+    <h2>Cómo se calculan</h2>
+    <p><b style="color:var(--media)">Media:</b> se suman los datos y se divide entre 7.<br><span id="c-media"></span></p>
+    <p><b style="color:var(--mediana)">Mediana:</b> se ordenan los datos y se toma el del centro (el cuarto).<br><span id="c-mediana"></span></p>
+  </section>
+
+  <section>
+    <h2>Retos</h2>
+    <div class="controles" id="lista-retos" role="group" aria-label="Elegir reto"></div>
+    <div id="panel" hidden>
+      <p id="enunciado"></p>
+      <ul id="condiciones"></ul>
+      <div id="resultado" role="status"></div>
+      <div class="controles">
+        <button type="button" id="reiniciar">Volver a empezar este reto</button>
+      </div>
+    </div>
+    <p class="nota" id="marcador"></p>
+  </section>
+
+  <p class="nota">Esta actividad no pide ni guarda datos personales. Si cierras o recargas la página, los retos empiezan de cero.</p>
+</main>
+
+<script>
+"use strict";
+(function(){
+  const N = 7, MAX = 20, LETRAS = "ABCDEFG", NS = "http://www.w3.org/2000/svg";
+  const $ = id => document.getElementById(id);
+
+  const ordenar = v => v.slice().sort((a,b) => a-b);
+  const suma = v => v.reduce((a,b) => a+b, 0);
+  const mediana = v => ordenar(v)[3];
+  const num = x => String(Math.round(x*100)/100).replace(".", ",");
+  const exacta = s => (s*100) % N === 0;
+  const textoMedia = s => (exacta(s) ? "" : "≈ ") + num(s/N);
+
+  const RETOS = [
+    {
+      titulo: "Aleja la media",
+      inicio: [7,8,9,10,11,12,13],
+      enunciado: "Separa la media de la mediana 3 unidades o más, pero la mediana tiene que seguir en 10.",
+      condiciones: v => [
+        ["La mediana sigue en 10", mediana(v) === 10],
+        ["La media está a 3 o más de la mediana", Math.abs(suma(v) - N*mediana(v)) >= 3*N]
+      ],
+      pregunta: "¿Qué puntos has movido? ¿Por qué la mediana no se ha enterado?"
+    },
+    {
+      titulo: "Mueve la mediana",
+      inicio: [4,6,8,10,12,14,16],
+      enunciado: "Consigue que la mediana sea 13 o más sin que cambie la media, que ahora es 10.",
+      condiciones: v => [
+        ["La media sigue siendo 10", suma(v) === 10*N],
+        ["La mediana es 13 o más", mediana(v) >= 13]
+      ],
+      pregunta: "Para subir la mediana sin cambiar la media, ¿qué has tenido que hacer con los otros puntos?"
+    },
+    {
+      titulo: "Casi todos por debajo",
+      inicio: [4,6,8,10,12,14,16],
+      enunciado: "Consigue que 6 de los 7 datos queden por debajo de la media.",
+      condiciones: v => {
+        const n = v.filter(x => x*N < suma(v)).length;
+        return [["Datos por debajo de la media: " + n + " (hacen falta 6)", n >= 6]];
+      },
+      pregunta: "Si 6 de 7 personas están por debajo de la media, ¿la media describe bien al grupo? ¿Y la mediana?"
+    },
+    {
+      titulo: "Iguales sin simetría",
+      inicio: [2,3,4,5,9,17,19],
+      enunciado: "Consigue que la media y la mediana coincidan, con los 7 datos distintos y repartidos de forma no simétrica (que un lado no sea el espejo del otro).",
+      condiciones: v => {
+        const o = ordenar(v), m = o[3];
+        return [
+          ["La media y la mediana coinciden", suma(v) === N*m],
+          ["Los 7 datos son distintos", new Set(v).size === N],
+          ["El reparto no es simétrico", [0,1,2].some(i => o[i] + o[6-i] !== 2*m)]
+        ];
+      },
+      pregunta: "Si la media y la mediana coinciden, ¿podemos asegurar que los datos son simétricos?"
+    }
+  ];
+
+  let valores = [3,5,7,9,11,14,17];
+  let sello = valores.map((_,i) => i);   // orden de llegada: el último que llega queda arriba
+  let reloj = N;
+  let elegido = 0, reto = null, arrastre = null;
+  const logrados = new Set();
+
+  const svg = $("grafico");
+  function crear(tipo, attrs, padre){
+    const e = document.createElementNS(NS, tipo);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    (padre || svg).appendChild(e);
+    return e;
+  }
+
+  // Elementos del gráfico (se crean una vez y después solo se recolocan)
+  const eje = crear("line", {stroke:"var(--suave)", "stroke-width":2});
+  const marcas = [];
+  for (let i = 0; i <= MAX; i++){
+    marcas.push({
+      raya: crear("line", {stroke:"var(--suave)"}),
+      num: crear("text", {"text-anchor":"middle"})
+    });
+    marcas[i].num.textContent = i;
+  }
+  const lineaMediana = crear("line", {stroke:"var(--mediana)", "stroke-width":3, "stroke-dasharray":"6 4"});
+  const trianguloMedia = crear("path", {fill:"var(--media)"});
+  const rotuloMedia = crear("text", {"text-anchor":"middle"});
+  const rotuloMediana = crear("text", {"text-anchor":"middle"});
+  rotuloMedia.style.cssText = "fill:var(--media);font-weight:700;font-size:14px";
+  rotuloMediana.style.cssText = "fill:var(--mediana);font-weight:700;font-size:14px";
+
+  const puntos = valores.map((_,i) => {
+    const g = crear("g", {class:"punto", tabindex:0, role:"slider",
+      "aria-label":"Punto " + LETRAS[i], "aria-valuemin":0, "aria-valuemax":MAX});
+    const c = crear("circle", {}, g);
+    const t = crear("text", {}, g);
+    t.textContent = LETRAS[i];
+    g.addEventListener("focus", () => { elegido = i; pintar(); });
+    g.addEventListener("keydown", ev => {
+      const pasos = {ArrowLeft:-1, ArrowDown:-1, ArrowRight:1, ArrowUp:1, PageDown:-5, PageUp:5, Home:-MAX, End:MAX};
+      if (!(ev.key in pasos)) return;
+      ev.preventDefault();
+      mover(i, valores[i] + pasos[ev.key]);
+      terminar();
+    });
+    return {g, c, t, x:0, y:0};
+  });
+
+  const botones = valores.map((_,i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.addEventListener("click", () => { elegido = i; pintar(); });
+    $("selector").appendChild(b);
+    return b;
+  });
+
+  let ancho = 600;
+  const margen = 14, base = 190;
+  const paso = () => (ancho - 2*margen) / MAX;
+  const X = v => margen + v*paso();
+
+  function pintar(){
+    ancho = Math.max(280, svg.clientWidth || 600);
+    svg.setAttribute("viewBox", "0 0 " + ancho + " 270");
+    svg.setAttribute("height", 270);
+
+    eje.setAttribute("x1", X(0)); eje.setAttribute("x2", X(MAX));
+    eje.setAttribute("y1", base); eje.setAttribute("y2", base);
+    marcas.forEach((m,i) => {
+      m.raya.setAttribute("x1", X(i)); m.raya.setAttribute("x2", X(i));
+      m.raya.setAttribute("y1", base-4); m.raya.setAttribute("y2", base+4);
+      m.num.setAttribute("x", X(i)); m.num.setAttribute("y", base+18);
+      // En pantallas estrechas solo se numeran los pares
+      m.num.style.display = (paso() < 20 && i % 2) ? "none" : "";
+    });
+
+    const r = Math.min(12, Math.max(6, paso()*0.48));
+    const altura = {};
+    valores.map((_,i) => i).sort((a,b) => sello[a]-sello[b]).forEach(i => {
+      const v = valores[i];
+      const nivel = altura[v] || 0;
+      altura[v] = nivel + 1;
+      const p = puntos[i];
+      p.x = X(v);
+      p.y = base - 8 - r - nivel*(2*r+1);
+      p.c.setAttribute("cx", p.x); p.c.setAttribute("cy", p.y); p.c.setAttribute("r", r);
+      p.t.setAttribute("x", p.x); p.t.setAttribute("y", p.y+4);
+      p.t.style.display = r < 8.5 ? "none" : "";
+      p.g.setAttribute("aria-valuenow", v);
+      p.g.classList.toggle("elegido", i === elegido);
+      botones[i].textContent = LETRAS[i] + ": " + v;
+      botones[i].setAttribute("aria-pressed", i === elegido);
+    });
+
+    const s = suma(valores), med = mediana(valores);
+    const dentro = x => Math.min(ancho-48, Math.max(48, x));
+
+    lineaMediana.setAttribute("x1", X(med)); lineaMediana.setAttribute("x2", X(med));
+    lineaMediana.setAttribute("y1", 8); lineaMediana.setAttribute("y2", base);
+    const xm = X(s/N);
+    trianguloMedia.setAttribute("d", "M" + xm + " " + (base+23) + "l10 17h-20z");
+    rotuloMedia.setAttribute("x", dentro(xm)); rotuloMedia.setAttribute("y", base+55);
+    rotuloMedia.textContent = "Media " + textoMedia(s);
+    rotuloMediana.setAttribute("x", dentro(X(med))); rotuloMediana.setAttribute("y", base+74);
+    rotuloMediana.textContent = "Mediana " + med;
+
+    $("v-media").textContent = textoMedia(s);
+    $("v-mediana").textContent = med;
+    $("c-media").textContent = "(" + valores.join(" + ") + ") : 7 = " + s + " : 7 " +
+      (exacta(s) ? "= " : "≈ ") + num(s/N);
+    const cm = $("c-mediana");
+    cm.textContent = "";
+    ordenar(valores).forEach((v,i) => {
+      const e = document.createElement("span");
+      e.textContent = v;
+      if (i === 3) e.className = "cuarto";
+      cm.append(e, i < 6 ? "  ·  " : "");
+    });
+
+    pintarReto();
+  }
+
+  function pintarReto(){
+    if (reto === null) return;
+    const lista = $("condiciones");
+    lista.textContent = "";
+    RETOS[reto].condiciones(valores).forEach(([texto, ok]) => {
+      const li = document.createElement("li");
+      li.textContent = (ok ? "✅ " : "⬜ ") + texto;
+      lista.appendChild(li);
+    });
+  }
+
+  function mover(i, v){
+    v = Math.min(MAX, Math.max(0, Math.round(v)));
+    elegido = i;
+    if (v !== valores[i]){
+      valores[i] = v;
+      sello[i] = reloj++;
+    }
+    pintar();
+  }
+
+  // Se llama al acabar un movimiento: anuncia los valores y comprueba el reto
+  function terminar(){
+    $("aviso").textContent = "Punto " + LETRAS[elegido] + " en " + valores[elegido] +
+      ". Media " + textoMedia(suma(valores)) + ". Mediana " + mediana(valores) + ".";
+    if (reto === null) return;
+    const R = RETOS[reto];
+    const ok = R.condiciones(valores).every(c => c[1]);
+    const texto = ok ? "🎉 ¡Reto conseguido! Piensa: " + R.pregunta : "";
+    if ($("resultado").textContent !== texto) $("resultado").textContent = texto;
+    if (ok){ logrados.add(reto); pintarMarcador(); }
+  }
+
+  function pintarMarcador(){
+    [...$("lista-retos").children].forEach((b,i) => {
+      b.textContent = (logrados.has(i) ? "✅ " : "") + (i+1) + ". " + RETOS[i].titulo;
+      b.setAttribute("aria-pressed", i === reto);
+    });
+    $("marcador").textContent = "Retos conseguidos: " + logrados.size + " de " + RETOS.length + ".";
+  }
+
+  function empezar(n){
+    reto = n;
+    valores = RETOS[n].inicio.slice();
+    sello = valores.map((_,i) => i);
+    reloj = N; elegido = 0;
+    $("panel").hidden = false;
+    $("enunciado").textContent = "Reto " + (n+1) + ". " + RETOS[n].enunciado;
+    $("resultado").textContent = "";
+    pintarMarcador();
+    pintar();
+  }
+
+  RETOS.forEach((_,i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.addEventListener("click", () => empezar(i));
+    $("lista-retos").appendChild(b);
+  });
+  $("reiniciar").addEventListener("click", () => empezar(reto));
+  $("menos").addEventListener("click", () => { mover(elegido, valores[elegido]-1); terminar(); });
+  $("mas").addEventListener("click", () => { mover(elegido, valores[elegido]+1); terminar(); });
+
+  // Arrastre con ratón, dedo o lápiz: se coge el punto más cercano
+  function posicion(ev){
+    const caja = svg.getBoundingClientRect();
+    return {x: (ev.clientX-caja.left)*ancho/caja.width, y: ev.clientY-caja.top};
+  }
+  svg.addEventListener("pointerdown", ev => {
+    if (!ev.isPrimary || ev.button !== 0) return;
+    const p = posicion(ev);
+    let cerca = -1, dist = 26;
+    puntos.forEach((q,i) => {
+      const d = Math.hypot(q.x-p.x, q.y-p.y);
+      if (d < dist){ dist = d; cerca = i; }
+    });
+    if (cerca < 0) return;
+    ev.preventDefault();
+    elegido = cerca;
+    arrastre = {id: ev.pointerId, i: cerca, desfase: puntos[cerca].x - p.x};
+    svg.setPointerCapture(ev.pointerId);
+    puntos[cerca].g.focus({preventScroll:true});
+    pintar();
+  });
+  svg.addEventListener("pointermove", ev => {
+    if (!arrastre || ev.pointerId !== arrastre.id) return;
+    mover(arrastre.i, (posicion(ev).x + arrastre.desfase - margen) / paso());
+  });
+  function soltar(ev){
+    if (!arrastre || ev.pointerId !== arrastre.id) return;
+    arrastre = null;
+    terminar();
+  }
+  svg.addEventListener("pointerup", soltar);
+  svg.addEventListener("pointercancel", soltar);
+
+  window.addEventListener("resize", pintar);
+  pintarMarcador();
+  pintar();
+})();
+</script>
+</body>
+</html>

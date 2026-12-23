@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>At the restaurant · Practica cómo pedir en inglés (A2)</title>
+<link rel="icon" href="data:,">
+<style>
+:root{
+  --bg:#fbf6ee; --card:#fff; --text:#22201d; --muted:#5f594f; --line:#d9cfc0;
+  --accent:#9a3b14; --on-accent:#fff; --waiter:#f3e7d6;
+  --good:#1f6b35; --good-bg:#e4f3e7; --rude:#805500; --rude-bg:#fdf0cd; --off:#a3232b; --off-bg:#fbe4e5;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#171512; --card:#22201c; --text:#f0ebe3; --muted:#bdb4a7; --line:#4a443b;
+    --accent:#ffad85; --on-accent:#27110a; --waiter:#302a22;
+    --good:#8fdca1; --good-bg:#173321; --rude:#ffd475; --rude-bg:#3a2d0b; --off:#ffa3a8; --off-bg:#3d1a1d;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1rem 1rem 3rem}
+h1{font-size:1.6rem;line-height:1.2;margin:.5rem 0}
+h2{font-size:1.15rem;margin:1.25rem 0 .5rem}
+p{margin:.5rem 0}
+.muted{color:var(--muted);font-size:.95rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;margin:.75rem 0}
+.waiter{background:var(--waiter)}
+.who{font-size:.85rem;font-weight:700;color:var(--muted);margin:0}
+.row{display:flex;gap:.5rem;align-items:stretch}
+.phrase{flex:1;min-width:0;font-size:1.15rem;margin:.25rem 0;align-self:center}
+button{font:inherit;color:inherit;cursor:pointer;border-radius:10px;border:2px solid var(--line);background:var(--card);min-height:48px;padding:.5rem .9rem}
+button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button:disabled{cursor:default}
+.listen{flex:0 0 48px;padding:0;display:grid;place-items:center}
+.listen:disabled{opacity:.4}
+.listen svg{width:24px;height:24px;fill:currentColor}
+.listen[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.option{margin:.6rem 0}
+.choose{flex:1;min-width:0;text-align:left}
+.choose:not(:disabled):hover{border-color:var(--accent)}
+.option .choose:disabled{opacity:1;color:var(--text)}
+.option.good .choose{border-color:var(--good);background:var(--good-bg)}
+.option.rude .choose{border-color:var(--rude);background:var(--rude-bg)}
+.option.off .choose{border-color:var(--off);background:var(--off-bg)}
+.option.chosen .choose{border-width:4px}
+.why{margin:.35rem 0 0;font-size:.98rem;padding:0 .25rem}
+.tag{font-weight:700}
+.good .tag{color:var(--good)} .rude .tag{color:var(--rude)} .off .tag{color:var(--off)}
+.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:700;width:100%;margin-top:.75rem}
+.warn{border:2px solid var(--rude);background:var(--rude-bg);border-radius:10px;padding:.75rem 1rem;margin:.75rem 0}
+progress{width:100%;height:.6rem;accent-color:var(--accent)}
+.review{list-style:none;padding:0;margin:0}
+.review li{margin:.75rem 0}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <h1>At the restaurant 🍝</h1>
+  <p>Vas a comer a un restaurante. En cada turno, elige qué dirías en inglés. Después verás por qué una respuesta funciona y las otras no.</p>
+
+  <div id="voiceWarning" class="warn" role="status" hidden></div>
+  <noscript><div class="warn">Para usar esta actividad tienes que activar JavaScript en el navegador.</div></noscript>
+
+  <div id="game"></div>
+
+  <p class="muted">Esta página no pide ni guarda datos. Si la cierras o la recargas, empiezas de nuevo.</p>
+</main>
+
+<script>
+"use strict";
+
+/* Cada turno: frase de quien atiende y tres respuestas, siempre en este orden:
+   [0] adecuada, [1] correcta pero poco cortés, [2] no encaja. Se barajan al mostrarlas. */
+const TURNS = [
+  {
+    title: "La llegada",
+    waiter: "Good afternoon! Welcome. How can I help you?",
+    es: "¡Buenas tardes! Te damos la bienvenida. ¿En qué puedo ayudarte?",
+    options: [
+      ["Hello! A table for two, please.", "Saludas y pides lo que necesitas con «please» (por favor)."],
+      ["Give me a table for two.", "La frase está bien escrita, pero «Give me…» es una orden. Y no saludas."],
+      ["I am twelve years old, thank you.", "Te preguntan en qué te pueden ayudar, no cuántos años tienes."]
+    ]
+  },
+  {
+    title: "Las bebidas",
+    waiter: "Here is your table. What would you like to drink?",
+    es: "Aquí está la mesa. ¿Qué te gustaría beber?",
+    options: [
+      ["Can I have some water, please?", "«Can I have…, please?» es una forma sencilla y educada de pedir."],
+      ["Water. Now.", "Se entiende, pero suena a orden y con prisas: faltan «please» y una frase completa."],
+      ["Yes, I can swim very well.", "Hablas de nadar (swim), pero te preguntan qué quieres beber (drink)."]
+    ]
+  },
+  {
+    title: "El menú",
+    waiter: "Here you are. And here is the menu.",
+    es: "Aquí tienes. Y este es el menú.",
+    options: [
+      ["Thank you. Can I have a minute, please?", "Das las gracias y pides un poco de tiempo para elegir."],
+      ["Go away. I am reading.", "Es correcto en inglés, pero «Go away» (vete) es muy maleducado."],
+      ["No, I don't have a dog.", "Nadie ha preguntado por un perro. Te acaban de dar el menú."]
+    ]
+  },
+  {
+    title: "La comida",
+    waiter: "Are you ready to order?",
+    es: "¿Ya sabes lo que vas a pedir?",
+    options: [
+      ["Yes. I'd like the chicken with rice, please.", "«I'd like…» (me gustaría) es la forma más habitual y educada de pedir comida."],
+      ["I want chicken. Bring it fast.", "La gramática está bien, pero «I want» y «Bring it fast» suenan exigentes."],
+      ["It's half past three.", "Eso responde a «What time is it?» (¿qué hora es?), no a si quieres pedir."]
+    ]
+  },
+  {
+    title: "Falta algo",
+    waiter: "Here is your chicken. Enjoy your meal!",
+    es: "Aquí está el pollo. ¡Que aproveche!",
+    options: [
+      ["Thank you. Excuse me, could I have a fork, please?", "Das las gracias y usas «Excuse me» y «could I have», muy educado, para pedir un tenedor."],
+      ["Hey! There's no fork!", "Es verdad que falta el tenedor, pero gritar «Hey!» y quejarse así es poco cortés."],
+      ["I'm sorry, the library is closed.", "Hablas de una biblioteca (library): no tiene relación con la comida."]
+    ]
+  },
+  {
+    title: "El postre",
+    waiter: "Would you like a dessert?",
+    es: "¿Te apetece un postre?",
+    options: [
+      ["No, thank you. I'm full.", "Rechazas el postre con «No, thank you» y explicas que no puedes más. Para aceptar: «Yes, please»."],
+      ["No. Your desserts look bad.", "Se entiende, pero criticar así la comida ofende. Basta con «No, thank you»."],
+      ["Yes, she is my sister.", "Te preguntan por el postre, no por una hermana."]
+    ]
+  },
+  {
+    title: "La cuenta",
+    waiter: "Is there anything else I can do for you?",
+    es: "¿Puedo ayudarte en algo más?",
+    options: [
+      ["Could we have the bill, please?", "«Could we have…, please?» es muy educado. «The bill» es la cuenta."],
+      ["Money. How much? Quick.", "Son palabras sueltas y con prisas. Quizá te entiendan, pero suena brusco."],
+      ["I'd like to go to bed, please.", "Es educado, pero pedir irte a la cama no encaja en un restaurante."]
+    ]
+  },
+  {
+    title: "La despedida",
+    waiter: "Here is your bill. Thank you for coming!",
+    es: "Aquí está la cuenta. ¡Gracias por venir!",
+    options: [
+      ["Thank you. The food was delicious. Goodbye!", "Das las gracias, dices algo amable sobre la comida y te despides."],
+      ["Finally. I'm leaving.", "La frase es correcta, pero «Finally» (por fin) da a entender que querías escapar."],
+      ["Nice to meet you. My name is Alex.", "Eso se dice al conocer a alguien, no al marcharse."]
+    ]
+  }
+];
+
+const KINDS = [
+  { css: "good", tag: "✔ Adecuada" },
+  { css: "rude", tag: "⚠ Correcta, pero poco cortés" },
+  { css: "off",  tag: "✘ No encaja" }
+];
+
+/* ---------- Voz del navegador ---------- */
+const synth = ("speechSynthesis" in window && "SpeechSynthesisUtterance" in window) ? window.speechSynthesis : null;
+const warning = document.getElementById("voiceWarning");
+let voice = null;
+let voiceChecked = false;
+let speakingButton = null;
+
+function findEnglishVoice() {
+  const english = synth.getVoices().filter(v => /^en([-_]|$)/i.test(v.lang));
+  const rank = v => (/^en[-_]GB/i.test(v.lang) ? 4 : /^en[-_]US/i.test(v.lang) ? 2 : 0) + (v.localService ? 1 : 0);
+  return english.sort((a, b) => rank(b) - rank(a))[0] || null;
+}
+
+function showWarning(text) {
+  warning.textContent = text;
+  warning.hidden = !text;
+}
+
+function updateListenButtons() {
+  const off = !voice;
+  document.querySelectorAll(".listen").forEach(b => {
+    b.disabled = off;
+    b.title = off ? "No hay voz en inglés disponible" : "Escuchar";
+  });
+}
+
+function refreshVoice() {
+  voice = synth ? findEnglishVoice() : null;
+  if (voice) showWarning("");
+  else if (voiceChecked) showWarning("🔇 Este navegador no tiene ninguna voz en inglés, así que los botones de escuchar están desactivados. Puedes hacer toda la actividad leyendo. Para oír las frases, prueba con otro navegador o instala una voz en inglés en el dispositivo.");
+  updateListenButtons();
+}
+
+function stopSpeaking() {
+  if (speakingButton) speakingButton.setAttribute("aria-pressed", "false");
+  speakingButton = null;
+  if (synth) synth.cancel();
+}
+
+function speak(text, button) {
+  if (!voice) return;
+  stopSpeaking();
+  const u = new SpeechSynthesisUtterance(text);
+  u.voice = voice;
+  u.lang = voice.lang.replace("_", "-");
+  u.rate = 0.85;
+  speakingButton = button;
+  button.setAttribute("aria-pressed", "true");
+  u.onend = () => { if (speakingButton === button) { button.setAttribute("aria-pressed", "false"); speakingButton = null; } };
+  u.onerror = e => {
+    u.onend();
+    if (e.error !== "interrupted" && e.error !== "canceled")
+      showWarning("🔇 No se ha podido reproducir la voz. Puedes seguir la actividad leyendo.");
+  };
+  synth.speak(u);
+}
+
+/* Las voces pueden tardar en cargarse: se avisa solo si no aparecen pasado un margen. */
+if (synth) {
+  if (synth.addEventListener) synth.addEventListener("voiceschanged", refreshVoice);
+  else synth.onvoiceschanged = refreshVoice;
+  let tries = 0;
+  const timer = setInterval(() => {
+    refreshVoice();
+    if (voice || ++tries >= 10) {
+      clearInterval(timer);
+      voiceChecked = true;
+      refreshVoice();
+    }
+  }, 300);
+} else {
+  voiceChecked = true;
+}
+
+/* ---------- Actividad ---------- */
+const game = document.getElementById("game");
+let turn = 0;
+let firstTry = [];
+
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+
+function listenButton(text) {
+  const b = el("button", { type: "button", className: "listen" });
+  b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
+  b.setAttribute("aria-label", "Escuchar: " + text);
+  b.setAttribute("aria-pressed", "false");
+  b.addEventListener("click", () => speak(text, b));
+  return b;
+}
+
+function english(text, tag = "p", className = "phrase") {
+  return el(tag, { className, lang: "en", textContent: text });
+}
+
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function waiterCard(t) {
+  const help = el("details", {},
+    el("summary", { textContent: "Ver en español" }),
+    el("p", { textContent: t.es }));
+  return el("section", { className: "card waiter" },
+    el("p", { className: "who", textContent: "🧑‍🍳 Waiter" }),
+    el("div", { className: "row" }, english(t.waiter), listenButton(t.waiter)),
+    help);
+}
+
+function showTurn(focus) {
+  stopSpeaking();
+  const t = TURNS[turn];
+  const heading = el("h2", { tabIndex: -1, textContent: `Turno ${turn + 1} de ${TURNS.length}: ${t.title}` });
+  const bar = el("progress", { max: TURNS.length, value: turn });
+  bar.setAttribute("aria-label", "Turnos completados");
+  const list = el("div", {}, el("p", { className: "who", textContent: "🙂 You · ¿Qué respondes?" }));
+  const next = el("button", { type: "button", className: "primary", hidden: true,
+    textContent: turn + 1 < TURNS.length ? "Siguiente turno" : "Ver el resultado" });
+  const status = el("p", { className: "tag" });
+  status.setAttribute("role", "status");
+
+  const items = shuffle([0, 1, 2]).map(kind => {
+    const [text, why] = t.options[kind];
+    const choose = el("button", { type: "button", className: "choose", lang: "en", textContent: text });
+    const explanation = el("p", { className: "why", hidden: true });
+    const box = el("div", { className: "option" },
+      el("div", { className: "row" }, choose, listenButton(text)),
+      explanation);
+    choose.addEventListener("click", () => answer(kind, box));
+    return { kind, why, choose, explanation, box };
+  });
+
+  function answer(chosen, chosenBox) {
+    firstTry[turn] = chosen;
+    items.forEach(it => {
+      it.choose.disabled = true;
+      it.box.classList.add(KINDS[it.kind].css);
+      const mine = it.box === chosenBox;
+      if (mine) it.box.classList.add("chosen");
+      it.explanation.replaceChildren(
+        el("span", { className: "tag", textContent: KINDS[it.kind].tag + (mine ? " (tu respuesta)" : "") + ". " }),
+        it.why);
+      it.explanation.hidden = false;
+    });
+    status.textContent = [
+      "¡Muy bien! Has elegido la respuesta adecuada.",
+      "Casi: se entiende, pero hay una forma más amable de decirlo.",
+      "Esa respuesta no encaja aquí. Fíjate en las explicaciones."
+    ][chosen];
+    next.hidden = false;
+  }
+
+  list.append(...items.map(it => it.box));
+  next.addEventListener("click", () => {
+    turn++;
+    turn < TURNS.length ? showTurn(true) : showEnd();
+  });
+  game.replaceChildren(bar, heading, waiterCard(t), list, status, next);
+  updateListenButtons();
+  if (focus) { heading.focus({ preventScroll: true }); heading.scrollIntoView({ block: "start" }); }
+}
+
+function showEnd() {
+  stopSpeaking();
+  const good = firstTry.filter(k => k === 0).length;
+  const rude = firstTry.filter(k => k === 1).length;
+  const off = firstTry.filter(k => k === 2).length;
+  const heading = el("h2", { tabIndex: -1, textContent: "¡Has terminado la comida! 🎉" });
+  const score = el("div", { className: "card" },
+    el("p", { textContent: `Respuestas adecuadas: ${good} de ${TURNS.length}` }),
+    el("p", { textContent: `Poco corteses: ${rude} · No encajaban: ${off}` }));
+
+  const tips = el("div", { className: "card" },
+    el("p", { textContent: "Trucos para pedir con educación:" }),
+    el("ul", {},
+      ...[["please", "por favor"], ["thank you", "gracias"], ["excuse me", "perdona"],
+          ["I'd like…", "me gustaría…"], ["Can I have…? / Could I have…?", "¿me pone…?"]]
+        .map(([en, es]) => el("li", {}, el("strong", { lang: "en", textContent: en }), ": " + es))));
+
+  const review = el("ul", { className: "review" });
+  TURNS.forEach(t => {
+    const reply = t.options[0][0];
+    review.append(
+      el("li", { className: "card waiter" },
+        el("p", { className: "who", textContent: "🧑‍🍳 Waiter" }),
+        el("div", { className: "row" }, english(t.waiter), listenButton(t.waiter))),
+      el("li", { className: "card" },
+        el("p", { className: "who", textContent: "🙂 You" }),
+        el("div", { className: "row" }, english(reply), listenButton(reply))));
+  });
+
+  const again = el("button", { type: "button", className: "primary", textContent: "Volver a empezar" });
+  again.addEventListener("click", () => { turn = 0; firstTry = []; showTurn(true); });
+
+  game.replaceChildren(heading, score, tips,
+    el("h2", { textContent: "La conversación completa" }),
+    el("p", { textContent: "Escúchala y practícala en voz alta con otra persona." }),
+    review, again);
+  updateListenButtons();
+  heading.focus({ preventScroll: true });
+  heading.scrollIntoView({ block: "start" });
+}
+
+window.addEventListener("pagehide", stopSpeaking);
+showTurn(false);
+if (voiceChecked) refreshVoice();
+</script>
+</body>
+</html>

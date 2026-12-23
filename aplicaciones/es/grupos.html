@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Grupos al azar</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='9' cy='9' r='7' fill='%232563eb'/%3E%3Ccircle cx='23' cy='9' r='7' fill='%23d97706'/%3E%3Ccircle cx='9' cy='23' r='7' fill='%23059669'/%3E%3Ccircle cx='23' cy='23' r='7' fill='%23db2777'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --fondo: #f4f5f7; --panel: #fff; --texto: #16181d; --suave: #555c69;
+    --borde: #c9ced8; --acento: #1d4ed8; --sobre-acento: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fondo: #111317; --panel: #1b1e25; --texto: #f1f3f6; --suave: #a9b0bd;
+      --borde: #3b414d; --acento: #8ab4ff; --sobre-acento: #0b1220;
+    }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body {
+    margin: 0; padding: 1rem; background: var(--fondo); color: var(--texto);
+    font: 1.05rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 40rem; margin: 0 auto; }
+  h1 { font-size: 1.7rem; margin: .2rem 0 1rem; }
+  .panel { background: var(--panel); border: 1px solid var(--borde); border-radius: .8rem; padding: 1rem; margin-bottom: 1rem; }
+  .campos { display: flex; flex-wrap: wrap; gap: 1rem; }
+  .campo { flex: 1 1 14rem; }
+  label, legend { font-weight: 600; }
+  .contador { display: flex; gap: .4rem; margin-top: .3rem; }
+  input {
+    width: 100%; min-width: 0; font: inherit; font-size: 1.6rem; text-align: center;
+    background: var(--panel); color: var(--texto); border: 1px solid var(--borde); border-radius: .5rem; padding: .3rem;
+  }
+  button {
+    font: inherit; cursor: pointer; min-height: 2.8rem; padding: .4rem 1rem;
+    background: var(--panel); color: var(--texto); border: 1px solid var(--borde); border-radius: .5rem;
+  }
+  button:disabled { opacity: .45; cursor: default; }
+  button:focus-visible, input:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+  .contador button { flex: 0 0 3.2rem; font-size: 1.5rem; }
+  .principal { background: var(--acento); border-color: var(--acento); color: var(--sobre-acento); font-weight: 700; }
+  .ancho { width: 100%; font-size: 1.3rem; min-height: 3.4rem; }
+  fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+  fieldset.panel { border: 1px solid var(--borde); padding: 1rem; margin-bottom: 1rem; }
+  legend { float: left; width: 100%; }
+  .ayuda { clear: both; color: var(--suave); margin: 0 0 .7rem; }
+  #ausentes { display: grid; grid-template-columns: repeat(auto-fill, minmax(3rem, 1fr)); gap: .4rem; }
+  #ausentes button { padding: 0; font-variant-numeric: tabular-nums; }
+  #ausentes button[aria-pressed="true"] {
+    text-decoration: line-through 3px; color: var(--suave); background: transparent; border: 2px dashed var(--suave);
+  }
+  .pie-ausentes { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-top: .7rem; }
+  #previsto { text-align: center; font-weight: 600; margin: 0 0 .6rem; }
+
+  /* Resultado: ocupa toda la pantalla */
+  #resultado { height: 100vh; height: 100dvh; display: flex; flex-direction: column; gap: .6rem; padding: .6rem; }
+  body.proyectando { padding: 0; }
+  .barra { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+  .barra p { margin: 0; margin-right: auto; color: var(--suave); }
+  #rejilla { flex: 1; min-height: 0; overflow: auto; display: grid; gap: .6rem; }
+  .grupo {
+    background: var(--panel); border: 2px solid var(--borde); border-top: .5em solid var(--color);
+    border-radius: .6rem; padding: .25em .3em .3em; font-size: var(--letra); line-height: 1.15;
+    display: flex; flex-direction: column; text-align: center; overflow: hidden;
+  }
+  /* Centrado con márgenes automáticos: si no cabe, desborda solo por abajo y se puede medir */
+  .grupo h2 { margin: auto 0 .15em; font-size: max(.45em, 1rem); color: var(--suave); }
+  .numeros { display: flex; flex-wrap: wrap; justify-content: center; column-gap: .55em; margin: 0 0 auto; padding: 0; list-style: none; font-weight: 800; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<main id="ajustes">
+  <h1>Grupos al azar</h1>
+  <form id="formulario" novalidate>
+    <div class="panel campos">
+      <div class="campo">
+        <label for="total">Personas en la clase</label>
+        <div class="contador">
+          <button type="button" data-para="total" data-paso="-1" aria-label="Una persona menos">−</button>
+          <input id="total" type="number" inputmode="numeric" min="2" max="100" value="30">
+          <button type="button" data-para="total" data-paso="1" aria-label="Una persona más">+</button>
+        </div>
+      </div>
+      <div class="campo">
+        <label for="tam">Personas por grupo</label>
+        <div class="contador">
+          <button type="button" data-para="tam" data-paso="-1" aria-label="Grupos más pequeños">−</button>
+          <input id="tam" type="number" inputmode="numeric" min="2" max="100" value="4">
+          <button type="button" data-para="tam" data-paso="1" aria-label="Grupos más grandes">+</button>
+        </div>
+      </div>
+    </div>
+    <fieldset class="panel">
+      <legend>Personas ausentes</legend>
+      <p class="ayuda">Toca el número de quien falta.</p>
+      <div id="ausentes"></div>
+      <div class="pie-ausentes">
+        <span id="cuantas"></span>
+        <button type="button" id="todos" hidden>Borrar ausencias</button>
+      </div>
+    </fieldset>
+    <p id="previsto" aria-live="polite"></p>
+    <button class="principal ancho" id="formar">Formar grupos</button>
+  </form>
+</main>
+
+<section id="resultado" hidden aria-label="Grupos formados">
+  <div class="barra">
+    <p id="resumen" aria-live="polite"></p>
+    <button type="button" id="volver">Cambiar datos</button>
+    <button type="button" id="pantalla" hidden>Pantalla completa</button>
+    <button type="button" id="repetir" class="principal">Repetir reparto</button>
+  </div>
+  <div id="rejilla"></div>
+</section>
+
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const COLORES = ["#2563eb", "#d97706", "#059669", "#db2777", "#7c3aed", "#dc2626", "#0891b2", "#65a30d"];
+  const ausentes = new Set();
+  let grupos = [];
+
+  const leer = id => {
+    const n = Number($(id).value);
+    return Number.isInteger(n) && n >= 2 && n <= 100 ? n : null;
+  };
+  const presentes = total => Array.from({ length: total }, (_, i) => i + 1).filter(n => !ausentes.has(n));
+
+  // Las que sobran se reparten de una en una: entre grupos hay como mucho una de diferencia.
+  function tamanos(n, tam) {
+    const g = Math.max(1, Math.floor(n / tam));
+    return Array.from({ length: g }, (_, i) => Math.floor(n / g) + (i < n % g ? 1 : 0));
+  }
+
+  function describir(t) {
+    const cuenta = new Map();
+    t.forEach(x => cuenta.set(x, (cuenta.get(x) || 0) + 1));
+    return [...cuenta].map(([x, c]) => `${c} ${c === 1 ? "grupo" : "grupos"} de ${x}`).join(" y ");
+  }
+
+  // Entero al azar en [0, n) sin sesgo
+  function azar(n) {
+    const a = new Uint32Array(1), limite = 4294967296 - (4294967296 % n);
+    do crypto.getRandomValues(a); while (a[0] >= limite);
+    return a[0] % n;
+  }
+
+  function pintarNumeros() {
+    const total = leer("total");
+    if (total === null) return;
+    const caja = $("ausentes");
+    while (caja.children.length > total) caja.lastChild.remove();
+    for (let n = caja.children.length + 1; n <= total; n++) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.textContent = n;
+      b.setAttribute("aria-pressed", ausentes.has(n));
+      b.setAttribute("aria-label", `${n}, ausente`);
+      b.onclick = () => {
+        ausentes.has(n) ? ausentes.delete(n) : ausentes.add(n);
+        b.setAttribute("aria-pressed", ausentes.has(n));
+        actualizar();
+      };
+      caja.append(b);
+    }
+  }
+
+  function actualizar() {
+    const total = leer("total"), tam = leer("tam");
+    const n = total === null ? 0 : presentes(total).length;
+    const faltan = total === null ? 0 : total - n;
+    $("cuantas").textContent = faltan === 0 ? "Ninguna ausencia" : faltan === 1 ? "1 ausente" : `${faltan} ausentes`;
+    $("todos").hidden = ausentes.size === 0;
+    const valido = total !== null && tam !== null && n >= 2;
+    $("formar").disabled = !valido;
+    $("previsto").textContent =
+      total === null || tam === null ? "Escribe números entre 2 y 100." :
+      n < 2 ? "Hacen falta al menos 2 personas presentes." :
+      `${n} presentes: ${describir(tamanos(n, tam))}`;
+  }
+
+  function repartir() {
+    const lista = presentes(leer("total"));
+    for (let i = lista.length - 1; i > 0; i--) {
+      const j = azar(i + 1);
+      [lista[i], lista[j]] = [lista[j], lista[i]];
+    }
+    let desde = 0;
+    grupos = tamanos(lista.length, leer("tam")).map(t => lista.slice(desde, desde += t).sort((a, b) => a - b));
+
+    $("rejilla").replaceChildren(...grupos.map((g, i) => {
+      const div = document.createElement("div");
+      div.className = "grupo";
+      div.style.setProperty("--color", COLORES[i % COLORES.length]);
+      const h = document.createElement("h2");
+      h.textContent = `Grupo ${i + 1}`;
+      const ul = document.createElement("ul");
+      ul.className = "numeros";
+      ul.append(...g.map(n => Object.assign(document.createElement("li"), { textContent: n })));
+      div.append(h, ul);
+      return div;
+    }));
+    $("resumen").textContent = `${lista.length} presentes: ${describir(grupos.map(g => g.length))}`;
+    ajustar();
+  }
+
+  // Busca el número de columnas y el tamaño de letra más grande con el que todo cabe sin desplazarse.
+  function ajustar() {
+    if ($("resultado").hidden || !grupos.length) return;
+    const rejilla = $("rejilla");
+    const cabe = () => rejilla.scrollHeight <= rejilla.clientHeight + 1 &&
+      [...rejilla.children].every(c => c.scrollHeight <= c.clientHeight + 1 && c.scrollWidth <= c.clientWidth + 1);
+    const probar = (col, letra) => {
+      const filas = Math.ceil(grupos.length / col);
+      rejilla.style.gridTemplateColumns = `repeat(${col}, minmax(0, 1fr))`;
+      rejilla.style.gridTemplateRows = `repeat(${filas}, minmax(0, 1fr))`;
+      rejilla.style.setProperty("--letra", `${letra}px`);
+      return cabe();
+    };
+    let mejor = null;
+    for (let col = 1; col <= Math.min(grupos.length, 10); col++) {
+      let min = 18, max = 400, letra = 0;
+      while (min <= max) {
+        const medio = (min + max) >> 1;
+        if (probar(col, medio)) { letra = medio; min = medio + 1; } else max = medio - 1;
+      }
+      if (letra && (!mejor || letra > mejor.letra)) mejor = { col, letra };
+    }
+    if (mejor) probar(mejor.col, mejor.letra);
+    else { // Demasiados grupos para una pantalla: letra legible y desplazamiento
+      rejilla.style.gridTemplateColumns = "repeat(auto-fill, minmax(8rem, 1fr))";
+      rejilla.style.gridTemplateRows = "none";
+      rejilla.style.gridAutoRows = "max-content";
+      rejilla.style.setProperty("--letra", "28px");
+    }
+  }
+
+  function mostrar(resultado) {
+    $("ajustes").hidden = resultado;
+    $("resultado").hidden = !resultado;
+    document.body.classList.toggle("proyectando", resultado);
+  }
+
+  $("formulario").onsubmit = e => {
+    e.preventDefault();
+    if ($("formar").disabled) return;
+    mostrar(true);
+    repartir();
+    $("repetir").focus();
+  };
+  $("repetir").onclick = repartir;
+  $("volver").onclick = () => {
+    if (document.fullscreenElement) document.exitFullscreen();
+    mostrar(false);
+    $("formar").focus();
+  };
+  if (document.fullscreenEnabled) {
+    $("pantalla").hidden = false;
+    $("pantalla").onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+    document.addEventListener("fullscreenchange", () => {
+      $("pantalla").textContent = document.fullscreenElement ? "Salir de pantalla completa" : "Pantalla completa";
+    });
+  }
+
+  document.querySelectorAll("[data-paso]").forEach(b => b.onclick = () => {
+    const campo = $(b.dataset.para);
+    campo.value = Math.min(100, Math.max(2, (parseInt(campo.value, 10) || 2) + Number(b.dataset.paso)));
+    campo.dispatchEvent(new Event("input"));
+  });
+  $("total").oninput = () => {
+    // Las ausencias se conservan aunque el total baje un momento (al teclear «30» se pasa por «3»).
+    pintarNumeros();
+    actualizar();
+  };
+  $("tam").oninput = actualizar;
+  $("todos").onclick = () => {
+    ausentes.clear();
+    [...$("ausentes").children].forEach(b => b.setAttribute("aria-pressed", "false"));
+    actualizar();
+  };
+  window.addEventListener("resize", ajustar);
+
+  pintarNumeros();
+  actualizar();
+})();
+</script>
+</body>
+</html>

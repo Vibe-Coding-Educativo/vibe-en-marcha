@@ -144,7 +144,8 @@ def ideas():
         f = f'idea-{i["id"]}.webp'
         fig = bloque(re.match(r"(.*)", f'captura:{f}|{i["titulo"]}|{i["pie"]}')) if (RAIZ / "imagenes" / f).exists() else ""
         return (f'<details id="{i["id"]}"><summary><b>{e(i["titulo"])}</b><small>{e(i["materia"])} · {e(i["edad"])}</small></summary><div><p>{e(i["que"])}</p>'
-                + copiable(e(i["prompt"] + " " + d["final"])) + fig + "</div></details>")
+                + copiable(e(i["prompt"] + " " + d["final"])) + fig
+                + f'<p><a class="boton" target="_blank" rel="noopener" href="../aplicaciones/{IDIOMA}/{i["id"]}.html">Abrir la aplicación</a></p></div></details>')
     return '<div class="ideas">' + "".join(map(una, d["ideas"])) + "</div>"
 
 
@@ -196,6 +197,12 @@ def marco(archivo, titulo, contenido, paso=0):
 <title>{e(titulo)}{"" if archivo == "index.html" else " | " + NOMBRE}</title>
 <meta name="description" content="{e(LEMA)}.">
 <meta name="author" content="Juan José de Haro">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vibe-coding-educativo.github.io/vibe-en-marcha/{IDIOMA}/{"" if archivo == "index.html" else archivo}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{e(titulo)}">
+<meta property="og:description" content="{e(LEMA)}.">
+<meta property="og:url" content="https://vibe-coding-educativo.github.io/vibe-en-marcha/{IDIOMA}/{"" if archivo == "index.html" else archivo}">
 <link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">
 <link rel="icon" href="../recursos/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../recursos/estilos.css?v={huella("recursos/estilos.css")}">
@@ -212,7 +219,7 @@ def marco(archivo, titulo, contenido, paso=0):
 <main id="contenido">
 {contenido}
 </main>
-<footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. Contenidos bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>. Creado con ayuda de IA. Muestra de trabajo.</p></div></footer>
+<footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. Contenidos bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>. Creado con ayuda de IA. Guía en construcción: se van añadiendo apartados.</p></div></footer>
 <dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">Ayuda</h2><button type="button" class="cerrar" aria-label="Cerrar la ayuda">{icono("x")}</button></div><div class="fichas">{ay}</div></dialog>
 <dialog id="visor" aria-label="Imagen ampliada"><button type="button" class="cerrar" aria-label="Cerrar la imagen">{icono("x")}</button><img alt=""></dialog>
 </body>
