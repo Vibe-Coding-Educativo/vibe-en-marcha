@@ -42,10 +42,23 @@ Bi edo hiru saiakeraren ondoren akatsak hor jarraitzen badu, gauza berarekin tem
 
 {{prompt:revisar}}
 
+## VCER bidez ebaluatzea {#vcer}
+
+VCER (hezkuntzako vibe coding arduratsua) AA batek egiten duen ebaluazioa da, aplikazio bat ikasgelarako egokia den jakiteko. Hamar alderdi berrikusten ditu, besteak beste edukia, datu pertsonalak, funtzionamendua, irisgarritasuna eta lizentzia, eta emaitza batekin amaitzen da: gomendagarria, hobetzekoa edo ez gomendagarria.
+
+1. **Elkarrizketa berri bat irekitzea**, hobe aplikazioa sortu duen AA ez den beste batean, bere lana besterik gabe ontzat eman ez dezan.
+2. **Bi fitxategi eranstea**: aplikazioaren [HTML fitxategia](ayuda:html) eta [ebaluazio-fitxategia]({{vcer-md}}), AArentzako argibideak dituena.
+3. **Prompt hau bidaltzea**:
+
+{{prompt:evaluar}}
+
+4. **Txostenak proposatzen dituen hobekuntzak eskatzea**, banan-banan, eta berriro ebaluatzea.
+
+AA oker egon daiteke; beraz, edukia gaia ezagutzen duen pertsona batek berrikusi behar du beti. [Ebaluatu eta aitortu](evaluar.html#vcer) atalean daude xehetasunak, benetako adibide batekin.
+
 ## Ikasgelara eraman aurretik
 
 - **Ikastetxeko gailuetan probatzea**, hango konexioarekin, webgune batzuk blokea baititzake.
 - **Beste pertsona bati erabiltzeko eskatzea** ezer azaldu gabe: zalantza sortzen zaion tokian zerbait falta da.
 - **Alternatiba bat izatea**, egun horretan funtzionatzen ez badu erabiltzeko.
-- **[Beste AA batekin ebaluatzea](evaluar.html)**, hamar alderdi berrikusi eta hobekuntzak proposatzen baititu.
 - **[Vibe coding arduratsuaren](https://vibe-coding-educativo.github.io/vibe-responsable/eu/guia.html) hamar gomendioak kontsultatzea** argitaratu aurretik.

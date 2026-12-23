@@ -42,10 +42,23 @@ Si después de dos o tres intentos el fallo sigue, insistir con lo mismo suele e
 
 {{prompt:revisar}}
 
+## Evaluarla con la VCER {#vcer}
+
+La VCER (vibe coding educativo responsable) es una evaluación que hace una IA para saber si una aplicación es adecuada para el aula. Revisa diez aspectos, entre ellos el contenido, los datos personales, el funcionamiento, la accesibilidad y la licencia, y termina con un resultado: recomendable, mejorable o no recomendable.
+
+1. **Abrir una conversación nueva**, mejor en una IA distinta de la que creó la aplicación, para que no dé por bueno su propio trabajo.
+2. **Adjuntar dos archivos**: el [archivo HTML](ayuda:html) de la aplicación y el [archivo de evaluación]({{vcer-md}}), que contiene las instrucciones para la IA.
+3. **Enviar este prompt**:
+
+{{prompt:evaluar}}
+
+4. **Pedir las mejoras que propone el informe**, de una en una, y volver a evaluar.
+
+La IA puede equivocarse, así que el contenido lo revisa siempre una persona que conozca la materia. En [Evaluar y declarar](evaluar.html#vcer) está el detalle, con un ejemplo real.
+
 ## Antes de llevarla al aula
 
 - **Probarla en los aparatos del centro** y con su conexión, que puede bloquear algunas webs.
 - **Pedir a otra persona que la use** sin explicarle nada: donde duda, falta algo.
 - **Tener una alternativa** por si ese día no funciona.
-- **[Evaluarla con otra IA](evaluar.html)**, que revisa diez aspectos y propone mejoras.
 - **Consultar las diez recomendaciones** de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/es/guia.html) antes de publicarla.

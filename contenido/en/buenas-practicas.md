@@ -42,10 +42,23 @@ If the bug is still there after two or three attempts, pushing the same request 
 
 {{prompt:revisar}}
 
+## Evaluate it with VCER {#vcer}
+
+VCER (responsible educational vibe coding) is an evaluation carried out by an AI to find out whether an app is suitable for the classroom. It reviews ten aspects, including content, personal data, functionality, accessibility and licence, and ends with a result: recommended, needs improvement or not recommended.
+
+1. **Open a new conversation**, preferably in a different AI from the one that built the app, so that it does not simply approve its own work.
+2. **Attach two files**: the app’s [HTML file](ayuda:html) and the [evaluation file]({{vcer-md}}), which contains the instructions for the AI.
+3. **Send this prompt**:
+
+{{prompt:evaluar}}
+
+4. **Request the improvements suggested in the report**, one at a time, and evaluate again.
+
+AI can make mistakes, so the content is always checked by someone who knows the subject. [Evaluate and declare](evaluar.html#vcer) has the details, with a real example.
+
 ## Before using it in class
 
 - **Testing the app on school devices** and on the school network, which may block certain websites.
 - **Asking someone else to try it** without explaining anything: wherever they hesitate, something is missing.
 - **Having a backup plan** in case it does not work on the day.
-- **[Evaluate it with another AI](evaluar.html)**, which checks ten aspects and suggests improvements.
 - **Checking the ten recommendations** in [Responsible Vibe Coding](https://vibe-coding-educativo.github.io/vibe-responsable/en/guia.html) before publishing it.

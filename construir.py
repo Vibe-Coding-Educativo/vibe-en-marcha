@@ -335,6 +335,8 @@ MENU = [("ideas", "lightbulb", "Ideas"), ("sistemas", "layout-grid", "Sistemas")
 
 
 def marco(archivo, titulo, contenido, paso=0):
+    # El archivo de evaluación se descarga: abierto como texto en el navegador, no se sabe cómo adjuntarlo
+    contenido = re.sub(r'<a (?:target="_blank" rel="noopener" )?(href="[^"]*evaluacion-vibe-responsable\.md")', r'<a download \1', contenido)
     aqui = lambda u: " aria-current=page" if u == archivo or (u, archivo) == ("publicar.html", "github.html") else ""
     pasos = "".join(f'<li><a class="p{n}" href="{u}"{aqui(u)}><span class="oculto">{T("Paso")} </span>{n}</a></li>' for n, *_, u in PASOS)
     secciones = "".join(f'<li><a href="{u}.html"{aqui(u + ".html")}>{icono(i)}{T(n)}</a></li>' for u, i, n in MENU)
