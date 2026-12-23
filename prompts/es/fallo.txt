@@ -1,0 +1,1 @@
+Hay un fallo: al [qué se ha hecho], ocurre [qué ha pasado], y debería ocurrir [qué se esperaba]. Explica la causa en pocas palabras, corrígelo sin cambiar nada más y comprueba que lo demás sigue funcionando.

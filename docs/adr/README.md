@@ -1,0 +1,6 @@
+# Decisiones de arquitectura (ADR)
+
+| Nº | Decisión | Estado |
+|---|---|---|
+| [1](0001-hacer-antes-que-leer.md) | Cada paso empieza creando una aplicación | aceptado |
+| [2](0002-datos-que-caducan-aparte.md) | Los datos que caducan se guardan aparte de los textos | aceptado |

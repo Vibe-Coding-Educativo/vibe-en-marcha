@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es" data-paso="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una página en el chat | Vibe coding en marcha</title>
+<meta name="description" content="Crear aplicaciones educativas con inteligencia artificial, desde el primer día.">
+<meta name="author" content="Juan José de Haro">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">
+<link rel="icon" href="../recursos/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../recursos/estilos.css?v=5109b9e4">
+<script src="../recursos/guia.js?v=c4eadc4c"></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header><div class="ancho">
+<a class="sitio" href="./"><img src="../recursos/logo.svg" alt="" width="30" height="30"><span>Vibe coding en marcha</span></a>
+<nav aria-label="Secciones"><a href="paso-1.html" aria-current=page>Chat</a><a href="paso-4.html">Consola</a><a href="github.html">GitHub</a></nav>
+<div class="utiles"><a class="abre-ayuda" href="ayuda.html">Ayuda</a>
+<button type="button" class="tema" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar entre tema claro y oscuro"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" /></svg></button></div>
+</div></header>
+<main id="contenido">
+<div class="franja"><div class="ancho"><p class=num>Paso 1</p><h1>Una página en el chat</h1><p class="entrada">La primera aplicación se crea en la web de un chatbot, sin instalar nada.</p></div></div><article class="ancho"><h2>Crear la primera aplicación</h2>
+<ol class="pasos">
+<li><h3>Preparar el prompt</h3>
+<p>Basta con indicar el tema y la edad. El resto del <a class="termino" href="ayuda.html#prompt" data-ayuda="prompt">prompt</a> ya está escrito.</p>
+<div class="campos"><label>Tema que se practica <input data-para="tema" value="las fracciones equivalentes" autocomplete="off"></label><label class="corto">Edad <input data-para="edad" value="11" inputmode="numeric" autocomplete="off"></label></div><div class="copiable prompt"><p class="texto" tabindex="0">Haz una página HTML, en un solo archivo, para que alumnado de <mark data-campo="edad">11</mark> años practique <mark data-campo="tema">las fracciones equivalentes</mark>. Que diga si cada respuesta es correcta y explique por qué. Debe funcionar sola en el navegador, en el ordenador y en el móvil, y no pedir ni guardar datos personales.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copiar el prompt</span></button></div></li>
+<li><div class="con-capturas"><div><h3>Pegarlo en un chatbot</h3>
+<p>Cualquiera de estos tres sirve, también con una cuenta gratuita.</p>
+<p class="botones"><a class="boton" target="_blank" rel="noopener" href="https://gemini.google.com/">Abrir Gemini</a><a class="boton" target="_blank" rel="noopener" href="https://chatgpt.com/">Abrir ChatGPT</a><a class="boton" target="_blank" rel="noopener" href="https://claude.ai/">Abrir Claude</a></p>
+</div><div class="capturas"><figure><button type="button" class="ampliar" aria-label="Ampliar la imagen: El prompt escrito en el cuadro de ChatGPT"><img src="../imagenes/chat-prompt.webp?v=a31ace83" alt="El prompt escrito en el cuadro de ChatGPT" width="835" height="343"></button><figcaption>El prompt en ChatGPT, antes de enviarlo.</figcaption></figure></div></div></li>
+<li><div class="con-capturas"><div><h3>Probar la aplicación</h3>
+<p>Según el chatbot, la aplicación se abre junto a la conversación o se descarga como <a class="termino" href="ayuda.html#html" data-ayuda="html">archivo HTML</a>, que se abre con doble clic. A veces el chat enseña solo una imagen de muestra, como en este ejemplo, y la aplicación está en el botón de descarga.</p>
+<p>Conviene responder bien y mal a varias preguntas, y pedir en el mismo chat los cambios que hagan falta: «haz los botones más grandes», «añade diez preguntas más».</p>
+</div><div class="capturas"><figure><button type="button" class="ampliar" aria-label="Ampliar la imagen: Respuesta de ChatGPT con una muestra de la actividad y el botón Descargar página HTML"><img src="../imagenes/chat-resultado.webp?v=b5e6b36c" alt="Respuesta de ChatGPT con una muestra de la actividad y el botón Descargar página HTML" width="772" height="643"></button><figcaption>Respuesta de ChatGPT a ese prompt. La aplicación se obtiene con «Descargar página HTML».</figcaption></figure></div></div></li>
+</ol>
+<h2>Seguir con la aplicación</h2>
+<details><summary>Comprobar que el contenido es correcto</summary><div><p>La IA puede equivocarse en una respuesta o en una explicación. Este prompt le pide una revisión, que no sustituye a la del docente.</p>
+<div class="copiable prompt"><p class="texto" tabindex="0">Revisa los contenidos como lo haría un docente de la materia: comprueba una por una las preguntas, las respuestas correctas y las explicaciones, y dime qué errores encuentras antes de corregirlos.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copiar el prompt</span></button></div></div></details>
+<details><summary>Corregir un fallo</summary><div><p>Funciona mejor describir un solo fallo cada vez, con el resultado que se esperaba.</p>
+<div class="copiable prompt"><p class="texto" tabindex="0">Hay un fallo: al [qué se ha hecho], ocurre [qué ha pasado], y debería ocurrir [qué se esperaba]. Explica la causa en pocas palabras, corrígelo sin cambiar nada más y comprueba que lo demás sigue funcionando.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copiar el prompt</span></button></div></div></details>
+<details><summary>Compartirla con el alumnado</summary><div><p>El botón de compartir del chatbot da un enlace. Para no depender de esa plataforma, se descarga el <a class="termino" href="ayuda.html#html" data-ayuda="html">archivo HTML</a> y se publica en el aula virtual del centro o con <a target="_blank" rel="noopener" href="https://visor-webzip.github.io/">Visor Web-ZIP</a>. Antes de difundirla conviene consultar las recomendaciones de <a target="_blank" rel="noopener" href="https://vibe-coding-educativo.github.io/vibe-responsable/es/guia.html">Vibe coding responsable</a>.</p></div></details>
+<details><summary>Cuándo conviene pasar a otra herramienta</summary><div><p>El chat resulta suficiente para una actividad de una página. Cuando la aplicación crece, o la IA empieza a estropear unas partes al cambiar otras, es más cómodo que trabaje con los archivos del ordenador, como en <a href="paso-4.html">la consola</a>.</p></div></details></article>
+</main>
+<footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. Contenidos bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>. Creado con ayuda de IA. Muestra de trabajo.</p></div></footer>
+<dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">Ayuda</h2><button type="button" class="cerrar" aria-label="Cerrar la ayuda"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></svg></button></div><div class="fichas"><details data-ficha="prompt"><summary>Prompt</summary><div><p>El texto con el que se pide algo a una IA. Cuanto más concreto es, más se acerca el resultado a lo que se busca.</p></div></details><details data-ficha="html"><summary>Archivo HTML</summary><div><p>Una página web guardada en un archivo que termina en «.html». Se abre con doble clic en cualquier navegador, también sin conexión si lo lleva todo dentro.</p></div></details><details data-ficha="terminal"><summary>Terminal</summary><div><p>Una ventana del sistema en la que se escriben órdenes en lugar de pulsar botones. Ya viene instalada en Windows, Mac y Linux. Para pegar se utiliza Ctrl + V en Windows, Comando + V en Mac y Ctrl + Mayúsculas + V en Linux.</p></div></details><details data-ficha="consola"><summary>Consola de IA</summary><div><p>Un programa que funciona dentro de la terminal y permite que la IA trabaje con los archivos del ordenador. Las más utilizadas son Antigravity, Codex y Claude Code. Sus precios y condiciones se detallan en <a target="_blank" rel="noopener" href="https://educacion.bilateria.org/consolas-de-ia-en-2026-que-son-como-se-instalan-y-que-cuestan-ahora">Consolas de IA: qué son y cómo se instalan</a>.</p></div></details><details data-ficha="carpeta"><summary>Carpeta del proyecto</summary><div><p>La carpeta donde se guardan todos los archivos de una aplicación. Se utiliza una para cada proyecto, y la consola se abre siempre dentro de ella para que no trabaje con otros documentos. No debe contener datos del alumnado.</p></div></details><details data-ficha="permiso"><summary>Permisos de la consola</summary><div><p>Antes de ejecutar ciertas órdenes, la consola pregunta si puede hacerlo. Se puede aceptar una vez o para toda la sesión. Si no se entiende la petición, se le puede pedir que la explique antes de aceptar.</p></div></details><details data-ficha="github"><summary>GitHub</summary><div><p>Un servicio que guarda proyectos en internet, conserva todas sus versiones y permite publicarlos como páginas web.</p></div></details><details data-ficha="repositorio"><summary>Repositorio</summary><div><p>La carpeta de un proyecto dentro de GitHub, con el historial de todos sus cambios. Puede ser público o privado.</p></div></details></div></dialog>
+<dialog id="visor" aria-label="Imagen ampliada"><button type="button" class="cerrar" aria-label="Cerrar la imagen"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></svg></button><img alt=""></dialog>
+</body>
+</html>

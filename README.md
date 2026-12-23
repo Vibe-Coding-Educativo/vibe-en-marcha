@@ -1,0 +1,23 @@
+# Vibe coding en marcha
+
+Guía para que docentes de cualquier país creen su primera aplicación educativa con inteligencia artificial y sigan después hasta donde necesiten. Está organizada en cuatro pasos, del chat a la consola, y se puede empezar por cualquiera.
+
+**Estado:** muestra de trabajo, solo en castellano. Están hechos la portada, el paso 1, el paso 4, la publicación con GitHub y la Ayuda.
+
+## Generar la web
+
+```bash
+python3 construir.py
+```
+
+Necesita Python 3, [pandoc](https://pandoc.org/) e ImageMagick. Las páginas quedan en `es/` y se abren sin servidor.
+
+## Licencias
+
+- Código: [AGPL v3](LICENSE).
+- Contenidos: [CC BY-SA 4.0](LICENSE-CONTENIDOS).
+- Tipografía Atkinson Hyperlegible: SIL Open Font License, en `recursos/fuentes`.
+- Iconos Lucide: ISC, en `recursos/iconos`.
+- Las capturas muestran programas de terceros, cuyos derechos corresponden a sus titulares.
+
+© 2026 [Juan José de Haro](https://jjdeharo.github.io/)

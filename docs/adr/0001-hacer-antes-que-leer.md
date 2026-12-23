@@ -1,0 +1,28 @@
+# 1. Cada paso empieza creando una aplicación
+
+Fecha: 2026-12-23 · Estado: aceptado
+
+## Contexto
+
+La guía se dirige a docentes con experiencia muy distinta. Quien llega nuevo tiene que conseguir su aplicación en pocos minutos, sin leer antes una introducción, y lo mismo vale para quien quiere empezar por la consola.
+
+## Decisión
+
+La portada lleva a cuatro pasos independientes, los de la infografía «¿En qué paso estás?». Cada uno empieza por las acciones necesarias para tener una aplicación, con un prompt que se completa con el tema y la edad. Las ampliaciones van plegadas y las definiciones, en una Ayuda que se abre sin salir de la página. Las tareas técnicas se resuelven con un prompt para la IA.
+
+## Alternativas descartadas
+
+- Una guía lineal, con los conceptos al principio: retrasa el primer resultado.
+- Explicar Git y GitHub con sus órdenes: la IA de la consola puede ejecutarlas.
+
+## Consecuencias
+
+Cada paso repite lo imprescindible para no depender de los demás. Los prompts pasan a ser la pieza que más hay que probar.
+
+## Evidencia
+
+El 23-12-2026, el prompt del paso 4 produjo una aplicación en Codex (99 s), en Claude Code (152 s) y en Antigravity (entre seis y siete minutos, con pruebas en el navegador y cuatro fallos corregidos), en Linux y con el programa ya instalado. El del paso 1 obtuvo respuesta en ChatGPT en alrededor de un minuto; su archivo no se descargó ni se probó. Son tiempos de la IA, no de una persona que empieza.
+
+## Riesgos y limitaciones
+
+No se han probado la instalación en Windows y Mac, el recorrido con personas nuevas ni el prompt que publica en GitHub.

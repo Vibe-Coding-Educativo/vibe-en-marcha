@@ -1,0 +1,1 @@
+Haz una página HTML, en un solo archivo, para que alumnado de {edad} años practique {tema}. Que diga si cada respuesta es correcta y explique por qué. Debe funcionar sola en el navegador, en el ordenador y en el móvil, y no pedir ni guardar datos personales.
