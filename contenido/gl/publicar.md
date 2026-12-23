@@ -9,12 +9,32 @@ entrada: Para compartir unha aplicación xa probada. O sitio depende de quen ten
 | **Probala hoxe cun grupo** | A ligazón para compartir do chatbot ou da web onde se creou | É inmediato | Depende desa plataforma, que pode pedir unha conta para abrila |
 | **Que a use o alumnado do centro** | A aula virtual, como Moodle | Queda xunto ao resto da materia | Só a ven as persoas con acceso á aula |
 | **Unha web pública e duradeira** | [GitHub Pages](github.html) | É gratis, e garda todas as versións | Coa conta gratuíta, os ficheiros son públicos |
-| **Unha web pública sen utilizar GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Arrástrase o cartafol e obtense unha ligazón | Convén crear unha conta para conservala |
+| **Unha web pública sen utilizar GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Arrástrase o cartafol e obtense unha ligazón | Hai que entrar cunha conta: sen ela, a páxina pide un contrasinal temporal |
 | **Compartir un ficheiro ZIP ou de eXeLearning** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Ábrese cunha ligazón, sen ter unha web | O ficheiro debe estar nun sitio público, como unha nube |
 
 Hai moitos máis, como [Codeberg Pages](https://codeberg.page), dunha asociación sen ánimo de lucro, ou [Cloudflare Pages](https://pages.cloudflare.com). Ante a dúbida, **para algo que se vai utilizar durante anos convén GitHub Pages**: é onde están publicadas máis da metade das aplicacións do [repositorio de recursos de Vibe Coding Educativo](https://vibe-coding-educativo.github.io/app_edu/).
 
 {{boton:Publicar con GitHub, con axuda da IA|github.html}}
+
+## Como se fai
+
+::: plegado Subila a unha aula virtual con Moodle {#moodle}
+1. Na materia, actívase o modo de edición.
+2. No tema elixido, engádese un recurso de tipo «Ficheiro».
+3. Escríbese o nome e arrástrase o [ficheiro HTML](ayuda:html) ao recadro dos ficheiros.
+4. Nas opcións de aparencia, elíxese «Abrir» para que ocupe toda a ventá.
+5. Gárdase e próbase co rol de estudante.
+
+Se a aplicación ten varios ficheiros, súbese o ZIP, descomprímese alí mesmo e márcase «index.html» como ficheiro principal.
+:::
+
+::: plegado Publicala con Netlify Drop {#netlify}
+1. Éntrase en [Netlify Drop](https://app.netlify.com/drop) cunha conta. Sen ela, a páxina queda protexida cun contrasinal temporal.
+2. Arrástrase o cartafol da aplicación. O ficheiro principal debe chamarse «index.html».
+3. Cópiase a ligazón e ábrese nunha ventá privada. Se non se ve, o proxecto está como privado e hai que facelo público en Netlify.
+
+{{captura:netlify-drop.webp|Páxina de Netlify Drop cun recadro para arrastrar o proxecto|Netlify Drop: o cartafol, o ZIP ou o ficheiro HTML arrástrase ao recadro.}}
+:::
 
 ## Privacidade e control {#privacidad}
 

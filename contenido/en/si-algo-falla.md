@@ -10,6 +10,8 @@ Almost every bug can be fixed by telling the AI what was done, what happened and
 
 ::: plegado Find the error message
 With the app open on a computer, the “Console” tab is available by pressing F12. On some laptops, the Fn key must be pressed at the same time. The messages in red are errors and can be copied into the conversation with the AI even if their meaning is unclear.
+
+{{captura:error-consola.webp|App open in the browser with the Console tab beside it and an error in red|The Chrome console, with the error that appears when a broken button is pressed.}}
 :::
 
 ## When opening the app

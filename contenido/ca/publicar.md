@@ -9,12 +9,32 @@ entrada: Per compartir una aplicació ja provada. El lloc depèn de qui l'ha de 
 | **Provar-la avui amb un grup** | L'enllaç que dona el xatbot o la web per compartir l'aplicació | És immediat | Depèn d'aquella plataforma, que pot demanar un compte per obrir-la |
 | **Que la faci servir l'alumnat del centre** | L'aula virtual, com Moodle | Queda al costat de la resta de l'assignatura | Només la veuen les persones amb accés a l'aula |
 | **Una web pública i duradora** | [GitHub Pages](github.html) | És gratuït, i guarda totes les versions | Amb el compte gratuït, els fitxers són públics |
-| **Una web pública sense fer servir GitHub** | [Netlify Drop](https://app.netlify.com/drop) | S'arrossega la carpeta i s'obté un enllaç | Convé crear un compte per conservar-la |
+| **Una web pública sense fer servir GitHub** | [Netlify Drop](https://app.netlify.com/drop) | S'arrossega la carpeta i s'obté un enllaç | Cal entrar amb un compte: sense, la pàgina demana una contrasenya temporal |
 | **Compartir un fitxer ZIP o d'eXeLearning** | [Visor Web-ZIP](https://visor-webzip.github.io/) | S'obre amb un enllaç, sense tenir una web | El fitxer ha de ser en un lloc públic, com un núvol |
 
 N'hi ha molts més, com [Codeberg Pages](https://codeberg.page), d'una associació sense ànim de lucre, o [Cloudflare Pages](https://pages.cloudflare.com). En cas de dubte, **per a una aplicació que es farà servir durant anys convé GitHub Pages**: és on hi ha publicades més de la meitat de les aplicacions del [repositori de recursos de Vibe Coding Educativo](https://vibe-coding-educativo.github.io/app_edu/).
 
 {{boton:Publicar amb GitHub, amb ajuda de la IA|github.html}}
+
+## Com es fa
+
+::: plegado Pujar-la a una aula virtual amb Moodle {#moodle}
+1. A l'assignatura, s'activa el mode d'edició.
+2. Al tema triat, s'afegeix un recurs de tipus «Fitxer».
+3. S'escriu el nom i s'arrossega el [fitxer HTML](ayuda:html) al requadre dels fitxers.
+4. A les opcions d'aparença, es tria «Obre» perquè ocupi tota la finestra.
+5. Es desa i es prova amb el rol d'estudiant.
+
+Si l'aplicació té diversos fitxers, es puja el ZIP, es descomprimeix allà mateix i es marca «index.html» com a fitxer principal.
+:::
+
+::: plegado Publicar-la amb Netlify Drop {#netlify}
+1. S'entra a [Netlify Drop](https://app.netlify.com/drop) amb un compte. Sense, la pàgina queda protegida amb una contrasenya temporal.
+2. S'arrossega la carpeta de l'aplicació. El fitxer principal s'ha de dir «index.html».
+3. Es copia l'enllaç i s'obre en una finestra privada. Si no es veu, el projecte està com a privat i cal fer-lo públic a Netlify.
+
+{{captura:netlify-drop.webp|Pàgina de Netlify Drop amb un requadre per arrossegar-hi el projecte|Netlify Drop: la carpeta, el ZIP o el fitxer HTML s'arrossega al requadre.}}
+:::
 
 ## Privacitat i control {#privacidad}
 

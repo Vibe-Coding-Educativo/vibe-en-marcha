@@ -39,6 +39,7 @@ Si después de dos o tres intentos el fallo sigue, insistir con lo mismo suele e
 - **No escribir datos del alumnado**, ni en el prompt ni en los archivos.
 - **Desconfiar de lo que no se ha pedido**: registros, contadores o conexiones con otros servicios.
 - **Comprobar que se puede usar** con el teclado, con letra grande y sin depender solo del color.
+- **Instalar solo extensiones de confianza.** Las «skills» son instrucciones que se añaden a la IA, y las obedece sin más. Algunas son falsas: en diciembre de 2026, la empresa de seguridad JFrog [encontró unas 10.000](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/), hechas para robar contraseñas en Windows. Conviene instalarlas desde la web de su autor, sin fiarse del número de descargas, y descartar las que pidan ejecutar algo al instalarse.
 
 {{prompt:revisar}}
 

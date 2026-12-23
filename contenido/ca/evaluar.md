@@ -18,6 +18,8 @@ L'avaluació VCER (vibe coding educatiu responsable) revisa deu aspectes: contin
 S'adjunten el [fitxer HTML](ayuda:html) de l'aplicació i el [fitxer d'avaluació]({{vcer-md}}). A l'aplicació d'escriptori o a la consola només cal obrir la carpeta del projecte.
 
 {{prompt:evaluar}}
+
+{{captura:vcer-adjuntar.webp|Quadre de ChatGPT amb els dos fitxers adjunts i el prompt d'avaluació|Els dos fitxers i el prompt a ChatGPT, abans d'enviar-lo.}}
 :::
 
 ::: paso
@@ -30,6 +32,8 @@ S'adjunten el [fitxer HTML](ayuda:html) de l'aplicació i el [fitxer d'avaluaci�
 | **No recomanable** | Hi ha errors evidents en el contingut o envia dades de l'alumnat fora del centre |
 
 L'informe acaba amb les tres millores que farien pujar més la puntuació. Es demanen d'una en una i es torna a avaluar.
+
+{{captura:vcer-informe.webp|Informe amb el resultat Recomendable, 15 punts de 20 i la puntuació de cada aspecte|Començament de l'informe de ChatGPT sobre «La balanza de las ecuaciones».}}
 :::
 
 ::: plegado Un exemple real {#ejemplo}

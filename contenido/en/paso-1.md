@@ -59,6 +59,10 @@ It works best to describe one bug at a time, along with what was expected to hap
 
 ::: plegado Share it with students {#compartir}
 The chatbot’s share button gives a link. To avoid relying on that platform, the [HTML file](ayuda:html) can be downloaded and published elsewhere, as explained under [where to publish it](publicar.html). Before sharing it widely, it is worth checking the recommendations in [Responsible Vibe Coding](https://vibe-coding-educativo.github.io/vibe-responsable/en/guia.html).
+
+In Claude, for example, the app is saved as an artifact, then “Compartir” (Share) is pressed and “Solo tú” (Only you) is changed to “Cualquier persona con el enlace” (Anyone with the link).
+
+{{captura:chat-compartir.webp|Claude share window, in Spanish, with the options for invited people only and for anyone with the link|Sharing in Claude, with the interface in Spanish. With the first option, the link does not open outside the author's own account.}}
 :::
 
 ::: plegado When to move on to the next step {#siguiente}

@@ -9,12 +9,32 @@ entrada: For sharing an app that has already been tested. The right place depend
 | **A trial with a group today** | The share link from the chatbot or app-building website | Instant | Depends on that platform, which may require an account to open it |
 | **Access for students at the school** | The virtual classroom, such as Moodle | Stays alongside the rest of the course | Visible only to people with access to the course |
 | **A lasting public website** | [GitHub Pages](github.html) | Free, and keeps every version | On a free account, the files are public |
-| **A public website without GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Dropping the folder generates a link | Creating an account is advisable to keep it online |
+| **A public website without GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Dropping the folder generates a link | An account is needed: without one, the page asks for a temporary password |
 | **Sharing a ZIP or eXeLearning file** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Opens via a link, without needing a website | The file must be hosted somewhere public, such as cloud storage |
 
 There are many others, such as [Codeberg Pages](https://codeberg.page), run by a non-profit association, or [Cloudflare Pages](https://pages.cloudflare.com). When in doubt, **for something intended to last for years, GitHub Pages is a solid choice**: more than half of the apps in the [Vibe Coding Educativo resource repository](https://vibe-coding-educativo.github.io/app_edu/) are published there.
 
 {{boton:Publish with GitHub, with AI’s help|github.html}}
+
+## How it is done
+
+::: plegado Uploading it to a Moodle virtual classroom {#moodle}
+1. Edit mode is turned on in the course.
+2. A “File” resource is added to the chosen section.
+3. The name is entered and the [HTML file](ayuda:html) is dragged into the files box.
+4. In the appearance options, “Open” makes it fill the whole window.
+5. The resource is saved and tested with the student role.
+
+If the app has several files, the ZIP is uploaded, unzipped there, and “index.html” is set as the main file.
+:::
+
+::: plegado Publishing it with Netlify Drop {#netlify}
+1. [Netlify Drop](https://app.netlify.com/drop) is opened with an account. Without one, the page is protected by a temporary password.
+2. The app folder is dragged into the frame. The main file must be called “index.html”.
+3. The link is copied and opened in a private window. If the page does not appear, the project is private and has to be made public in Netlify.
+
+{{captura:netlify-drop.webp|Netlify Drop page with a frame for dragging the project|Netlify Drop: the folder, ZIP or HTML file is dragged into the frame.}}
+:::
 
 ## Privacy and control {#privacidad}
 

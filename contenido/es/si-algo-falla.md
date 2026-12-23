@@ -10,6 +10,8 @@ Casi todos los fallos se arreglan explicando a la IA qué se ha hecho, qué ha p
 
 ::: plegado Encontrar el mensaje de error
 En el ordenador, con la aplicación abierta, se pulsa la tecla F12 y se elige la pestaña «Consola». En algunos portátiles hay que pulsar también la tecla Fn. Los mensajes en rojo son los errores: se copian y se pegan en la conversación con la IA, aunque no se entiendan.
+
+{{captura:error-consola.webp|Aplicación abierta en el navegador con la pestaña Consola al lado y un error en rojo|La consola de Chrome, con el error que aparece al pulsar un botón que no funciona.}}
 :::
 
 ## Al abrir la aplicación

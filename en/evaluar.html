@@ -48,11 +48,12 @@
 <ol class="pasos">
 <li><h3>Open a new conversation</h3>
 <p>It is better to use a different AI from the one that built the app, or at least a fresh conversation. That way it does not simply approve its own work.</p></li>
-<li><h3>Attach the app and the instructions</h3>
+<li><div class="con-capturas"><div><h3>Attach the app and the instructions</h3>
 <p>The app’s <a class="termino" href="ayuda.html#html" data-ayuda="html">HTML file</a> and the <a download href="https://vibe-coding-educativo.github.io/vibe-responsable/en/evaluacion-vibe-responsable.md">evaluation file</a> are attached. In a desktop app or console, opening the project folder is enough.</p>
 <div class="copiable prompt"><p class="texto" tabindex="0">Read the file evaluacion-vibe-responsable.md and follow its instructions to evaluate this app. Do not fix it: give me only the report, with the overall result, the score for each point and the three most important improvements. If there is anything you cannot check, say so.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
-  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copy prompt</span></button></div></li>
-<li><h3>Read the result</h3>
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copy prompt</span></button></div>
+</div><div class="capturas"><figure><button type="button" class="ampliar" aria-label="Enlarge image: ChatGPT box with the two attached files and the evaluation prompt"><img src="../imagenes/vcer-adjuntar.webp?v=3155edf0" alt="ChatGPT box with the two attached files and the evaluation prompt" width="632" height="250"></button><figcaption>The two files and the prompt in ChatGPT, before sending.</figcaption></figure></div></div></li>
+<li><div class="con-capturas"><div><h3>Read the result</h3>
 <table>
 <colgroup>
 <col style="width: 50%" />
@@ -79,7 +80,9 @@
 </tr>
 </tbody>
 </table>
-<p>The report ends with the three improvements that would raise the score most. The improvements are requested one at a time, and the app is then evaluated again.</p></li>
+<p>The report ends with the three improvements that would raise the score most. The improvements are requested one at a time, and the app is then evaluated again.</p>
+</div><div class="capturas"><figure><button type="button" class="ampliar" aria-label="Enlarge image: Report with the result Recomendable, 15 points out of 20 and the score for each aspect"><img src="../imagenes/vcer-informe.webp?v=f41b70af" alt="Report with the result Recomendable, 15 points out of 20 and the score for each aspect" width="650" height="478"></button><figcaption>Beginning of the ChatGPT report on “La balanza de las ecuaciones”.</figcaption></figure></div></div></li>
+</ol>
 <details id=ejemplo><summary>A real example</summary><div><p><a target="_blank" rel="noopener" href="https://vibe-coding-educativo.github.io/vibe-en-marcha/aplicaciones/es/balanza.html">“The Equation Balance”</a>, one of the <a href="ideas.html">starter ideas</a>, was created with Claude from a single prompt. ChatGPT then evaluated it on 23 December 2026. The result was <strong>Recommended (75%)</strong>, scoring 15 out of 20.</p>
 <ul>
 <li><strong>What works well</strong>: no errors were found in the six equations, it asks for no data and it works offline.</li>
@@ -93,7 +96,6 @@
 </ol>
 <p>With this list, the next prompt is practically written. The first improvement, along with the author and licence details, has already been added to the published app.</p></div></details>
 <details><summary>How far the evaluation goes</summary><div><p>AI can miss mistakes or flag things that are not actually wrong. The content still needs to be checked by someone who knows the subject. The full rubric and its explanation are on the <a target="_blank" rel="noopener" href="https://vibe-coding-educativo.github.io/vibe-responsable/en/vcer.html">VCER evaluation page</a>.</p></div></details>
-</ol>
 <h2 id="miae">Declare AI use with MIAE</h2>
 <p>MIAE (Framework for the Integration of Generative AI in Educational Tasks) defines six levels according to what the AI contributes and the human’s role. It helps explain clearly how the app was made.</p>
 <ol class="niveles" start="0"><li><i class="escala" style="--n:0" aria-hidden="true"></i><a target="_blank" rel="noopener" href="https://jjdeharo.github.io/miae/en/?nivel=0"><b>Level 0. Entirely human work</b></a><span>AI is not used at any stage.</span></li><li><i class="escala" style="--n:1" aria-hidden="true"></i><a target="_blank" rel="noopener" href="https://jjdeharo.github.io/miae/en/?nivel=1"><b>Level 1. Technical AI assistance</b></a><span>AI corrects, translates or rephrases the author’s material without contributing ideas.</span></li><li><i class="escala" style="--n:2" aria-hidden="true"></i><a target="_blank" rel="noopener" href="https://jjdeharo.github.io/miae/en/?nivel=2"><b>Level 2. AI-assisted planning and structuring</b></a><span>AI helps with planning; the human develops the content.</span></li><li><i class="escala" style="--n:3" aria-hidden="true"></i><a target="_blank" rel="noopener" href="https://jjdeharo.github.io/miae/en/?nivel=3"><b>Level 3. Partial AI assistance</b></a><span>AI produces a draft and the human substantially reworks it.</span></li><li><i class="escala" style="--n:4" aria-hidden="true"></i><a target="_blank" rel="noopener" href="https://jjdeharo.github.io/miae/en/?nivel=4"><b>Level 4. Advanced human–AI collaboration (co-creation)</b></a><span>The human and the AI develop the result through continuous dialogue.</span></li><li><i class="escala" style="--n:5" aria-hidden="true"></i><a target="_blank" rel="noopener" href="https://jjdeharo.github.io/miae/en/?nivel=5"><b>Level 5. Human supervision of autonomous AI</b></a><span>AI generates the final product and the human reviews and validates it.</span></li></ol>

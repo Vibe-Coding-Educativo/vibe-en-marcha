@@ -10,6 +10,8 @@ Case todos os fallos se arranxan explicándolle á IA qué se fixo, qué pasou e
 
 ::: plegado Atopar a mensaxe de erro
 No ordenador, coa aplicación aberta, prémese a tecla F12 e elíxese a lapela «Consola». Nalgúns portátiles hai que premer tamén a tecla Fn. As mensaxes en vermello son os erros: cópianse e péganse na conversa coa IA, aínda que non se entendan.
+
+{{captura:error-consola.webp|Aplicación aberta no navegador coa lapela Consola ao lado e un erro en vermello|A consola de Chrome, co erro que aparece ao premer un botón que non funciona.}}
 :::
 
 ## Ao abrir a aplicación

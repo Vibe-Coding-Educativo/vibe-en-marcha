@@ -10,6 +10,8 @@ Ia akats guztiak konpontzen dira AAri zer egin den, zer gertatu den eta zer espe
 
 ::: plegado Errore-mezua aurkitzea
 Ordenagailuan, aplikazioa irekita dagoela, F12 tekla sakatzen da eta «Kontsola» fitxa aukeratzen da. Zenbait ordenagailu eramangarritan Fn tekla ere sakatu behar da. Gorriz agertzen diren mezuak erroreak dira: kopiatu eta AArekiko elkarrizketan itsasten dira, ulertu ez arren.
+
+{{captura:error-consola.webp|Aplikazioa nabigatzailean irekita, alboan Kontsola fitxa eta errore bat gorriz|Chromeren kontsola, funtzionatzen ez duen botoi bat sakatzean agertzen den errorearekin.}}
 :::
 
 ## Aplikazioa irekitzean

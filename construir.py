@@ -313,6 +313,7 @@ def cuerpo(md):
             ancla = re.search(r"\{#(.+?)\}", cab)
             sal.append(f"<li{f' id={ancla[1]}' if ancla else ''}>" + pandoc(r) + "</li>")
         elif t.startswith("::: plegado"):
+            if abierto: sal.append("</ol>"); abierto = False
             tit, _, r = t[11:-3].partition("\n")
             tit, _, ancla = tit.strip().partition(" {#")
             sal.append(f"<details{f' id={ancla[:-1]}' if ancla else ''}><summary>{e(tit)}</summary><div>{pandoc(r)}</div></details>")

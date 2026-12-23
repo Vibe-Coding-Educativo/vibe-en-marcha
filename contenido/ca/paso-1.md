@@ -59,6 +59,10 @@ Funciona millor descriure un sol error cada vegada, amb el resultat que s'espera
 
 ::: plegado Compartir-la amb l'alumnat {#compartir}
 El botó de compartir del xatbot dona un enllaç. Per no dependre d'aquella plataforma, es descarrega el [fitxer HTML](ayuda:html) i es tria [on publicar-lo](publicar.html). Abans de difondre-la convé consultar les recomanacions de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/ca/guia.html).
+
+A Claude, per exemple, es desa com a artefacte, es prem «Compartir» i es canvia «Solo tú» per «Cualquier persona con el enlace».
+
+{{captura:chat-compartir.webp|Finestra de compartir de Claude amb les opcions Solo personas invitadas i Cualquier persona con el enlace|Compartir a Claude. Amb la primera opció, l'enllaç no s'obre fora del compte propi.}}
 :::
 
 ::: plegado Quan convé passar al pas següent {#siguiente}

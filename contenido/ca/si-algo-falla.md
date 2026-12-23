@@ -10,6 +10,8 @@ Gairebé tots els errors s'arreglen explicant a la IA què s'ha fet, què ha pas
 
 ::: plegado Trobar el missatge d'error
 A l'ordinador, amb l'aplicació oberta, es prem la tecla F12 i es tria la pestanya «Consola». En alguns portàtils cal prémer també la tecla Fn. Els missatges en vermell són els errors: es copien i s'enganxen a la conversa amb la IA, encara que no s'entenguin.
+
+{{captura:error-consola.webp|Aplicació oberta al navegador amb la pestanya Consola al costat i un error en vermell|La consola de Chrome, amb l'error que apareix en prémer un botó que no funciona.}}
 :::
 
 ## En obrir l'aplicació

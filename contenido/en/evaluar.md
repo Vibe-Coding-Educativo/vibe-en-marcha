@@ -18,6 +18,8 @@ It is better to use a different AI from the one that built the app, or at least 
 The app’s [HTML file](ayuda:html) and the [evaluation file]({{vcer-md}}) are attached. In a desktop app or console, opening the project folder is enough.
 
 {{prompt:evaluar}}
+
+{{captura:vcer-adjuntar.webp|ChatGPT box with the two attached files and the evaluation prompt|The two files and the prompt in ChatGPT, before sending.}}
 :::
 
 ::: paso
@@ -30,6 +32,8 @@ The app’s [HTML file](ayuda:html) and the [evaluation file]({{vcer-md}}) are a
 | **Not recommended** | Contains clear content errors or sends student data outside the school |
 
 The report ends with the three improvements that would raise the score most. The improvements are requested one at a time, and the app is then evaluated again.
+
+{{captura:vcer-informe.webp|Report with the result Recomendable, 15 points out of 20 and the score for each aspect|Beginning of the ChatGPT report on “La balanza de las ecuaciones”.}}
 :::
 
 ::: plegado A real example {#ejemplo}

@@ -59,6 +59,10 @@ Funciona mejor describir un solo fallo cada vez, con el resultado que se esperab
 
 ::: plegado Compartirla con el alumnado {#compartir}
 El botón de compartir del chatbot da un enlace. Para no depender de esa plataforma, se descarga el [archivo HTML](ayuda:html) y se elige [dónde publicarlo](publicar.html). Antes de difundirla conviene consultar las recomendaciones de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/es/guia.html).
+
+En Claude, por ejemplo, se guarda como artefacto, se pulsa «Compartir» y se cambia «Solo tú» por «Cualquier persona con el enlace».
+
+{{captura:chat-compartir.webp|Ventana de compartir de Claude con las opciones Solo personas invitadas y Cualquier persona con el enlace|Compartir en Claude. Con la primera opción, el enlace no se abre fuera de la propia cuenta.}}
 :::
 
 ::: plegado Cuándo conviene pasar al paso siguiente {#siguiente}

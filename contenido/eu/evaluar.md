@@ -18,6 +18,8 @@ Hobe da aplikazioa sortu duen AA ez den beste bat erabiltzea edo, gutxienez, elk
 Aplikazioaren [HTML fitxategia](ayuda:html) eta [ebaluazio-fitxategia]({{vcer-md}}) eransten dira. Mahaigaineko aplikazioan edo kontsolan, nahikoa da proiektuaren karpeta irekitzea.
 
 {{prompt:evaluar}}
+
+{{captura:vcer-adjuntar.webp|ChatGPTren laukia, erantsitako bi fitxategiekin eta ebaluazioko promptarekin|Bi fitxategiak eta prompta ChatGPTn, bidali aurretik.}}
 :::
 
 ::: paso
@@ -30,6 +32,8 @@ Aplikazioaren [HTML fitxategia](ayuda:html) eta [ebaluazio-fitxategia]({{vcer-md
 | **Ez gomendagarria** | Akats nabarmenak ditu edukian edo ikasleen datuak ikastetxetik kanpora bidaltzen ditu |
 
 Txostena puntuazioa gehien igoko luketen hiru hobekuntzekin amaitzen da. Banan-banan eskatzen dira eta berriro ebaluatzen da.
+
+{{captura:vcer-informe.webp|Txostena: Recomendable emaitza, 20tik 15 puntu eta alderdi bakoitzaren puntuazioa|ChatGPTren txostenaren hasiera, «La balanza de las ecuaciones» aplikazioari buruz.}}
 :::
 
 ::: plegado Benetako adibide bat {#ejemplo}
