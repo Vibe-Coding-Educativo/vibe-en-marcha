@@ -8,6 +8,8 @@ The [console](ayuda:consola) is a program for sending prompts to the AI just as 
 
 The desktop apps in [step 3](paso-3.html) can also create, test, fix and publish. If one is already in use, there is no need to install the console: just open a new folder and paste [the prompt on this page](#pedir).
 
+The key difference between the two is autonomy. A desktop app has to be opened and given the job, and its scheduled tasks usually need it to stay open. The console can be started by the computer itself at a set time, or by another program when needed: it receives the job, does it and closes. The computer just has to be on, and the permissions granted beforehand. This is how [agents](paso-5.html) work.
+
 {{selectores}}
 
 ::: paso

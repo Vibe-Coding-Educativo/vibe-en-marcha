@@ -71,5 +71,5 @@ No cal per crear aplicacions. Per veure'l i seguir cada canvi, es pot obrir la m
 :::
 
 ::: plegado Si cal alguna cosa més {#siguiente}
-Per a la majoria de les aplicacions, aquest pas és suficient, i el [pas 4](paso-4.html) serveix igual. Interessa a qui prefereix el terminal, treballa en un servidor o vol automatitzar tasques amb ordres. També convé conèixer-lo abans de [crear agents](paso-5.html).
+Per a la majoria de les aplicacions, aquest pas és suficient, sense necessitat de passar al [pas 4](paso-4.html). El terminal interessa a qui el prefereix, treballa en un servidor o vol que la IA treballi sense ningú al davant: es pot posar en marxa a una hora o des d'un altre programa, fer l'encàrrec i tancar-se. També convé conèixer-lo abans de [crear agents](paso-5.html).
 :::

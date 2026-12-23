@@ -2,7 +2,7 @@ paso: 5
 titulo: La IA trabaja sola
 entrada: Para personas que ya trabajan con la [terminal](paso-4.html). Crear agentes es la técnica más avanzada del vibe coding, y se hace hablando con la IA, como todo lo demás.
 
-Un agente sencillo también se puede crear con el [programa del ordenador](paso-3.html), pero en general solo trabaja mientras la aplicación está abierta. Para un equipo que funcione siempre solo es más adecuada la terminal.
+Un agente sencillo también se puede crear con el [programa del ordenador](paso-3.html), pero en general solo trabaja mientras la aplicación está abierta. Para un equipo que funcione siempre solo es más adecuada la terminal: se pone en marcha cuando toca, hace el trabajo y se cierra.
 
 {{etapas}}
 

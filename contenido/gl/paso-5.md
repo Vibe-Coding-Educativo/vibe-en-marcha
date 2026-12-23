@@ -2,7 +2,7 @@ paso: 5
 titulo: A IA traballa soa
 entrada: Para persoas que xa traballan co [terminal](paso-4.html). Crear axentes é a técnica máis avanzada do vibe coding e faise falando coa IA, coma todo o demais.
 
-Un axente sinxelo tamén se pode crear co [programa do ordenador](paso-3.html), pero en xeral só traballa mentres a aplicación está aberta. Para un equipo que funcione sempre só é máis axeitado o terminal.
+Un axente sinxelo tamén se pode crear co [programa do ordenador](paso-3.html), pero en xeral só traballa mentres a aplicación está aberta. Para un equipo que funcione sempre só é máis axeitado o terminal: ponse en marcha cando toca, fai o traballo e péchase.
 
 {{etapas}}
 

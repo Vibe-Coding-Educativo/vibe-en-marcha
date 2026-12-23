@@ -12,6 +12,7 @@ La portada presentaba los cinco pasos como una progresión, y cada uno terminaba
 - **Cada bocadillo lleva el lugar donde se trabaja** (en el chat, en una web, en el ordenador, en la terminal, con agentes) y una frase con lo que se quiere, sin dar por hecho el paso anterior. Los números siguen en los carteles del camino, en el menú y en la página de cada paso.
 - **Los pasos 1 a 3 terminan con «Si se necesita algo más»**: para qué sirve cada opción y que no hace falta pasar por una para llegar a otra.
 - **Los agentes van después de la terminal.** Se dice que conviene conocerla antes, no que sea obligatorio.
+- **La terminal se distingue por su autonomía.** Para crear una aplicación sirve igual que el programa de escritorio, pero el sistema u otro programa pueden ponerla en marcha con un encargo, y se cierra al acabar. Se dice en la portada y en los pasos 3, 4 y 5. La portada decía al principio que servía para lo mismo, y era inexacto.
 - **La portada se queda con el título, una frase que dice que la guía es viva y se actualiza con agentes, los pasos y una línea del grupo.** Se retiran la muestra de aplicaciones, que está en Ideas, los atajos y «Para cada momento», que repetía el menú. Cambia en esto el [ADR 5](0005-un-camino-con-color-y-ejemplos-a-la-vista.md).
 
 ## Alternativas descartadas
@@ -24,6 +25,7 @@ La portada presentaba los cinco pasos como una progresión, y cada uno terminaba
 - [Claude](https://code.claude.com/docs/en/desktop): los equipos de agentes están «available in the CLI, not in Desktop»; los subagentes sí funcionan en el escritorio. Las tareas locales necesitan [la aplicación abierta](https://code.claude.com/docs/en/desktop-scheduled-tasks).
 - [Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents): los subagentes están en la aplicación, la consola y la extensión. Una tarea con archivos locales necesita [la aplicación en marcha](https://learn.chatgpt.com/docs/automations).
 - [Antigravity](https://antigravity.google/docs/subagents): subagentes en paralelo y [tareas programadas](https://antigravity.google/docs/commands/automation) en la aplicación. No se ha encontrado si debe estar abierta.
+- Las tres consolas tienen un modo que hace un encargo y termina: [`claude -p`](https://code.claude.com/docs/en/headless), [`codex exec`](https://learn.chatgpt.com/docs/non-interactive-mode) y [`agy -p`](https://antigravity.google/docs/cli/headless). Comprobado en su documentación y en la ayuda de los programas instalados. El horario lo pone el sistema operativo u otro programa.
 
 ## Riesgos y limitaciones
 

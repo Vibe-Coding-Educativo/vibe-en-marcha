@@ -32,7 +32,7 @@ PASOS = [
     (1, "En el chat", "Nunca he creado una aplicación", "Sin instalar nada. Para una sola página es suficiente.", "Empezar aquí", "paso-1.html"),
     (2, "En una web", "Quiero varias pantallas sin instalar nada", "Con Google AI Studio u otra parecida.", "Ver cómo", "paso-2.html"),
     (3, "En el ordenador", "Quiero tener los archivos en mi ordenador", "Con un programa de ventanas y botones, sin terminal.", "Ver cómo", "paso-3.html"),
-    (4, "En la terminal", "Me gusta trabajar con la terminal", "Sirve para lo mismo que el programa del ordenador.", "Ver cómo", "paso-4.html"),
+    (4, "En la terminal", "Me gusta trabajar con la terminal", "Además, puede ponerse en marcha sola, hacer un trabajo y cerrarse.", "Ver cómo", "paso-4.html"),
     (5, "Con agentes", "Quiero que la IA haga sola un trabajo", "Conviene conocer antes la terminal.", "Ver cómo", "paso-5.html"),
 ]
 CHATBOTS = [("Gemini", "https://gemini.google.com/"), ("ChatGPT", "https://chatgpt.com/"), ("Claude", "https://claude.ai/")]

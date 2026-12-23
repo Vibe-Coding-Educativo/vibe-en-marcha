@@ -8,6 +8,8 @@ entrada: Terminalarekin lan egitea nahiago duten eta ordenagailuan programak ins
 
 [3. urratseko](paso-3.html) mahaigaineko aplikazioek ere sortu, probatu, zuzendu eta argitaratu dezakete. Dagoeneko bat erabiltzen bada, ez dago kontsola instalatu beharrik: nahikoa da karpeta berri bat irekitzea eta [orri honetako prompta](#pedir) itsastea.
 
+Bien arteko funtsezko aldea autonomia da. Mahaigaineko aplikazio bat ireki egin behar da eta lana agindu behar zaio, eta programatutako zereginek irekita jarraitzea behar izaten dute. Kontsola, berriz, ordenagailuak berak abiaraz dezake ordu jakin batean, edo beste programa batek behar denean: enkargua jaso, egin eta itxi egiten da. Ordenagailua piztuta egotea eta aldez aurretik baimenak emanda izatea besterik ez da behar. Horrela egiten dute lan [agenteek](paso-5.html).
+
 {{selectores}}
 
 ::: paso

@@ -8,6 +8,8 @@ A [consola](ayuda:consola) é un programa no que se lle escribe á IA igual ca n
 
 As aplicacións de escritorio do [paso 3](paso-3.html) tamén poden crear, probar, corrixir e publicar. Se xa se utiliza unha, non fai falta instalar a consola: abonda con abrir un cartafol novo e pegar [o prompt desta páxina](#pedir).
 
+A diferenza fundamental entre ambas é a autonomía. Unha aplicación de escritorio hai que abrila e encargarlle o traballo, e as súas tarefas programadas adoitan necesitar que siga aberta. A consola pode poñela en marcha o propio ordenador a unha hora, ou outro programa cando faga falta: recibe o encargo, faino e péchase. Só fai falta que o ordenador estea aceso e que se lle desen antes os permisos. Así traballan os [axentes](paso-5.html).
+
 {{selectores}}
 
 ::: paso

@@ -2,7 +2,7 @@ paso: 5
 titulo: AAk bere kabuz lan egiten du
 entrada: Dagoeneko [terminalarekin](paso-4.html) lan egiten dutenentzat. Agenteak sortzea da vibe codingeko teknikarik aurreratuena, eta AArekin hitz eginez egiten da, gainerako guztia bezala.
 
-Agente soil bat [ordenagailuko programarekin](paso-3.html) ere sor daiteke, baina, oro har, aplikazioa irekita dagoen bitartean bakarrik egiten du lan. Beti bere kabuz arituko den talde baterako, egokiagoa da terminala.
+Agente soil bat [ordenagailuko programarekin](paso-3.html) ere sor daiteke, baina, oro har, aplikazioa irekita dagoen bitartean bakarrik egiten du lan. Beti bere kabuz arituko den talde baterako, egokiagoa da terminala: dagokionean abiarazten da, lana egiten du eta itxi egiten da.
 
 {{etapas}}
 

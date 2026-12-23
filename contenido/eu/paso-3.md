@@ -71,5 +71,5 @@ Ez da beharrezkoa aplikazioak sortzeko. Ikusteko eta aldaketa bakoitzari jarrait
 :::
 
 ::: plegado Beste zerbait behar bada {#siguiente}
-Aplikazio gehienetarako, urrats hau nahikoa da, eta [4. urratsak](paso-4.html) berdin balio du. Interesgarria da terminala nahiago duenarentzat, zerbitzari batean lan egiten duenarentzat edo zereginak aginduen bidez automatizatu nahi dituenarentzat. Komeni da, halaber, [agenteak sortu](paso-5.html) aurretik ezagutzea.
+Aplikazio gehienetarako, urrats hau nahikoa da, [4. urratsera](paso-4.html) pasatu beharrik gabe. Terminala interesgarria da nahiago duenarentzat, zerbitzari batean lan egiten duenarentzat edo AAk inor aurrean egon gabe lan egitea nahi duenarentzat: ordu jakin batean edo beste programa batetik abiarazi, enkargua egin eta itxi daiteke. Komeni da, halaber, [agenteak sortu](paso-5.html) aurretik ezagutzea.
 :::

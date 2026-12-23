@@ -71,5 +71,5 @@ Non fai falta para crear aplicacións. Para velo e seguir cada cambio, pódese a
 :::
 
 ::: plegado Se se necesita algo máis {#siguiente}
-Para a maioría das aplicacións, este paso é suficiente, e o [paso 4](paso-4.html) serve igual. Interesa a quen prefire o terminal, traballa nun servidor ou quere automatizar tarefas con ordes. Tamén convén coñecelo antes de [crear axentes](paso-5.html).
+Para a maioría das aplicacións, este paso é suficiente, sen necesidade de pasar ao [paso 4](paso-4.html). O terminal interesa a quen o prefire, traballa nun servidor ou quere que a IA traballe sen ninguén diante: pode poñerse en marcha a unha hora ou desde outro programa, facer o encargo e pecharse. Tamén convén coñecelo antes de [crear axentes](paso-5.html).
 :::

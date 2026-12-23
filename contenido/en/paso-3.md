@@ -71,5 +71,5 @@ This is not necessary to create apps. To inspect the code and follow every chang
 :::
 
 ::: plegado If something more is needed {#siguiente}
-For most apps, this step is enough, and [step 4](paso-4.html) works equally well. It suits anyone who prefers the terminal, works on a server or wants to automate tasks with commands. It is also worth getting familiar with the terminal before [creating agents](paso-5.html).
+For most apps, this step is enough, with no need to move on to [step 4](paso-4.html). The terminal suits anyone who prefers it, works on a server or wants the AI to work with nobody present: it can be started at a set time or by another program, do the job and close. It is also worth getting familiar with the terminal before [creating agents](paso-5.html).
 :::
