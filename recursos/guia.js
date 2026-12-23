@@ -35,10 +35,8 @@
       clearTimeout(b.t); b.t = setTimeout(() => { r.textContent = antes; b.classList.remove('hecho'); }, 2000);
     });
 
-    // Ordenador y consola: se muestra solo lo que corresponde a la elección
+    // Ordenador y consola: se muestra solo lo que corresponde a la elección (Windows, si no se cambia)
     if ($('.selectores')) {
-      const ua = navigator.userAgent, s = /Windows/.test(ua) ? 'windows' : /Mac/.test(ua) ? 'mac' : /Linux/.test(ua) && !/Android/.test(ua) ? 'linux' : 'windows';
-      const is = $(`input[name=sistema][value=${s}]`); if (is) is.checked = true;
       const pinta = () => { const v = { sistema: $('input[name=sistema]:checked')?.value, consola: $('input[name=consola]:checked').value };
         $$('main [data-sistema], main [data-consola]').forEach(x => x.hidden = ['sistema', 'consola'].some(k => x.dataset[k] && x.dataset[k] !== v[k])); };
       $$('.selectores input').forEach(i => i.onchange = pinta); pinta();
