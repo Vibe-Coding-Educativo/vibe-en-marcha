@@ -25,7 +25,7 @@ The screenshots show programs and websites by Anthropic, GitHub, Google, Netlify
 
 ## Privacy {#privacidad}
 
-- **No data is requested or collected.** There is no sign-up, and there are no cookies or visit counters. The example apps do not ask for personal data or save what is typed into them either.
+- **No data is requested or collected.** There is no sign-up, and there are no cookies or visit counters. The example apps do not ask for personal data or save what is typed into them either. What is typed in the search box never leaves the browser and is not stored.
 - **Only the light or dark theme is remembered**, if it is changed with the button. It is stored in the browser itself and deleted when the tab is closed.
 - **Nothing is loaded from other websites.** The typeface, icons and images are part of the guide. Links lead to other pages, which have their own terms.
 - **The guide is published on GitHub Pages**, which receives the IP address of each visit and [stores it for security](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages).

@@ -235,5 +235,19 @@
  "Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.": "Created and coordinated by {autor}. AI writes it and updates it automatically.",
  "contenidos bajo": "content licensed under",
  "Actualización automática de la IA": "Automatic update by AI",
- "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona.": "What has changed in the guide, from newest to oldest. Automatic updates are written and published by AI, without prior human review."
+ "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona.": "What has changed in the guide, from newest to oldest. Automatic updates are written and published by AI, without prior human review.",
+ "Buscar": "Search",
+ "Buscar en la guía": "Search the guide",
+ "¿Qué se necesita?": "What do you need?",
+ "Cerrar el buscador": "Close search",
+ "Por ejemplo:": "For example:",
+ "No hay nada exacto. Lo más parecido:": "Nothing exact. The closest matches:",
+ "No se ha encontrado nada. Se puede probar con otras palabras o preguntar en el grupo:": "Nothing found. Try other words or ask in the group:",
+ "1 resultado": "1 result",
+ "{n} resultados": "{n} results",
+ "la página sale en blanco": "the page is blank",
+ "enviar la aplicación a mis alumnos": "send the app to my students",
+ "qué puedo usar gratis": "what can I use for free",
+ "volver atrás": "go back",
+ "datos del alumnado": "student data"
 }

@@ -18,7 +18,7 @@ Marcas propias del Markdown:
                              salen de datos/consolas.json
 """
 import functools
-import hashlib, html, json, re, subprocess
+import hashlib, html, json, re, subprocess, unicodedata
 from pathlib import Path
 
 RAIZ = Path(__file__).parent
@@ -327,7 +327,7 @@ def sistemas():
     sal = []
     for k, tit, para in TIPOS:
         filas = "".join(
-            f'<tr><td data-t=""><a target="_blank" rel="noopener" href="{s["url"]}"><b>{e(s["nombre"])}</b></a><small>{e(s["empresa"])}</small></td>'
+            f'<tr id="sis-{s["id"]}"><td data-t=""><a target="_blank" rel="noopener" href="{s["url"]}"><b>{e(s["nombre"])}</b></a><small>{e(s["empresa"])}</small></td>'
             f'<td data-t="{T("Gratis")}">{e(T(s["gratis"]))}</td><td data-t="{T("Edad mínima")}">{e(T(s["edad"] or "No consta"))}</td>'
             f'<td data-t="{T("Sacar los archivos")}">{e(T(s["exporta"] or "No consta"))}</td><td data-t="{T("Datos")}">{e(T(s["datos"] or "No consta"))}</td></tr>'
             for s in d["sistemas"] if s["tipo"] == k)
@@ -448,6 +448,9 @@ def novedades():
     marco("novedades.html", tit, f'<div class="franja"><div class="ancho"><div><h1>{tit}</h1><p class="entrada">{ent}</p></div>{dibujo("buenas")}</div></div><article class="ancho novedades">{lista}</article>')
 
 
+SUGERENCIAS = ("la página sale en blanco", "enviar la aplicación a mis alumnos", "qué puedo usar gratis", "volver atrás", "datos del alumnado")
+
+
 MENU = [("ideas", "lightbulb", "Ideas"), ("sistemas", "layout-grid", "Sistemas"), ("evaluar", "clipboard-check", "Evaluar"),
         ("publicar", "globe", "Publicar"), ("buenas-practicas", "thumbs-up", "Buenas prácticas"), ("si-algo-falla", "wrench", "Si algo falla")]
 
@@ -496,6 +499,7 @@ def marco(archivo, titulo, contenido, paso=0):
 <header><div class="ancho">
 <div class="marca"><a class="sitio" href="./"><img src="../recursos/logo.svg" alt="" width="30" height="30"><span>{NOMBRE}</span></a>{sello()}</div>
 <div class="utiles"><a class="al-grupo" target="_blank" rel="noopener" href="{GRUPO}" title="{T("El grupo de Telegram")}">{icono("send")}<span>{T("Grupo")}</span></a>{idiomas}<a class="abre-ayuda" href="ayuda.html" title="{T("Ayuda")}">{icono("circle-help")}<span>{T("Ayuda")}</span></a>
+<button type="button" class="abre-buscar" title="{T("Buscar en la guía")}" aria-keyshortcuts="Control+K /">{icono("search")}<span>{T("Buscar")}</span></button>
 <button type="button" class="tema" aria-label="{T("Cambiar entre tema claro y oscuro")}" title="{T("Cambiar entre tema claro y oscuro")}">{icono("moon")}{icono("sun")}</button></div>
 </div><nav aria-label="{T("Secciones")}"><div class="ancho">{enl}</div></nav></header>
 <main id="contenido">
@@ -504,6 +508,8 @@ def marco(archivo, titulo, contenido, paso=0):
 </main>
 <footer><div class="ancho"><p>{T("Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.").replace("{autor}", '<a href="https://jjdeharo.github.io/">Juan José de Haro</a>')} © 2026, {T("contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. <a href="creditos.html">{T("Créditos y privacidad")}</a> · <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p>{sello()}</div></footer>
 <dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">{T("Ayuda")}</h2><button type="button" class="cerrar" aria-label="{T("Cerrar la ayuda")}">{icono("x")}</button></div><div class="fichas">{ay}</div></dialog>
+<dialog id="buscar" aria-label="{T("Buscar en la guía")}" data-indice="indice.js?v=" data-motor="../recursos/buscador.js?v={huella("recursos/buscador.js")}"><form class="cab" role="search">{icono("search")}<input type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-label="{T("Buscar en la guía")}" placeholder="{T("¿Qué se necesita?")}"><button type="button" class="cerrar" aria-label="{T("Cerrar el buscador")}">{icono("x")}</button></form>
+<div class="hallazgos"><div class="sugerencias"><p>{T("Por ejemplo:")}</p>{"".join(f'<button type="button">{T(x)}</button>' for x in SUGERENCIAS)}</div><p class="parecido" hidden>{T("No hay nada exacto. Lo más parecido:")}</p><p class="nada" hidden>{T("No se ha encontrado nada. Se puede probar con otras palabras o preguntar en el grupo:")} <a target="_blank" rel="noopener" href="{GRUPO}">Vibe Coding Educativo</a></p><ol></ol></div><p class="oculto cuantos" role="status" data-uno="{T("1 resultado")}" data-varios="{T("{n} resultados")}"></p></dialog>
 <dialog id="visor" aria-label="{T("Imagen ampliada")}"><button type="button" class="cerrar" aria-label="{T("Cerrar la imagen")}">{icono("x")}</button><img alt=""></dialog>
 </body>
 </html>
@@ -513,6 +519,48 @@ def marco(archivo, titulo, contenido, paso=0):
 
 
 DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos", "creditos": "evaluar"}
+
+
+APARTADO = re.compile("|".join((
+    r'<h2(?: id="?([\w-]+)"?)?>(.*?)</h2>',
+    r'<li(?: id="?([\w-]+)"?)?>\s*(?:<div class="con-capturas"><div>)?\s*<h3[^>]*>(.*?)</h3>',
+    r'<details(?: id="?([\w-]+)"?)?(?: style="[^"]*")?><summary>(.*?)</summary>',
+    r'<h3(?: id="?([\w-]+)"?)?>(.*?)</h3>',
+    r'<tr id="?([\w-]+)"?><td data-t=""><a [^>]*>(.*?)</a>')), re.S)
+DIRECCIONES, INDICE = {}, []
+
+
+def limpio(h):
+    """El texto de un trozo de página, sin botones ni dibujos."""
+    h = re.sub(r"<(button|svg|script|label|legend)\b.*?</\1>", " ", h, flags=re.S)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
+
+
+def con_direccion(a, h):
+    """Cada apartado, paso y plegado tiene su dirección, la misma en los cinco idiomas: la que sale de su título en castellano."""
+    puestas, n = set(re.findall(r'\bid="?([\w-]+)', h)), -1
+    def pon(m):
+        nonlocal n
+        n += 1
+        if any(m[i] for i in (1, 3, 5, 7, 9)): return m[0]
+        k = DIRECCIONES.get((a, n)) if IDIOMA != "es" else None
+        if not k or k in puestas:
+            t = unicodedata.normalize("NFD", limpio(m[2] or m[4] or m[6] or m[8]).lower()); t = re.sub(r"[^a-z0-9]+", "-", re.sub(r"[\u0300-\u036f]", "", t)).strip("-")[:48].strip("-")
+            k = t if t not in puestas else f"{t}-{n}"
+        puestas.add(k)
+        if IDIOMA == "es": DIRECCIONES[(a, n)] = k
+        return re.sub(r"^<(h2|li|details|h3)", rf'<\1 id="{k}"', m[0], count=1)
+    return APARTADO.sub(pon, h)
+
+
+def indexar(archivo, titulo, entrada, h):
+    """Lo que encuentra el buscador: un elemento por apartado, con su página, su título y su texto."""
+    ms = list(APARTADO.finditer(h)); INDICE.append({"p": archivo, "a": "", "n": titulo, "t": limpio(pandoc(entrada) + (h[:ms[0].start()] if ms else h)), "g": titulo})
+    for m, sig in zip(ms, [x.start() for x in ms[1:]] + [len(h)]):
+        t, n = h[m.end():sig], m[2] or m[4] or m[6] or m[8] or m[10]; idea = re.search(r"<b>(.*?)</b><small>(.*?)</small>", n)
+        if idea: n, t = idea[1], idea[2].replace("<br>", " · ") + ". " + t
+        if not limpio(t) or any(x["n"] == limpio(n) and x["t"] == limpio(t) for x in INDICE): continue      # rótulos sin texto y lo que se repite en varias páginas
+        INDICE.append({"p": archivo, "a": m[1] or m[3] or m[5] or m[7] or m[9], "n": limpio(n), "t": limpio(t), "g": titulo})
 
 
 def portada():
@@ -532,10 +580,11 @@ def pagina(a):
     PAGINA = a
     cab, _, md = (RAIZ / f"contenido/{IDIOMA}/{a}.md").read_text(encoding="utf-8").partition("\n\n")
     d = dict(l.split(": ", 1) for l in cab.splitlines())
-    n = int(d["paso"])
+    n, texto = int(d["paso"]), con_direccion(a, cuerpo(md))
     num = f'<p class="num">{T("Paso")} {n}</p>' if n else ""
     marco(a + ".html", d["titulo"], f'<div class="franja"><div class="ancho"><div>{num}<h1>{e(d["titulo"])}</h1><p class="entrada">{pandoc(d["entrada"])[3:-4]}</p></div>{dibujo(DIBUJOS.get(a, a))}</div></div>'
-          f'<article class="ancho">{cuerpo(md)}</article>', n)
+          f'<article class="ancho">{texto}</article>', n)
+    indexar(a + ".html", d["titulo"], d["entrada"], texto)
 
 
 PAGINAS = ("paso-1", "paso-2", "paso-3", "paso-4", "paso-5", "agentes-memoria", "agentes-equipo", "agentes-cuidados", "publicar", "github", "ideas", "sistemas", "evaluar", "buenas-practicas", "si-algo-falla", "creditos")
@@ -547,10 +596,20 @@ def main():
     for IDIOMA in LISTOS:
         TEXTOS = {} if IDIOMA == "es" else json.loads((RAIZ / f"textos/{IDIOMA}.json").read_text(encoding="utf-8"))
         portada()
+        INDICE.clear()
         for a in PAGINAS: pagina(a)
+        for k, t, x in fichas(): INDICE.append({"p": "ayuda.html", "a": k, "n": t, "t": limpio(x), "g": T("Ayuda")})
+        d = json.loads((RAIZ / "datos/busqueda.json").read_text(encoding="utf-8")); hay = {f'{x["p"][:-5]}#{x["a"]}' for x in INDICE}
+        if set(d["preguntas"]) - hay: raise SystemExit("datos/busqueda.json habla de apartados que no existen: " + ", ".join(sorted(set(d["preguntas"]) - hay)))
+        for x in INDICE:
+            b = d["preguntas"].get(f'{x["p"][:-5]}#{x["a"]}', {}); b = b.get(IDIOMA) or b.get("es", "")
+            if b: x["b"] = b
+        texto = ("window.INDICE=" + json.dumps(INDICE, ensure_ascii=False, separators=(",", ":")) + ";\nwindow.IGUALES=" + json.dumps(d["iguales"], ensure_ascii=False) + ";\n")
+        (RAIZ / IDIOMA / "indice.js").write_text(texto, encoding="utf-8"); indice = hashlib.sha256(texto.encode()).hexdigest()[:8]
         marco("ayuda.html", T("Ayuda"), f'<div class="franja"><div class="ancho"><div><h1>{T("Ayuda")}</h1></div>{dibujo("ayuda")}</div></div><article class="ancho">'
               + "".join(f'<section id="{k}"><h2>{e(t)}</h2>{c}</section>' for k, t, c in fichas()) + "</article>")
         novedades()
+        for f in (RAIZ / IDIOMA).glob("*.html"): f.write_text(f.read_text(encoding="utf-8").replace('"indice.js?v="', f'"indice.js?v={indice}"'), encoding="utf-8")      # así el navegador no guarda uno viejo
     (RAIZ / "textos").mkdir(exist_ok=True)
     (RAIZ / "textos/fuente.json").write_text(json.dumps(list(USADOS), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (RAIZ / "index.html").write_text(f'<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>{NOMBRE}</title><meta name="description" content="{LEMA}."><meta property="og:type" content="website"><meta property="og:title" content="{NOMBRE}"><meta property="og:description" content="{LEMA}."><meta property="og:url" content="{WEB}"><meta property="og:image" content="{WEB}recursos/redes/es.jpg?v={huella("recursos/redes/es.jpg")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script>var l={json.dumps(LISTOS)},n=(navigator.languages||[navigator.language]).map(function(x){{return x.slice(0,2)}}).find(function(x){{return l.includes(x)}});location.replace((n||"en")+"/")</script><noscript><meta http-equiv="refresh" content="0; url=es/"></noscript><a href="es/">{NOMBRE}</a></html>\n', encoding="utf-8")

@@ -25,7 +25,7 @@ Las capturas de pantalla muestran programas y webs de Anthropic, GitHub, Google,
 
 ## Privacidad {#privacidad}
 
-- **No se piden ni se recogen datos.** No hay registro, cookies ni contadores de visitas. Las aplicaciones de ejemplo tampoco piden datos personales ni guardan lo que se escribe en ellas.
+- **No se piden ni se recogen datos.** No hay registro, cookies ni contadores de visitas. Las aplicaciones de ejemplo tampoco piden datos personales ni guardan lo que se escribe en ellas. Lo que se escribe en el buscador no sale del navegador ni se guarda.
 - **Solo se recuerda el tema claro u oscuro**, si se cambia con el botón. Se guarda en el propio navegador y se borra al cerrar la pestaña.
 - **No se carga nada de otras webs.** La letra, los iconos y las imágenes están en la propia guía. Los enlaces llevan a otras páginas, que tienen sus condiciones.
 - **La guía está publicada en GitHub Pages**, que recibe la dirección IP de cada visita y [la guarda por seguridad](https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages).

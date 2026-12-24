@@ -25,7 +25,7 @@ Les captures de pantalla mostren programes i webs d'Anthropic, GitHub, Google, N
 
 ## Privacitat {#privacidad}
 
-- **No es demanen ni es recullen dades.** No hi ha registre, galetes ni comptadors de visites. Les aplicacions d'exemple tampoc no demanen dades personals ni desen el que s'hi escriu.
+- **No es demanen ni es recullen dades.** No hi ha registre, galetes ni comptadors de visites. Les aplicacions d'exemple tampoc no demanen dades personals ni desen el que s'hi escriu. El que s'escriu al cercador no surt del navegador ni es desa.
 - **Només es recorda el tema clar o fosc**, si es canvia amb el botó. Es desa al mateix navegador i s'esborra en tancar la pestanya.
 - **No es carrega res d'altres webs.** La lletra, les icones i les imatges són a la mateixa guia. Els enllaços porten a altres pàgines, que tenen les seves condicions.
 - **La guia està publicada a GitHub Pages**, que rep l'adreça IP de cada visita i [la desa per seguretat](https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages).

@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.4",
+   "fecha": "2026-12-24",
+   "cambios": [
+    {
+     "pagina": "index.html",
+     "es": "La guía tiene buscador, con una lupa en la cabecera de todas las páginas. Se puede preguntar con palabras corrientes y lleva al apartado exacto.",
+     "ca": "La guia té cercador, amb una lupa a la capçalera de totes les pàgines. S'hi pot preguntar amb paraules corrents i porta a l'apartat exacte.",
+     "gl": "A guía ten buscador, cunha lupa na cabeceira de todas as páxinas. Pódese preguntar con palabras correntes e leva ao apartado exacto.",
+     "eu": "Gidak bilatzailea du, lupa batekin orri guztien goiburuan. Hitz arruntekin galde daiteke, eta atal zehatzera eramaten du.",
+     "en": "The guide now has a search box, with a magnifying glass at the top of every page. Questions can be asked in everyday words, and it leads to the exact section."
+    }
+   ]
+  },
+  {
    "version": "1.3.1",
    "fecha": "2026-12-24",
    "cambios": [

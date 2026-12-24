@@ -25,7 +25,7 @@ Pantaila-argazkiek Anthropic, GitHub, Google, Netlify eta OpenAI enpresen progra
 
 ## Pribatutasuna {#privacidad}
 
-- **Ez da daturik eskatzen, ezta biltzen ere.** Ez dago erregistrorik, cookierik, ezta bisita-kontagailurik ere. Adibideko aplikazioek ere ez dute datu pertsonalik eskatzen, eta ez dute gordetzen haietan idazten dena.
+- **Ez da daturik eskatzen, ezta biltzen ere.** Ez dago erregistrorik, cookierik, ezta bisita-kontagailurik ere. Adibideko aplikazioek ere ez dute datu pertsonalik eskatzen, eta ez dute gordetzen haietan idazten dena. Bilatzailean idazten dena ez da nabigatzailetik ateratzen, eta ez da gordetzen.
 - **Gai argia edo iluna bakarrik gogoratzen da**, botoiarekin aldatzen bada. Nabigatzailean bertan gordetzen da, eta fitxa ixtean ezabatzen da.
 - **Ez da ezer kargatzen beste webgune batzuetatik.** Letra, ikonoak eta irudiak gidan bertan daude. Estekek beste orri batzuetara eramaten dute, eta horiek beren baldintzak dituzte.
 - **Gida GitHub Pages zerbitzuan argitaratuta dago.** Zerbitzu horrek bisita bakoitzaren IP helbidea jasotzen du, eta [segurtasunagatik gordetzen du](https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages).

@@ -235,5 +235,19 @@
  "Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.": "Creada e coordinada por {autor}. A IA escríbea e actualízaa de forma automática.",
  "contenidos bajo": "contidos baixo",
  "Actualización automática de la IA": "Actualización automática da IA",
- "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona.": "Que cambiou na guía, do máis recente ao máis antigo. As actualizacións automáticas escríbeas e publícaas a IA, sen que antes as revise unha persoa."
+ "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona.": "Que cambiou na guía, do máis recente ao máis antigo. As actualizacións automáticas escríbeas e publícaas a IA, sen que antes as revise unha persoa.",
+ "Buscar": "Buscar",
+ "Buscar en la guía": "Buscar na guía",
+ "¿Qué se necesita?": "Que se necesita?",
+ "Cerrar el buscador": "Pechar o buscador",
+ "Por ejemplo:": "Por exemplo:",
+ "No hay nada exacto. Lo más parecido:": "Non hai nada exacto. O máis parecido:",
+ "No se ha encontrado nada. Se puede probar con otras palabras o preguntar en el grupo:": "Non se atopou nada. Pódese probar con outras palabras ou preguntar no grupo:",
+ "1 resultado": "1 resultado",
+ "{n} resultados": "{n} resultados",
+ "la página sale en blanco": "a páxina sae en branco",
+ "enviar la aplicación a mis alumnos": "enviar a aplicación ao meu alumnado",
+ "qué puedo usar gratis": "que podo usar de balde",
+ "volver atrás": "volver atrás",
+ "datos del alumnado": "datos do alumnado"
 }

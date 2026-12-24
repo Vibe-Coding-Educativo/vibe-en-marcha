@@ -235,5 +235,19 @@
  "Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.": "Creada i coordinada per {autor}. La IA l'escriu i l'actualitza de manera automàtica.",
  "contenidos bajo": "continguts sota",
  "Actualización automática de la IA": "Actualització automàtica de la IA",
- "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona.": "Què ha canviat a la guia, del més recent al més antic. Les actualitzacions automàtiques les escriu i les publica la IA, sense que abans les revisi una persona."
+ "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona.": "Què ha canviat a la guia, del més recent al més antic. Les actualitzacions automàtiques les escriu i les publica la IA, sense que abans les revisi una persona.",
+ "Buscar": "Cercar",
+ "Buscar en la guía": "Cercar a la guia",
+ "¿Qué se necesita?": "Què cal?",
+ "Cerrar el buscador": "Tancar el cercador",
+ "Por ejemplo:": "Per exemple:",
+ "No hay nada exacto. Lo más parecido:": "No hi ha res d’exacte. El més semblant:",
+ "No se ha encontrado nada. Se puede probar con otras palabras o preguntar en el grupo:": "No s’ha trobat res. Es pot provar amb altres paraules o preguntar al grup:",
+ "1 resultado": "1 resultat",
+ "{n} resultados": "{n} resultats",
+ "la página sale en blanco": "la pàgina surt en blanc",
+ "enviar la aplicación a mis alumnos": "enviar l’aplicació als meus alumnes",
+ "qué puedo usar gratis": "què puc fer servir gratis",
+ "volver atrás": "tornar enrere",
+ "datos del alumnado": "dades de l’alumnat"
 }

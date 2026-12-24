@@ -43,6 +43,50 @@
       $$('.selectores input').forEach(i => i.onchange = pinta); pinta();
     }
 
+    // El buscador (ADR 11): el índice y el motor se piden la primera vez que se abre
+    const cuadro = $('#buscar'), campo = $('input', cuadro), abreBuscar = $('.abre-buscar'); let busca, pide;
+    const carga = () => pide ||= Promise.all([cuadro.dataset.indice, cuadro.dataset.motor].map(u => new Promise((si, no) => { const s = document.createElement('script'); s.src = u; s.onload = si; s.onerror = no; document.head.append(s); })))
+      .then(() => { busca = BUSCADOR.crear(window.INDICE, window.IGUALES, raiz.lang); }).catch(() => { pide = null; });
+    const senala = (t, si, base = 0) => { const f = document.createDocumentFragment(); let i = 0; si.forEach(p => { f.append(t.slice(i, p.i - base)); const m = document.createElement('mark'); m.textContent = t.slice(p.i - base, p.f - base); f.append(m); i = p.f - base; }); f.append(t.slice(i)); return f; };
+    const pon = async () => {
+      const q = campo.value; await carga(); if (!busca || q !== campo.value) return;
+      const hay = q.trim().length > 1, r = hay ? busca(q) : { hay: [], exacto: true }, ol = $('ol', cuadro), n = r.hay.length;
+      ol.replaceChildren(...r.hay.map(x => {
+        const li = document.createElement('li'), a = document.createElement('a'), b = document.createElement('b'), g = document.createElement('small'), s = document.createElement('span'), x1 = BUSCADOR.extracto(x.n, r.directas, 200), x2 = BUSCADOR.extracto(x.t, BUSCADOR.extracto(x.t, r.directas).si.length ? r.directas : r.marca);
+        const palabras = [...new Set([...$$('mark', senala(x2.trozo, x2.si, x2.base))].map(m => BUSCADOR.llano(m.textContent)))];
+        a.href = x.p + (x.a ? '#' + x.a : ''); a.dataset.palabras = palabras.join(','); b.append(senala(x1.trozo, x1.si, x1.base));
+        g.textContent = x.g === x.n ? '' : x.g; s.append(x2.antes ? '… ' : '', senala(x2.trozo, x2.si, x2.base), x2.despues ? '…' : '');
+        a.append(b, g, s); li.append(a); return li; }));
+      $('.sugerencias', cuadro).hidden = hay; $('.parecido', cuadro).hidden = !hay || !n || r.exacto; $('.nada', cuadro).hidden = !hay || n > 0; $('.hallazgos', cuadro).scrollTop = 0;
+      clearTimeout(pon.t); const c = $('.cuantos', cuadro); pon.t = setTimeout(() => c.textContent = !hay || !n ? '' : n === 1 ? c.dataset.uno : c.dataset.varios.replace('{n}', n), 500);
+    };
+    const buscar = () => { if ($('dialog[open]')) return; carga(); cuadro.showModal(); campo.focus(); campo.select(); pon(); };
+    abreBuscar.onclick = buscar; campo.oninput = pon;
+    $$('.sugerencias button', cuadro).forEach(b => b.onclick = () => { campo.value = b.textContent; campo.focus(); pon(); });
+    document.addEventListener('keydown', e => { const escribe = /^(input|textarea|select)$/i.test(e.target.tagName) || e.target.isContentEditable;
+      if ((e.key.toLowerCase() === 'k' && (e.ctrlKey || e.metaKey)) || (e.key === '/' && !escribe && !e.ctrlKey && !e.altKey && !e.metaKey)) { if (!$('dialog[open]')) { e.preventDefault(); buscar(); } } });
+    $('form', cuadro).onsubmit = e => { e.preventDefault(); $('ol a', cuadro)?.click(); };
+    cuadro.addEventListener('keydown', e => { if (e.key === 'Escape') { e.preventDefault(); cierra(cuadro); return; } if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return; const l = [campo, ...$$('ol a', cuadro)], i = l.indexOf(document.activeElement); if (i < 0) return; e.preventDefault(); l[Math.max(0, Math.min(l.length - 1, i + (e.key === 'ArrowDown' ? 1 : -1)))].focus(); });
+    // En la página, se abre lo plegado y se señalan las palabras. Van en la dirección solo hasta que se llega
+    const llega = (id, palabras) => {
+      $$('mark.hallado').forEach(m => m.replaceWith(...m.childNodes));
+      const d = id ? document.getElementById(id) : $('main'); if (!d) return;
+      for (let x = d; x; x = x.parentElement) if (x.tagName === 'DETAILS') x.open = true;
+      if (id) d.scrollIntoView({ block: 'start' });
+      const zona = d.tagName === 'H2' || d.tagName === 'H3' ? (() => { const v = [d]; for (let x = d.nextElementSibling; x && !/^H[12]$/.test(x.tagName); x = x.nextElementSibling) v.push(x); return v; })() : [d];
+      const llano = t => [...t.replace(/l·l/gi, 'll')].map(c => c.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()).join('');
+      const textos = []; zona.forEach(z => { const w = document.createTreeWalker(z, NodeFilter.SHOW_TEXT, n => n.parentElement.closest('button, svg, mark, select, .texto') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT); while (w.nextNode()) textos.push(w.currentNode); });
+      textos.forEach(n => { const si = [...n.data.matchAll(/[\p{L}\p{N}·]+/gu)].filter(m => palabras.includes(llano(m[0]))).map(m => ({ i: m.index, f: m.index + m[0].length })); if (si.length) { const f = senala(n.data, si); $$('mark', f).forEach(m => m.className = 'hallado'); n.replaceWith(f); } });
+    };
+    $('ol', cuadro).addEventListener('click', e => {
+      const a = e.target.closest('a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault();
+      const [p, id = ''] = a.getAttribute('href').split('#'), ficha = p === 'ayuda.html' && raiz.dataset.pagina !== 'ayuda' && $(`#ayuda details[data-ficha="${id}"]`);
+      if (ficha) { cuadro.close(); $$('#ayuda details').forEach(d => d.open = d === ficha); $('#ayuda').showModal(); ficha.scrollIntoView({ block: 'nearest' }); $('summary', ficha).focus(); }
+      else if (p === raiz.dataset.pagina + '.html') { cuadro.close(); history.pushState(null, '', id ? '#' + id : p); llega(id, a.dataset.palabras.split(',')); if (!id) scrollTo(0, 0); }
+      else location.href = p + '#' + id + '~' + encodeURIComponent(a.dataset.palabras);
+    });
+    if (location.hash.includes('~')) { const [id, w] = location.hash.slice(1).split('~'); history.replaceState(null, '', id ? '#' + id : location.pathname); setTimeout(() => llega(id, decodeURIComponent(w).split(',').filter(Boolean))); }
+
     // Un enlace a un apartado plegado también lo abre
     const abre = () => { const d = location.hash && document.getElementById(location.hash.slice(1)); if (d?.tagName === 'DETAILS') { d.open = true; d.scrollIntoView({ block: 'nearest' }); } };
     addEventListener('hashchange', abre); abre();
