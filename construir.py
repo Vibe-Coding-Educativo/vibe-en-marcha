@@ -341,10 +341,10 @@ def grupo(breve=False):
     """La comunidad, al pie de todas las páginas: con dudas o con una aplicación hecha, se sigue allí. En la portada, en una línea."""
     f = "recursos/vibe-coding-educativo.webp"
     if breve:
-        return (f'<section class="grupo breve"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><p>{T("Dudas, aplicaciones y novedades, en el grupo de Telegram Vibe Coding Educativo.")}</p>'
+        return (f'<section class="grupo breve"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><p>{T("Las dudas se consultan en el grupo de Telegram Vibe Coding Educativo.")}</p>'
                 f'<a class="boton telegram" target="_blank" rel="noopener" href="{GRUPO}">{icono("send")}{T("Entrar en el grupo")}</a></div></section>')
-    return (f'<section class="grupo"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><div><h2>{T("El grupo de Telegram")}</h2>'
-            f'<p>{T("Vibe Coding Educativo reúne a docentes que crean aplicaciones con IA. En su grupo de Telegram se resuelven dudas, se enseñan aplicaciones y se comentan las novedades. Está abierto a cualquier docente, también sin experiencia.")}</p>'
+    return (f'<section class="grupo"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><div><h2>{T("Dudas y consultas")}</h2>'
+            f'<p>{T("Las dudas sobre esta guía o sobre una aplicación se consultan en el grupo de Telegram Vibe Coding Educativo. También se enseñan aplicaciones y se comentan las novedades. Está abierto a cualquier docente, también sin experiencia.")}</p>'
             f'<p class="botones"><a class="boton telegram" target="_blank" rel="noopener" href="{GRUPO}">{icono("send")}{T("Entrar en el grupo")}</a>'
             f'<a class="boton claro" target="_blank" rel="noopener" href="https://vibe-coding-educativo.github.io/">{T("Ver la web de la comunidad")}</a></p></div></div></section>')
 

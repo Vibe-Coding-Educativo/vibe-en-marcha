@@ -1,5 +1,20 @@
 {
  "version": "1.0",
  "fecha": "2026-12-23",
- "novedades": []
+ "novedades": [
+  {
+   "version": "1.1",
+   "fecha": "2026-12-24",
+   "cambios": [
+    {
+     "pagina": "index.html",
+     "es": "Todas las páginas indican que las dudas se consultan en el grupo de Telegram Vibe Coding Educativo.",
+     "ca": "Totes les pàgines indiquen que els dubtes es consulten al grup de Telegram Vibe Coding Educativo.",
+     "gl": "Todas as páxinas indican que as dúbidas se consultan no grupo de Telegram Vibe Coding Educativo.",
+     "eu": "Orri guztietan adierazten da zalantzak Vibe Coding Educativo Telegram taldean galdetzen direla.",
+     "en": "Every page now says that questions can be asked in the Vibe Coding Educativo Telegram group."
+    }
+   ]
+  }
+ ]
 }
