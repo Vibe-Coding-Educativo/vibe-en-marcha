@@ -4,7 +4,9 @@ entrada: Quién ha hecho la guía, qué materiales de otras personas utiliza y q
 
 ## Autoría y licencia
 
-La guía es de [Juan José de Haro](https://jjdeharo.github.io/), para la comunidad [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/). Se ha creado con ayuda de IA.
+La guía es de [Juan José de Haro](https://jjdeharo.github.io/), para la comunidad [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/). La ha creado y la coordina él, y responde de ella.
+
+**La IA la escribe y la actualiza de forma automática.** Varios agentes de Claude, de Anthropic, buscan cada semana novedades y partes anticuadas, las comprueban en su fuente, corrigen la guía y la publican, sin que antes lo revise una persona. Cada cambio queda apuntado en [Novedades](novedades.html). Si algo está mal, se agradece un aviso en el [grupo de Telegram](https://t.me/vceduca).
 
 - **Textos, dibujos e infografías**: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
 - **Código y aplicaciones de ejemplo**: [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html).

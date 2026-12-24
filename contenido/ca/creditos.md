@@ -4,7 +4,9 @@ entrada: Qui ha fet la guia, quins materials d'altres persones utilitza i què p
 
 ## Autoria i llicència
 
-La guia és de [Juan José de Haro](https://jjdeharo.github.io/), per a la comunitat [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/). S'ha creat amb ajuda d'IA.
+La guia és de [Juan José de Haro](https://jjdeharo.github.io/), per a la comunitat [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/). L'ha creada i la coordina ell, i en respon.
+
+**La IA l'escriu i l'actualitza de manera automàtica.** Diversos agents de Claude, d'Anthropic, busquen cada setmana novetats i parts antiquades, les comproven a la font, corregeixen la guia i la publiquen, sense que abans ho revisi una persona. Cada canvi queda apuntat a [Novetats](novedades.html). Si hi ha res malament, s'agraeix un avís al [grup de Telegram](https://t.me/vceduca).
 
 - **Textos, dibuixos i infografies**: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca).
 - **Codi i aplicacions d'exemple**: [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html).

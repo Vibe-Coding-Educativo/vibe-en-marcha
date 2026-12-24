@@ -4,7 +4,9 @@ entrada: Nork egin duen gida, beste pertsona batzuen zer material erabiltzen dit
 
 ## Egiletza eta lizentzia
 
-Gida [Juan José de Harorena](https://jjdeharo.github.io/) da, [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) komunitaterako. AAren laguntzaz sortu da.
+Gida [Juan José de Harorena](https://jjdeharo.github.io/) da, [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) komunitaterako. Berak sortu du, berak koordinatzen du, eta bera da erantzulea.
+
+**AAk idazten eta eguneratzen du, automatikoki.** Anthropic enpresaren Claude-ren hainbat agentek astero bilatzen dituzte berrikuntzak eta zaharkitutako zatiak, iturrian egiaztatzen dituzte, gida zuzentzen dute eta argitaratzen dute, aldez aurretik pertsona batek berrikusi gabe. Aldaketa bakoitza [Berritasunak](novedades.html) orrian jasotzen da. Zerbait gaizki badago, eskertzen da [Telegram taldean](https://t.me/vceduca) jakinaraztea.
 
 - **Testuak, marrazkiak eta infografiak**: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.eu).
 - **Kodea eta adibideko aplikazioak**: [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html).

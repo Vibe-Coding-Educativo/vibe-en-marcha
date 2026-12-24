@@ -17,8 +17,6 @@
  "Secciones": "Sections",
  "Ayuda": "Help",
  "Cambiar entre tema claro y oscuro": "Switch between light and dark themes",
- "Contenidos bajo": "Content under",
- "Creado con ayuda de IA.": "Created with the help of AI.",
  "Cerrar la ayuda": "Close help",
  "Imagen ampliada": "Enlarged image",
  "Cerrar la imagen": "Close image",
@@ -142,7 +140,6 @@
  "Buscar fallos": "Looking for bugs",
  "Versión {v}": "Version {v}",
  "Novedades": "What’s new",
- "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo.": "What has changed in the guide, from newest to oldest.",
  "Páginas de este paso": "Pages in this step",
  "Formar un equipo": "Build a team",
  "Mantenerlos en marcha": "Keep agents running",
@@ -234,5 +231,9 @@
  "¿Alguna duda? En el grupo de Telegram Vibe Coding Educativo se puede preguntar y compartir aplicaciones.": "Any questions? The Vibe Coding Educativo Telegram group is a place to ask and to share apps. Most conversations are in Spanish.",
  "Una guía viva:": "A living guide:",
  "se actualiza a sí misma con agentes de IA para estar siempre al día.": "it updates itself with AI agents to stay up to date.",
- "Créditos y privacidad": "Credits and privacy"
+ "Créditos y privacidad": "Credits and privacy",
+ "Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.": "Created and coordinated by {autor}. AI writes it and updates it automatically.",
+ "contenidos bajo": "content licensed under",
+ "Actualización automática de la IA": "Automatic update by AI",
+ "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona.": "What has changed in the guide, from newest to oldest. Automatic updates are written and published by AI, without prior human review."
 }

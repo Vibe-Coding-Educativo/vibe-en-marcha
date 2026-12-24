@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.3.1",
+   "fecha": "2026-12-24",
+   "cambios": [
+    {
+     "pagina": "creditos.html",
+     "es": "Todas las páginas indican que la IA escribe y actualiza la guía de forma automática, y los créditos explican cómo.",
+     "ca": "Totes les pàgines indiquen que la IA escriu i actualitza la guia de manera automàtica, i els crèdits expliquen com.",
+     "gl": "Todas as páxinas indican que a IA escribe e actualiza a guía de forma automática, e os créditos explican como.",
+     "eu": "Orri guztiek adierazten dute AAk gida automatikoki idazten eta eguneratzen duela, eta kredituek nola azaltzen dute.",
+     "en": "Every page now says that AI writes and updates the guide automatically, and the credits explain how."
+    }
+   ]
+  },
+  {
    "version": "1.3",
    "fecha": "2026-12-24",
    "cambios": [

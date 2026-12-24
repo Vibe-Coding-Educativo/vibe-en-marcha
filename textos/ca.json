@@ -17,8 +17,6 @@
  "Secciones": "Seccions",
  "Ayuda": "Ajuda",
  "Cambiar entre tema claro y oscuro": "Canviar entre tema clar i fosc",
- "Contenidos bajo": "Continguts sota",
- "Creado con ayuda de IA.": "Creat amb ajuda d'IA.",
  "Cerrar la ayuda": "Tancar l'ajuda",
  "Imagen ampliada": "Imatge ampliada",
  "Cerrar la imagen": "Tancar la imatge",
@@ -142,7 +140,6 @@
  "Buscar fallos": "Buscar errors",
  "Versión {v}": "Versió {v}",
  "Novedades": "Novetats",
- "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo.": "Què ha canviat a la guia, del més recent al més antic.",
  "Páginas de este paso": "Pàgines d'aquest pas",
  "Formar un equipo": "Formar un equip",
  "Mantenerlos en marcha": "Mantenir-los en marxa",
@@ -234,5 +231,9 @@
  "¿Alguna duda? En el grupo de Telegram Vibe Coding Educativo se puede preguntar y compartir aplicaciones.": "Algun dubte? Al grup de Telegram Vibe Coding Educativo es pot preguntar i compartir aplicacions. S'hi parla sobretot en castellà.",
  "Una guía viva:": "Una guia viva:",
  "se actualiza a sí misma con agentes de IA para estar siempre al día.": "s'actualitza a si mateixa amb agents d'IA per estar sempre al dia.",
- "Créditos y privacidad": "Crèdits i privacitat"
+ "Créditos y privacidad": "Crèdits i privacitat",
+ "Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.": "Creada i coordinada per {autor}. La IA l'escriu i l'actualitza de manera automàtica.",
+ "contenidos bajo": "continguts sota",
+ "Actualización automática de la IA": "Actualització automàtica de la IA",
+ "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona.": "Què ha canviat a la guia, del més recent al més antic. Les actualitzacions automàtiques les escriu i les publica la IA, sense que abans les revisi una persona."
 }

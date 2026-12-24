@@ -17,8 +17,6 @@
  "Secciones": "Atalak",
  "Ayuda": "Laguntza",
  "Cambiar entre tema claro y oscuro": "Aldatu modu argiaren eta ilunaren artean",
- "Contenidos bajo": "Edukien lizentzia:",
- "Creado con ayuda de IA.": "AAren laguntzarekin sortua.",
  "Cerrar la ayuda": "Itxi laguntza",
  "Imagen ampliada": "Irudi handitua",
  "Cerrar la imagen": "Itxi irudia",
@@ -142,7 +140,6 @@
  "Buscar fallos": "Akatsak bilatu",
  "Versión {v}": "{v} bertsioa",
  "Novedades": "Berritasunak",
- "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo.": "Zer aldatu den gidan, berrienetik zaharrenera.",
  "Páginas de este paso": "Urrats honetako orriak",
  "Formar un equipo": "Talde bat osatzea",
  "Mantenerlos en marcha": "Martxan mantentzea",
@@ -234,5 +231,9 @@
  "¿Alguna duda? En el grupo de Telegram Vibe Coding Educativo se puede preguntar y compartir aplicaciones.": "Zalantzaren bat? Vibe Coding Educativo Telegram taldean galdetu eta aplikazioak parteka daitezke. Batez ere gaztelaniaz hitz egiten da.",
  "Una guía viva:": "Gida bizia:",
  "se actualiza a sí misma con agentes de IA para estar siempre al día.": "AA agenteen bidez bere burua eguneratzen du, beti egunean egoteko.",
- "Créditos y privacidad": "Kredituak eta pribatutasuna"
+ "Créditos y privacidad": "Kredituak eta pribatutasuna",
+ "Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.": "Sortzailea eta koordinatzailea: {autor}. AAk idazten eta eguneratzen du, automatikoki.",
+ "contenidos bajo": "edukien lizentzia:",
+ "Actualización automática de la IA": "AAren eguneratze automatikoa",
+ "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona.": "Zer aldatu den gidan, berrienetik zaharrenera. Eguneratze automatikoak AAk idatzi eta argitaratzen ditu, aldez aurretik pertsona batek berrikusi gabe."
 }

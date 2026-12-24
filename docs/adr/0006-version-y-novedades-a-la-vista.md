@@ -10,8 +10,8 @@ La guía se pone al día cada semana. Juanjo pidió llevar el control de version
 
 - `datos/novedades.json` guarda la versión de partida (1.0) y cada versión posterior con su fecha y sus cambios, en los cinco idiomas y con la página en la que se ven.
 - La versión sale en la cabecera y en el pie de todas las páginas. Cuando hay novedades, enlaza con `novedades.html`, que se genera solo entonces.
-- Cada publicación con cambios que nota quien lee la guía suma uno al segundo número. El primero cambia si se reorganiza la guía. Comprobar los datos sin cambiarlos, o cambiar una cita, no hace versión.
-- En las revisiones automáticas, un agente redacta las novedades, otro las comprueba y el programa calcula la versión y la escribe.
+- Las cifras dicen cuánto ha cambiado (desde el 24-12-2026): la primera, la metodología; la segunda, el contenido puesto al día (enlaces, capturas, datos, instrucciones, herramientas); la tercera, el aspecto, la redacción y similares. Al subir una, las de su derecha vuelven a cero. Las versiones anteriores a la 1.3.1 se quedan como estaban. Comprobar los datos sin cambiarlos, o cambiar una cita, no hace versión.
+- En las revisiones automáticas, un agente redacta las novedades, otro las comprueba y el programa calcula la versión y la escribe. Esas versiones llevan `"ia": true` y salen como «Actualización automática de la IA».
 
 ## Alternativas descartadas
 

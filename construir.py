@@ -418,14 +418,14 @@ def sello():
 
 def novedades():
     """La página aparece con el primer cambio; antes no hay nada que contar."""
-    tit, ent = T("Novedades"), T("Qué ha cambiado en la guía, de lo más reciente a lo más antiguo.")
+    tit, ent = T("Novedades"), T("Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona.")
     hay, f = version()[2], RAIZ / IDIOMA / "novedades.html"
     if not hay: f.unlink(missing_ok=True); return
     def titulo(u):
         if u == "index.html": return NOMBRE
         if u in ("ayuda.html",): return T("Ayuda")
         return re.search(r"^titulo: (.+)$", (RAIZ / f"contenido/{IDIOMA}/{u[:-5]}.md").read_text(encoding="utf-8"), re.M).group(1)
-    lista = "".join(f'<section><h2>{T("Versión {v}").replace("{v}", n["version"])} <small>{fecha(n["fecha"])}</small></h2><ul>'
+    lista = "".join(f'<section><h2>{T("Versión {v}").replace("{v}", n["version"])} <small>{fecha(n["fecha"])}{" · " + T("Actualización automática de la IA") if n.get("ia") else ""}</small></h2><ul>'
                     + "".join(f'<li>{e(c[IDIOMA])} <a href="{c["pagina"]}">{e(titulo(c["pagina"]))}</a></li>' for c in n["cambios"]) + "</ul></section>" for n in hay)
     marco("novedades.html", tit, f'<div class="franja"><div class="ancho"><div><h1>{tit}</h1><p class="entrada">{ent}</p></div>{dibujo("buenas")}</div></div><article class="ancho novedades">{lista}</article>')
 
@@ -484,7 +484,7 @@ def marco(archivo, titulo, contenido, paso=0):
 {contenido}
 {grupo(archivo == "index.html")}
 </main>
-<footer><div class="ancho"><p>© 2026 <a href="https://jjdeharo.github.io/">Juan José de Haro</a>. {T("Contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. {T("Creado con ayuda de IA.")} <a href="creditos.html">{T("Créditos y privacidad")}</a> · <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p>{sello()}</div></footer>
+<footer><div class="ancho"><p>{T("Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.").replace("{autor}", '<a href="https://jjdeharo.github.io/">Juan José de Haro</a>')} © 2026, {T("contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. <a href="creditos.html">{T("Créditos y privacidad")}</a> · <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p>{sello()}</div></footer>
 <dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">{T("Ayuda")}</h2><button type="button" class="cerrar" aria-label="{T("Cerrar la ayuda")}">{icono("x")}</button></div><div class="fichas">{ay}</div></dialog>
 <dialog id="visor" aria-label="{T("Imagen ampliada")}"><button type="button" class="cerrar" aria-label="{T("Cerrar la imagen")}">{icono("x")}</button><img alt=""></dialog>
 </body>

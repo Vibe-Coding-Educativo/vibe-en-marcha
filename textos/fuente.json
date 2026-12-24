@@ -46,8 +46,8 @@
  "Secciones",
  "¿Alguna duda? En el grupo de Telegram Vibe Coding Educativo se puede preguntar y compartir aplicaciones.",
  "Entrar en el grupo",
- "Contenidos bajo",
- "Creado con ayuda de IA.",
+ "Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.",
+ "contenidos bajo",
  "Créditos y privacidad",
  "Cerrar la ayuda",
  "Imagen ampliada",
@@ -234,5 +234,5 @@
  "Guardar",
  "la versión que funciona",
  "Y otra vez desde el principio, hasta que sirva para la clase.",
- "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo."
+ "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona."
 ]

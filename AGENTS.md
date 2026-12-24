@@ -22,7 +22,8 @@
 - **Redacción**: impersonal, sin tutear; los prompts sí tutean a la IA. Se dice «prompt» y «paso» para las herramientas; «nivel», solo para el MIAE. Las siglas, desarrolladas la primera vez en cada página.
 - **Datos**: ninguna orden de instalación ni precio sin comprobarlo en la web oficial, y se cambia la fecha de `comprobado`. No se prometen minutos que no se hayan cronometrado.
 - **Capturas**: de pruebas reales, sin correos, nombres, cuentas ni proyectos. El pie dice qué programa es.
-- **Versión y novedades** (ADR 6): todo cambio que note quien lee la guía añade una versión al principio de `novedades`, en `datos/novedades.json`, con cada cambio en los cinco idiomas. La página de novedades empieza con el primer cambio posterior al 23-12-2026.
+- **Se actualiza sola** (ADR 10): los agentes del mantenimiento publican sin revisión previa, y la guía lo dice en el pie, en los créditos y en Novedades (`"ia": true`, que solo pone el programa).
+- **Versión y novedades** (ADR 6): la 1.ª cifra es para la metodología; la 2.ª, para el contenido puesto al día (enlaces, capturas, datos, instrucciones); la 3.ª, para el aspecto y la redacción. Todo cambio que note quien lee la guía añade una versión al principio de `novedades`, en `datos/novedades.json`, con cada cambio en los cinco idiomas. La página de novedades empieza con el primer cambio posterior al 23-12-2026.
 - **Antes de dar un cambio por bueno**: `probar-web es/<página>.html -t ambos -c` y mirar las capturas.
 
 ## Publicar
