@@ -7,7 +7,7 @@ entrada: For sharing an app that has already been tested. The right place depend
 ::: paso
 ### Upload the app
 
-- **If the school has a virtual classroom**, the simplest option is to [upload the file there](#moodle). No other account is needed and only authorised people have access.
+- **If the school has a virtual classroom**, the simplest option is to upload the file there, in [Moodle](#moodle) or [Classroom](#classroom). No other account is needed and only authorised people have access.
 - **If it does not**, [Netlify Drop](#netlify) gives a link when the folder is dragged in. Anyone with the link can open the app.
 - **For a quick trial**, [the chatbot’s link](paso-1.html#compartir) is enough, although it may require an account.
 :::
@@ -23,7 +23,7 @@ The link should be opened in a private browser window and on a mobile phone. The
 | What is needed | Where | Advantage | Limitation |
 |---|---|---|---|
 | **A trial with a group today** | The share link from the chatbot or app-building website | Instant | Depends on that platform, which may require an account to open it |
-| **Access for students at the school** | The virtual classroom, such as Moodle | Stays alongside the rest of the course | Visible only to people with access to the course |
+| **Access for students at the school** | The virtual classroom, such as Moodle or Classroom | Stays alongside the rest of the course | Visible only to people with access to the course |
 | **A lasting public website** | [GitHub Pages](github.html) | Free, and keeps every version | On a free account, the files are public |
 | **A public website without GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Dropping the folder generates a link | An account is needed: without one, the page asks for a temporary password |
 | **Sharing a ZIP or eXeLearning file** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Opens via a link, without needing a website | The file must be hosted somewhere public, such as cloud storage |
@@ -44,6 +44,27 @@ There are many others, such as [Codeberg Pages](https://codeberg.page), run by a
 If the app has several files, the ZIP is uploaded, unzipped there, and “index.html” is set as the main file.
 :::
 
+::: plegado Adding it to Google Classroom {#classroom}
+1. An assignment or material is created and, under “Attach”, “Upload” is chosen.
+2. The [HTML file](ayuda:html) is added and left on “Students can view file”.
+3. It is posted, opened and checked to make sure the activity appears.
+
+Since December 2026, [Drive shows the app running](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html) instead of its code. Everything has to be in a single file, which the AI can be asked for. Google announced this for the web browser, so it needs testing on a phone first. If it does not display properly, a link can be attached instead, such as the one from [Google Sites](#sites).
+:::
+
+::: plegado Adding it to Google Sites {#sites}
+1. The HTML file is uploaded to Google Drive and opened.
+2. Under “Open with”, “Google Sites” is chosen. This creates a site with the app inside.
+3. “Publish” is clicked, and the site is made visible to anyone or only to certain people.
+4. The link is copied. It also works in Classroom.
+
+{{captura:drive-sites.webp|An app open in Google Drive, with the “Abrir con” (Open with) menu expanded and “Google Sites” highlighted|Google Drive: the app already works when the file is opened, and “Open with” takes it to Google Sites.}}
+
+If the site already exists, [the app is embedded in one of its pages](https://support.google.com/sites/answer/90569?hl=en): “Insert”, then “Embed”, then “Embed code”, where the full code is pasted.
+
+When it is opened again, the app may have forgotten what it saved. If that needs to be kept, the AI can be asked for a download button.
+:::
+
 ::: plegado Publishing it with Netlify Drop {#netlify}
 1. [Netlify Drop](https://app.netlify.com/drop) is opened with an account. Without one, the page is protected by a temporary password.
 2. The app folder is dragged into the frame. The main file must be called “index.html”.
@@ -58,6 +79,7 @@ A published app is in the hands of the company or institution that runs the site
 
 - **Share link from the chatbot or app-building website.** This offers the least control: the company decides how long it works and who can open it. If it requires an account, it also knows who is using it. If the app uses AI, the company also receives whatever is typed into it.
 - **Virtual classroom.** This offers the most control, provided it is run by the school or the education authority: the data stays there and only authorised people have access.
+- **Classroom and Google Sites.** The files stay with Google. It is best to use the school account and not to ask for student data.
 - **GitHub Pages, Netlify and Cloudflare Pages.** These belong to US companies; GitHub is owned by Microsoft. Students do not have to register, but the company receives the IP address of every visit, and [GitHub stores it for security purposes](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). Anyone can copy what is published, and deleting it does not remove those copies.
 - **Codeberg Pages.** It is run by a German association that [truncates IP addresses](https://codeberg.org/codeberg/org/src/branch/main/PrivacyPolicy.md) in its logs. It is also public.
 - **Visor Web-ZIP.** The file stays in the cloud storage where it was uploaded, which receives every visit. Its address may also pass through intermediary services, so it must not contain personal data.

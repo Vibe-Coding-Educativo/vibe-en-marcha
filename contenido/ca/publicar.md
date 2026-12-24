@@ -7,7 +7,7 @@ entrada: Per compartir una aplicació ja provada. El lloc depèn de qui l'ha de 
 ::: paso
 ### Pujar l'aplicació
 
-- **Si el centre té aula virtual**, el més senzill és [pujar-hi el fitxer](#moodle). No cal cap altre compte i només hi entren les persones autoritzades.
+- **Si el centre té aula virtual**, el més senzill és pujar-hi el fitxer, a [Moodle](#moodle) o a [Classroom](#classroom). No cal cap altre compte i només hi entren les persones autoritzades.
 - **Si no en té**, [Netlify Drop](#netlify) dona un enllaç en arrossegar la carpeta. Qualsevol persona que el tingui la pot obrir.
 - **Per a una prova ràpida**, serveix [l'enllaç del xatbot](paso-1.html#compartir), que pot demanar un compte.
 :::
@@ -23,7 +23,7 @@ S'obre en una finestra privada del navegador i en un mòbil. Ha d'aparèixer l'a
 | Què cal | On | Avantatge | Límit |
 |---|---|---|---|
 | **Provar-la avui amb un grup** | L'enllaç que dona el xatbot o la web per compartir l'aplicació | És immediat | Depèn d'aquella plataforma, que pot demanar un compte per obrir-la |
-| **Que la faci servir l'alumnat del centre** | L'aula virtual, com Moodle | Queda al costat de la resta de l'assignatura | Només la veuen les persones amb accés a l'aula |
+| **Que la faci servir l'alumnat del centre** | L'aula virtual, com Moodle o Classroom | Queda al costat de la resta de l'assignatura | Només la veuen les persones amb accés a l'aula |
 | **Una web pública i duradora** | [GitHub Pages](github.html) | És gratuït, i guarda totes les versions | Amb el compte gratuït, els fitxers són públics |
 | **Una web pública sense fer servir GitHub** | [Netlify Drop](https://app.netlify.com/drop) | S'arrossega la carpeta i s'obté un enllaç | Cal entrar amb un compte: sense, la pàgina demana una contrasenya temporal |
 | **Compartir un fitxer ZIP o d'eXeLearning** | [Visor Web-ZIP](https://visor-webzip.github.io/) | S'obre amb un enllaç, sense tenir una web | El fitxer ha de ser en un lloc públic, com un núvol |
@@ -44,6 +44,27 @@ N'hi ha molts més, com [Codeberg Pages](https://codeberg.page), d'una associaci
 Si l'aplicació té diversos fitxers, es puja el ZIP, es descomprimeix allà mateix i es marca «index.html» com a fitxer principal.
 :::
 
+::: plegado Posar-la a Google Classroom {#classroom}
+1. Es crea una tasca o un material i, a «Adjunta», es tria «Puja».
+2. S'hi afegeix el [fitxer HTML](ayuda:html) i es deixa que l'alumnat només el pugui veure.
+3. Es publica, s'obre i es comprova que apareix l'activitat.
+
+Des del desembre del 2026, [Drive mostra l'aplicació en marxa](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), en lloc del codi. Tot ha d'estar en un sol fitxer, que es pot demanar a la IA. Google ho anuncia per al navegador, així que al mòbil cal provar-ho abans. Si no es veu bé, s'adjunta un enllaç, per exemple el de [Google Sites](#sites).
+:::
+
+::: plegado Posar-la a Google Sites {#sites}
+1. Es puja el fitxer HTML a Google Drive i s'obre.
+2. A «Obre amb», es tria «Google Sites». Es crea un lloc amb l'aplicació a dins.
+3. Es prem «Publica» i es decideix si el pot veure qualsevol persona o només algunes.
+4. Es copia l'enllaç, que també serveix per a Classroom.
+
+{{captura:drive-sites.webp|Una aplicació oberta a Google Drive, amb el menú «Abrir con» desplegat i «Google Sites» assenyalat|Google Drive: l'aplicació ja funciona en obrir el fitxer, i des d'«Obre amb» passa a Google Sites.}}
+
+Si el lloc ja existeix, [s'insereix en una de les pàgines](https://support.google.com/sites/answer/90569?hl=ca): «Insereix», «Insereix» una altra vegada, l'opció d'inserir codi, i s'hi enganxa el codi complet.
+
+En tornar-hi a entrar, l'aplicació pot haver oblidat el que va desar. Si cal conservar-ho, es demana a la IA un botó per descarregar-ho.
+:::
+
 ::: plegado Publicar-la amb Netlify Drop {#netlify}
 1. S'entra a [Netlify Drop](https://app.netlify.com/drop) amb un compte. Sense, la pàgina queda protegida amb una contrasenya temporal.
 2. S'arrossega la carpeta de l'aplicació. El fitxer principal s'ha de dir «index.html».
@@ -58,6 +79,7 @@ Una aplicació publicada queda en mans de l'empresa o la institució que gestion
 
 - **Enllaç del xatbot o de la web on s'ha creat.** És on es té menys control: l'empresa decideix quant de temps funciona i quines persones el poden obrir. Si demana un compte, a més sap qui hi entra. Si l'aplicació utilitza IA, també rep el que s'hi escriu.
 - **Aula virtual.** És on hi ha més control, sempre que la gestioni el centre o l'administració educativa: les dades es queden allà i només hi entren les persones autoritzades.
+- **Classroom i Google Sites.** Els fitxers queden a Google. Convé fer servir el compte del centre i no demanar dades de l'alumnat.
 - **GitHub Pages, Netlify i Cloudflare Pages.** Són d'empreses estatunidenques; GitHub pertany a Microsoft. L'alumnat no s'ha de registrar, però l'empresa rep l'adreça IP de cada visita, i [GitHub la desa per seguretat](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). Qualsevol persona pot copiar el que es publica, i en esborrar-ho no desapareixen aquestes còpies.
 - **Codeberg Pages.** És d'una associació alemanya, que [retalla l'adreça IP](https://codeberg.org/codeberg/org/src/branch/main/PrivacyPolicy.md) als seus registres. També és públic.
 - **Visor Web-ZIP.** El fitxer continua al núvol on s'ha pujat, que rep cada visita. A més, la seva adreça pot passar per serveis intermedis, de manera que no ha de contenir dades personals.

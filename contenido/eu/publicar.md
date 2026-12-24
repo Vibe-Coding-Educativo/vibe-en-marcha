@@ -7,7 +7,7 @@ entrada: Jada probatutako aplikazio bat partekatzeko. Tokia hura nork ikusi beha
 ::: paso
 ### Aplikazioa igotzea
 
-- **Ikastetxeak ikasgela birtuala badu**, errazena [fitxategia hara igotzea](#moodle) da. Ez da beste konturik behar, eta baimendutako pertsonak bakarrik sartzen dira.
+- **Ikastetxeak ikasgela birtuala badu**, errazena fitxategia hara igotzea, [Moodlera](#moodle) edo [Classroomera](#classroom), da. Ez da beste konturik behar, eta baimendutako pertsonak bakarrik sartzen dira.
 - **Ez badu**, [Netlify Drop](#netlify) zerbitzuak esteka bat ematen du karpeta arrastatzean. Esteka duen edonork ireki dezake.
 - **Proba azkar baterako**, [txatbotaren estekak](paso-1.html#compartir) balio du, baina kontu bat eska dezake.
 :::
@@ -23,7 +23,7 @@ Nabigatzailearen leiho pribatu batean eta mugikor batean irekitzen da. Jarduerak
 | Zer behar den | Non | Abantaila | Muga |
 |---|---|---|---|
 | **Gaur talde batekin probatzea** | Aplikazioa sortzeko erabili den txatbotak edo webguneak emandako esteka | Berehalakoa da | Plataforma horren mende dago, eta irekitzeko kontu bat eska dezake |
-| **Ikastetxeko ikasleek erabiltzea** | Ikasgela birtuala, Moodle adibidez | Ikasgaiko gainerako materialarekin batera geratzen da | Ikasgelarako sarbidea duten pertsonek bakarrik ikusten dute |
+| **Ikastetxeko ikasleek erabiltzea** | Ikasgela birtuala, Moodle edo Classroom adibidez | Ikasgaiko gainerako materialarekin batera geratzen da | Ikasgelarako sarbidea duten pertsonek bakarrik ikusten dute |
 | **Webgune publiko eta iraunkor bat** | [GitHub Pages](github.html) | Doakoa da, eta bertsio guztiak gordetzen ditu | Doako kontuarekin, fitxategiak publikoak dira |
 | **Webgune publiko bat GitHub erabili gabe** | [Netlify Drop](https://app.netlify.com/drop) | Karpeta arrastatzen da eta esteka bat lortzen da | Kontu batekin sartu behar da: konturik gabe, orriak aldi baterako pasahitza eskatzen du |
 | **ZIP edo eXeLearning fitxategi bat partekatzea** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Esteka batekin irekitzen da, webgunerik eduki gabe | Fitxategiak toki publiko batean egon behar du, hodei batean adibidez |
@@ -44,6 +44,27 @@ Beste asko daude, hala nola [Codeberg Pages](https://codeberg.page), irabazi-asm
 Aplikazioak hainbat fitxategi baditu, ZIPa igotzen da, bertan deskonprimitzen da eta «index.html» fitxategi nagusi gisa markatzen da.
 :::
 
+::: plegado Google Classroomen jartzea {#classroom}
+1. Zeregin edo material bat sortzen da, eta eranskinen atalean fitxategia igotzeko aukera hautatzen da.
+2. [HTML fitxategia](ayuda:html) gehitzen da, eta ikasleek ikusi bakarrik egin dezaketela uzten da.
+3. Argitaratu, ireki eta jarduera agertzen dela egiaztatzen da.
+
+2026ko abendutik, [Drivek aplikazioa martxan erakusten du](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), kodea erakutsi beharrean. Dena fitxategi bakar batean egon behar da, eta hori AAri eska dakioke. Googlek nabigatzailerako iragarri du; beraz, mugikorrean aurrez probatu behar da. Ondo ikusten ez bada, esteka bat eransten da, adibidez [Google Sitesekoa](#sites).
+:::
+
+::: plegado Google Sitesen jartzea {#sites}
+1. HTML fitxategia Google Drivera igo eta irekitzen da.
+2. «Ireki honekin» menuan, «Google Sites» hautatzen da. Aplikazioa barruan duen gune bat sortzen da.
+3. Argitaratzeko botoia sakatzen da, eta edonork ala pertsona batzuek bakarrik ikus dezaketen erabakitzen da.
+4. Esteka kopiatzen da; Classroomerako ere balio du.
+
+{{captura:drive-sites.webp|Aplikazio bat Google Driven irekita, «Abrir con» menua zabalik eta «Google Sites» nabarmenduta|Google Drive: aplikazioa badabil fitxategia irekitzean, eta «Ireki honekin» menutik Google Sitesera pasatzen da.}}
+
+Gunea lehendik badago, [haren orri batean txertatzen da](https://support.google.com/sites/answer/90569?hl=es): txertatzeko fitxan, kodea txertatzeko aukera hautatu eta kode osoa itsasten da.
+
+Berriro sartzean, baliteke aplikazioak gordetakoa ahaztu izana. Gorde behar bada, AAri deskargatzeko botoi bat eskatzen zaio.
+:::
+
 ::: plegado Netlify Droprekin argitaratzea {#netlify}
 1. [Netlify Drop](https://app.netlify.com/drop) orrian kontu batekin sartzen da. Konturik gabe, orria aldi baterako pasahitz batekin babestuta geratzen da.
 2. Aplikazioaren karpeta arrastatzen da. Fitxategi nagusiak «index.html» izena izan behar du.
@@ -58,6 +79,7 @@ Argitaratutako aplikazio bat tokia kudeatzen duen enpresaren edo erakundearen es
 
 - **Aplikazioa sortzeko erabili den txatbotaren edo webgunearen esteka.** Hor da kontrola txikiena: enpresak erabakitzen du zenbat denboran ibiliko den eta nork ireki dezakeen. Kontu bat eskatzen badu, gainera, badaki nor sartzen den. Aplikazioak AA erabiltzen badu, bertan idazten dena ere jasotzen du.
 - **Ikasgela birtuala.** Hor da kontrola handiena, ikastetxeak edo hezkuntza-administrazioak kudeatzen badu: datuak bertan geratzen dira eta baimendutako pertsonak bakarrik sartzen dira.
+- **Classroom eta Google Sites.** Fitxategiak Googlen geratzen dira. Komeni da ikastetxeko kontua erabiltzea eta ikasleen daturik ez eskatzea.
 - **GitHub Pages, Netlify eta Cloudflare Pages.** Estatu Batuetako enpresenak dira; GitHub Microsoftena da. Ikasleek ez dute izena eman behar, baina enpresak bisita bakoitzaren IP helbidea jasotzen du, eta [GitHubek segurtasunagatik gordetzen du](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). Edonork kopia dezake argitaratzen dena, eta ezabatzean kopia horiek ez dira desagertzen.
 - **Codeberg Pages.** Alemaniako elkarte batena da, eta [IP helbidea moztu egiten du](https://codeberg.org/codeberg/org/src/branch/main/PrivacyPolicy.md) bere erregistroetan. Hori ere publikoa da.
 - **Visor Web-ZIP.** Fitxategia igo den hodeian geratzen da, eta hodei horrek jasotzen du bisita bakoitza. Gainera, haren helbidea bitarteko zerbitzuetatik igaro daiteke; beraz, ez du datu pertsonalik izan behar.

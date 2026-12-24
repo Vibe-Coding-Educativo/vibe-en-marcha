@@ -7,7 +7,7 @@ entrada: Para compartir una aplicación ya probada. El sitio depende de quién t
 ::: paso
 ### Subir la aplicación
 
-- **Si el centro tiene aula virtual**, lo más sencillo es [subir allí el archivo](#moodle). No hace falta otra cuenta y solo entran las personas autorizadas.
+- **Si el centro tiene aula virtual**, lo más sencillo es subir allí el archivo, en [Moodle](#moodle) o en [Classroom](#classroom). No hace falta otra cuenta y solo entran las personas autorizadas.
 - **Si no la tiene**, [Netlify Drop](#netlify) da un enlace al arrastrar la carpeta. Cualquiera que lo tenga puede abrirla.
 - **Para una prueba rápida**, sirve [el enlace del chatbot](paso-1.html#compartir), que puede pedir una cuenta.
 :::
@@ -23,7 +23,7 @@ Se abre en una ventana privada del navegador y en un móvil. Tiene que aparecer 
 | Qué se necesita | Dónde | Ventaja | Límite |
 |---|---|---|---|
 | **Probarla hoy con un grupo** | El enlace para compartir del chatbot o de la web donde se ha creado | Es inmediato | Depende de esa plataforma, que puede pedir una cuenta para abrirla |
-| **Que la use el alumnado del centro** | El aula virtual, como Moodle | Queda junto al resto de la asignatura | Solo la ven las personas con acceso al aula |
+| **Que la use el alumnado del centro** | El aula virtual, como Moodle o Classroom | Queda junto al resto de la asignatura | Solo la ven las personas con acceso al aula |
 | **Una web pública y duradera** | [GitHub Pages](github.html) | Es gratis, y guarda todas las versiones | Con la cuenta gratuita, los archivos son públicos |
 | **Una web pública sin utilizar GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Se arrastra la carpeta y se obtiene un enlace | Hay que entrar con una cuenta: sin ella, la página pide una contraseña temporal |
 | **Compartir un archivo ZIP o de eXeLearning** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Se abre con un enlace, sin tener una web | El archivo debe estar en un sitio público, como una nube |
@@ -44,6 +44,27 @@ Hay muchos más, como [Codeberg Pages](https://codeberg.page), de una asociació
 Si la aplicación tiene varios archivos, se sube el ZIP, se descomprime allí mismo y se marca «index.html» como archivo principal.
 :::
 
+::: plegado Ponerla en Google Classroom {#classroom}
+1. Se crea una tarea o un material y, en «Adjuntar», se elige «Subir».
+2. Se añade el [archivo HTML](ayuda:html) y se deja en «Los alumnos pueden ver el archivo».
+3. Se publica, se abre y se comprueba que aparece la actividad.
+
+Desde diciembre de 2026, [Drive muestra la aplicación en marcha](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), en vez de su código. Todo tiene que estar en un solo archivo, que se le puede pedir a la IA. Google lo anuncia para el navegador, así que en el móvil hay que probarlo antes. Si no se ve bien, se adjunta un enlace, por ejemplo el de [Google Sites](#sites).
+:::
+
+::: plegado Ponerla en Google Sites {#sites}
+1. Se sube el archivo HTML a Google Drive y se abre.
+2. En «Abrir con», se elige «Google Sites». Se crea un sitio con la aplicación dentro.
+3. Se pulsa «Publicar» y se decide si puede verlo cualquiera o solo algunas personas.
+4. Se copia el enlace, que también sirve para Classroom.
+
+{{captura:drive-sites.webp|Una aplicación abierta en Google Drive, con el menú «Abrir con» desplegado y «Google Sites» señalado|Google Drive: la aplicación ya funciona al abrir el archivo, y desde «Abrir con» pasa a Google Sites.}}
+
+Si el sitio ya existe, [se inserta en una de sus páginas](https://support.google.com/sites/answer/90569?hl=es): «Insertar», otra vez «Insertar», «Insertar código», y se pega el código completo.
+
+Al volver a entrar, la aplicación puede haber olvidado lo que guardó. Si hace falta conservarlo, se pide a la IA un botón para descargarlo.
+:::
+
 ::: plegado Publicarla con Netlify Drop {#netlify}
 1. Se entra en [Netlify Drop](https://app.netlify.com/drop) con una cuenta. Sin ella, la página queda protegida con una contraseña temporal.
 2. Se arrastra la carpeta de la aplicación. El archivo principal debe llamarse «index.html».
@@ -58,6 +79,7 @@ Una aplicación publicada queda en manos de la empresa o la institución que ges
 
 - **Enlace del chatbot o de la web donde se ha creado.** Es donde menos control se tiene: la empresa decide cuánto tiempo funciona y qué personas pueden abrirlo. Si pide una cuenta, sabe además quién entra. Si la aplicación utiliza IA, también recibe lo que se escribe en ella.
 - **Aula virtual.** Es donde más control hay, siempre que la gestione el centro o la administración educativa: los datos se quedan allí y solo entran las personas autorizadas.
+- **Classroom y Google Sites.** Los archivos quedan en Google. Conviene usar la cuenta del centro y no pedir datos del alumnado.
 - **GitHub Pages, Netlify y Cloudflare Pages.** Son de empresas estadounidenses; GitHub pertenece a Microsoft. El alumnado no tiene que registrarse, pero la empresa recibe la dirección IP de cada visita, y [GitHub la guarda por seguridad](https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages). Cualquiera puede copiar lo que se publica, y al borrarlo no desaparecen esas copias.
 - **Codeberg Pages.** Es de una asociación alemana, que [recorta la dirección IP](https://codeberg.org/codeberg/org/src/branch/main/PrivacyPolicy.md) en sus registros. También es público.
 - **Visor Web-ZIP.** El archivo sigue en la nube donde se ha subido, que recibe cada visita. Su dirección puede pasar además por servicios intermedios, así que no debe contener datos personales.

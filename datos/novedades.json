@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.5",
+   "fecha": "2026-12-24",
+   "cambios": [
+    {
+     "pagina": "publicar.html",
+     "es": "Cómo poner la aplicación en Google Classroom y en Google Sites, ahora que Google Drive la muestra en marcha.",
+     "ca": "Com posar l'aplicació a Google Classroom i a Google Sites, ara que Google Drive la mostra en marxa.",
+     "gl": "Como poñer a aplicación en Google Classroom e en Google Sites, agora que Google Drive a mostra en marcha.",
+     "eu": "Nola jarri aplikazioa Google Classroomen eta Google Sitesen, orain Google Drivek martxan erakusten baitu.",
+     "en": "How to add the app to Google Classroom and Google Sites, now that Google Drive shows it running."
+    }
+   ]
+  },
+  {
    "version": "1.4",
    "fecha": "2026-12-24",
    "cambios": [

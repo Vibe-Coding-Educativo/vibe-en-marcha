@@ -338,5 +338,8 @@
 {"l": "en", "q": "Lovable", "vale": ["paso-2#abrir-una-web-para-crear-aplicaciones", "sistemas#sis-lovable"]},
 {"l": "en", "q": "license and AI disclosure", "vale": ["publicar#anadir-la-licencia-y-el-uso-de-ia", "evaluar#miae"]},
 {"l": "en", "q": "check the answers are correct", "vale": ["paso-1#comprobar-que-el-contenido-es-correcto", "buenas-practicas#mientras-se-crea"]},
-{"l": "en", "q": "who made this guide", "vale": ["creditos#autoria-y-licencia"]}
+{"l": "en", "q": "who made this guide", "vale": ["creditos#autoria-y-licencia"]},
+{"l": "es", "q": "subir la app a classroom", "vale": ["publicar#classroom"]},
+{"l": "es", "q": "como la inserto en google sites", "vale": ["publicar#sites"]},
+{"l": "es", "q": "html en google drive", "vale": ["publicar#sites", "publicar#classroom"]}
 ]
