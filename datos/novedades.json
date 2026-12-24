@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.3",
+   "fecha": "2026-12-24",
+   "cambios": [
+    {
+     "pagina": "index.html",
+     "es": "La invitación al grupo de Telegram es más cercana, y el cielo de noche de la portada tiene estrellas en toda su anchura.",
+     "ca": "La invitació al grup de Telegram és més propera, i el cel de nit de la portada té estrelles a tota l’amplada.",
+     "gl": "O convite ao grupo de Telegram é máis próximo, e o ceo de noite da portada ten estrelas en toda a súa anchura.",
+     "eu": "Telegram taldera sartzeko gonbidapena hurbilagoa da, eta azaleko gaueko zeruak izarrak ditu zabalera osoan.",
+     "en": "The invitation to the Telegram group is friendlier, and the night sky on the home page has stars across its full width."
+    }
+   ]
+  },
+  {
    "version": "1.2",
    "fecha": "2026-12-24",
    "cambios": [

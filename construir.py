@@ -341,10 +341,10 @@ def grupo(breve=False):
     """La comunidad, al pie de todas las páginas: con dudas o con una aplicación hecha, se sigue allí. En la portada, en una línea."""
     f = "recursos/vibe-coding-educativo.webp"
     if breve:
-        return (f'<section class="grupo breve"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><p>{T("Las dudas se consultan en el grupo de Telegram Vibe Coding Educativo.")}</p>'
+        return (f'<section class="grupo breve"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><p>{T("¿Alguna duda? En el grupo de Telegram Vibe Coding Educativo se puede preguntar y compartir aplicaciones.")}</p>'
                 f'<a class="boton telegram" target="_blank" rel="noopener" href="{GRUPO}">{icono("send")}{T("Entrar en el grupo")}</a></div></section>')
     return (f'<section class="grupo"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><div><h2>{T("Dudas y consultas")}</h2>'
-            f'<p>{T("Las dudas sobre esta guía o sobre una aplicación se consultan en el grupo de Telegram Vibe Coding Educativo. También se enseñan aplicaciones y se comentan las novedades. Está abierto a cualquier docente, también sin experiencia.")}</p>'
+            f'<p>{T("El grupo de Telegram Vibe Coding Educativo está abierto a cualquier docente, también sin experiencia. Es un buen lugar para preguntar dudas sobre esta guía o sobre una aplicación, enseñar lo que se ha creado y comentar las novedades.")}</p>'
             f'<p class="botones"><a class="boton telegram" target="_blank" rel="noopener" href="{GRUPO}">{icono("send")}{T("Entrar en el grupo")}</a>'
             f'<a class="boton claro" target="_blank" rel="noopener" href="https://vibe-coding-educativo.github.io/">{T("Ver la web de la comunidad")}</a></p></div></div></section>')
 
