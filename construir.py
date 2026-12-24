@@ -12,6 +12,7 @@ Marcas propias del Markdown:
   {{formulario:x}}           igual, con los campos de tema y edad que lo completan
   {{captura:archivo|alt|pie}}  una imagen de imagenes/, que se amplía
   {{info:x}}                 una infografía con texto: camino, github, reparto, conversacion, agente, oficio, memoria o equipo
+  {{esquema:x}}              un esquema de datos/esquemas.json: un recorrido (flujo) o las piezas de algo (tarjetas)
   {{etapas}}                 las cuatro páginas del paso 5
   {{chatbots}} {{selectores}} {{terminal}} {{instalar}} {{arrancar}} {{volver}} {{aviso}}
                              salen de datos/consolas.json
@@ -162,6 +163,7 @@ def bloque(m):
     if n == "ciclo": return ciclo()
     if n == "dialogo": return dialogo()
     if n == "info": return {"camino": camino, "github": en_github, "reparto": reparto, "agente": un_agente, "conversacion": la_conversacion, "oficio": el_oficio, "memoria": la_memoria, "equipo": un_equipo}[arg]()
+    if n == "esquema": return esquema(arg)
     if n == "etapas": return etapas()
     if n == "programar": return "".join(f'<p data-consola="{k}">{T(v["programar"])}</p>' for k, v in DATOS["escritorio"].items())
     if n == "sistemas": return sistemas()
@@ -210,6 +212,22 @@ def flujo(partes, clase=""):
 def tarjetas(partes, clase=""):
     """Las piezas de algo, sin orden: cada una con su icono."""
     return f'<ul class="tarjetas {clase}">' + "".join(f"<li>{icono(i)}<b>{T(a)}</b><span>{T(b)}</span></li>" for i, a, b in partes) + "</ul>"
+
+
+def esquema(clave):
+    """Un esquema escrito como datos, para añadirlo sin tocar este programa (ADR 5): {"forma": "flujo" o "tarjetas",
+    "partes": [[dibujo o icono, título, texto]]}. Los textos son claves de textos/<idioma>.json."""
+    d = json.loads((RAIZ / "datos/esquemas.json").read_text(encoding="utf-8")).get(clave)
+    if not d: raise SystemExit(f"No existe el esquema {clave}")
+    formas = {"flujo": (flujo, "dibujos", {3: "tres", 4: "", 6: "equipo"}), "tarjetas": (tarjetas, "iconos", {3: "tres", 4: "cuatro", 5: "cinco"})}
+    if d.get("forma") not in formas: raise SystemExit(f"Esquema {clave}: la forma es flujo o tarjetas")
+    hacer, carpeta, clases = formas[d["forma"]]
+    if len(d["partes"]) not in clases: raise SystemExit(f"Esquema {clave}: tiene que tener {', '.join(map(str, clases))} partes")
+    for i, a, b in d["partes"]:
+        if not re.fullmatch(r"[\w-]+", i) or not (RAIZ / f"recursos/{carpeta}/{i}.svg").exists(): raise SystemExit(f"Esquema {clave}: no existe {i} en recursos/{carpeta}")
+        if len(a.split()) > 6 or len(b.split()) > 20: raise SystemExit(f"Esquema {clave}: «{a}» es demasiado largo (6 palabras el título y 20 el texto)")
+        if "<" in a + b: raise SystemExit(f"Esquema {clave}: solo texto")
+    return hacer([tuple(p) for p in d["partes"]], clases[len(d["partes"])])
 
 
 def la_conversacion():

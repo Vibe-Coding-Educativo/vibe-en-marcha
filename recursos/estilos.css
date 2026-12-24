@@ -225,6 +225,7 @@ footer .ancho { display: flex; flex-wrap: wrap; align-items: center; justify-con
 article > .tarjetas { max-width: none; } .tarjetas { list-style: none; margin: 0 0 1.8rem; padding: 0; display: grid; gap: .7rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); } .tarjetas li { display: grid; grid-template-columns: auto 1fr; column-gap: .7rem; align-content: start; margin: 0; padding: .9rem 1rem; border-radius: 14px; background: var(--velo); } .tarjetas .icono { width: 1.7rem; height: 1.7rem; color: var(--paso); } .tarjetas b { font-size: 1.12rem; line-height: 1.7rem; } .tarjetas span { grid-column: 1 / -1; margin-top: .3rem; color: var(--suave); line-height: 1.4; }
 @media (min-width: 30rem) and (max-width: 63.99rem) { .tarjetas.cuatro { grid-template-columns: 1fr 1fr; } }
 .campos .largo { flex: 1 1 100%; } .campos .largo input { width: 100%; }
+@media (min-width: 60rem) { .flujo.tres { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 60rem) { .flujo.equipo { grid-template-columns: repeat(3, 1fr); } .flujo.equipo .dibujo { width: 7.5rem; height: 6.5rem; } .flujo.equipo li:nth-child(3) .flecha { display: none; } .tarjetas.cinco { grid-template-columns: repeat(5, 1fr); } .tarjetas.cuatro { grid-template-columns: repeat(4, 1fr); } }
 :root[data-theme=dark] .flujo .dibujo { background: #dbeaee; border-radius: 12px; } @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .flujo .dibujo { background: #dbeaee; border-radius: 12px; } }
 :root[lang=eu] .n-mas a { padding-inline: .3rem; }
