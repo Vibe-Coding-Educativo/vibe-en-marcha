@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.2",
+   "fecha": "2026-12-24",
+   "cambios": [
+    {
+     "pagina": "index.html",
+     "es": "La portada es más sencilla y todas las páginas aprovechan mejor el ancho de la pantalla, con los mismos márgenes de arriba abajo.",
+     "ca": "La portada és més senzilla i totes les pàgines aprofiten millor l’amplada de la pantalla, amb els mateixos marges de dalt a baix.",
+     "gl": "A portada é máis sinxela e todas as páxinas aproveitan mellor o ancho da pantalla, coas mesmas marxes de arriba abaixo.",
+     "eu": "Azala sinpleagoa da, eta orri guztiek hobeto aprobetxatzen dute pantailaren zabalera, goitik behera marjina berberekin.",
+     "en": "The home page is simpler and every page makes better use of the screen width, with the same margins from top to bottom."
+    }
+   ]
+  },
+  {
    "version": "1.1",
    "fecha": "2026-12-24",
    "cambios": [

@@ -14,6 +14,8 @@ La portada presentaba los cinco pasos como una progresión, y cada uno terminaba
 - **Los agentes van después de la terminal.** Se dice que conviene conocerla antes, no que sea obligatorio.
 - **La terminal se distingue por su autonomía.** Para crear una aplicación sirve igual que el programa de escritorio, pero el sistema u otro programa pueden ponerla en marcha con un encargo, y se cierra al acabar. Se dice en la portada y en los pasos 3, 4 y 5. La portada decía al principio que servía para lo mismo, y era inexacto.
 - **La portada se queda con el título, una frase que dice que la guía es viva y se actualiza con agentes, los pasos y una línea del grupo.** Se retiran la muestra de aplicaciones, que está en Ideas, los atajos y «Para cada momento», que repetía el menú. Cambia en esto el [ADR 5](0005-un-camino-con-color-y-ejemplos-a-la-vista.md).
+- **Sin botones junto al título (24-12-2026).** «Crear la primera» repetía «Empezar aquí», y «Ver las doce ideas» no se entendía sin conocer la sección, que ya está en el menú.
+- **Un solo margen en toda la web (24-12-2026).** El camino se ajustaba al alto de la pantalla y lo demás tenía un ancho fijo, así que en una pantalla grande había tres márgenes. Ahora todo comparte el ancho del camino, también en las páginas interiores, para que la cabecera no cambie de sitio al navegar. Medido en los cinco idiomas y en cinco tamaños de ventana, de 1100 a 2560 px.
 
 ## Alternativas descartadas
 

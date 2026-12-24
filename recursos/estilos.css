@@ -24,7 +24,10 @@
 html { font-size: 106.25%; scroll-padding-top: 5rem; }
 body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--papel); color: var(--tinta); font-family: "Atkinson Hyperlegible", system-ui, sans-serif; line-height: 1.5; overflow-wrap: break-word; transition: background .25s, color .25s; }
 main { flex: 1; }
-.ancho { width: 100%; max-width: 72rem; margin-inline: auto; padding-inline: clamp(1rem, 3vw, 2rem); }
+/* Un solo margen para todo: cabecera, menú, textos, bocadillos del camino y pie empiezan y acaban en la misma línea.
+   --util es el ancho de lo que se lee; depende del alto de la pantalla para que la portada quepa entera */
+:root { --lado: clamp(1rem, 3vw, 2rem); --util: clamp(68rem, 150vh, 90rem); --hueco: .8rem; }
+.ancho { width: 100%; max-width: calc(var(--util) + 2 * var(--lado)); margin-inline: auto; padding-inline: var(--lado); }
 a { color: var(--c2); text-underline-offset: .16em; }
 :focus-visible { outline: 3px solid var(--c2); outline-offset: 2px; border-radius: 4px; }
 .saltar { position: absolute; left: -99rem; } .saltar:focus { left: .5rem; top: .5rem; z-index: 9; background: var(--hoja); padding: .5rem 1rem; }
@@ -51,8 +54,7 @@ header > .ancho { display: flex; align-items: center; gap: .4rem 1.4rem; min-hei
 /* La portada, en poco alto: lo importante es ver enseguida los cinco pasos */
 .portada { background: var(--sol); padding-block: 1rem; }
 .portada h1 { font-size: clamp(1.65rem, 1.2rem + 1.3vw, 2.25rem); line-height: 1.08; max-width: none; margin: 0; text-wrap: balance; }
-.portada .entrada { color: var(--tinta); font-size: 1.03rem; line-height: 1.4; max-width: none; margin: .4rem 0 0; } .portada .botones { margin: .8rem 0 0; }
-.portada .ancho { display: grid; gap: 1.1rem; }
+.portada .entrada { color: var(--tinta); font-size: 1.03rem; line-height: 1.4; max-width: none; margin: .4rem 0 0; }
 main > section h2 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem); margin: 0; }
 /* El camino: cinco paradas de una misma montaña (herramientas/camino.py), cada una con el color de su paso */
 .eleccion { position: relative; overflow: clip; padding-top: .9rem; background: linear-gradient(var(--aire), var(--aire2)); } .eleccion h2 { margin: 0; font-size: clamp(1.4rem, 1.1rem + 1vw, 1.8rem); } .eleccion .entrada { color: var(--tinta); margin: .15rem 0 .8rem; max-width: none; font-size: 1.05rem; line-height: 1.4; }
@@ -66,11 +68,11 @@ main > section h2 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem); margin: 0;
 .num { margin: 0; color: var(--tinta); font-weight: 700; } .dice .num { color: var(--c); font-size: .95rem; } .camino b { font-size: 1.12rem; line-height: 1.22; }
 .ir .icono { margin-left: .35em; } .ir { margin-top: auto; padding-top: .5rem; font-weight: 700; } .camino a:hover .ir { text-decoration: underline; } .camino a:focus-visible { outline-offset: -4px; }
 .p1 .ir { align-self: flex-start; padding: .45rem .9rem; border-radius: 6px; background: var(--c); color: var(--sobre); }
-.astro { position: absolute; right: max(.5rem, (100vw - 72.25rem) / 4 - 1.5rem); top: .9rem; width: 3rem; height: 3rem; border-radius: 50%; background: #ffd34d; box-shadow: 0 0 0 .6rem rgb(255 211 77 / .28); }
-@media (min-width: 60rem) { .camino { grid-template: auto auto 1fr / repeat(5, 1fr); width: min(100%, max(66rem, 150vh)); margin-inline: auto; } .p1 .cuenta { border-image: conic-gradient(var(--t) 0 0) fill 0 / 0 / 0 0 0 100vw; } .p5 .cuenta { border-image: conic-gradient(var(--t) 0 0) fill 0 / 0 / 0 100vw 0 0; } .camino li, .camino a { display: grid; grid-row: span 3; grid-template-rows: subgrid; } .dice { align-self: end; } }
-@media (min-width: 60rem) and (max-height: 62rem) { .portada { padding-block: .7rem; } .eleccion { padding-top: .6rem; } .eleccion .entrada { margin-bottom: .4rem; } .camino { width: min(100%, max(66rem, 151vh)); } .camino b { font-size: 1.05rem; } .cuenta { padding-bottom: .6rem; line-height: 1.4; } .ir { padding-top: .3rem; } }
+.astro { position: absolute; right: max(.5rem, (100vw - var(--util)) / 4 - 1.5rem); top: .9rem; width: 3rem; height: 3rem; border-radius: 50%; background: #ffd34d; box-shadow: 0 0 0 .6rem rgb(255 211 77 / .28); }
+@media (min-width: 60rem) { .camino { grid-template: auto auto 1fr / repeat(5, 1fr); width: calc(min(100% - 2 * var(--lado), var(--util)) + 2 * var(--hueco)); margin-inline: auto; } .dice { margin-inline: var(--hueco); } .cuenta { padding-inline: var(--hueco); } .p1 .cuenta { border-image: conic-gradient(var(--t) 0 0) fill 0 / 0 / 0 0 0 100vw; } .p5 .cuenta { border-image: conic-gradient(var(--t) 0 0) fill 0 / 0 / 0 100vw 0 0; } .camino li, .camino a { display: grid; grid-row: span 3; grid-template-rows: subgrid; } .dice { align-self: end; } }
+@media (min-width: 60rem) and (max-height: 62rem) { .portada { padding-block: .7rem; } .eleccion { padding-top: .6rem; } .eleccion .entrada { margin-bottom: .4rem; } .camino b { font-size: 1.05rem; } .cuenta { padding-bottom: .6rem; line-height: 1.4; } .ir { padding-top: .3rem; } }
 /* En el móvil, cada parada es una franja de cielo con su frase, su dibujo y su explicación */
-@media (max-width: 59.99rem) { .portada .botones .boton { padding-inline: .75rem; font-size: .95rem; min-height: 2.8rem; } .portada .botones { gap: .5rem; } .camino li { background: var(--aire2); } .dice { margin: .9rem 1rem .2rem; } .cuenta { padding-inline: clamp(1rem, 3vw, 2rem); } .eleccion .entrada, .eleccion h2 { padding-right: 3.5rem; } }
+@media (max-width: 59.99rem) { .camino li { background: var(--aire2); } .dice { margin: .9rem 1rem .2rem; } .cuenta { padding-inline: clamp(1rem, 3vw, 2rem); } .eleccion .entrada, .eleccion h2 { padding-right: 3.5rem; } }
 
 .franja { background: var(--tono); padding-block: 1rem; }
 .franja .ancho { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2.5rem; } .franja .dibujo { flex: none; width: clamp(6.5rem, 16vw, 12rem); }
@@ -179,7 +181,7 @@ footer { border-top: 1px solid var(--raya); color: var(--suave); font-size: .92r
 /* Los tres resultados de la VCER se distinguen de un vistazo */
 [data-pagina=evaluar] .pasos td:first-child { border-left: 10px solid var(--c1); background: var(--t1); } [data-pagina=evaluar] .pasos tr:nth-child(2) td:first-child { border-color: var(--c3); background: var(--t3); } [data-pagina=evaluar] .pasos tr:nth-child(3) td:first-child { border-color: var(--c4); background: var(--t4); }
 .grupo { background: var(--cielo); padding-block: 1.8rem; } .grupo .ancho { display: grid; grid-template-columns: auto 1fr; gap: 1rem 2rem; align-items: center; } .grupo img { width: clamp(5.5rem, 14vw, 10rem); height: auto; } .grupo h2 { margin: 0; font-size: 1.6rem; } .grupo p { max-width: 68ch; margin: .5rem 0 .9rem; } .grupo .botones { margin-bottom: 0; }
-.botones .boton { text-decoration: none; } .boton.telegram { background: #17658f; color: #fff; } .portada .boton { min-height: 3rem; padding-inline: 1.2rem; background: var(--tinta); color: var(--papel); } .boton.claro, .portada .boton.claro { background: transparent; color: var(--tinta); box-shadow: inset 0 0 0 2px var(--tinta); }
+.botones .boton { text-decoration: none; } .boton.telegram { background: #17658f; color: #fff; } .boton.claro { background: transparent; color: var(--tinta); box-shadow: inset 0 0 0 2px var(--tinta); }
 .al-grupo { display: inline-flex; align-items: center; gap: .4rem; min-height: 2.3rem; padding: .2rem .8rem; border-radius: 6px; background: #17658f; color: #fff; text-decoration: none; font-weight: 700; } .al-grupo:hover { filter: brightness(1.12); } .abre-ayuda { gap: .4rem; }
 @media (max-width: 40rem) { .al-grupo span, .abre-ayuda span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .al-grupo, .abre-ayuda { padding-inline: .6rem; } .grupo .ancho { grid-template-columns: 1fr; } }
 @media (min-width: 60rem) { article > .flujo { margin-top: .4rem; } }
@@ -228,7 +230,7 @@ article > .tarjetas { max-width: none; } .tarjetas { list-style: none; margin: 0
 .libre ul { display: contents; } .libre li { list-style: none; margin: 0; } .libre h2 { font-size: 1.45rem; line-height: 1.2; } .libre [class^=grupo-] p { margin: .1rem 0 0; font-size: 1.05rem; line-height: 1.35; }
 @media (min-width: 60rem) {
   .camino.libre { grid-template: auto auto auto 1fr / repeat(5, 1fr); }
-  .libre [class^=grupo-] { grid-row: 1; margin: .5rem clamp(.5rem, .8vw, 1rem) .9rem; } .libre .grupo-1 { grid-column: 1; } .libre .grupo-2 { grid-column: 2 / -1; padding-left: 1.2rem; border-left: 3px solid var(--tinta); margin-left: 0; }
+  .libre [class^=grupo-] { grid-row: 1; margin: .5rem var(--hueco) .9rem; } .libre .grupo-1 { grid-column: 1; } .libre .grupo-2 { grid-column: 2 / -1; padding-left: 1.2rem; border-left: 3px solid var(--tinta); margin-left: 0; }
   .camino.libre li { grid-row: 2 / span 3; } .libre .p1 { grid-column: 1; } .libre .p2 { grid-column: 2; } .libre .p3 { grid-column: 3; } .libre .p4 { grid-column: 4; } .libre .p5 { grid-column: 5; }
 }
 @media (max-width: 59.99rem) {
@@ -240,7 +242,6 @@ article > .tarjetas { max-width: none; } .tarjetas { list-style: none; margin: 0
 }
 @media (min-width: 60rem) and (max-height: 62rem) { .libre [class^=grupo-] { margin-block: 0 .5rem; } }
 
-@media (min-width: 60rem) { .portada.breve .ancho { display: block; } .portada.breve .ancho > div { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 2rem; } .portada.breve .botones { grid-area: 1 / 2 / 4 / 3; margin: 0; } }
 .libre .dice .num { font-size: 1rem; } @media (max-width: 59.99rem) { .libre .dice .num { color: var(--tinta); } }
 /* El paso señalado: su bocadillo toma el color suave del paso y sube un poco; el dibujo y el suelo no se mueven */
 @media (min-width: 60rem) {
@@ -250,5 +251,5 @@ article > .tarjetas { max-width: none; } .tarjetas { list-style: none; margin: 0
 @media (min-width: 60rem) and (hover: hover) {
   .camino a:hover .dice { background: var(--t); transform: translateY(-5px); } .camino a:hover .ir .icono { transform: translateX(5px); } .camino a:hover .dice .num { color: var(--tinta); }
 }
-.grupo.breve { padding-block: 1rem; } .grupo.breve .ancho { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem; } .grupo.breve img { width: 4.2rem; height: 4.2rem; } .grupo.breve p { flex: 1 1 14rem; margin: 0; } .grupo.breve .boton { text-decoration: none; }
+.grupo.breve { padding-block: 1rem; } .grupo.breve .ancho { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem; } .grupo.breve img { width: 4.2rem; height: 4.2rem; } .grupo.breve p { flex: 1 1 14rem; max-width: none; margin: 0; } .grupo.breve .boton { text-decoration: none; }
 .portada .viva { max-width: none; margin: .15rem 0 0; font-size: 1.03rem; line-height: 1.4; }
