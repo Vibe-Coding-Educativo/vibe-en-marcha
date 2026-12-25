@@ -23,7 +23,7 @@ Sol passar en descarregar una aplicació que depenia del xatbot o de la web on e
 :::
 
 ::: plegado Es veu el codi en lloc de l'aplicació
-El fitxer s'ha guardat com a text. El seu nom ha d'acabar en .html, i no en .txt ni en .html.txt. Si s'ha pujat a un núvol com Google Drive, cal descarregar-lo: allà no s'obren les pàgines web. Per compartir-lo, es pot triar un altre lloc a [On publicar](publicar.html).
+El fitxer s'ha guardat com a text. El seu nom ha d'acabar en .html, i no en .txt ni en .html.txt. En alguns núvols les pàgines web no s'obren i cal descarregar el fitxer; Google Drive sí que les mostra en marxa des del desembre del 2026. Per compartir-lo, es pot triar un altre lloc a [On publicar](publicar.html).
 :::
 
 ::: plegado Funciona en un ordinador i al centre no

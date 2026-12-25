@@ -23,7 +23,7 @@ Adoita ocorrer ao descargar unha aplicación que dependía do chatbot ou da web 
 :::
 
 ::: plegado Vese o código en lugar da aplicación
-O ficheiro gardouse como texto. O seu nome debe rematar en .html, e non en .txt nin en .html.txt. Se se subiu a unha nube como Google Drive, hai que descargalo: alí non se abren as páxinas web. Para compartilo, pódese elixir outro sitio en [Onde publicar](publicar.html).
+O ficheiro gardouse como texto. O seu nome debe rematar en .html, e non en .txt nin en .html.txt. Nalgunhas nubes as páxinas web non se abren e hai que descargar o ficheiro; Google Drive si as mostra en marcha desde decembro de 2026. Para compartilo, pódese elixir outro sitio en [Onde publicar](publicar.html).
 :::
 
 ::: plegado Funciona nun ordenador e no centro non

@@ -23,7 +23,7 @@ Suele ocurrir al descargar una aplicación que dependía del chatbot o de la web
 :::
 
 ::: plegado Se ve el código en lugar de la aplicación
-El archivo se ha guardado como texto. Su nombre debe terminar en .html, y no en .txt ni en .html.txt. Si se ha subido a una nube como Google Drive, hay que descargarlo: allí no se abren las páginas web. Para compartirlo, se puede elegir otro sitio en [Dónde publicar](publicar.html).
+El archivo se ha guardado como texto. Su nombre debe terminar en .html, y no en .txt ni en .html.txt. En algunas nubes las páginas web no se abren y hay que descargar el archivo; Google Drive sí las muestra en marcha desde diciembre de 2026. Para compartirlo, se puede elegir otro sitio en [Dónde publicar](publicar.html).
 :::
 
 ::: plegado Funciona en un ordenador y en el centro no

@@ -23,7 +23,7 @@ Sortu zen txatbotaren edo webgunearen mende zegoen aplikazio bat deskargatzean g
 :::
 
 ::: plegado Aplikazioaren ordez kodea ikusten da
-Fitxategia testu gisa gorde da. Izenak .html luzapena izan behar du, ez .txt edo .html.txt. Google Drive bezalako hodei batera igo bada, deskargatu egin behar da: han ez dira web-orriak irekitzen. Partekatzeko, beste toki bat aukera daiteke [Non argitaratu](publicar.html) atalean.
+Fitxategia testu gisa gorde da. Izenak .html luzapena izan behar du, ez .txt edo .html.txt. Hodei batzuetan web-orriak ez dira irekitzen, eta fitxategia deskargatu egin behar da; Google Drivek, berriz, martxan erakusten ditu 2026ko abendutik. Partekatzeko, beste toki bat aukera daiteke [Non argitaratu](publicar.html) atalean.
 :::
 
 ::: plegado Ordenagailu batean badabil eta ikastetxean ez

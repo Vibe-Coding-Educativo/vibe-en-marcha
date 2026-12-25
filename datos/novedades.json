@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.6",
+   "fecha": "2026-12-25",
+   "cambios": [
+    {
+     "pagina": "si-algo-falla.html",
+     "es": "Se corrige qué pasa al abrir una aplicación en la nube: Google Drive ya la muestra en marcha.",
+     "ca": "Es corregeix què passa en obrir una aplicació al núvol: Google Drive ja la mostra en marxa.",
+     "gl": "Corríxese que pasa ao abrir unha aplicación na nube: Google Drive xa a mostra en marcha.",
+     "eu": "Aplikazio bat hodeian irekitzean zer gertatzen den zuzendu da: Google Drivek martxan erakusten du orain.",
+     "en": "Corrects what happens when an app is opened in the cloud: Google Drive now shows it running."
+    }
+   ]
+  },
+  {
    "version": "1.5",
    "fecha": "2026-12-24",
    "cambios": [

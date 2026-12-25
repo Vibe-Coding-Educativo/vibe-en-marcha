@@ -23,7 +23,7 @@ This usually happens after downloading an app that depended on the chatbot or we
 :::
 
 ::: plegado Code appears instead of the app
-The file was saved as plain text. Its name must end in .html, not .txt or .html.txt. If it was uploaded to cloud storage such as Google Drive, it must be downloaded first: web pages do not open there. Other options for sharing it are listed in [Where to publish](publicar.html).
+The file was saved as plain text. Its name must end in .html, not .txt or .html.txt. Some cloud storage services do not open web pages, so the file must be downloaded; Google Drive has shown them running since December 2026. Other options for sharing it are listed in [Where to publish](publicar.html).
 :::
 
 ::: plegado It works on one computer but not at school
