@@ -135,6 +135,13 @@ Aplikazioaren oinak adierazi behar du nork egin duen, zer [lizentziarekin](ayuda
 {{prompt:licencia}}
 :::
 
-::: plegado Beste irakasleei ezagutaraztea
-[Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) komunitateak bere kideen aplikazioak biltzen ditu baliabideen biltegian eta zalantzak argitzen ditu [Telegram taldean](https://t.me/vceduca).
+::: plegado Beste irakasleei ezagutaraztea {#darla-a-conocer-a-otros-docentes}
+[Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) komunitateak bere kideen aplikazioak biltzen ditu [baliabideen biltegian](https://vibe-coding-educativo.github.io/app_edu/). [Bi baldintza](https://vibe-coding-educativo.github.io/app_edu/ayuda.html) daude: aplikazioak doakoa izan behar du, ordainpeko bertsiorik gabe, eta haren kodeak [lizentzia irekia](ayuda:licencia) izan behar du. Horregatik, bidali aurretik [lizentzia eta AAren erabilera gehitzen dira](#anadir-la-licencia-y-el-uso-de-ia).
+
+1. Aplikazioa argitaratzen da, eta esteka leiho pribatu batean konturik eskatu gabe irekitzen dela egiaztatzen da.
+2. Komunitatearen [Telegram taldean](https://t.me/vceduca) sartzen da.
+3. Esteka [Bot de IA Educativa](https://t.me/IAEducativa_bot) izeneko botari bidaltzen zaio, hori ere Telegramen. Botak aplikazioa irakurri eta haren fitxa prestatzen du.
+4. Fitxa berrikusi eta oniritzia ematen zaio. Orduan argitaratzen da biltegian.
+
+Geroago aldatzeko edo kentzeko, «/misrecursos» idazten zaio botari.
 :::

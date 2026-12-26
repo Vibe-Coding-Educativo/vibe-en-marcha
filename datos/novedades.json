@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.15",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "publicar.html",
+     "es": "Se explica paso a paso cómo añadir una aplicación al repositorio de la comunidad y qué condiciones tiene que cumplir.",
+     "ca": "S'explica pas a pas com afegir una aplicació al repositori de la comunitat i quines condicions ha de complir.",
+     "gl": "Explícase paso a paso como engadir unha aplicación ao repositorio da comunidade e que condicións ten que cumprir.",
+     "eu": "Urratsez urrats azaltzen da nola gehitu aplikazio bat komunitatearen biltegian eta zer baldintza bete behar dituen.",
+     "en": "There are now step-by-step instructions for adding an app to the community repository, along with the conditions it must meet."
+    }
+   ]
+  },
+  {
    "version": "1.14",
    "fecha": "2026-12-26",
    "ia": true,

@@ -135,6 +135,13 @@ The app’s footer should state who created it, under which [licence](ayuda:lice
 {{prompt:licencia}}
 :::
 
-::: plegado Share it with other teachers
-The [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) community collects its members’ apps in its resource repository and answers questions in its [Telegram group](https://t.me/vceduca).
+::: plegado Share it with other teachers {#darla-a-conocer-a-otros-docentes}
+The [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) community collects its members’ apps in its [resource repository](https://vibe-coding-educativo.github.io/app_edu/). There are [two conditions](https://vibe-coding-educativo.github.io/app_edu/ayuda.html): the app must be free, with no paid versions, and its code must have an [open licence](ayuda:licencia). For this reason, [the licence and AI-use declaration are added](#anadir-la-licencia-y-el-uso-de-ia) before submitting it.
+
+1. The app is published and the link is checked in a private window: it should open without asking for an account.
+2. The next step is joining the community’s [Telegram group](https://t.me/vceduca).
+3. The link is sent to the [Bot de IA Educativa](https://t.me/IAEducativa_bot), also on Telegram. The bot reads the app and prepares its entry.
+4. The entry is reviewed and approved. It is then published in the repository.
+
+To change or remove it later, “/misrecursos” is sent to the bot.
 :::

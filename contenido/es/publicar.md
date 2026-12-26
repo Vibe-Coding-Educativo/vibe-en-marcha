@@ -135,6 +135,13 @@ El pie de la aplicación debe decir quién la ha hecho, con qué [licencia](ayud
 {{prompt:licencia}}
 :::
 
-::: plegado Darla a conocer a otros docentes
-La comunidad [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) reúne aplicaciones de sus miembros en su repositorio de recursos y resuelve dudas en su [grupo de Telegram](https://t.me/vceduca).
+::: plegado Darla a conocer a otros docentes {#darla-a-conocer-a-otros-docentes}
+La comunidad [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) reúne aplicaciones de sus miembros en su [repositorio de recursos](https://vibe-coding-educativo.github.io/app_edu/). Hay [dos condiciones](https://vibe-coding-educativo.github.io/app_edu/ayuda.html): que la aplicación sea gratuita, sin versiones de pago, y que su código tenga una [licencia abierta](ayuda:licencia). Por eso, antes de enviarla se [añaden la licencia y el uso de IA](#anadir-la-licencia-y-el-uso-de-ia).
+
+1. Se publica la aplicación y se comprueba que el enlace se abre en una ventana privada, sin pedir una cuenta.
+2. Se entra en el [grupo de Telegram](https://t.me/vceduca) de la comunidad.
+3. Se envía el enlace al [Bot de IA Educativa](https://t.me/IAEducativa_bot), también en Telegram. El bot lee la aplicación y prepara su ficha.
+4. Se revisa la ficha y se da el visto bueno. Entonces se publica en el repositorio.
+
+Para cambiarla o quitarla más adelante, se le escribe al bot «/misrecursos».
 :::
