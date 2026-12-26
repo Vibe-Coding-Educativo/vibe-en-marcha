@@ -19,7 +19,7 @@ Hau da gaur egun artikulu batek egiten duen bidea:
 
 {{info:equipo}}
 
-Beste adibide bat [gida hau egunean mantentzen duen taldea](creditos.html#mantenimiento) da.
+Beste adibide bat [gida hau egunean mantentzen duen taldea](como-funciona.html) da.
 
 ## Berrikuslearekin hastea {#dos}
 

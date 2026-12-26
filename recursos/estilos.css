@@ -192,7 +192,7 @@ footer { border-top: 1px solid var(--raya); color: var(--suave); font-size: .92r
 :root[data-theme=dark] .astro { background: #f4edd2; box-shadow: none; mask: radial-gradient(circle at 72% 34%, transparent 46%, #000 47%); } :root[data-theme=dark] .eleccion::before { content: ""; position: absolute; inset: 0 0 30%; background: var(--estrellas) 50% 0; mask: linear-gradient(#000 60%, transparent); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .astro { background: #f4edd2; box-shadow: none; mask: radial-gradient(circle at 72% 34%, transparent 46%, #000 47%); } :root:not([data-theme=light]) .eleccion::before { content: ""; position: absolute; inset: 0 0 30%; background: var(--estrellas) 50% 0; mask: linear-gradient(#000 60%, transparent); } }
 @media (max-width: 40rem) { .idiomas summary .icono { display: none; } .utiles { gap: .3rem; } .sitio { font-size: .95rem; line-height: 1.15; } }
-.franja .ancho > div { min-width: 0; } @media (max-width: 40rem) { .franja h1 { hyphens: auto; } .franja .dibujo { width: 5.6rem; } }
+.franja .ancho > div { min-width: 0; } @media (max-width: 40rem) { .franja h1 { hyphens: auto; hyphenate-limit-chars: 10; } .franja .dibujo { width: 5.6rem; } }
 html { scroll-padding-top: 7.8rem; }
 @media (max-width: 24rem) { .sitio img { display: none; } .sitio { font-size: .9rem; } }
 

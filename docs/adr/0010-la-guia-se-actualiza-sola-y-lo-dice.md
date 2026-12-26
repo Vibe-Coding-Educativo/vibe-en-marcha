@@ -13,7 +13,7 @@ La portada dice que la guía se actualiza a sí misma, pero solo lo hacían los 
 - **Quien examina un cambio no lo ha escrito**, y ante una duda no se publica.
 - **Las ideas de fondo no las cambian los agentes**: el diálogo antes que los prompts (ADR 8), los pasos a elección (ADR 9), hacer antes que leer (ADR 1), y que la IA no califica ni recibe datos del alumnado.
 - **Las dudas vuelven** (26-12-2026): un dato sin comprobar no se publica y se busca otra vez los sábados siguientes, tres como mucho.
-- **Se explica** en los créditos (`{#mantenimiento}`), en llano, para quien quiera saber cómo funciona. Si cambia el recorrido de los agentes, se cambia también allí.
+- **Se explica** en una página propia, `como-funciona.html`, enlazada en el pie, en llano, para quien quiera saber cómo funciona. Estuvo unas horas en los créditos, pero mezclaba el funcionamiento con la privacidad (Juanjo, 26-12-2026). Si cambia el recorrido de los agentes, se cambia también allí.
 - **Se dice**: el pie de todas las páginas, los créditos y cada versión automática de Novedades indican que escribe y publica la IA. La responsabilidad es de su autor.
 - Cada cambio es un commit aparte, para poder deshacerlo.
 

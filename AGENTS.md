@@ -19,13 +19,14 @@
 - **Imagen para redes**: una por idioma, `recursos/redes/<idioma>.jpg`; se rehace con `node herramientas/redes.js` si cambian el título o los dibujos de la portada.
 - **Menú** (`MENU` en `construir.py`): barra propia bajo el título; los pasos, con número y color, unidos como en el camino, y las secciones, botones con icono. Tiene que caber en una fila desde 1200 px en los cinco idiomas; por debajo se desliza.
 - **Grupo de Telegram**: cabecera, franja final (`grupo()`) y pie de todas las páginas.
+- **Cómo funciona esta guía**: `contenido/<idioma>/como-funciona.md`, en el pie. Explica el mantenimiento con agentes; va aparte de los créditos y la privacidad (Juanjo, 26-12-2026).
 - **Créditos y privacidad**: `contenido/<idioma>/creditos.md`, enlazada en el pie. Si se añade material ajeno, una captura de otra empresa, algo que se guarde en el navegador o una carga de otra web, se dice allí en el mismo trabajo.
 - **Público universal**: ni cursos ni instituciones de un país; edades («alumnado de 11 años»).
 - **Redacción**: impersonal, sin tutear; los prompts sí tutean a la IA. Se dice «prompt» y «paso» para las herramientas; «nivel», solo para el MIAE. Las siglas, desarrolladas la primera vez en cada página.
 - **Datos**: ninguna orden de instalación ni precio sin comprobarlo en la web oficial, y se cambia la fecha de `comprobado`. No se prometen minutos que no se hayan cronometrado.
 - **Capturas**: de pruebas reales, sin correos, nombres, cuentas ni proyectos. El pie dice qué programa es.
 - **Se actualiza sola** (ADR 10): los agentes del mantenimiento publican sin revisión previa, y la guía lo dice en el pie, en los créditos y en Novedades (`"ia": true`, que solo pone el programa).
-- **Versión y novedades** (ADR 6): la 1.ª cifra es para la metodología; la 2.ª, para el contenido puesto al día (enlaces, capturas, datos, instrucciones); la 3.ª, para el aspecto y la redacción. Todo cambio que note quien lee la guía añade una versión al principio de `novedades`, en `datos/novedades.json`, con cada cambio en los cinco idiomas. La página de novedades empieza con el primer cambio posterior al 23-12-2026.
+- **Versión y novedades** (ADR 6): la 1.ª cifra es para la metodología; la 2.ª, para el contenido puesto al día (enlaces, capturas, datos, instrucciones); la 3.ª, para el aspecto y la redacción. **Una versión por sesión de trabajo, no por cambio**: todo lo que note quien lee la guía va junto en una versión, al principio de `novedades`, en `datos/novedades.json`, con cada cambio en los cinco idiomas. Si la sesión sigue y la primera es suya (de hoy y sin `"ia"`), se añade allí, y el número lo marca el cambio más importante. Lo que solo retoca algo de la misma sesión no se cuenta aparte. La página de novedades empieza con el primer cambio posterior al 23-12-2026.
 - **Antes de dar un cambio por bueno**: `probar-web es/<página>.html -t ambos -c` y mirar las capturas.
 
 ## Publicar

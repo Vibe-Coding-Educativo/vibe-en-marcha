@@ -19,7 +19,7 @@ Este é hoxe o percorrido dun artigo:
 
 {{info:equipo}}
 
-Outro exemplo é [o equipo que mantén ao día esta guía](creditos.html#mantenimiento).
+Outro exemplo é [o equipo que mantén ao día esta guía](como-funciona.html).
 
 ## Comezar por quen revisa {#dos}
 

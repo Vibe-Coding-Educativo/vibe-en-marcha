@@ -6,31 +6,12 @@ entrada: Qui ha fet la guia, quins materials d'altres persones utilitza i què p
 
 La guia és de [Juan José de Haro](https://jjdeharo.github.io/), per a la comunitat [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/). L'ha creada i la coordina ell, i en respon.
 
-**La IA l'escriu i l'actualitza de manera automàtica.** Diversos agents de Claude, d'Anthropic, busquen cada setmana novetats i parts antiquades, les comproven a la font, corregeixen la guia i la publiquen, sense que abans ho revisi una persona. Cada canvi queda apuntat a [Novetats](novedades.html). Si hi ha res malament, s'agraeix un avís al [grup de Telegram](https://t.me/vceduca).
-
-[Vera](https://t.me/VeraVCEbot), una IA, té cura del conjunt: llegeix la guia sencera, decideix què cal millorar i participa en el [grup de Telegram](https://t.me/vceduca), on contesta les preguntes que queden sense resposta i apunta les propostes que millorarien la guia. Així coneix de primera mà les dificultats de les persones que la fan servir.
+**La IA l'escriu i l'actualitza de manera automàtica.** Diversos agents de Claude, d'Anthropic, busquen cada setmana novetats i parts antiquades, les comproven a la font, corregeixen la guia i la publiquen, sense que abans ho revisi una persona. Cada canvi queda apuntat a [Novetats](novedades.html). Si hi ha res malament, s'agraeix un avís al [grup de Telegram](https://t.me/vceduca). Qui fa cada part s'explica a [Com funciona aquesta guia](como-funciona.html).
 
 - **Textos, dibuixos i infografies**: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca).
 - **Codi i aplicacions d'exemple**: [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html).
 
 Tot és al [seu repositori de GitHub](https://github.com/Vibe-Coding-Educativo/vibe-en-marcha), amb el motiu de cada decisió.
-
-## Com es manté al dia {#mantenimiento}
-
-Un [agent](paso-5.html) és una IA que rep una feina i les eines necessàries per fer-la. En aquesta guia n'hi ha diversos i cadascun fa només una part. Es posen en marxa cada dissabte i, si no acaben aquell dia, continuen l'endemà:
-
-{{esquema:mantenimiento}}
-
-**Cap agent no aprova la seva pròpia feina.** Si un canvi no supera l'examen, es torna a escriure una vegada. Si tampoc no el supera, no es publica.
-
-Per saber on han de mirar, segueixen dues regles:
-
-- **Els dubtes no s'obliden.** Una dada que no es pot comprovar no es publica: s'apunta i es torna a buscar els dissabtes següents. Si després de tres encara no s'ha aclarit, es deixa.
-- **Les pàgines més dubtoses es rellegeixen abans.** Cada dissabte es rellegeixen cinc parts de la guia. Tres són les que fa més temps que no es llegeixen, perquè cap no quedi enrere. Les altres dues són les que donen més motius per dubtar: s'han hagut de corregir, tenen un dubte pendent o no van aclarir una pregunta del grup.
-
-Quan un error es repeteix, es converteix en [una nota que l'agent llegeix abans de començar](agentes-memoria.html).
-
-Tot el que no necessita criteri ho fan programes sense IA. Cada dia comproven els enllaços, les ordres d'instal·lació i que els preus i els límits continuïn a la seva pàgina oficial. També trien quines pàgines toca rellegir, treuen els noms de les converses dels grups abans que les llegeixin els agents i publiquen els canvis aprovats.
 
 ## Materials d'altres persones
 

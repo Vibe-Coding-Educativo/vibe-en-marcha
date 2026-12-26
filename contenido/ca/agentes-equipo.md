@@ -19,7 +19,7 @@ Aquest és el recorregut que segueix avui un article:
 
 {{info:equipo}}
 
-Un altre exemple és [l'equip que manté al dia aquesta guia](creditos.html#mantenimiento).
+Un altre exemple és [l'equip que manté al dia aquesta guia](como-funciona.html).
 
 ## Començar per qui revisa {#dos}
 

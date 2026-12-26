@@ -506,7 +506,7 @@ def marco(archivo, titulo, contenido, paso=0):
 {contenido}
 {grupo(archivo == "index.html")}
 </main>
-<footer><div class="ancho"><p>{T("Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.").replace("{autor}", '<a href="https://jjdeharo.github.io/">Juan José de Haro</a>')} © 2026, {T("contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. <a href="creditos.html">{T("Créditos y privacidad")}</a> · <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p>{sello()}</div></footer>
+<footer><div class="ancho"><p>{T("Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.").replace("{autor}", '<a href="https://jjdeharo.github.io/">Juan José de Haro</a>')} © 2026, {T("contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. <a href="como-funciona.html">{T("Cómo funciona esta guía")}</a> · <a href="creditos.html">{T("Créditos y privacidad")}</a> · <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p>{sello()}</div></footer>
 <dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">{T("Ayuda")}</h2><button type="button" class="cerrar" aria-label="{T("Cerrar la ayuda")}">{icono("x")}</button></div><div class="fichas">{ay}</div></dialog>
 <dialog id="buscar" aria-label="{T("Buscar en la guía")}" data-indice="indice.js?v=" data-motor="../recursos/buscador.js?v={huella("recursos/buscador.js")}"><form class="cab" role="search">{icono("search")}<input type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-label="{T("Buscar en la guía")}" placeholder="{T("¿Qué se necesita?")}"><button type="button" class="cerrar" aria-label="{T("Cerrar el buscador")}">{icono("x")}</button></form>
 <div class="hallazgos"><div class="sugerencias"><p>{T("Por ejemplo:")}</p>{"".join(f'<button type="button">{T(x)}</button>' for x in SUGERENCIAS)}</div><p class="parecido" hidden>{T("No hay nada exacto. Lo más parecido:")}</p><p class="nada" hidden>{T("No se ha encontrado nada. Se puede probar con otras palabras o preguntar en el grupo:")} <a target="_blank" rel="noopener" href="{GRUPO}">Vibe Coding Educativo</a></p><ol></ol></div><p class="oculto cuantos" role="status" data-uno="{T("1 resultado")}" data-varios="{T("{n} resultados")}"></p></dialog>
@@ -518,7 +518,7 @@ def marco(archivo, titulo, contenido, paso=0):
     (RAIZ / IDIOMA / archivo).write_text(pag, encoding="utf-8")
 
 
-DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos", "creditos": "evaluar"}
+DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos", "creditos": "evaluar", "como-funciona": "agentes-equipo"}
 
 
 APARTADO = re.compile("|".join((
@@ -587,7 +587,7 @@ def pagina(a):
     indexar(a + ".html", d["titulo"], d["entrada"], texto)
 
 
-PAGINAS = ("paso-1", "paso-2", "paso-3", "paso-4", "paso-5", "agentes-memoria", "agentes-equipo", "agentes-cuidados", "publicar", "github", "ideas", "sistemas", "evaluar", "buenas-practicas", "si-algo-falla", "creditos")
+PAGINAS = ("paso-1", "paso-2", "paso-3", "paso-4", "paso-5", "agentes-memoria", "agentes-equipo", "agentes-cuidados", "publicar", "github", "ideas", "sistemas", "evaluar", "buenas-practicas", "si-algo-falla", "como-funciona", "creditos")
 LISTOS = [k for k in IDIOMAS if k == "es" or (RAIZ / f"textos/{k}.json").exists()]
 
 

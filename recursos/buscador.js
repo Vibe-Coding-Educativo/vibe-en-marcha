@@ -84,7 +84,7 @@
         p += 6 * preguntas[i].reduce((m, f) => { const v = f.map(dice), parte = v.filter(Boolean).length / v.length; return Math.max(m, parte >= .6 ? v.reduce((a, b) => a + b, 0) * parte ** 3 : 0); }, 0);
         if (palabras.length > 1 && palabras.every(q => partes[i].n.cuenta.has(q))) p *= 1.6;
         if (utiles.length > 1 && ['n', 'b', 't'].some(k => partes[i][k].seguido.includes(' ' + palabras.join(' ')))) p *= 1.4;
-        if (x.p === 'si-algo-falla.html') p *= 1.15; else if (x.p === 'creditos.html') p *= .7;
+        if (x.p === 'si-algo-falla.html') p *= 1.15; else if (x.p === 'creditos.html' || x.p === 'como-funciona.html') p *= .7;
         if (/^(siguiente|que-hacer-ahora)$/.test(x.a)) p *= .5;
         return { x, p, cubre: fs.length ? cubre : 1, conFrases };
       }).filter(y => y.conFrases && y.p > 0 && y.cubre >= .3).sort((a, b) => b.p - a.p);

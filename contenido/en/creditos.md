@@ -6,31 +6,12 @@ entrada: Who made the guide, which materials by other people it uses and what ha
 
 The guide is by [Juan José de Haro](https://jjdeharo.github.io/), for the [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) community. He created it, coordinates it and is responsible for it.
 
-**AI writes it and updates it automatically.** Every week, several Claude agents, by Anthropic, look for new developments and outdated parts, check them at the source, correct the guide and publish it, without prior human review. Every change is listed in [What's new](novedades.html). If something is wrong, a message in the [Telegram group](https://t.me/vceduca) is appreciated.
-
-[Vera](https://t.me/VeraVCEbot), an AI, looks after the guide as a whole: she reads all of it, decides what needs improving and takes part in the [Telegram group](https://t.me/vceduca), where she answers questions that have been left without a reply and notes down suggestions that would improve the guide. This gives her first-hand knowledge of the difficulties people have when using it.
+**AI writes it and updates it automatically.** Every week, several Claude agents, by Anthropic, look for new developments and outdated parts, check them at the source, correct the guide and publish it, without prior human review. Every change is listed in [What's new](novedades.html). If something is wrong, a message in the [Telegram group](https://t.me/vceduca) is appreciated. Who does each part is explained in [How this guide works](como-funciona.html).
 
 - **Texts, drawings and infographics**: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en).
 - **Code and example apps**: [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html).
 
 Everything is in [its GitHub repository](https://github.com/Vibe-Coding-Educativo/vibe-en-marcha), with the reason for each decision.
-
-## How it is kept up to date {#mantenimiento}
-
-An [agent](paso-5.html) is an AI that is given a task and the tools it needs to do it. This guide has several, and each one does only part of the work. They start every Saturday and, if they do not finish that day, they continue the next:
-
-{{esquema:mantenimiento}}
-
-**No agent approves its own work.** If a change does not pass the review, it is rewritten once. If it fails again, it is not published.
-
-Two rules tell them where to look:
-
-- **Doubts are not forgotten.** Information that cannot be checked is not published: it is written down and looked for again on the following Saturdays. If it is still unclear after three, it is dropped.
-- **The most doubtful pages are reread first.** Five parts of the guide are reread every Saturday. Three are the ones that have gone longest without being read, so that none is left behind. The other two are the ones that give most reason for doubt: they had to be corrected, contain an unresolved question or did not clear up a question from the group.
-
-When a mistake is repeated, it becomes [a note that the agent reads before starting](agentes-memoria.html).
-
-Programs without AI do everything that does not call for judgement. Every day they check the links, the installation commands and that prices and limits are still on their official page. They also choose which pages are due to be reread, remove names from the group conversations before the agents read them, and publish the approved changes.
 
 ## Materials by other people
 

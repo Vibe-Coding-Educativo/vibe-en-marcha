@@ -19,7 +19,7 @@ An article now goes through these stages.
 
 {{info:equipo}}
 
-Another example is [the team that keeps this guide up to date](creditos.html#mantenimiento).
+Another example is [the team that keeps this guide up to date](como-funciona.html).
 
 ## Start with a separate reviewer {#dos}
 
