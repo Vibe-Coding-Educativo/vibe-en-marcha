@@ -1,28 +1,50 @@
 paso: 0
 titulo: Nola funtzionatzen duen gida honek
-entrada: Zein AA agentek mantentzen duten egunean, zer egiten duen bakoitzak eta nola egiaztatzen den haien lana.
+entrada: Hainbat AAk idazten eta eguneratzen dute gida hau, pertsona batek koordinatuta. Hemen azaltzen da zer egiten duen bakoitzak eta nola egiaztatzen den haien lana.
 
-## Nork egiten duen zati bakoitza {#mantenimiento}
+## Zergatik eguneratzen duten hainbat AAk {#por-que}
 
-[Agentea](paso-5.html) lan bat eta hura egiteko behar diren tresnak jasotzen dituen AA bat da. Gida honetan hainbat daude, eta bakoitzak zati bat baino ez du egiten. Larunbatero jartzen dira martxan eta, egun horretan amaitzen ez badute, hurrengoan jarraitzen dute:
+Gida honek AArekin hezkuntza-baliabideak sortzen irakasten du, eta azaltzen dituen tresnak aste gutxian behin aldatzen dira: programa berriak agertzen dira, prezioak igotzen dira edo botoi bat lekuz aldatzen dute. Behin bakarrik idatziko balitz, laster zaharkituta geratuko litzateke.
+
+Horregatik, hainbat [agentek](paso-5.html) mantentzen dute egunean. Agentea enkargu bat jaso eta bere kabuz egiten duen AA bat da: Interneten bilatu, orriak irakurri eta testuak idatz ditzake, pertsona batek urrats bakoitza adierazi gabe.
+
+Agenteen taldea [Juan José de Harok](https://jjdeharo.github.io/) sortu du, berak koordinatzen du, eta bera da gidaren arduraduna. Aldaketak berak aldez aurretik berrikusi gabe argitaratzen dira, baina gero ken ditzake.
+
+## Zer egiten duten agenteek larunbatero {#mantenimiento}
+
+Larunbatero, zer zuzendu, gehitu edo hobeto azaldu behar den bilatzen dute. Lana ordena honetan banatzen dute:
 
 {{esquema:mantenimiento}}
 
-**Agente batek ere ez du bere lana onartzen.** Aldaketa batek azterketa gainditzen ez badu, berriro idazten da behin. Orduan ere gainditzen ez badu, ez da argitaratzen.
+Larunbatean dena egiteko astirik ez badago, agenteek hurrengo egunetan jarraitzen dute.
+
+**Agente batek ere ez du ontzat ematen berak idatzitakoa.** Azken hitza egiaztatzen duen agenteak dauka. Akats bat aurkitzen badu, aldaketa berriro idazten eta egiaztatzen da, beste behin. Oraindik gaizki badago, ez da argitaratzen, eta orria zegoen bezala geratzen da.
 
 ## Nor den Vera {#vera}
 
-[Vera](https://t.me/VeraVCEbot) izeneko AA batek gida osoa zaintzen du: osorik irakurtzen du, zer hobetu behar den erabakitzen du eta [Telegram taldean](https://t.me/vceduca) parte hartzen du, erantzunik gabe geratzen diren galderei erantzuteko eta gida hobetuko luketen proposamenak jasotzeko. Gidan falta dena edo ulertzen ez dena ere idazten du, zalantza norena den esan gabe. Horrela, zuzenean ezagutzen ditu gida erabiltzen dutenen zailtasunak.
+[Vera](https://t.me/VeraVCEbot) ez da pertsona bat: taldeko AA horietako bat da. Gidan zer hobetu aukeratzeaz arduratzen da, eta jendearekin hitz egiten duen bakarra da. AArekin baliabideak sortzen dituzten irakasleen Telegram talde batean parte hartzen du, [Vibe Coding Educativo](https://t.me/vceduca) izenekoan, eta han zalantzei erantzuten die.
 
-## Nola erabakitzen den non begiratu {#donde-mirar}
+Horrela jakiten du zer falta den gidan eta zer ez den ulertzen. Idatzita uzten du, nork galdetu duen esan gabe, eta kontuan hartzen du larunbatean, zer hobetu aukeratzen duenean.
 
-Non begiratu jakiteko, bi arau betetzen dituzte:
+## Nola aurkitzen diren akatsak {#donde-mirar}
 
-- **Zalantzak ez dira ahazten.** Egiaztatu ezin den datu bat ez da argitaratzen: idatzita uzten da, eta hurrengo larunbatetan berriro bilatzen da. Hiru larunbaten ondoren argitu gabe badago, bertan behera uzten da.
-- **Zalantza gehien sortzen dituzten orriak lehenago berrirakurtzen dira.** Larunbatero gidaren bost zati berrirakurtzen dira. Hiru dira denbora gehien irakurri gabe daramatenak, bat ere atzean gera ez dadin. Beste biak dira zalantza egiteko arrazoi gehien ematen dituztenak: zuzendu egin behar izan dira, argitu gabeko zalantza bat dute edo ez zuten taldeko galdera bat argitu.
+Gida luzea da, eta ez da astero osorik berrikusten. Larunbatero, agente batek bost orri berrirakurtzen ditu:
 
-Akats bat errepikatzen denean, [agenteak hasi aurretik irakurtzen duen ohar](agentes-memoria.html) bihurtzen da.
+- **Denbora gehien berrikusi gabe daramaten hirurak.** Horrela, guztiei iristen zaie txanda.
+- **Akats bat izateko aukera gehien duten biak.** Adibidez, lehenago ere zuzendu behar izan direlako, edo norbaitek Telegramen orriak ondo azaltzen ez zuen zerbait galdetu duelako.
 
-## Zer egiten duten programek {#programas}
+**Baieztatu ezin dena ez da argitaratzen.** Batzuetan, agente batek Interneten irakurtzen du programa bat doakoa dela orain, baina ez du halakorik aurkitzen hura egiten duen enpresaren webgunean. Orduan, idatzita uzten du, eta hurrengo hiru larunbatetan berriro bilatzen du. Oraindik ezin badu baieztatu, baztertu egiten du.
 
-Irizpiderik behar ez duen guztia AArik gabeko programek egiten dute. Egunero egiaztatzen dituzte estekak, instalatzeko aginduak eta prezioek eta mugek beren orri ofizialean jarraitzen dutela. Halaber, berrirakurri beharreko orriak aukeratzen dituzte, taldeetako elkarrizketetatik izenak kentzen dituzte agenteek irakurri aurretik, eta onartutako aldaketak argitaratzen dituzte.
+**Agenteak ere oker ibiltzen dira.** Batek akats bat errepikatzen duenean, beste agente batek ohar bat idazten du, hura nola saihestu azaltzeko. Egun horretatik aurrera, oker ibili zenak [beti irakurtzen du lanean hasi aurretik](agentes-memoria.html).
+
+## Zer egiten den AArik gabe {#programas}
+
+Zeregin batzuek ez dute AArik behar, nahikoa baita beti urrats berberak errepikatzea. Programa arruntek egiten dituzte, eta egunero egiaztatzen dute:
+
+- gidaren estekek funtzionatzen dutela;
+- gidak instalatzen irakasten dituen aplikazioak ondo instalatzen direla bertako jarraibideekin;
+- tresna bakoitzaren prezioak eta erabilera-mugak enpresaren webgunean agertzen direnak direla.
+
+Zerbait aldatu bada, agenteei jakinarazten zaie, zuzen dezaten.
+
+Beste programa batek izenak kentzen ditu Telegrameko elkarrizketetatik, galderak biltzen dituen agenteak irakurri aurretik. Eta beste batek, egiaztatzen duen agenteak onartutako aldaketak webgunean jartzen ditu eta [Berritasunak](novedades.html) orrian jasotzen ditu.

@@ -19,7 +19,7 @@
 - **Imagen para redes**: una por idioma, `recursos/redes/<idioma>.jpg`; se rehace con `node herramientas/redes.js` si cambian el título o los dibujos de la portada.
 - **Menú** (`MENU` en `construir.py`): barra propia bajo el título; los pasos, con número y color, unidos como en el camino, y las secciones, botones con icono. Tiene que caber en una fila desde 1200 px en los cinco idiomas; por debajo se desliza.
 - **Grupo de Telegram**: cabecera, franja final (`grupo()`) y pie de todas las páginas.
-- **Cómo funciona esta guía**: `contenido/<idioma>/como-funciona.md`, en el pie. Explica el mantenimiento con agentes; va aparte de los créditos y la privacidad (Juanjo, 26-12-2026).
+- **Cómo funciona esta guía**: `contenido/<idioma>/como-funciona.md`, en el pie. Explica el mantenimiento con agentes; va aparte de los créditos y la privacidad. Se escribe para quien no sabe nada de cómo está montado: cada frase dice quién hace qué, sin palabras internas («dudas», «examen», «relectura») (Juanjo, 26-12-2026).
 - **Créditos y privacidad**: `contenido/<idioma>/creditos.md`, enlazada en el pie. Si se añade material ajeno, una captura de otra empresa, algo que se guarde en el navegador o una carga de otra web, se dice allí en el mismo trabajo.
 - **Público universal**: ni cursos ni instituciones de un país; edades («alumnado de 11 años»).
 - **Redacción**: impersonal, sin tutear; los prompts sí tutean a la IA. Se dice «prompt» y «paso» para las herramientas; «nivel», solo para el MIAE. Las siglas, desarrolladas la primera vez en cada página.

@@ -6,7 +6,7 @@ entrada: Quen fixo a guía, que materiais doutras persoas utiliza e que ocorre c
 
 A guía é de [Juan José de Haro](https://jjdeharo.github.io/), para a comunidade [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/). Creouna e coordínaa el, e responde dela.
 
-**A IA escríbea e actualízaa de forma automática.** Varios axentes de Claude, de Anthropic, buscan cada semana novidades e partes anticuadas, compróbanas na súa fonte, corrixen a guía e publícana, sen que antes o revise unha persoa. Cada cambio queda apuntado en [Novidades](novedades.html). Se algo está mal, agradécese un aviso no [grupo de Telegram](https://t.me/vceduca). Quen fai cada parte explícase en [Como funciona esta guía](como-funciona.html).
+**A IA escríbea e actualízaa de forma automática.** Varios axentes de Claude, de Anthropic, buscan cada semana novidades e partes anticuadas, compróbanas na súa fonte, corrixen a guía e publícana, sen que antes o revise unha persoa. Cada cambio queda apuntado en [Novidades](novedades.html). Se algo está mal, agradécese un aviso no [grupo de Telegram](https://t.me/vceduca). Que fai cada un explícase en [Como funciona esta guía](como-funciona.html).
 
 - **Textos, debuxos e infografías**: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.gl).
 - **Código e aplicacións de exemplo**: [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html).

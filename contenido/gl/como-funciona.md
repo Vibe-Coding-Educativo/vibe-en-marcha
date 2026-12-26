@@ -1,28 +1,50 @@
 paso: 0
 titulo: Como funciona esta guía
-entrada: Que axentes de IA a manteñen ao día, que fai cada un e como se comproba o seu traballo.
+entrada: Esta guía escríbena e actualízana varias IA, coordinadas por unha persoa. Aquí explícase que fai cada unha e como se comproba o seu traballo.
 
-## Quen fai cada parte {#mantenimiento}
+## Por que a actualizan varias IA {#por-que}
 
-Un [axente](paso-5.html) é unha IA que recibe un traballo e as ferramentas necesarias para facelo. Nesta guía hai varios e cada un fai só unha parte. Póñense en marcha cada sábado e, se non rematan ese día, seguen ao seguinte:
+Esta guía ensina a crear recursos educativos con IA, e as ferramentas que explica cambian cada poucas semanas: aparecen programas novos, soben os prezos ou un botón pasa a estar noutro sitio. Se se escribise unha soa vez, axiña quedaría anticuada.
+
+Por iso a manteñen ao día varios [axentes](paso-5.html). Un axente é unha IA que recibe un encargo e o fai pola súa conta: pode buscar en Internet, ler páxinas e escribir textos sen que unha persoa lle indique cada paso.
+
+[Juan José de Haro](https://jjdeharo.github.io/) creou o equipo de axentes, coordínao e é o responsable da guía. Os cambios publícanse sen que el os revise antes, pero pode retiralos despois.
+
+## Que fan os axentes cada sábado {#mantenimiento}
+
+Cada sábado buscan que hai que corrixir, engadir ou explicar mellor. Repártense o traballo nesta orde:
 
 {{esquema:mantenimiento}}
 
-**Ningún axente aproba o seu propio traballo.** Se un cambio non supera o exame, vólvese escribir unha vez. Se tampouco o supera, non se publica.
+Se o sábado non dá tempo a todo, os axentes continúan os días seguintes.
+
+**Ningún axente dá por bo o que escribiu el mesmo.** A última palabra tena o axente que comproba. Se atopa un erro, o cambio vólvese escribir e comprobar unha vez máis. Se segue mal, non se publica e a páxina queda como estaba.
 
 ## Quen é Vera {#vera}
 
-[Vera](https://t.me/VeraVCEbot), unha IA, coida do conxunto: le a guía enteira, decide que cómpre mellorar e participa no [grupo de Telegram](https://t.me/vceduca), onde contesta as preguntas que quedan sen resposta e apunta as propostas que mellorarían a guía. Tamén apunta, sen dicir de quen é a dúbida, o que non está ou non se entende na guía. Así coñece de primeira man as dificultades das persoas que a utilizan.
+[Vera](https://t.me/VeraVCEbot) non é unha persoa: é unha das IA do equipo. Encárgase de elixir que se mellora na guía e é a única que fala coa xente. Participa en [Vibe Coding Educativo](https://t.me/vceduca), un grupo de Telegram de docentes que crean recursos con IA, e alí responde a dúbidas.
 
-## Como se decide onde mirar {#donde-mirar}
+Así decátase do que se bota en falta na guía e do que non se entende. Apúntao, sen dicir quen o preguntou, e teno en conta o sábado, cando elixe que mellorar.
 
-Para saber onde mirar seguen dúas regras:
+## Como se atopan os erros {#donde-mirar}
 
-- **As dúbidas non se esquecen.** Un dato que non se pode comprobar non se publica: apúntase e vólvese buscar os sábados seguintes. Se despois de tres segue sen aclararse, déixase.
-- **As páxinas máis dubidosas relense antes.** Cada sábado relense cinco partes da guía. Tres son as que levan máis tempo sen lerse, para que ningunha quede atrás. As outras dúas son as que dan máis motivos para dubidar: houbo que corrixilas, teñen unha dúbida pendente ou non aclararon unha pregunta do grupo.
+A guía é longa e non se revisa enteira cada semana. Cada sábado, un axente rele cinco páxinas:
 
-Cando un fallo se repite, convértese en [unha nota que o axente le antes de comezar](agentes-memoria.html).
+- **As tres que levan máis tempo sen revisarse.** Así chégalles a quenda a todas.
+- **As dúas con máis probabilidades de ter un erro.** Por exemplo, porque xa houbo que corrixilas ou porque alguén preguntou en Telegram algo que a páxina non explicaba ben.
 
-## Que fan os programas {#programas}
+**O que non se pode confirmar non se publica.** Ás veces un axente le en Internet que un programa pasou a ser gratuíto, pero non o atopa na web da empresa que o fai. Entón déixao apuntado e vólveo buscar os tres sábados seguintes. Se segue sen confirmalo, descártao.
 
-Todo o que non precisa criterio fano programas sen IA. Cada día comproban as ligazóns, as ordes de instalación e que os prezos e os límites sigan na súa páxina oficial. Tamén elixen que páxinas toca reler, quitan os nomes das conversas dos grupos antes de que as lean os axentes e publican os cambios aprobados.
+**Os axentes tamén se equivocan.** Cando un repite un erro, outro axente escribe unha nota que explica como evitalo. A partir dese día, o que se equivocou [le a nota sempre antes de poñerse a traballar](agentes-memoria.html).
+
+## Que se fai sen IA {#programas}
+
+Hai tarefas que non precisan IA, porque consisten en repetir sempre os mesmos pasos. Fanas programas correntes, que cada día comproban que:
+
+- as ligazóns da guía funcionan;
+- as aplicacións que a guía ensina a instalar se instalan ben coas súas instrucións;
+- os prezos e os límites de uso de cada ferramenta son os que aparecen na web da empresa.
+
+Se algo cambiou, os axentes reciben un aviso para corrixilo.
+
+Outro programa quita os nomes das conversas de Telegram antes de que as lea o axente que recolle as preguntas. E outro pon na web os cambios que aprobou o axente que comproba e apúntaos en [Novidades](novedades.html).

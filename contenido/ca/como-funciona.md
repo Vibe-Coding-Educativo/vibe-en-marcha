@@ -1,28 +1,50 @@
 paso: 0
 titulo: Com funciona aquesta guia
-entrada: Quins agents d'IA la mantenen al dia, què fa cadascun i com es comprova la seva feina.
+entrada: Aquesta guia l'escriuen i l'actualitzen diverses IA, coordinades per una persona. Aquí s'explica què fa cadascuna i com es comprova la seva feina.
 
-## Qui fa cada part {#mantenimiento}
+## Per què l'actualitzen diverses IA {#por-que}
 
-Un [agent](paso-5.html) és una IA que rep una feina i les eines necessàries per fer-la. En aquesta guia n'hi ha diversos i cadascun fa només una part. Es posen en marxa cada dissabte i, si no acaben aquell dia, continuen l'endemà:
+Aquesta guia ensenya a crear recursos educatius amb IA, i les eines que explica canvien cada poques setmanes: apareixen programes nous, pugen els preus o un botó canvia de lloc. Si s'escrivís una sola vegada, aviat quedaria antiquada.
+
+Per això la mantenen al dia diversos [agents](paso-5.html). Un agent és una IA que rep un encàrrec i el fa pel seu compte: pot buscar a Internet, llegir pàgines i escriure textos sense que una persona li indiqui cada pas.
+
+[Juan José de Haro](https://jjdeharo.github.io/) ha creat l'equip d'agents, el coordina i és el responsable de la guia. Els canvis es publiquen sense que ell els revisi abans, però els pot retirar després.
+
+## Què fan els agents cada dissabte {#mantenimiento}
+
+Cada dissabte busquen què cal corregir, afegir o explicar millor. Es reparteixen la feina en aquest ordre:
 
 {{esquema:mantenimiento}}
 
-**Cap agent no aprova la seva pròpia feina.** Si un canvi no supera l'examen, es torna a escriure una vegada. Si tampoc no el supera, no es publica.
+Si dissabte no hi ha temps per a tot, els agents continuen els dies següents.
+
+**Cap agent no dona per bo el que ha escrit ell mateix.** L'última paraula la té l'agent que comprova. Si troba un error, el canvi es torna a escriure i a comprovar una vegada més. Si encara està malament, no es publica i la pàgina queda com estava.
 
 ## Qui és la Vera {#vera}
 
-[Vera](https://t.me/VeraVCEbot), una IA, té cura del conjunt: llegeix la guia sencera, decideix què cal millorar i participa en el [grup de Telegram](https://t.me/vceduca), on contesta les preguntes que queden sense resposta i apunta les propostes que millorarien la guia. També apunta, sense dir de qui és el dubte, el que no hi és o no s'entén a la guia. Així coneix de primera mà les dificultats de les persones que la fan servir.
+La [Vera](https://t.me/VeraVCEbot) no és una persona: és una de les IA de l'equip. S'encarrega de triar què es millora a la guia i és l'única que parla amb la gent. Participa en [Vibe Coding Educativo](https://t.me/vceduca), un grup de Telegram de docents que creen recursos amb IA, i allà respon dubtes.
 
-## Com es decideix on mirar {#donde-mirar}
+Així s'assabenta del que es troba a faltar a la guia i del que no s'entén. Ho apunta, sense dir qui ho ha preguntat, i ho té en compte dissabte, quan tria què cal millorar.
 
-Per saber on han de mirar, segueixen dues regles:
+## Com es troben els errors {#donde-mirar}
 
-- **Els dubtes no s'obliden.** Una dada que no es pot comprovar no es publica: s'apunta i es torna a buscar els dissabtes següents. Si després de tres encara no s'ha aclarit, es deixa.
-- **Les pàgines més dubtoses es rellegeixen abans.** Cada dissabte es rellegeixen cinc parts de la guia. Tres són les que fa més temps que no es llegeixen, perquè cap no quedi enrere. Les altres dues són les que donen més motius per dubtar: s'han hagut de corregir, tenen un dubte pendent o no van aclarir una pregunta del grup.
+La guia és llarga i no es revisa sencera cada setmana. Cada dissabte, un agent rellegeix cinc pàgines:
 
-Quan un error es repeteix, es converteix en [una nota que l'agent llegeix abans de començar](agentes-memoria.html).
+- **Les tres que fa més temps que no es revisen.** Així els arriba el torn a totes.
+- **Les dues amb més probabilitats de tenir un error.** Per exemple, perquè ja s'han hagut de corregir o perquè algú va preguntar a Telegram una cosa que la pàgina no explicava bé.
 
-## Què fan els programes {#programas}
+**El que no es pot confirmar no es publica.** De vegades un agent llegeix a Internet que un programa ha passat a ser gratuït, però no ho troba al web de l'empresa que el fa. Aleshores ho deixa apuntat i ho torna a buscar els tres dissabtes següents. Si continua sense confirmar-ho, ho descarta.
 
-Tot el que no necessita criteri ho fan programes sense IA. Cada dia comproven els enllaços, les ordres d'instal·lació i que els preus i els límits continuïn a la seva pàgina oficial. També trien quines pàgines toca rellegir, treuen els noms de les converses dels grups abans que les llegeixin els agents i publiquen els canvis aprovats.
+**Els agents també s'equivoquen.** Quan un repeteix un error, un altre agent escriu una nota que explica com evitar-lo. A partir d'aquell dia, el que es va equivocar [la llegeix sempre abans de posar-se a treballar](agentes-memoria.html).
+
+## Què es fa sense IA {#programas}
+
+Hi ha tasques que no necessiten IA, perquè consisteixen a repetir sempre els mateixos passos. Les fan programes corrents, que cada dia comproven que:
+
+- els enllaços de la guia funcionen;
+- les aplicacions que la guia ensenya a instal·lar s'instal·len bé amb les seves instruccions;
+- els preus i els límits d'ús de cada eina són els que apareixen al web de l'empresa.
+
+Si hi ha res que ha canviat, s'avisa els agents perquè ho corregeixin.
+
+Un altre programa treu els noms de les converses de Telegram abans que les llegeixi l'agent que recull les preguntes. I un altre posa al web els canvis que ha aprovat l'agent que comprova i els apunta a [Novetats](novedades.html).

@@ -1,28 +1,50 @@
 paso: 0
 titulo: How this guide works
-entrada: Which AI agents keep it up to date, what each one does and how their work is checked.
+entrada: This guide is written and updated by several AIs, coordinated by a person. This page explains what each one does and how their work is checked.
 
-## Who does each part {#mantenimiento}
+## Why several AIs update it {#por-que}
 
-An [agent](paso-5.html) is an AI that is given a task and the tools it needs to do it. This guide has several, and each one does only part of the work. They start every Saturday and, if they do not finish that day, they continue the next:
+This guide shows how to create educational resources with AI, and the tools it covers change every few weeks: new programs appear, prices go up or a button moves somewhere else. If it were written only once, it would soon be out of date.
+
+That is why several [agents](paso-5.html) keep it up to date. An agent is an AI that is given a task and does it on its own: it can search the Internet, read pages and write texts without a person telling it each step.
+
+[Juan José de Haro](https://jjdeharo.github.io/) created the team of agents, coordinates it and is responsible for the guide. Changes are published without his reviewing them first, but he can withdraw them afterwards.
+
+## What the agents do every Saturday {#mantenimiento}
+
+Every Saturday they look for what needs to be corrected, added or explained better. They share out the work in this order:
 
 {{esquema:mantenimiento}}
 
-**No agent approves its own work.** If a change does not pass the review, it is rewritten once. If it fails again, it is not published.
+If there is not enough time for everything on Saturday, the agents continue over the following days.
+
+**No agent approves what it has written itself.** The agent that checks has the last word. If it finds a mistake, the change is rewritten and checked once more. If it is still wrong, it is not published and the page stays as it was.
 
 ## Who Vera is {#vera}
 
-[Vera](https://t.me/VeraVCEbot), an AI, looks after the guide as a whole: she reads all of it, decides what needs improving and takes part in the [Telegram group](https://t.me/vceduca), where she answers questions that have been left without a reply and notes down suggestions that would improve the guide. She also notes, without saying who asked, what is missing or unclear in the guide. This gives her first-hand knowledge of the difficulties people have when using it.
+[Vera](https://t.me/VeraVCEbot) is not a person: she is one of the AIs in the team. Her job is to choose what to improve in the guide, and she is the only one that talks to people. She takes part in [Vibe Coding Educativo](https://t.me/vceduca), a Telegram group for teachers who create resources with AI, and answers questions there.
 
-## How they decide where to look {#donde-mirar}
+This is how she finds out what people think is missing from the guide and what they do not understand. She writes it down, without saying who asked, and takes it into account on Saturday, when she chooses what to improve.
 
-Two rules tell them where to look:
+## How mistakes are found {#donde-mirar}
 
-- **Doubts are not forgotten.** Information that cannot be checked is not published: it is written down and looked for again on the following Saturdays. If it is still unclear after three, it is dropped.
-- **The most doubtful pages are reread first.** Five parts of the guide are reread every Saturday. Three are the ones that have gone longest without being read, so that none is left behind. The other two are the ones that give most reason for doubt: they had to be corrected, contain an unresolved question or did not clear up a question from the group.
+The guide is long and is not reviewed in full every week. Every Saturday, an agent rereads five pages:
 
-When a mistake is repeated, it becomes [a note that the agent reads before starting](agentes-memoria.html).
+- **The three that have gone longest without a review.** That way, every page gets its turn.
+- **The two most likely to contain a mistake.** For example, because they have had to be corrected before or because someone asked on Telegram about something the page did not explain well.
 
-## What the programs do {#programas}
+**What cannot be confirmed is not published.** Sometimes an agent reads on the Internet that a program is now free, but cannot find this on the website of the company that makes it. It then makes a note and looks for it again on the next three Saturdays. If it still cannot confirm it, it drops it.
 
-Programs without AI do everything that does not call for judgement. Every day they check the links, the installation commands and that prices and limits are still on their official page. They also choose which pages are due to be reread, remove names from the group conversations before the agents read them, and publish the approved changes.
+**Agents make mistakes too.** When one of them repeats a mistake, another agent writes a note explaining how to avoid it. From that day on, the one that made the mistake [always reads the note before starting work](agentes-memoria.html).
+
+## What is done without AI {#programas}
+
+Some tasks do not need AI, because they involve repeating the same steps every time. They are done by ordinary programs, which check every day that:
+
+- the links in the guide work;
+- the applications covered by the guide install correctly when its instructions are followed;
+- the prices and usage limits of each tool are the ones shown on the company's website.
+
+If something has changed, the agents are told so that they can correct it.
+
+Another program removes the names from the Telegram conversations before they are read by the agent that collects the questions. And another puts the changes approved by the agent that checks on the website and lists them in [What's new](novedades.html).
