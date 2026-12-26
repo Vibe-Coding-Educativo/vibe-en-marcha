@@ -78,9 +78,9 @@ AAk huts egin dezake erantzun edo azalpen batean. Prompt honek berrikuspen bat e
 :::
 
 ::: plegado Ikasleekin partekatzea {#compartir}
-Txatbotean partekatzeko botoiak esteka bat ematen du. Plataforma horren mende ez egoteko, [HTML fitxategia](ayuda:html) deskargatzen da eta [non argitaratu](publicar.html) aukeratzen da. Zabaldu aurretik, komeni da [Vibe coding arduratsuaren](https://vibe-coding-educativo.github.io/vibe-responsable/eu/guia.html) gomendioak kontsultatzea.
+Txatbot askotan, partekatzeko botoiak esteka bat ematen du. Eskaintzen ez badu, edo plataforma horren mende ez egoteko, [HTML fitxategia](ayuda:html) deskargatzen da eta [non argitaratu](publicar.html) aukeratzen da. Zabaldu aurretik, komeni da [Vibe coding arduratsuaren](https://vibe-coding-educativo.github.io/vibe-responsable/eu/guia.html) gomendioak kontsultatzea.
 
-Clauden, adibidez, artefaktu gisa gordetzen da, «Compartir» sakatzen da eta «Solo tú» aukeraren ordez «Cualquier persona con el enlace» hautatzen da.
+Clauden, adibidez, ordainpeko plan batekin artefaktu gisa gordetzen da, «Compartir» sakatzen da eta «Solo tú» aukeraren ordez «Cualquier persona con el enlace» hautatzen da. Doako kontuarekin, esteka hori ez da aplikazio baterako eskaintzen; dokumentu, aurkezpen eta kalkulu-orrietarako bakarrik.
 
 {{captura:chat-compartir.webp|Clauderen partekatzeko leihoa, Solo personas invitadas eta Cualquier persona con el enlace aukerekin|Clauden partekatzea. Lehen aukerarekin, esteka ez da norberaren kontutik kanpo irekitzen.}}
 :::

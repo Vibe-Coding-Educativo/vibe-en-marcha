@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.7",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "paso-1.html",
+     "es": "Se aclara que, con la cuenta gratuita de Claude, una aplicación no se puede compartir con un enlace y que se puede descargar para publicarla.",
+     "ca": "S'aclareix que, amb el compte gratuït de Claude, una aplicació no es pot compartir amb un enllaç i que es pot descarregar per publicar-la.",
+     "gl": "Aclárase que, coa conta gratuíta de Claude, unha aplicación non se pode compartir cunha ligazón e que se pode descargar para publicala.",
+     "eu": "Argitu da Clauderen doako kontuarekin aplikazio bat ezin dela esteka bidez partekatu, eta deskarga daitekeela argitaratzeko.",
+     "en": "It is now explained that, with a free Claude account, an app cannot be shared with a link and that it can be downloaded and published instead."
+    }
+   ]
+  },
+  {
    "version": "1.6.2",
    "fecha": "2026-12-26",
    "cambios": [

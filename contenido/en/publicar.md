@@ -9,7 +9,7 @@ entrada: For sharing an app that has already been tested. The right place depend
 
 - **If the school has a virtual classroom**, the simplest option is to upload the file there, in [Moodle](#moodle) or [Classroom](#classroom). No other account is needed and only authorised people have access.
 - **If it does not**, [Netlify Drop](#netlify) gives a link when the folder is dragged in. Anyone with the link can open the app.
-- **For a quick trial**, [the chatbot’s link](paso-1.html#compartir) is enough, although it may require an account.
+- **For a quick trial**, [the chatbot’s link](paso-1.html#compartir) is enough, if it offers one. It may require an account.
 :::
 
 ::: paso
@@ -22,7 +22,7 @@ The link should be opened in a private browser window and on a mobile phone. The
 
 | What is needed | Where | Advantage | Limitation |
 |---|---|---|---|
-| **A trial with a group today** | The share link from the chatbot or app-building website | Instant | Depends on that platform, which may require an account to open it |
+| **A trial with a group today** | The share link from the chatbot or app-building website | Instant | Depends on that platform, which may not offer a link or may require an account to open it |
 | **Access for students at the school** | The virtual classroom, such as Moodle or Classroom | Stays alongside the rest of the course | Visible only to people with access to the course |
 | **A lasting public website** | [GitHub Pages](github.html) | Free, and keeps every version | On a free account, the files are public |
 | **A public website without GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Dropping the folder generates a link | An account is needed: without one, the page asks for a temporary password |

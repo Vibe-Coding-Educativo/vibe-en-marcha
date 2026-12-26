@@ -78,9 +78,9 @@ La IA es pot equivocar en una resposta o en una explicació. Aquest prompt li de
 :::
 
 ::: plegado Compartir-la amb l'alumnat {#compartir}
-El botó de compartir del xatbot dona un enllaç. Per no dependre d'aquella plataforma, es descarrega el [fitxer HTML](ayuda:html) i es tria [on publicar-lo](publicar.html). Abans de difondre-la convé consultar les recomanacions de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/ca/guia.html).
+En molts xatbots, el botó de compartir dona un enllaç. Si no l'ofereix, o per no dependre d'aquella plataforma, es descarrega el [fitxer HTML](ayuda:html) i es tria [on publicar-lo](publicar.html). Abans de difondre-la convé consultar les recomanacions de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/ca/guia.html).
 
-A Claude, per exemple, es desa com a artefacte, es prem «Compartir» i es canvia «Solo tú» per «Cualquier persona con el enlace».
+A Claude, per exemple, amb un pla de pagament es desa com a artefacte, es prem «Compartir» i es canvia «Solo tú» per «Cualquier persona con el enlace». Amb el compte gratuït, aquest enllaç no s'ofereix per a una aplicació, només per a documents, presentacions i fulls de càlcul.
 
 {{captura:chat-compartir.webp|Finestra de compartir de Claude amb les opcions Solo personas invitadas i Cualquier persona con el enlace|Compartir a Claude. Amb la primera opció, l'enllaç no s'obre fora del compte propi.}}
 :::

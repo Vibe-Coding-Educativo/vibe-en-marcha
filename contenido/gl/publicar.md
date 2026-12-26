@@ -9,7 +9,7 @@ entrada: Para compartir unha aplicación xa probada. O sitio depende de quen ten
 
 - **Se o centro ten aula virtual**, o máis sinxelo é subir alí o ficheiro, en [Moodle](#moodle) ou en [Classroom](#classroom). Non fai falta outra conta e só entran as persoas autorizadas.
 - **Se non a ten**, [Netlify Drop](#netlify) dá unha ligazón ao arrastrar o cartafol. Calquera que a teña pode abrir a aplicación.
-- **Para unha proba rápida**, serve [a ligazón do chatbot](paso-1.html#compartir), que pode pedir unha conta.
+- **Para unha proba rápida**, serve [a ligazón do chatbot](paso-1.html#compartir), se a ofrece. Pode pedir unha conta.
 :::
 
 ::: paso
@@ -22,7 +22,7 @@ entrada: Para compartir unha aplicación xa probada. O sitio depende de quen ten
 
 | Que se necesita | Onde | Vantaxe | Límite |
 |---|---|---|---|
-| **Probala hoxe cun grupo** | A ligazón para compartir do chatbot ou da web onde se creou | É inmediato | Depende desa plataforma, que pode pedir unha conta para abrila |
+| **Probala hoxe cun grupo** | A ligazón para compartir do chatbot ou da web onde se creou | É inmediato | Depende desa plataforma: pode non ofrecela ou pedir unha conta para abrila |
 | **Que a use o alumnado do centro** | A aula virtual, como Moodle ou Classroom | Queda xunto ao resto da materia | Só a ven as persoas con acceso á aula |
 | **Unha web pública e duradeira** | [GitHub Pages](github.html) | É gratis, e garda todas as versións | Coa conta gratuíta, os ficheiros son públicos |
 | **Unha web pública sen utilizar GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Arrástrase o cartafol e obtense unha ligazón | Hai que entrar cunha conta: sen ela, a páxina pide un contrasinal temporal |

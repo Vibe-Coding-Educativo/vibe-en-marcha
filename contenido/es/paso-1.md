@@ -78,9 +78,9 @@ La IA puede equivocarse en una respuesta o en una explicación. Este prompt le p
 :::
 
 ::: plegado Compartirla con el alumnado {#compartir}
-El botón de compartir del chatbot da un enlace. Para no depender de esa plataforma, se descarga el [archivo HTML](ayuda:html) y se elige [dónde publicarlo](publicar.html). Antes de difundirla conviene consultar las recomendaciones de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/es/guia.html).
+En muchos chatbots, el botón de compartir da un enlace. Si no lo ofrece, o para no depender de esa plataforma, se descarga el [archivo HTML](ayuda:html) y se elige [dónde publicarlo](publicar.html). Antes de difundirla conviene consultar las recomendaciones de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/es/guia.html).
 
-En Claude, por ejemplo, se guarda como artefacto, se pulsa «Compartir» y se cambia «Solo tú» por «Cualquier persona con el enlace».
+En Claude, por ejemplo, con un plan de pago se guarda como artefacto, se pulsa «Compartir» y se cambia «Solo tú» por «Cualquier persona con el enlace». Con la cuenta gratuita, ese enlace no se ofrece para una aplicación, solo para documentos, presentaciones y hojas de cálculo.
 
 {{captura:chat-compartir.webp|Ventana de compartir de Claude con las opciones Solo personas invitadas y Cualquier persona con el enlace|Compartir en Claude. Con la primera opción, el enlace no se abre fuera de la propia cuenta.}}
 :::

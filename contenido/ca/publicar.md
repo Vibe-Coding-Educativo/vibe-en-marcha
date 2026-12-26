@@ -9,7 +9,7 @@ entrada: Per compartir una aplicació ja provada. El lloc depèn de qui l'ha de 
 
 - **Si el centre té aula virtual**, el més senzill és pujar-hi el fitxer, a [Moodle](#moodle) o a [Classroom](#classroom). No cal cap altre compte i només hi entren les persones autoritzades.
 - **Si no en té**, [Netlify Drop](#netlify) dona un enllaç en arrossegar la carpeta. Qualsevol persona que el tingui la pot obrir.
-- **Per a una prova ràpida**, serveix [l'enllaç del xatbot](paso-1.html#compartir), que pot demanar un compte.
+- **Per a una prova ràpida**, serveix [l'enllaç del xatbot](paso-1.html#compartir), si l'ofereix. Pot demanar un compte.
 :::
 
 ::: paso
@@ -22,7 +22,7 @@ S'obre en una finestra privada del navegador i en un mòbil. Ha d'aparèixer l'a
 
 | Què cal | On | Avantatge | Límit |
 |---|---|---|---|
-| **Provar-la avui amb un grup** | L'enllaç que dona el xatbot o la web per compartir l'aplicació | És immediat | Depèn d'aquella plataforma, que pot demanar un compte per obrir-la |
+| **Provar-la avui amb un grup** | L'enllaç que dona el xatbot o la web per compartir l'aplicació | És immediat | Depèn d'aquella plataforma: pot no oferir-lo o demanar un compte per obrir-la |
 | **Que la faci servir l'alumnat del centre** | L'aula virtual, com Moodle o Classroom | Queda al costat de la resta de l'assignatura | Només la veuen les persones amb accés a l'aula |
 | **Una web pública i duradora** | [GitHub Pages](github.html) | És gratuït, i guarda totes les versions | Amb el compte gratuït, els fitxers són públics |
 | **Una web pública sense fer servir GitHub** | [Netlify Drop](https://app.netlify.com/drop) | S'arrossega la carpeta i s'obté un enllaç | Cal entrar amb un compte: sense, la pàgina demana una contrasenya temporal |

@@ -9,7 +9,7 @@ entrada: Jada probatutako aplikazio bat partekatzeko. Tokia hura nork ikusi beha
 
 - **Ikastetxeak ikasgela birtuala badu**, errazena fitxategia hara igotzea, [Moodlera](#moodle) edo [Classroomera](#classroom), da. Ez da beste konturik behar, eta baimendutako pertsonak bakarrik sartzen dira.
 - **Ez badu**, [Netlify Drop](#netlify) zerbitzuak esteka bat ematen du karpeta arrastatzean. Esteka duen edonork ireki dezake.
-- **Proba azkar baterako**, [txatbotaren estekak](paso-1.html#compartir) balio du, baina kontu bat eska dezake.
+- **Proba azkar baterako**, [txatbotaren estekak](paso-1.html#compartir) balio du, eskaintzen badu. Kontu bat eska dezake.
 :::
 
 ::: paso
@@ -22,7 +22,7 @@ Nabigatzailearen leiho pribatu batean eta mugikor batean irekitzen da. Jarduerak
 
 | Zer behar den | Non | Abantaila | Muga |
 |---|---|---|---|
-| **Gaur talde batekin probatzea** | Aplikazioa sortzeko erabili den txatbotak edo webguneak emandako esteka | Berehalakoa da | Plataforma horren mende dago, eta irekitzeko kontu bat eska dezake |
+| **Gaur talde batekin probatzea** | Aplikazioa sortzeko erabili den txatbotak edo webguneak emandako esteka | Berehalakoa da | Plataforma horren mende dago: baliteke estekarik ez eskaintzea edo irekitzeko kontu bat eskatzea |
 | **Ikastetxeko ikasleek erabiltzea** | Ikasgela birtuala, Moodle edo Classroom adibidez | Ikasgaiko gainerako materialarekin batera geratzen da | Ikasgelarako sarbidea duten pertsonek bakarrik ikusten dute |
 | **Webgune publiko eta iraunkor bat** | [GitHub Pages](github.html) | Doakoa da, eta bertsio guztiak gordetzen ditu | Doako kontuarekin, fitxategiak publikoak dira |
 | **Webgune publiko bat GitHub erabili gabe** | [Netlify Drop](https://app.netlify.com/drop) | Karpeta arrastatzen da eta esteka bat lortzen da | Kontu batekin sartu behar da: konturik gabe, orriak aldi baterako pasahitza eskatzen du |

@@ -124,6 +124,11 @@
      "cita": "While using the free Claude plan, there is a session-based usage limit that will reset every five hours."
     },
     {
+     "dato": "gratis",
+     "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+     "cita": "For docs, slides, and sheets. Your account must be at least 30 days old."
+    },
+    {
      "dato": "edad",
      "url": "https://www.anthropic.com/legal/consumer-terms",
      "cita": "You must be at least 18 years old to use the Services."

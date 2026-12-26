@@ -78,9 +78,9 @@ AI can get an answer or an explanation wrong. This prompt asks it to review the 
 :::
 
 ::: plegado Share it with students {#compartir}
-The chatbot’s share button gives a link. To avoid relying on that platform, the [HTML file](ayuda:html) can be downloaded and published elsewhere, as explained under [where to publish it](publicar.html). Before sharing it widely, it is worth checking the recommendations in [Responsible Vibe Coding](https://vibe-coding-educativo.github.io/vibe-responsable/en/guia.html).
+In many chatbots, the share button gives a link. If it does not, or to avoid relying on that platform, the [HTML file](ayuda:html) can be downloaded and published elsewhere, as explained under [where to publish it](publicar.html). Before sharing it widely, it is worth checking the recommendations in [Responsible Vibe Coding](https://vibe-coding-educativo.github.io/vibe-responsable/en/guia.html).
 
-In Claude, for example, the app is saved as an artifact, then “Compartir” (Share) is pressed and “Solo tú” (Only you) is changed to “Cualquier persona con el enlace” (Anyone with the link).
+In Claude, for example, on a paid plan the app is saved as an artifact, then “Compartir” (Share) is pressed and “Solo tú” (Only you) is changed to “Cualquier persona con el enlace” (Anyone with the link). With a free account, that link is not offered for an app, only for documents, presentations and spreadsheets.
 
 {{captura:chat-compartir.webp|Claude share window, in Spanish, with the options for invited people only and for anyone with the link|Sharing in Claude, with the interface in Spanish. With the first option, the link does not open outside the author's own account.}}
 :::
