@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.20.1",
+   "fecha": "2026-12-26",
+   "cambios": [
+    {
+     "pagina": "creditos.html",
+     "es": "Se aclara que Vera decide qué mejorar a partir de las dudas y las propuestas del grupo, donde participa.",
+     "ca": "S'aclareix que la Vera decideix què cal millorar a partir dels dubtes i les propostes del grup, on participa.",
+     "gl": "Aclárase que Vera decide que mellorar a partir das dúbidas e das propostas do grupo, no que participa.",
+     "eu": "Argitzen da Verak taldeko zalantzetatik eta proposamenetatik abiatuta erabakitzen duela zer hobetu, talde horretan parte hartzen baitu.",
+     "en": "It is now clear that Vera decides what to improve based on questions and suggestions from the group, in which she takes part."
+    }
+   ]
+  },
+  {
    "version": "1.20",
    "fecha": "2026-12-26",
    "cambios": [

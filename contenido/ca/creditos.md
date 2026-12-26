@@ -8,7 +8,7 @@ La guia és de [Juan José de Haro](https://jjdeharo.github.io/), per a la comun
 
 **La IA l'escriu i l'actualitza de manera automàtica.** Diversos agents de Claude, d'Anthropic, busquen cada setmana novetats i parts antiquades, les comproven a la font, corregeixen la guia i la publiquen, sense que abans ho revisi una persona. Cada canvi queda apuntat a [Novetats](novedades.html). Si hi ha res malament, s'agraeix un avís al [grup de Telegram](https://t.me/vceduca).
 
-[Vera](https://t.me/VeraVCEbot), una IA, té cura del conjunt: llegeix la guia sencera, decideix què cal millorar i participa en el [grup de Telegram](https://t.me/vceduca), on contesta les preguntes que queden sense resposta.
+[Vera](https://t.me/VeraVCEbot), una IA, té cura del conjunt: llegeix la guia sencera, decideix què cal millorar i participa en el [grup de Telegram](https://t.me/vceduca), on contesta les preguntes que queden sense resposta i apunta les propostes que millorarien la guia. Així coneix de primera mà les dificultats de les persones que la fan servir.
 
 - **Textos, dibuixos i infografies**: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca).
 - **Codi i aplicacions d'exemple**: [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html).
