@@ -30,6 +30,19 @@ El archivo se ha guardado como texto. Su nombre debe terminar en .html, y no en 
 La red del centro puede bloquear la web en la que está publicada o algún servicio que utiliza. Conviene probarla allí antes de la clase. Una aplicación que lo lleva todo dentro, sin conectarse a otros servicios, da menos problemas.
 :::
 
+::: plegado Funciona en unas pantallas digitales del aula y en otras no {#pantallas}
+Cada pantalla puede llevar un navegador distinto, a veces más antiguo que el del ordenador, y además se maneja con el dedo.
+
+**Para salir del paso**, se abre la aplicación en un ordenador conectado a la pantalla.
+
+**Para arreglarlo:**
+
+1. En la pantalla que falla se mira qué navegador es y su versión. En Chrome para Android: menú de los tres puntos > «Configuración» > «Información de Chrome».
+2. Se actualiza, si se puede. Las versiones actuales de Chrome [necesitan Android 10 o posterior](https://support.google.com/chrome/answer/95346?hl=es&co=GENIE.Platform%3DAndroid).
+3. Si sigue fallando, se le dice a la IA el modelo de la pantalla, el navegador, su versión y qué ocurre. Por ejemplo: «En la pantalla digital del aula no puedo arrastrar las piezas con el dedo, y en el ordenador sí. El navegador es antiguo y no se puede actualizar. Haz que funcione también ahí».
+4. Se prueba en cada modelo de pantalla en el que se vaya a utilizar.
+:::
+
 ## Al utilizarla
 
 ::: plegado La parte que utiliza IA ha dejado de funcionar {#sin-ia}

@@ -30,6 +30,19 @@ El fitxer s'ha guardat com a text. El seu nom ha d'acabar en .html, i no en .txt
 La xarxa del centre pot bloquejar la web on està publicada o algun servei que utilitza. Convé provar-la allà abans de la classe. Una aplicació que ho porta tot a dins, sense connectar-se a altres serveis, dona menys problemes.
 :::
 
+::: plegado Funciona en unes pantalles digitals de l'aula i en d'altres no {#pantallas}
+Cada pantalla pot portar un navegador diferent, de vegades més antic que el de l'ordinador, i a més es fa servir amb el dit.
+
+**Per sortir del pas**, s'obre l'aplicació en un ordinador connectat a la pantalla.
+
+**Per arreglar-ho:**
+
+1. A la pantalla que falla es mira quin navegador és i la seva versió. A Chrome per a Android: menú dels tres punts > «Configuració» > «Sobre Chrome».
+2. S'actualitza, si es pot. Les versions actuals de Chrome [necessiten Android 10 o posterior](https://support.google.com/chrome/answer/95346?hl=ca&co=GENIE.Platform%3DAndroid).
+3. Si continua fallant, es diu a la IA el model de la pantalla, el navegador, la seva versió i què passa. Per exemple: «A la pantalla digital de l'aula no puc arrossegar les peces amb el dit, i a l'ordinador sí. El navegador és antic i no es pot actualitzar. Fes que funcioni també allà».
+4. Es prova en cada model de pantalla on s'hagi d'utilitzar.
+:::
+
 ## En utilitzar-la
 
 ::: plegado La part que fa servir IA ha deixat de funcionar {#sin-ia}

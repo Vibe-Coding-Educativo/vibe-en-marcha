@@ -30,6 +30,19 @@ O ficheiro gardouse como texto. O seu nome debe rematar en .html, e non en .txt 
 A rede do centro pode bloquear a web na que está publicada ou algún servizo que utiliza. Convén probala alí antes da clase. Unha aplicación que o leva todo dentro, sen conectarse a outros servizos, dá menos problemas.
 :::
 
+::: plegado Funciona nunhas pantallas dixitais da aula e noutras non {#pantallas}
+Cada pantalla pode levar un navegador distinto, ás veces máis antigo que o do ordenador, e ademais manéxase co dedo.
+
+**Para saír do paso**, ábrese a aplicación nun ordenador conectado á pantalla.
+
+**Para arranxalo:**
+
+1. Na pantalla que falla mírase que navegador é e a súa versión. En Chrome para Android, co menú en castelán: tres puntos > «Configuración» > «Información de Chrome».
+2. Actualízase, se se pode. As versións actuais de Chrome [necesitan Android 10 ou posterior](https://support.google.com/chrome/answer/95346?hl=gl&co=GENIE.Platform%3DAndroid).
+3. Se segue fallando, díselle á IA o modelo da pantalla, o navegador, a súa versión e que ocorre. Por exemplo: «Na pantalla dixital da aula non podo arrastrar as pezas co dedo, e no ordenador si. O navegador é antigo e non se pode actualizar. Fai que funcione tamén aí».
+4. Próbase en cada modelo de pantalla no que se vaia utilizar.
+:::
+
 ## Ao utilizala
 
 ::: plegado A parte que utiliza IA deixou de funcionar {#sin-ia}

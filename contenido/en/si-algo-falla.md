@@ -30,6 +30,19 @@ The file was saved as plain text. Its name must end in .html, not .txt or .html.
 The school network may block the website where the app is hosted or a service it relies on. It is worth testing it at school before the lesson. A self-contained app that does not connect to external services causes fewer problems.
 :::
 
+::: plegado It works on some classroom touchscreens but not on others {#pantallas}
+Each screen may have a different browser, sometimes older than the one on the computer, and it is also operated by touch.
+
+**As a quick workaround**, the app can be opened on a computer connected to the screen.
+
+**To fix it:**
+
+1. On the screen that fails, check which browser it has and its version. In Chrome for Android: three-dot menu > “Settings” > “About Chrome”.
+2. Update it, if possible. Current versions of Chrome [need Android 10 or later](https://support.google.com/chrome/answer/95346?hl=en&co=GENIE.Platform%3DAndroid).
+3. If it still fails, tell the AI the screen model, the browser, its version and what happens. For example: “On the classroom touchscreen I can’t drag the pieces with my finger, but on the computer I can. The browser is old and can’t be updated. Make it work there too”.
+4. Test it on every screen model where it will be used.
+:::
+
 ## When using it
 
 ::: plegado The AI-powered part has stopped working {#sin-ia}

@@ -30,6 +30,19 @@ Fitxategia testu gisa gorde da. Izenak .html luzapena izan behar du, ez .txt edo
 Ikastetxeko sareak argitaratuta dagoen webgunea edo erabiltzen duen zerbitzuren bat blokea dezake. Komeni da han probatzea eskola hasi aurretik. Dena barruan daraman aplikazio batek, beste zerbitzuetara konektatu gabe, arazo gutxiago ematen ditu.
 :::
 
+::: plegado Ikasgelako pantaila digital batzuetan badabil eta beste batzuetan ez {#pantallas}
+Pantaila bakoitzak nabigatzaile desberdina izan dezake, batzuetan ordenagailukoa baino zaharragoa, eta gainera hatzarekin erabiltzen da.
+
+**Unean uneko irtenbide gisa**, pantailara konektatutako ordenagailu batean irekitzen da aplikazioa.
+
+**Konpontzeko:**
+
+1. Huts egiten duen pantailan, zer nabigatzaile den eta zer bertsio duen begiratzen da. Androiderako Chromen, menua gaztelaniaz badago: hiru puntuak > «Configuración» > «Información de Chrome».
+2. Eguneratu egiten da, ahal bada. Chromeren oraingo bertsioek [Android 10 edo berriagoa behar dute](https://support.google.com/chrome/answer/95346?hl=es&co=GENIE.Platform%3DAndroid).
+3. Huts egiten jarraitzen badu, pantailaren modeloa, nabigatzailea, haren bertsioa eta zer gertatzen den esaten zaizkio AAri. Adibidez: «Ikasgelako pantaila digitalean ezin ditut piezak hatzarekin arrastatu, eta ordenagailuan bai. Nabigatzailea zaharra da eta ezin da eguneratu. Egin han ere funtziona dezan».
+4. Erabili behar den pantaila-modelo bakoitzean probatzen da.
+:::
+
 ## Erabiltzean
 
 ::: plegado AA erabiltzen duen zatiak funtzionatzeari utzi dio {#sin-ia}

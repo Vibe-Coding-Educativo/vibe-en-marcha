@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.10",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "si-algo-falla.html",
+     "es": "Se explica qué hacer cuando una aplicación funciona en unas pantallas digitales del aula y en otras no.",
+     "ca": "S'explica què cal fer quan una aplicació funciona en unes pantalles digitals de l'aula i en d'altres no.",
+     "gl": "Explícase que facer cando unha aplicación funciona nunhas pantallas dixitais da aula e noutras non.",
+     "eu": "Aplikazio bat ikasgelako pantaila digital batzuetan badabil eta beste batzuetan ez, zer egin azaltzen da.",
+     "en": "The guide now explains what to do when an app works on some classroom touchscreens but not on others."
+    }
+   ]
+  },
+  {
    "version": "1.9",
    "fecha": "2026-12-26",
    "ia": true,
