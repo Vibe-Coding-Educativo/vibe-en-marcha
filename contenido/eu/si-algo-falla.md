@@ -56,6 +56,8 @@ Aplikazio askok ez dute ezer gordetzen, eta webgune batzuek, Google Sitesek adib
 Aplikazio batzuk argitaratu aurretik prestatu behar dira, eta beste batzuek zerbitzaria behar dute. GitHub Pagesek aurretik prestatutako orriak bakarrik onartzen ditu. Fitxategiekin lan egiten duen AA bati eska dakioke, [3. urratsean](paso-3.html) edo [4. urratsean](paso-4.html) bezala:
 
 {{prompt:estatica}}
+
+Esteka bat nahikoa bada eta Googleren kontu pertsonal bat erabiltzen bada, [Google AI Studiotik argitaratzen](publicar.html#ai-studio) ere saia daiteke, ezer prestatu gabe.
 :::
 
 ::: plegado Aldaketak ez dira webgunean agertzen

@@ -3,6 +3,29 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.8",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "publicar.html",
+     "es": "Se explica cómo publicar gratis una aplicación desde Google AI Studio, con qué cuentas no se puede y qué hacer si lleva IA dentro.",
+     "ca": "S'explica com publicar gratis una aplicació des de Google AI Studio, amb quins comptes no es pot i què cal fer si porta IA a dins.",
+     "gl": "Explícase como publicar gratis unha aplicación desde Google AI Studio, con que contas non se pode e que facer se leva IA dentro.",
+     "eu": "Google AI Studiotik aplikazio bat doan nola argitaratu azaltzen da, zein konturekin ezin den eta zer egin aplikazioak AA barruan badu.",
+     "en": "The guide now explains how to publish an app for free from Google AI Studio, which accounts cannot do it and what to do if the app has AI inside."
+    },
+    {
+     "pagina": "si-algo-falla.html",
+     "es": "Si una aplicación de Google AI Studio no funciona en GitHub, se indica que también se puede probar a publicarla desde el propio Google AI Studio.",
+     "ca": "Si una aplicació de Google AI Studio no funciona a GitHub, s'indica que també es pot provar de publicar-la des del mateix Google AI Studio.",
+     "gl": "Se unha aplicación de Google AI Studio non funciona en GitHub, indícase que tamén se pode probar a publicala desde o propio Google AI Studio.",
+     "eu": "Google AI Studioko aplikazio batek GitHuben funtzionatzen ez badu, Google AI Studiotik bertatik argitaratzen ere saia daitekeela adierazten da.",
+     "en": "If a Google AI Studio app does not work on GitHub, the guide now points out that publishing it from Google AI Studio itself is another option to try."
+    }
+   ]
+  },
+  {
    "version": "1.7",
    "fecha": "2026-12-26",
    "ia": true,

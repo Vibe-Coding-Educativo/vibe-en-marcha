@@ -9,6 +9,7 @@ entrada: Para compartir una aplicación ya probada. El sitio depende de quién t
 
 - **Si el centro tiene aula virtual**, lo más sencillo es subir allí el archivo, en [Moodle](#moodle) o en [Classroom](#classroom). No hace falta otra cuenta y solo entran las personas autorizadas.
 - **Si no la tiene**, [Netlify Drop](#netlify) da un enlace al arrastrar la carpeta. Cualquiera que lo tenga puede abrirla.
+- **Si se ha creado en Google AI Studio** con una cuenta personal, [se puede publicar desde allí](#ai-studio), sin descargarla.
 - **Para una prueba rápida**, sirve [el enlace del chatbot](paso-1.html#compartir), si lo ofrece. Puede pedir una cuenta.
 :::
 
@@ -71,6 +72,18 @@ Al volver a entrar, la aplicación puede haber olvidado lo que guardó. Si hace 
 3. Se copia el enlace y se abre en una ventana privada. Si no se ve, el proyecto está como privado y hay que hacerlo público en Netlify.
 
 {{captura:netlify-drop.webp|Página de Netlify Drop con un recuadro para arrastrar el proyecto|Netlify Drop: la carpeta, el ZIP o el archivo HTML se arrastra al recuadro.}}
+:::
+
+::: plegado Publicarla desde Google AI Studio {#ai-studio}
+Es gratis y no pide tarjeta, con un máximo de 10 aplicaciones publicadas. Hace falta una cuenta personal de Google: con las de centro o de trabajo (Google Workspace) no se puede publicar gratis, y [tampoco con todas las personales](https://aistudio.google.com/docs/aistudio-deploying).
+
+1. Con la aplicación abierta, se pulsa «Publish», arriba a la derecha.
+2. Si aparece «Get started», se pulsa y se confirma con «Continue». Si aparece «Continue with free URL», se elige.
+3. Se pulsa «Publish your app» y se espera a que salga el enlace. Cualquiera que lo tenga puede abrir la aplicación.
+
+Si la cuenta no lo permite, se puede [preparar la aplicación para otro sitio](si-algo-falla.html#estatica).
+
+**Si la aplicación lleva IA dentro**, por ejemplo para inventar preguntas, no conviene publicarla así. [Las condiciones de Google](https://aistudio.google.com/docs/terms) no lo permiten si es probable que la usen menores de 18 años. Además, en el Espacio Económico Europeo, Suiza y el Reino Unido exigen el servicio de pago para ofrecerla a otras personas, también adultas. Lo más sencillo es [que lleve los contenidos incluidos](si-algo-falla.html#sin-ia).
 :::
 
 ## Privacidad y control {#privacidad}

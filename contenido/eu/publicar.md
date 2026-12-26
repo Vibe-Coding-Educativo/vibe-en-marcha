@@ -9,6 +9,7 @@ entrada: Jada probatutako aplikazio bat partekatzeko. Tokia hura nork ikusi beha
 
 - **Ikastetxeak ikasgela birtuala badu**, errazena fitxategia hara igotzea, [Moodlera](#moodle) edo [Classroomera](#classroom), da. Ez da beste konturik behar, eta baimendutako pertsonak bakarrik sartzen dira.
 - **Ez badu**, [Netlify Drop](#netlify) zerbitzuak esteka bat ematen du karpeta arrastatzean. Esteka duen edonork ireki dezake.
+- **Google AI Studion sortu bada** kontu pertsonal batekin, [handik bertatik argitara daiteke](#ai-studio), deskargatu gabe.
 - **Proba azkar baterako**, [txatbotaren estekak](paso-1.html#compartir) balio du, eskaintzen badu. Kontu bat eska dezake.
 :::
 
@@ -71,6 +72,18 @@ Berriro sartzean, baliteke aplikazioak gordetakoa ahaztu izana. Gorde behar bada
 3. Esteka kopiatu eta leiho pribatu batean irekitzen da. Ikusten ez bada, proiektua pribatu gisa dago eta Netlifyn publiko egin behar da.
 
 {{captura:netlify-drop.webp|Netlify Drop orria, proiektua arrastatzeko laukiarekin|Netlify Drop: karpeta, ZIPa edo HTML fitxategia laukira arrastatzen da.}}
+:::
+
+::: plegado Google AI Studiotik argitaratzea {#ai-studio}
+Doakoa da eta ez du txartelik eskatzen; gehienez 10 aplikazio eduki daitezke argitaratuta. Googleren kontu pertsonal bat behar da: ikastetxeko edo laneko kontuekin (Google Workspace) ezin da doan argitaratu, eta [kontu pertsonal guztiekin ere ez](https://aistudio.google.com/docs/aistudio-deploying).
+
+1. Aplikazioa irekita dagoela, «Publish» sakatzen da, goian eskuinean.
+2. «Get started» agertzen bada, sakatu eta «Continue» botoiarekin berresten da. «Continue with free URL» agertzen bada, aukera hori hautatzen da.
+3. «Publish your app» sakatzen da, eta esteka agertu arte itxaroten da. Esteka duen edonork ireki dezake aplikazioa.
+
+Kontuak ez badu horretarako aukerarik ematen, [aplikazioa beste toki baterako presta daiteke](si-algo-falla.html#estatica).
+
+**Aplikazioak AA barruan badu**, adibidez galderak asmatzeko, ez da komeni horrela argitaratzea. [Googleren baldintzek](https://aistudio.google.com/docs/terms) ez dute onartzen, litekeena bada 18 urtetik beherakoek erabiltzea. Gainera, Europako Esparru Ekonomikoan, Suitzan eta Erresuma Batuan ordainpeko zerbitzua eskatzen dute beste pertsona batzuei eskaintzeko, baita helduei ere. Errazena [edukiak aplikazioan bertan txertatzea](si-algo-falla.html#sin-ia) da.
 :::
 
 ## Pribatutasuna eta kontrola {#privacidad}

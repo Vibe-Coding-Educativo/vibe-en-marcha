@@ -9,6 +9,7 @@ entrada: For sharing an app that has already been tested. The right place depend
 
 - **If the school has a virtual classroom**, the simplest option is to upload the file there, in [Moodle](#moodle) or [Classroom](#classroom). No other account is needed and only authorised people have access.
 - **If it does not**, [Netlify Drop](#netlify) gives a link when the folder is dragged in. Anyone with the link can open the app.
+- **If it was created in Google AI Studio** with a personal account, [it can be published from there](#ai-studio), without downloading it.
 - **For a quick trial**, [the chatbot’s link](paso-1.html#compartir) is enough, if it offers one. It may require an account.
 :::
 
@@ -71,6 +72,18 @@ When it is opened again, the app may have forgotten what it saved. If that needs
 3. The link is copied and opened in a private window. If the page does not appear, the project is private and has to be made public in Netlify.
 
 {{captura:netlify-drop.webp|Netlify Drop page with a frame for dragging the project|Netlify Drop: the folder, ZIP or HTML file is dragged into the frame.}}
+:::
+
+::: plegado Publishing it from Google AI Studio {#ai-studio}
+It is free and does not ask for a card, with a maximum of 10 published apps. A personal Google account is needed: school or work accounts (Google Workspace) cannot publish for free, and [neither can some personal ones](https://aistudio.google.com/docs/aistudio-deploying).
+
+1. With the app open, “Publish” is clicked at the top right.
+2. If “Get started” appears, it is clicked and confirmed with “Continue”. If “Continue with free URL” appears, that option is chosen.
+3. “Publish your app” is clicked, and the link appears when publishing finishes. Anyone with the link can open the app.
+
+If the account does not allow it, the app can be [prepared for another platform](si-algo-falla.html#estatica).
+
+**If the app has AI inside**, for example to make up questions, it is best not to publish it this way. [Google’s terms](https://aistudio.google.com/docs/terms) do not allow it if people under 18 are likely to use it. In addition, in the European Economic Area, Switzerland and the United Kingdom they require the paid service in order to offer it to other people, including adults. The simplest approach is to [include the content inside the app itself](si-algo-falla.html#sin-ia).
 :::
 
 ## Privacy and control {#privacidad}

@@ -56,6 +56,8 @@ Moltes aplicacions no guarden res, i algunes webs, com Google Sites, ho poden im
 Algunes aplicacions cal preparar-les abans de publicar-les, i d'altres necessiten un servidor. GitHub Pages només admet pàgines ja preparades. Es pot demanar a una IA que treballi amb els fitxers, com al [pas 3](paso-3.html) o al [pas 4](paso-4.html):
 
 {{prompt:estatica}}
+
+Si n'hi ha prou amb un enllaç i es fa servir un compte personal de Google, també es pot provar de [publicar-la des de Google AI Studio](publicar.html#ai-studio), sense preparar res.
 :::
 
 ::: plegado Els canvis no apareixen a la web

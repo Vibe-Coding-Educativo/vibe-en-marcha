@@ -56,6 +56,8 @@ Many apps do not save progress, and some platforms, such as Google Sites, may bl
 Some apps have to be built before publishing, and others need a server. GitHub Pages only hosts ready-to-serve static pages. An AI that can work with files can help, as in [step 3](paso-3.html) or [step 4](paso-4.html):
 
 {{prompt:estatica}}
+
+If a link is enough and a personal Google account is being used, another option is to try [publishing it from Google AI Studio](publicar.html#ai-studio), with nothing to prepare.
 :::
 
 ::: plegado Changes do not appear on the website

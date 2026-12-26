@@ -56,6 +56,8 @@ Moitas aplicacións non gardan nada, e algunhas webs, como Google Sites, poden i
 Algunhas aplicacións hai que preparalas antes de publicalas, e outras necesitan un servidor. GitHub Pages só admite páxinas xa preparadas. Pódeselle pedir a unha IA que traballe cos ficheiros, como no [paso 3](paso-3.html) ou no [paso 4](paso-4.html):
 
 {{prompt:estatica}}
+
+Se abonda cunha ligazón e se utiliza unha conta persoal de Google, tamén se pode probar a [publicala desde Google AI Studio](publicar.html#ai-studio), sen preparar nada.
 :::
 
 ::: plegado Os cambios non aparecen na web

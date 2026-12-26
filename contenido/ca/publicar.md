@@ -9,6 +9,7 @@ entrada: Per compartir una aplicació ja provada. El lloc depèn de qui l'ha de 
 
 - **Si el centre té aula virtual**, el més senzill és pujar-hi el fitxer, a [Moodle](#moodle) o a [Classroom](#classroom). No cal cap altre compte i només hi entren les persones autoritzades.
 - **Si no en té**, [Netlify Drop](#netlify) dona un enllaç en arrossegar la carpeta. Qualsevol persona que el tingui la pot obrir.
+- **Si s'ha creat a Google AI Studio** amb un compte personal, [es pot publicar des d'allà](#ai-studio), sense descarregar-la.
 - **Per a una prova ràpida**, serveix [l'enllaç del xatbot](paso-1.html#compartir), si l'ofereix. Pot demanar un compte.
 :::
 
@@ -71,6 +72,18 @@ En tornar-hi a entrar, l'aplicació pot haver oblidat el que va desar. Si cal co
 3. Es copia l'enllaç i s'obre en una finestra privada. Si no es veu, el projecte està com a privat i cal fer-lo públic a Netlify.
 
 {{captura:netlify-drop.webp|Pàgina de Netlify Drop amb un requadre per arrossegar-hi el projecte|Netlify Drop: la carpeta, el ZIP o el fitxer HTML s'arrossega al requadre.}}
+:::
+
+::: plegado Publicar-la des de Google AI Studio {#ai-studio}
+És gratuït i no demana targeta, amb un màxim de 10 aplicacions publicades. Cal un compte personal de Google: amb els de centre o de feina (Google Workspace) no es pot publicar gratis, i [tampoc amb tots els personals](https://aistudio.google.com/docs/aistudio-deploying).
+
+1. Amb l'aplicació oberta, es prem «Publish», a dalt a la dreta.
+2. Si apareix «Get started», es prem i es confirma amb «Continue». Si apareix «Continue with free URL», es tria.
+3. Es prem «Publish your app» i s'espera que surti l'enllaç. Qualsevol persona que el tingui pot obrir l'aplicació.
+
+Si el compte no ho permet, es pot [preparar l'aplicació per a un altre lloc](si-algo-falla.html#estatica).
+
+**Si l'aplicació porta IA a dins**, per exemple per inventar preguntes, no convé publicar-la així. [Les condicions de Google](https://aistudio.google.com/docs/terms) no ho permeten si és probable que la facin servir menors de 18 anys. A més, a l'Espai Econòmic Europeu, Suïssa i el Regne Unit exigeixen el servei de pagament per oferir-la a altres persones, també adultes. El més senzill és [que porti els continguts inclosos](si-algo-falla.html#sin-ia).
 :::
 
 ## Privacitat i control {#privacidad}

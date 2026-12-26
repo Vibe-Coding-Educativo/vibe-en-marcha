@@ -9,6 +9,7 @@ entrada: Para compartir unha aplicación xa probada. O sitio depende de quen ten
 
 - **Se o centro ten aula virtual**, o máis sinxelo é subir alí o ficheiro, en [Moodle](#moodle) ou en [Classroom](#classroom). Non fai falta outra conta e só entran as persoas autorizadas.
 - **Se non a ten**, [Netlify Drop](#netlify) dá unha ligazón ao arrastrar o cartafol. Calquera que a teña pode abrir a aplicación.
+- **Se se creou en Google AI Studio** cunha conta persoal, [pódese publicar desde alí](#ai-studio), sen descargala.
 - **Para unha proba rápida**, serve [a ligazón do chatbot](paso-1.html#compartir), se a ofrece. Pode pedir unha conta.
 :::
 
@@ -71,6 +72,18 @@ Ao volver entrar, a aplicación pode ter esquecido o que gardou. Se fai falta co
 3. Cópiase a ligazón e ábrese nunha xanela privada. Se non se ve, o proxecto está como privado e hai que facelo público en Netlify.
 
 {{captura:netlify-drop.webp|Páxina de Netlify Drop cun recadro para arrastrar o proxecto|Netlify Drop: o cartafol, o ZIP ou o ficheiro HTML arrástrase ao recadro.}}
+:::
+
+::: plegado Publicala desde Google AI Studio {#ai-studio}
+É gratis e non pide tarxeta, cun máximo de 10 aplicacións publicadas. Fai falta unha conta persoal de Google: coas de centro ou de traballo (Google Workspace) non se pode publicar gratis, e [tampouco con todas as persoais](https://aistudio.google.com/docs/aistudio-deploying).
+
+1. Coa aplicación aberta, prémese «Publish», arriba á dereita.
+2. Se aparece «Get started», prémese e confírmase con «Continue». Se aparece «Continue with free URL», elíxese.
+3. Prémese «Publish your app» e agárdase a que saia a ligazón. Calquera que a teña pode abrir a aplicación.
+
+Se a conta non o permite, pódese [preparar a aplicación para outro sitio](si-algo-falla.html#estatica).
+
+**Se a aplicación leva IA dentro**, por exemplo para inventar preguntas, non convén publicala así. [As condicións de Google](https://aistudio.google.com/docs/terms) non o permiten se é probable que a usen menores de 18 anos. Ademais, no Espazo Económico Europeo, Suíza e o Reino Unido esixen o servizo de pagamento para ofrecela a outras persoas, tamén adultas. O máis sinxelo é [que leve os contidos incluídos](si-algo-falla.html#sin-ia).
 :::
 
 ## Privacidade e control {#privacidad}
