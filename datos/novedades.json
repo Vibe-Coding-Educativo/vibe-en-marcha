@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.6.2",
+   "fecha": "2026-12-26",
+   "cambios": [
+    {
+     "pagina": "index.html",
+     "es": "El título dice mejor para qué es la guía: crear recursos educativos hablando con la IA.",
+     "ca": "El títol diu millor per a què és la guia: crear recursos educatius parlant amb la IA.",
+     "gl": "O título di mellor para que é a guía: crear recursos educativos falando coa IA.",
+     "eu": "Izenburuak hobeto adierazten du zertarako den gida: hezkuntza-baliabideak sortzeko, AArekin hitz eginez.",
+     "en": "The title now says more clearly what the guide is for: creating educational resources by talking to AI."
+    }
+   ]
+  },
+  {
    "version": "1.6.1",
    "fecha": "2026-12-26",
    "cambios": [

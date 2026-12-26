@@ -4,7 +4,9 @@ entrada: Hutsetik hasteko. Nabigatzaile bat eta AAren txat bateko kontu bat baka
 
 {{info:camino}}
 
-## Lehen aplikazioa sortzea
+## Lehen baliabidea sortzea {#crear-la-primera-aplicacion}
+
+Baliabidea aplikazio bat izango da: nabigatzailean irekitzen den orri interaktibo bat.
 
 ::: paso
 ### Prompta prestatzea

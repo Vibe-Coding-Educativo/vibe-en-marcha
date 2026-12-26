@@ -1,6 +1,6 @@
 paso: 0
 titulo: Sistema erabilienak
-entrada: Zerekin sor daitekeen aplikazio bat, aukera bakoitzak zer eskaintzen duen eta norentzat den.
+entrada: Zerekin sor daitekeen baliabide bat, aukera bakoitzak zer eskaintzen duen eta norentzat den.
 
 ## Egoeraren arabera aukeratzea
 

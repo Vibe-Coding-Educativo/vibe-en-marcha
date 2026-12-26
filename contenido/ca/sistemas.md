@@ -1,6 +1,6 @@
 paso: 0
 titulo: Sistemes més utilitzats
-entrada: Amb què es pot crear una aplicació, què ofereix cada opció i per a qui és.
+entrada: Amb què es pot crear un recurs, què ofereix cada opció i per a qui és.
 
 ## Triar segons la situació
 

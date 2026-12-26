@@ -1,6 +1,6 @@
 paso: 0
 titulo: Sistemas máis usados
-entrada: Con que se pode crear unha aplicación, que ofrece cada opción e para quen é.
+entrada: Con que se pode crear un recurso, que ofrece cada opción e para quen é.
 
 ## Elixir pola situación
 

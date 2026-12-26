@@ -4,7 +4,9 @@ entrada: Per començar de zero. Només cal un navegador i un compte en un xat d'
 
 {{info:camino}}
 
-## Crear la primera aplicació
+## Crear el primer recurs {#crear-la-primera-aplicacion}
+
+El recurs serà una aplicació: una pàgina interactiva que s'obre al navegador.
 
 ::: paso
 ### Preparar el prompt

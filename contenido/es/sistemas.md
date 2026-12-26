@@ -1,6 +1,6 @@
 paso: 0
 titulo: Sistemas más usados
-entrada: Con qué se puede crear una aplicación, qué ofrece cada opción y para quién es.
+entrada: Con qué se puede crear un recurso, qué ofrece cada opción y para quién es.
 
 ## Elegir por la situación
 

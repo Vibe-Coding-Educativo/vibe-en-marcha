@@ -4,7 +4,9 @@ entrada: For starting from scratch. All that is needed is a browser and an AI ch
 
 {{info:camino}}
 
-## Create the first app
+## Create the first resource {#crear-la-primera-aplicacion}
+
+The resource will be an app: an interactive page that opens in the browser.
 
 ::: paso
 ### Prepare the prompt

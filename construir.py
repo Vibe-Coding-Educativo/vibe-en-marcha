@@ -27,10 +27,10 @@ PAGINA = ""
 IDIOMAS = {"es": "Español", "ca": "Català", "gl": "Galego", "eu": "Euskara", "en": "English"}
 USADOS = {}
 NOMBRE = "Vibe coding en marcha"
-LEMA = "Crear aplicaciones educativas con inteligencia artificial, desde el primer día"
+LEMA = "Crear recursos educativos con inteligencia artificial, desde el primer día"
 DATOS = json.loads((RAIZ / "datos/consolas.json").read_text(encoding="utf-8"))
 PASOS = [
-    (1, "En el chat", "Nunca he creado una aplicación", "Sin instalar nada. Para una sola página es suficiente.", "Empezar aquí", "paso-1.html"),
+    (1, "En el chat", "Nunca he creado un recurso con IA", "Sin instalar nada. Para una sola página es suficiente.", "Empezar aquí", "paso-1.html"),
     (2, "En una web", "Quiero varias pantallas sin instalar nada", "Con Google AI Studio u otra parecida.", "Ver cómo", "paso-2.html"),
     (3, "En el ordenador", "Quiero tener los archivos en mi ordenador", "Con un programa de ventanas y botones, sin terminal.", "Ver cómo", "paso-3.html"),
     (4, "En la terminal", "Me gusta trabajar con la terminal", "Además, puede ponerse en marcha sola, hacer un trabajo y cerrarse.", "Ver cómo", "paso-4.html"),
@@ -359,10 +359,10 @@ def grupo(breve=False):
     """La comunidad, al pie de todas las páginas: con dudas o con una aplicación hecha, se sigue allí. En la portada, en una línea."""
     f = "recursos/vibe-coding-educativo.webp"
     if breve:
-        return (f'<section class="grupo breve"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><p>{T("¿Alguna duda? En el grupo de Telegram Vibe Coding Educativo se puede preguntar y compartir aplicaciones.")}</p>'
+        return (f'<section class="grupo breve"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><p>{T("¿Alguna duda? En el grupo de Telegram Vibe Coding Educativo se puede preguntar y compartir recursos.")}</p>'
                 f'<a class="boton telegram" target="_blank" rel="noopener" href="{GRUPO}">{icono("send")}{T("Entrar en el grupo")}</a></div></section>')
     return (f'<section class="grupo"><div class="ancho"><img src="../{f}?v={huella(f)}" alt="" width="240" height="240" loading="lazy"><div><h2>{T("Dudas y consultas")}</h2>'
-            f'<p>{T("El grupo de Telegram Vibe Coding Educativo está abierto a cualquier docente, también sin experiencia. Es un buen lugar para preguntar dudas sobre esta guía o sobre una aplicación, enseñar lo que se ha creado y comentar las novedades.")}</p>'
+            f'<p>{T("El grupo de Telegram Vibe Coding Educativo está abierto a cualquier docente, también sin experiencia. Es un buen lugar para preguntar dudas sobre esta guía o sobre un recurso, enseñar lo que se ha creado y comentar las novedades.")}</p>'
             f'<p class="botones"><a class="boton telegram" target="_blank" rel="noopener" href="{GRUPO}">{icono("send")}{T("Entrar en el grupo")}</a>'
             f'<a class="boton claro" target="_blank" rel="noopener" href="https://vibe-coding-educativo.github.io/">{T("Ver la web de la comunidad")}</a></p></div></div></section>')
 
@@ -486,7 +486,7 @@ def marco(archivo, titulo, contenido, paso=0):
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{NOMBRE}. {e(T("Crear una aplicación educativa hablando con la IA"))}">
+<meta property="og:image:alt" content="{NOMBRE}. {e(T("Crear recursos educativos hablando con la IA"))}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">
 <link rel="icon" href="../recursos/logo.svg" type="image/svg+xml">
@@ -567,7 +567,7 @@ def portada():
     una = lambda n, s, t, d, r, u: (f'<li class="p{n}"><a href="{u}"><span class="dice"><span class="num">{T(s)}</span><b>{T("«")}{e(T(t))}{T("»")}</b></span><span class="parada">{dibujo(f"parada-{n}")}</span><span class="cuenta"><span class="desc">{e(T(d))}</span>'
                 f'<span class="ir">{T(r)}{icono("arrow-right")}</span></span></a></li>')
     marco("index.html", NOMBRE, f"""<section class="portada breve"><div class="ancho"><div>
-<h1>{T("Crear una aplicación educativa hablando con la IA")}</h1>
+<h1>{T("Crear recursos educativos hablando con la IA")}</h1>
 <p class="entrada">{T("Para docentes, sin saber programar.")}</p>
 <p class="viva"><b>{T("Una guía viva:")}</b> {T("se actualiza a sí misma con agentes de IA para estar siempre al día.")}</p></div></div></section>
 <section class="eleccion"><i class="astro" aria-hidden="true"></i><div class="camino libre">

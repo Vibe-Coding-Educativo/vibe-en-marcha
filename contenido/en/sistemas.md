@@ -1,6 +1,6 @@
 paso: 0
 titulo: Most-used systems
-entrada: What can be used to build an app, what each option offers and who it suits best.
+entrada: What can be used to create a resource, what each option offers and who it suits best.
 
 ## Choose by situation
 

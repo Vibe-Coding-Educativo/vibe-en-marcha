@@ -4,7 +4,9 @@ entrada: Para empezar desde cero. Solo hace falta un navegador y una cuenta en u
 
 {{info:camino}}
 
-## Crear la primera aplicación
+## Crear el primer recurso {#crear-la-primera-aplicacion}
+
+El recurso será una aplicación: una página interactiva que se abre en el navegador.
 
 ::: paso
 ### Preparar el prompt
