@@ -72,6 +72,18 @@ Es la señal de que conviene volver a la última versión que funcionaba y pedir
 {{prompt:atasco}}
 :::
 
+::: plegado Olvida lo que se le había pedido {#olvida}
+En una conversación muy larga, la IA puede resumir lo anterior y perder alguna condición del principio.
+
+**En un chat:**
+
+1. Se le pide: «Haz una lista de lo que hemos decidido y de las condiciones que te he puesto». Se revisa y se añade lo que falte.
+2. Se descarga la última versión de la aplicación que funciona.
+3. Se abre una conversación nueva, se adjunta ese archivo y se pega la lista.
+
+**Con un programa que trabaja en una carpeta** ([paso 3](paso-3.html) o [paso 4](paso-4.html)), las condiciones se dejan escritas en un archivo que la IA lee al empezar. Basta con decirle: «Apunta estas condiciones en las instrucciones del proyecto, para tenerlas siempre en cuenta». Conviene comprobar que están todas.
+:::
+
 ::: plegado Se ha agotado el límite de uso
 Los planes gratuitos, y también los de pago, tienen un límite que se renueva pasadas unas horas o unos días. Se puede esperar o continuar con otra IA: basta con darle los archivos de la aplicación y contarle qué falta. Por eso conviene [guardar cada versión](buenas-practicas.html#repetir).
 

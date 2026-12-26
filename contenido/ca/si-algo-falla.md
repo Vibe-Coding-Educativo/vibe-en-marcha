@@ -72,6 +72,18 @@ La publicació pot trigar uns minuts, i el navegador pot mostrar la versió ante
 {{prompt:atasco}}
 :::
 
+::: plegado Oblida el que se li havia demanat {#olvida}
+En una conversa molt llarga, la IA pot resumir el que hi ha abans i perdre alguna condició del principi.
+
+**En un xat:**
+
+1. Se li demana: «Fes una llista del que hem decidit i de les condicions que t'he posat». Es revisa i s'hi afegeix el que falti.
+2. Es descarrega l'última versió de l'aplicació que funciona.
+3. S'obre una conversa nova, s'adjunta aquest fitxer i s'hi enganxa la llista.
+
+**Amb un programa que treballa en una carpeta** ([pas 3](paso-3.html) o [pas 4](paso-4.html)), les condicions es deixen escrites en un fitxer que la IA llegeix en començar. N'hi ha prou amb dir-li: «Apunta aquestes condicions a les instruccions del projecte, per tenir-les sempre en compte». Convé comprovar que hi són totes.
+:::
+
 ::: plegado S'ha esgotat el límit d'ús
 Els plans gratuïts, i també els de pagament, tenen un límit que es renova passades unes hores o uns dies. Es pot esperar o continuar amb una altra IA: només cal donar-li els fitxers de l'aplicació i explicar-li què falta. Per això convé [guardar cada versió](buenas-practicas.html#repetir).
 

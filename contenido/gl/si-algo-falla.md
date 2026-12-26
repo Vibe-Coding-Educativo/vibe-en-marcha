@@ -72,6 +72,18 @@ A publicación pode tardar uns minutos, e o navegador pode mostrar a versión an
 {{prompt:atasco}}
 :::
 
+::: plegado Esquece o que se lle pedira {#olvida}
+Nunha conversa moi longa, a IA pode resumir o anterior e perder algunha condición do principio.
+
+**Nun chat:**
+
+1. Pídeselle: «Fai unha lista do que decidimos e das condicións que che puxen». Revísase e engádese o que falte.
+2. Descárgase a última versión da aplicación que funciona.
+3. Ábrese unha conversa nova, achégase ese ficheiro e pégase a lista.
+
+**Cun programa que traballa nun cartafol** ([paso 3](paso-3.html) ou [paso 4](paso-4.html)), as condicións déixanse escritas nun ficheiro que a IA le ao comezar. Abonda con dicirlle: «Apunta estas condicións nas instrucións do proxecto, para telas sempre en conta». Convén comprobar que están todas.
+:::
+
 ::: plegado Esgotouse o límite de uso
 Os plans gratuítos, e tamén os de pago, teñen un límite que se renova pasadas unhas horas ou uns días. Pódese esperar ou continuar con outra IA: abonda con darlle os ficheiros da aplicación e contarlle qué falta. Por iso convén [gardar cada versión](buenas-practicas.html#repetir).
 

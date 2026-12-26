@@ -72,6 +72,18 @@ This is a sign that it is worth going back to the last working version and askin
 {{prompt:atasco}}
 :::
 
+::: plegado It forgets what it was asked {#olvida}
+In a very long conversation, the AI may summarise the earlier part and lose a condition set at the start.
+
+**In a chat:**
+
+1. The AI is asked: “Make a list of what we have decided and of the conditions I have given you”. The list is checked and anything missing is added.
+2. The latest version of the app that works is downloaded.
+3. A new conversation is opened, that file is attached and the list is pasted.
+
+**With a program that works in a folder** ([step 3](paso-3.html) or [step 4](paso-4.html)), the conditions are written down in a file that the AI reads when it starts. It is enough to say: “Note these conditions in the project instructions, so they are always taken into account”. It is worth checking that they are all there.
+:::
+
 ::: plegado The usage limit has been reached
 Free plans—and paid ones too—have limits that reset after a few hours or days. It is possible to wait or continue with another AI by giving it the app’s files and explaining what is left to do. That is why it pays to [save every working version](buenas-practicas.html#repetir).
 

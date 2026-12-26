@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.9",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "si-algo-falla.html",
+     "es": "Se explica qué hacer cuando, en una conversación larga, la IA olvida condiciones que ya se le habían pedido.",
+     "ca": "S'explica què cal fer quan, en una conversa llarga, la IA oblida condicions que ja se li havien demanat.",
+     "gl": "Explícase que facer cando, nunha conversa longa, a IA esquece condicións que xa se lle pediran.",
+     "eu": "Elkarrizketa luze batean AAk aurrez eskatutako baldintzak ahazten dituenean zer egin azaltzen da.",
+     "en": "It now explains what to do when, in a long conversation, the AI forgets conditions it had already been given."
+    }
+   ]
+  },
+  {
    "version": "1.8",
    "fecha": "2026-12-26",
    "ia": true,

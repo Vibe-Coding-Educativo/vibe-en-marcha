@@ -72,6 +72,18 @@ Funtzionatzen zuen azken bertsiora itzultzea eta aldaketak banan-banan eskatzea 
 {{prompt:atasco}}
 :::
 
+::: plegado Eskatutakoa ahazten du {#olvida}
+Elkarrizketa oso luze batean, baliteke AAk aurrekoa laburtzea eta hasierako baldintzaren bat galtzea.
+
+**Txat batean:**
+
+1. Hau eskatzen zaio: «Egin erabaki dugunaren eta jarri dizkizudan baldintzen zerrenda bat». Berrikusi eta falta dena gehitzen da.
+2. Aplikazioaren funtzionatzen duen azken bertsioa deskargatzen da.
+3. Elkarrizketa berri bat irekitzen da, fitxategi hori erantsi eta zerrenda itsasten da.
+
+**Karpeta batean lan egiten duen programa batekin** ([3. urratsa](paso-3.html) edo [4. urratsa](paso-4.html)), baldintzak AAk hasieran irakurtzen duen fitxategi batean idatzita uzten dira. Nahikoa da hau esatea: «Idatzi baldintza hauek proiektuaren jarraibideetan, beti kontuan izateko». Komeni da denak daudela egiaztatzea.
+:::
+
 ::: plegado Erabilera-muga agortu da
 Doako planek, eta ordainpekoek ere bai, ordu edo egun batzuk igaro ondoren berritzen den muga bat dute. Itxaron egin daiteke edo beste AA batekin jarraitu: nahikoa da aplikazioaren fitxategiak ematea eta zer falta den kontatzea. Horregatik komeni da [bertsio bakoitza gordetzea](buenas-practicas.html#repetir).
 
