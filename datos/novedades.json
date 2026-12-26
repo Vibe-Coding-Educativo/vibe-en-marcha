@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.12.1",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "agentes-cuidados.html",
+     "es": "Se aclara que los agentes gastan de la suscripción y se explica cómo comprobar que no se está pagando la API sin querer.",
+     "ca": "S'aclareix que els agents gasten de la subscripció i s'explica com comprovar que no s'està pagant l'API sense voler.",
+     "gl": "Aclárase que os axentes gastan da subscrición e explícase como comprobar que non se está pagando a API sen querer.",
+     "eu": "Agenteek harpidetzatik gastatzen dutela argitzen da, eta APIa nahi gabe ordaintzen ari ez dela nola egiaztatu azaltzen da.",
+     "en": "The guide now makes clear that agents draw on the subscription and explains how to check that the API is not being paid for by accident."
+    }
+   ]
+  },
+  {
    "version": "1.12",
    "fecha": "2026-12-26",
    "ia": true,

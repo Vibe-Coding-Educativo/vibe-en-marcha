@@ -26,7 +26,9 @@ Otras veces la causa está fuera: el ordenador apagado, la aplicación cerrada, 
 
 ## Controlar el crédito disponible {#credito}
 
-Los agentes gastan del mismo límite que el resto del trabajo con la IA. Si uno lo agota, se paran los demás y tampoco se puede seguir a mano hasta que se renueva. Suele haber dos límites a la vez: uno de unas horas y otro semanal.
+**Los agentes no se pagan aparte.** En [Claude](https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan), ChatGPT (Codex) y Antigravity gastan del límite de la suscripción, también cuando trabajan solos. No hace falta la API (interfaz de programación de aplicaciones), una conexión para programas que funciona con una clave y se cobra según el uso. Para asegurarse, se le puede decir a la IA: «Comprueba que el agente funciona con mi suscripción y no con una clave de API. Si no es así, dime cómo cambiarlo».
+
+El límite es el mismo para todo el trabajo con la IA. Si un agente lo agota, se paran los demás y tampoco se puede seguir a mano hasta que se renueva. Suele haber dos límites a la vez: uno de unas horas y otro semanal.
 
 {{prompt:agente-credito}}
 
@@ -50,6 +52,16 @@ El crédito que queda se consulta así:
 - **Antigravity**: en <b>Settings > Usage</b>, o con <b>/usage</b> en la consola ([ayuda oficial](https://antigravity.google/docs/plans)).
 
 Algunos planes permiten seguir pagando aparte cuando se agota el límite. Conviene comprobar si esa opción está activada antes de dejar un agente solo.
+
+::: plegado Para saber más: cómo no pagar la API sin querer {#api}
+Si en el ordenador hay configurada una clave de API, la consola puede utilizarla y cobrar aparte.
+
+En Claude Code, la orden <b>/status</b> muestra con qué se ha entrado, pero no basta con que aparezca la suscripción. Cuando el agente trabaja solo, [usa siempre la clave si la encuentra](https://code.claude.com/docs/en/authentication), aunque antes se haya contestado que no se quería usar. Si <b>/status</b> muestra también una clave, aunque diga que no se utiliza, hay que quitarla.
+
+Se le puede pedir a la IA: «Comprueba si hay alguna clave de API configurada en este ordenador o en la tarea del agente. No me la enseñes. Si la hay, dime cómo quitarla para que el agente funcione con mi suscripción».
+
+En Codex, [con una clave también se paga según el uso](https://learn.chatgpt.com/docs/pricing), en lugar de gastar del límite de ChatGPT.
+:::
 
 ## Revisar cómo van {#revision}
 

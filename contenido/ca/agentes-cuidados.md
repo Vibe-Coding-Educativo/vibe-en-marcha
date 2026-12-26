@@ -26,7 +26,9 @@ Altres vegades la causa és externa: l'ordinador està apagat, l'aplicació est�
 
 ## Controlar el crèdit disponible {#credito}
 
-Els agents consumeixen el mateix crèdit que la resta de la feina amb la IA. Si un agent l'esgota, els altres s'aturen i tampoc es pot continuar a mà fins que el crèdit es renova. Hi sol haver dos límits alhora: un de poques hores i un de setmanal.
+**Els agents no es paguen a part.** A [Claude](https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan), ChatGPT (Codex) i Antigravity gasten del límit de la subscripció, també quan treballen sols. No cal l'API (interfície de programació d'aplicacions), una connexió per a programes que funciona amb una clau i es cobra segons l'ús. Per assegurar-se'n, es pot dir a la IA: «Comprova que l'agent funciona amb la meva subscripció i no amb una clau d'API. Si no és així, digues-me com canviar-ho».
+
+El límit és el mateix per a tota la feina amb la IA. Si un agent l'esgota, els altres s'aturen i tampoc es pot continuar a mà fins que es renova. Hi sol haver dos límits alhora: un de poques hores i un de setmanal.
 
 {{prompt:agente-credito}}
 
@@ -50,6 +52,16 @@ El crèdit que queda es consulta així:
 - **Antigravity**: a <b>Settings > Usage</b>, o amb <b>/usage</b> a la consola ([ajuda oficial](https://antigravity.google/docs/plans)).
 
 Alguns plans permeten continuar fent servir el servei amb un pagament addicional quan s'esgota el límit. Convé comprovar si aquesta opció està activada abans de deixar que un agent treballi sol.
+
+::: plegado Per saber-ne més: com no pagar l'API sense voler {#api}
+Si a l'ordinador hi ha configurada una clau d'API, la consola la pot fer servir i cobrar a part.
+
+A Claude Code, l'ordre <b>/status</b> mostra amb què s'ha entrat, però no n'hi ha prou que hi aparegui la subscripció. Quan l'agent treballa sol, [fa servir sempre la clau si la troba](https://code.claude.com/docs/en/authentication), encara que abans s'hagi contestat que no es volia utilitzar. Si <b>/status</b> també mostra una clau, encara que digui que no s'utilitza, cal treure-la.
+
+Es pot demanar a la IA: «Comprova si hi ha cap clau d'API configurada en aquest ordinador o a la tasca de l'agent. No me la mostris. Si n'hi ha, digues-me com treure-la perquè l'agent funcioni amb la meva subscripció».
+
+A Codex, [amb una clau també es paga segons l'ús](https://learn.chatgpt.com/docs/pricing), en lloc de gastar del límit de ChatGPT.
+:::
 
 ## Revisar com van {#revision}
 

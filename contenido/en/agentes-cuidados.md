@@ -26,7 +26,9 @@ Sometimes the cause lies elsewhere. The computer may be off, the app may be clos
 
 ## Monitor the remaining usage allowance {#credito}
 
-Agents count towards the same usage limits as ordinary AI work. If one uses up the allowance, the others stop and manual work also has to wait for the limit to reset. There are often two limits in effect at once, one covering a few hours and one covering a week.
+**Agents are not paid for separately.** In [Claude](https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan), ChatGPT (Codex) and Antigravity, they draw on the subscription’s usage limit, even when they work on their own. There is no need for the API (application programming interface), a connection for programs that works with a key and is charged by use. To make sure, the AI can be told: “Check that the agent runs on my subscription and not on an API key. If it doesn’t, tell me how to change it.”
+
+The limit is the same for all work with the AI. If one agent uses up the allowance, the others stop and manual work also has to wait for the limit to reset. There are often two limits in effect at once, one covering a few hours and one covering a week.
 
 {{prompt:agente-credito}}
 
@@ -50,6 +52,16 @@ The remaining allowance can be checked in the following places.
 - **Antigravity** reports it in <b>Settings > Usage</b> or with <b>/usage</b> in the console. ([Official help](https://antigravity.google/docs/plans))
 
 Some plans allow paid usage beyond the limit. It is worth checking whether that option is enabled before leaving an agent to run on its own.
+
+::: plegado Find out more: how to avoid paying for the API by accident {#api}
+If an API key is set up on the computer, the console may use it and charge separately.
+
+In Claude Code, the <b>/status</b> command shows which account or key is in use, but seeing the subscription there is not enough. When the agent works on its own, [it always uses the key if it finds one](https://code.claude.com/docs/en/authentication), even if the key was previously declined. If <b>/status</b> also shows a key, even one marked as not in use, it has to be removed.
+
+The AI can be asked: “Check whether any API key is set up on this computer or in the agent’s task. Don’t show it to me. If there is one, tell me how to remove it so that the agent runs on my subscription.”
+
+In Codex, [using a key also means paying by use](https://learn.chatgpt.com/docs/pricing) instead of drawing on the ChatGPT limit.
+:::
 
 ## Review how the agents are doing {#revision}
 

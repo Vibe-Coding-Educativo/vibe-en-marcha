@@ -26,7 +26,9 @@ Beste batzuetan, arrazoia kanpokoa da: ordenagailua itzalita dago, aplikazioa it
 
 ## Eskura dagoen kreditua kontrolatzea {#credito}
 
-Agenteek eta AArekin egiten diren gainerako lanek erabilera-muga bera dute. Agente batek kreditua agortzen badu, besteak gelditu egiten dira, eta eskuz ere ezin da lanean jarraitu kreditua berritu arte. Bi muga egon ohi dira aldi berean: ordu batzuetakoa eta astekoa.
+**Agenteak ez dira bereiz ordaintzen.** [Clauden](https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan), ChatGPTn (Codex) eta Antigravityn, harpidetzaren mugatik gastatzen dute, baita bere kabuz lan egiten dutenean ere. Ez da APIrik behar (aplikazioak programatzeko interfazea): programentzako konexio bat da, gako batekin funtzionatzen du eta erabileraren arabera kobratzen da. Ziurtatzeko, hau esan dakioke AAri: «Egiaztatu agenteak nire harpidetzarekin funtzionatzen duela, eta ez API gako batekin. Hala ez bada, esan nola aldatu».
+
+Muga bera da AArekin egiten den lan guztirako. Agente batek agortzen badu, besteak gelditu egiten dira, eta eskuz ere ezin da lanean jarraitu muga berritu arte. Bi muga egon ohi dira aldi berean: ordu batzuetakoa eta astekoa.
 
 {{prompt:agente-credito}}
 
@@ -50,6 +52,16 @@ Geratzen den kreditua honela begiratzen da:
 - **Antigravity**: <b>Settings > Usage</b> atalean edo kontsolan <b>/usage</b> erabiliz ([laguntza ofiziala](https://antigravity.google/docs/plans)).
 
 Plan batzuek aukera ematen dute mugara iritsitakoan ordainpean jarraitzeko. Agente bat bere kabuz lanean utzi aurretik, komeni da aukera aktibatuta dagoen begiratzea.
+
+::: plegado Gehiago jakiteko: nola ez ordaindu APIa nahi gabe {#api}
+Ordenagailuan API gako bat konfiguratuta badago, kontsolak erabil dezake, eta bereiz kobratu.
+
+Claude Coden, <b>/status</b> aginduak zerekin sartu den erakusten du, baina ez da nahikoa harpidetza agertzea. Agenteak bere kabuz lan egiten duenean, [beti erabiltzen du gakoa, aurkitzen badu](https://code.claude.com/docs/en/authentication), nahiz eta lehenago erabili nahi ez zela erantzun. <b>/status</b> aginduak gako bat ere erakusten badu, kendu egin behar da, erabiltzen ez dela esan arren.
+
+Hau eska dakioke AAri: «Egiaztatu API gakorik konfiguratuta dagoen ordenagailu honetan edo agentearen zereginean. Ez erakutsi niri. Baldin badago, esan nola kendu, agenteak nire harpidetzarekin funtziona dezan».
+
+Codexen ere, [gako batekin erabileraren arabera ordaintzen da](https://learn.chatgpt.com/docs/pricing), ChatGPTren mugatik gastatu beharrean.
+:::
 
 ## Nola ari diren berrikustea {#revision}
 
