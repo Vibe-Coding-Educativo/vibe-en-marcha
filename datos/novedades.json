@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.17",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "publicar.html",
+     "es": "El apartado de privacidad es más corto: a la vista quedan la regla, la copia de los archivos y el prompt para revisarla, y lo que sabe cada sitio de quien entra está plegado.",
+     "ca": "L'apartat de privacitat és més curt: a la vista queden la regla, la còpia dels fitxers i el prompt per revisar-la, i el que sap cada lloc de qui hi entra està plegat.",
+     "gl": "O apartado de privacidade é máis curto: á vista quedan a regra, a copia dos ficheiros e o prompt para revisala, e o que sabe cada sitio de quen entra está pregado.",
+     "eu": "Pribatutasunaren atala laburragoa da: bistan geratzen dira araua, fitxategien kopia eta pribatutasuna berrikusteko prompta, eta toki bakoitzak sartzen denari buruz dakiena tolestuta dago.",
+     "en": "The privacy section is shorter: the rule, the advice to keep a copy of the files and the prompt for checking privacy stay in view, while what each site knows about its visitors is now in a collapsed section."
+    }
+   ]
+  },
+  {
    "version": "1.16.1",
    "fecha": "2026-12-26",
    "ia": true,

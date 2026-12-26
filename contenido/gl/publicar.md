@@ -102,18 +102,20 @@ Despois ábrese a ligazón de sempre nunha xanela privada e compróbase que apar
 
 Unha aplicación publicada queda en mans da empresa ou da institución que xestiona o sitio. **Se non envía datos persoais, o risco é pequeno. Se envía nomes, respostas ou notas a un servidor, ten que ser un autorizado polo centro**, nunca unha web calquera. Para ver o traballo da clase, [hai unha forma máis sinxela](#recoger).
 
+**Para non depender de ningún sitio, convén gardar sempre unha copia dos ficheiros no ordenador.** Se a empresa cambia as condicións ou pecha, a aplicación pódese levar a outro lugar.
+
+A propia aplicación tamén pode enviar datos sen que se note, por exemplo ao cargar tipos de letra, vídeos ou contadores doutras webs. Antes de publicala, pídeselle á IA que o revise:
+
+{{prompt:revisar-privacidad}}
+
+::: plegado Para saber máis: que sabe cada sitio de quen entra {#que-sabe}
 - **Ligazón do chatbot ou da web onde se creou.** É onde menos control se ten: a empresa decide canto tempo funciona e que persoas poden abrila. Se pide unha conta, sabe ademais quen entra. Se a aplicación utiliza IA, tamén recibe o que se escribe nela.
 - **Aula virtual.** É onde máis control hai, sempre que a xestione o centro ou a administración educativa: os datos quedan alí e só entran as persoas autorizadas.
 - **Classroom e Google Sites.** Os ficheiros quedan en Google. Convén usar a conta do centro e non pedir datos do alumnado.
 - **GitHub Pages, Netlify e Cloudflare Pages.** Son de empresas estadounidenses; GitHub pertence a Microsoft. O alumnado non ten que rexistrarse, pero a empresa recibe o enderezo IP de cada visita, e [GitHub gárdao por seguridade](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). Calquera persoa pode copiar o que se publica, e ao borralo non desaparecen esas copias.
 - **Codeberg Pages.** É dunha asociación alemá, que [recorta o enderezo IP](https://codeberg.org/codeberg/org/src/branch/main/PrivacyPolicy.md) nos seus rexistros. Tamén é público.
 - **Visor Web-ZIP.** O ficheiro segue na nube onde se subiu, que recibe cada visita. O seu enderezo pode pasar ademais por servizos intermedios, así que non debe conter datos persoais.
-
-**Para non depender de ningún sitio, convén gardar sempre unha copia dos ficheiros no ordenador.** Se a empresa cambia as condicións ou pecha, a aplicación pódese levar a outro lugar.
-
-A propia aplicación tamén pode enviar datos sen que se note, por exemplo ao cargar tipos de letra, vídeos ou contadores doutras webs. Antes de publicala, pídeselle á IA que o revise:
-
-{{prompt:revisar-privacidad}}
+:::
 
 ## Antes de dar a ligazón
 

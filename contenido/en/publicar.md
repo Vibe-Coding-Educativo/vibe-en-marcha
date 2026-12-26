@@ -102,18 +102,20 @@ The usual link is then opened in a private window to check that the change appea
 
 A published app is in the hands of the company or institution that runs the site. **If it sends no personal data, the risk is small. If it sends names, answers or marks to a server, that server must be one authorised by the school**, never just any website. To see the class’s work, [there is a simpler way](#recoger).
 
+**To avoid depending on any one site, it is advisable to always keep a copy of the files on a computer.** If the company changes its terms or closes, the app can be moved elsewhere.
+
+The app itself can also send data unnoticed, for example when it loads fonts, videos or visitor counters from other websites. Before publishing it, the AI is asked to check:
+
+{{prompt:revisar-privacidad}}
+
+::: plegado Find out more: what each site knows about its visitors {#que-sabe}
 - **Share link from the chatbot or app-building website.** This offers the least control: the company decides how long it works and who can open it. If it requires an account, it also knows who is using it. If the app uses AI, the company also receives whatever is typed into it.
 - **Virtual classroom.** This offers the most control, provided it is run by the school or the education authority: the data stays there and only authorised people have access.
 - **Classroom and Google Sites.** The files stay with Google. It is best to use the school account and not to ask for student data.
 - **GitHub Pages, Netlify and Cloudflare Pages.** These belong to US companies; GitHub is owned by Microsoft. Students do not have to register, but the company receives the IP address of every visit, and [GitHub stores it for security purposes](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). Anyone can copy what is published, and deleting it does not remove those copies.
 - **Codeberg Pages.** It is run by a German association that [truncates IP addresses](https://codeberg.org/codeberg/org/src/branch/main/PrivacyPolicy.md) in its logs. It is also public.
 - **Visor Web-ZIP.** The file stays in the cloud storage where it was uploaded, which receives every visit. Its address may also pass through intermediary services, so it must not contain personal data.
-
-**To avoid depending on any one site, it is advisable to always keep a copy of the files on a computer.** If the company changes its terms or closes, the app can be moved elsewhere.
-
-The app itself can also send data unnoticed, for example when it loads fonts, videos or visitor counters from other websites. Before publishing it, the AI is asked to check:
-
-{{prompt:revisar-privacidad}}
+:::
 
 ## Before sharing the link
 
