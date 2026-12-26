@@ -3,6 +3,29 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.19",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "ideas.html",
+     "es": "Se explica cómo convertir una hoja de cálculo en una aplicación, con una copia que solo lleva datos inventados.",
+     "ca": "S'explica com convertir un full de càlcul en una aplicació, amb una còpia que només porta dades inventades.",
+     "gl": "Explícase como converter unha folla de cálculo nunha aplicación, cunha copia que só leva datos inventados.",
+     "eu": "Kalkulu-orri bat aplikazio bihurtzeko modua azaltzen da, datu asmatuak bakarrik dituen kopia batekin.",
+     "en": "The guide now explains how to turn a spreadsheet into an app, using a copy that contains only made-up data."
+    },
+    {
+     "pagina": "buenas-practicas.html",
+     "es": "Se recuerda que para crear y probar una aplicación sirven datos inventados, con un enlace a cómo prepararlos.",
+     "ca": "Es recorda que per crear i provar una aplicació serveixen dades inventades, amb un enllaç a com preparar-les.",
+     "gl": "Lémbrase que para crear e probar unha aplicación serven datos inventados, cunha ligazón a como preparalos.",
+     "eu": "Aplikazio bat sortzeko eta probatzeko datu asmatuek balio dutela gogorarazten da, haiek nola prestatu azaltzen duen esteka batekin.",
+     "en": "There is now a reminder that made-up data is enough to create and test an app, with a link to how to prepare it."
+    }
+   ]
+  },
+  {
    "version": "1.18",
    "fecha": "2026-12-26",
    "ia": true,

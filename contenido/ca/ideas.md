@@ -71,6 +71,18 @@ Una fitxa o uns apunts es poden convertir en una activitat interactiva. S'adjunt
 
 Després cal comparar els enunciats i les solucions amb l'original, perquè la IA els pot canviar. El document no ha de tenir noms, notes ni altres dades de l'alumnat, i ha de ser propi o amb una llicència que permeti adaptar-lo.
 
+::: plegado Partir d'un full de càlcul {#hoja}
+Un full que ja es fa servir a classe, encara que sigui incòmode, també és un bon començament. A la IA se li dona una còpia amb dades inventades.
+
+1. **Preparar la còpia.** Es fa una còpia del full i l'original no es toca. A la còpia s'esborren les dades reals, també les d'altres pestanyes i els comentaris, i s'escriuen cinc o sis files inventades amb les mateixes columnes. Les fórmules es deixen.
+2. **Explicar què s'hi fa.** S'adjunta la còpia en un xatbot i es diu què resulta incòmode. Per exemple: «Amb aquest full reparteixo el material del laboratori i sempre m'equivoco en sumar. Com seria una pàgina senzilla per fer-ho des de la tauleta? Les dades són inventades».
+3. **Demanar la primera versió** quan la idea estigui clara, en un sol fitxer HTML. Es [descarrega](paso-1.html#descarga) i s'obre a l'ordinador. Per fer-la servir en una tauleta convé [publicar-la](publicar.html) i obrir-la amb l'enllaç.
+4. **Comprovar els resultats.** S'escriuen a l'aplicació les dades inventades de la còpia i es comparen dos o tres resultats amb els d'aquesta còpia. Han de coincidir. Si no coincideixen, s'explica a la IA què ha sortit i què s'esperava.
+5. **Mirar si desa el que s'hi escriu**, abans de deixar de fer servir el full. Una pàgina ho pot perdre quan es tanca. Es pregunta a la IA si ho desa i on, i es comprova amb les dades inventades: es tanca, es torna a obrir i es mira si encara hi són.
+
+**Les notes, les necessitats educatives i les altres dades reals de l'alumnat no es donen a la IA de cap manera**, i tampoc s'escriuen a la vista prèvia del xat. No n'hi ha prou de canviar el nom per un número si se segueix sabent de qui és cada fila. Si l'aplicació acabada ha d'utilitzar aquestes dades, abans cal saber si les envia a un servidor, que [ha d'estar autoritzat pel centre](publicar.html#privacidad).
+:::
+
 ### La mateixa fitxa, per emplenar-la a la pantalla {#rellenar}
 
 Si no es vol un joc, sinó la fitxa de sempre amb espais per escriure-hi:

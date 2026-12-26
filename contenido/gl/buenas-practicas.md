@@ -78,7 +78,7 @@ Se despois de dous ou tres intentos o fallo segue, insistir co mesmo adoita empe
 
 ## Mentres se crea
 
-- **Non escribir datos do alumnado**, nin no prompt nin nos ficheiros.
+- **Non escribir datos do alumnado**, nin no prompt nin nos ficheiros. Para crear e probar a aplicación [serven datos inventados](ideas.html#hoja).
 - **Desconfiar do que non se pediu**: rexistros, contadores ou conexións con outros servizos.
 - **Comprobar que se pode usar** co teclado, con letra grande e sen depender só da cor.
 - [**Instalar só extensións de confianza.**]{#skills} As «skills» son instrucións que se engaden á IA, que as obedece sen máis. Algunhas son falsas: en decembro de 2026, a empresa de seguridade JFrog [atopou unhas 10.000](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/), feitas para roubar contrasinais en Windows. Convén instalalas desde a web do seu autor, sen fiarse do número de descargas, e descartar as que pidan executar algo ao instalarse.

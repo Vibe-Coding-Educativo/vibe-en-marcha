@@ -71,6 +71,18 @@ Una ficha o unos apuntes pueden convertirse en una actividad interactiva. Se adj
 
 Después hay que comparar los enunciados y las soluciones con el original, porque la IA puede cambiarlos. El documento no debe tener nombres, notas ni otros datos del alumnado, y tiene que ser propio o con una licencia que permita adaptarlo.
 
+::: plegado Partir de una hoja de cálculo {#hoja}
+Una hoja que ya se utiliza en clase, aunque sea incómoda, también es un buen comienzo. A la IA se le da una copia con datos inventados.
+
+1. **Preparar la copia.** Se hace una copia de la hoja y la original no se toca. En la copia se borran los datos reales, también los de otras pestañas y los comentarios, y se escriben cinco o seis filas inventadas con las mismas columnas. Las fórmulas se dejan.
+2. **Contar qué se hace con ella.** Se adjunta la copia en un chatbot y se dice qué resulta incómodo. Por ejemplo: «Con esta hoja reparto el material del laboratorio y siempre me equivoco al sumar. ¿Cómo sería una página sencilla para hacerlo desde la tableta? Los datos son inventados».
+3. **Pedir la primera versión** cuando la idea esté clara, en un solo archivo HTML. Se [descarga](paso-1.html#descarga) y se abre en el ordenador. Para usarla en una tableta conviene [publicarla](publicar.html) y abrirla con el enlace.
+4. **Comprobar los resultados.** Se escriben en la aplicación los datos inventados de la copia y se comparan dos o tres resultados con los de esa copia. Tienen que coincidir. Si no coinciden, se le cuenta a la IA qué ha salido y qué se esperaba.
+5. **Mirar si guarda lo escrito**, antes de dejar de usar la hoja. Una página puede perderlo al cerrarse. Se le pregunta a la IA si lo guarda y dónde, y se comprueba con los datos inventados: se cierra, se vuelve a abrir y se mira si siguen ahí.
+
+**Las notas, las necesidades educativas y los demás datos reales del alumnado no se le dan a la IA de ninguna forma**, y tampoco se escriben en la vista previa del chat. Cambiar el nombre por un número no basta si se sigue sabiendo de quién es cada fila. Si la aplicación terminada va a utilizar esos datos, antes hay que saber si los envía a un servidor, que [tiene que estar autorizado por el centro](publicar.html#privacidad).
+:::
+
 ### La misma ficha, para rellenarla en la pantalla {#rellenar}
 
 Si no se quiere un juego, sino la ficha de siempre con huecos donde escribir:

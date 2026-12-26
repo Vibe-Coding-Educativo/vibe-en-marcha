@@ -71,6 +71,18 @@ A worksheet or a set of notes can become an interactive activity. The document i
 
 The exercise statements and solutions must then be compared with the original, because the AI may change them. The document must not contain names, marks or other student data, and it must be the teacher’s own or have a licence that allows adaptation.
 
+::: plegado Start from a spreadsheet {#hoja}
+A spreadsheet already used for class, even an awkward one, is also a good starting point. The AI is given a copy with made-up data.
+
+1. **Prepare the copy.** A copy of the spreadsheet is made and the original is left untouched. In the copy, the real data is deleted, including any in other tabs and in comments, and five or six made-up rows are entered under the same columns. The formulas stay.
+2. **Explain what it is used for.** The copy is attached to a chatbot, along with an explanation of what is awkward about it. For example: “I use this spreadsheet to share out the lab materials and I always make mistakes adding up. What would a simple page for doing this on a tablet look like? The data is made up”.
+3. **Ask for the first version** once the idea is clear, in a single HTML file. It is [downloaded](paso-1.html#descarga) and opened on the computer. To use it on a tablet, it is best to [publish it](publicar.html) and open it with the link.
+4. **Check the results.** The made-up data from the copy is entered in the app, and two or three results are compared with those in that copy. They must match. If they do not, the AI is told what came out and what was expected.
+5. **See whether it saves what is entered**, before giving up the spreadsheet. A page can lose it when closed. The AI is asked whether it saves the data and where, and this is checked with the made-up data: the app is closed and opened again to see whether the data is still there.
+
+**Students' marks, educational needs and other real data are never given to the AI in any form**, nor typed into the chat's preview. Replacing the name with a number is not enough if it is still possible to tell whose row is whose. If the finished app is going to use that data, it is essential to find out first whether it sends it to a server, which [must be authorised by the school](publicar.html#privacidad).
+:::
+
 ### The same worksheet, to fill in on screen {#rellenar}
 
 When the aim is not a game but the usual worksheet with spaces to write in:

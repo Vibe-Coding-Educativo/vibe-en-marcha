@@ -78,7 +78,7 @@ If the bug is still there after two or three attempts, pushing the same request 
 
 ## While building
 
-- **Keeping student data out of both the prompt and the files.**
+- **Keeping student data out of both the prompt and the files.** [Made-up data is enough](ideas.html#hoja) to create and test the app.
 - **Looking out for anything that was not requested**: sign-ups, counters or connections to external services.
 - **Checking usability** with a keyboard, with large text and without relying on colour alone.
 - [**Install only trusted extensions.**]{#skills} Skills are instructions added to the AI, which simply follows them. Some are fake: in December 2026, the security company JFrog [found around 10,000](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) built to steal passwords on Windows. It is best to install them from the author’s own website, without relying on download counts, and to reject any that ask to run something on installation.
