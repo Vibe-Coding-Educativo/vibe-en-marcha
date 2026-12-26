@@ -30,6 +30,18 @@ El fitxer s'ha guardat com a text. El seu nom ha d'acabar en .html, i no en .txt
 La xarxa del centre pot bloquejar la web on està publicada o algun servei que utilitza. Convé provar-la allà abans de la classe. Una aplicació que ho porta tot a dins, sense connectar-se a altres serveis, dona menys problemes.
 :::
 
+::: plegado Windows no deixa obrir el programa al centre {#windows-bloquea}
+Windows, o qui administra els equips, pot impedir que s'obrin programes desconeguts o sense autoritzar, com un d'acabat de crear amb IA. Als ordinadors del centre no s'ha d'intentar saltar-se el bloqueig, ni amb fitxers .bat ni desactivant la protecció.
+
+**El més senzill és no necessitar un programa.** Moltes activitats d'aula poden ser una pàgina web en un sol [fitxer HTML](ayuda:html), que s'obre amb el navegador sense instal·lar res:
+
+1. S'explica a la IA que va crear el programa. Per exemple: «Als ordinadors del centre, Windows no deixa obrir aquest programa. Vull el mateix com a pàgina web en un sol fitxer HTML, sense instal·lar res. Abans de fer-ho, digues-me quines funcions es perdrien».
+2. Es prova la pàgina en un ordinador del centre.
+3. Es fa arribar a l'alumnat com s'explica a [On publicar](publicar.html).
+
+**Si ha de ser un programa**, perquè necessita fer a l'ordinador alguna cosa que una pàgina no pot, es demana a qui administra els equips que el revisi i l'autoritzi. Convé explicar-li per a què serveix i lliurar-li el codi.
+:::
+
 ::: plegado Funciona en unes pantalles digitals de l'aula i en d'altres no {#pantallas}
 Cada pantalla pot portar un navegador diferent, de vegades més antic que el de l'ordinador, i a més es fa servir amb el dit.
 

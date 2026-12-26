@@ -30,6 +30,18 @@ Fitxategia testu gisa gorde da. Izenak .html luzapena izan behar du, ez .txt edo
 Ikastetxeko sareak argitaratuta dagoen webgunea edo erabiltzen duen zerbitzuren bat blokea dezake. Komeni da han probatzea eskola hasi aurretik. Dena barruan daraman aplikazio batek, beste zerbitzuetara konektatu gabe, arazo gutxiago ematen ditu.
 :::
 
+::: plegado Windowsek ez du programa ikastetxean irekitzen uzten {#windows-bloquea}
+Windowsek, edo ekipoak administratzen dituenak, programa ezezagunak edo baimendu gabeak irekitzea eragotz dezake, adibidez AArekin sortu berri den bat. Ikastetxeko ordenagailuetan ez da blokeoa saihesten saiatu behar, ez .bat fitxategiekin ez babesa desaktibatuz.
+
+**Errazena programarik behar ez izatea da.** Ikasgelako jarduera asko [HTML fitxategi](ayuda:html) bakarreko web-orri bat izan daitezke, nabigatzailearekin ezer instalatu gabe irekitzen dena:
+
+1. Programa sortu zuen AAri kontatzen zaio. Adibidez: «Ikastetxeko ordenagailuetan, Windowsek ez du programa hau irekitzen uzten. Gauza bera nahi dut HTML fitxategi bakarreko web-orri gisa, ezer instalatu gabe. Egin aurretik, esan zer funtzio galduko liratekeen».
+2. Orria ikastetxeko ordenagailu batean probatzen da.
+3. Ikasleei helarazten zaie, [Non argitaratu](publicar.html) atalean azaltzen den bezala.
+
+**Programa izan behar badu**, ordenagailuan orri batek ezin duen zerbait egin behar duelako, ekipoak administratzen dituenari eskatzen zaio berrikus eta baimen dezan. Komeni da zertarako den azaltzea eta kodea ematea.
+:::
+
 ::: plegado Ikasgelako pantaila digital batzuetan badabil eta beste batzuetan ez {#pantallas}
 Pantaila bakoitzak nabigatzaile desberdina izan dezake, batzuetan ordenagailukoa baino zaharragoa, eta gainera hatzarekin erabiltzen da.
 

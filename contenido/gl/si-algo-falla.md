@@ -30,6 +30,18 @@ O ficheiro gardouse como texto. O seu nome debe rematar en .html, e non en .txt 
 A rede do centro pode bloquear a web na que está publicada ou algún servizo que utiliza. Convén probala alí antes da clase. Unha aplicación que o leva todo dentro, sen conectarse a outros servizos, dá menos problemas.
 :::
 
+::: plegado Windows non deixa abrir o programa no centro {#windows-bloquea}
+Windows, ou quen administra os equipos, pode impedir que se abran programas descoñecidos ou sen autorizar, como un acabado de crear con IA. Nos ordenadores do centro non hai que intentar saltar o bloqueo, nin con ficheiros .bat nin desactivando a protección.
+
+**O máis sinxelo é non necesitar un programa.** Moitas actividades de aula poden ser unha páxina web nun só [ficheiro HTML](ayuda:html), que se abre co navegador sen instalar nada:
+
+1. Cóntaselle á IA que creou o programa. Por exemplo: «Nos ordenadores do centro, Windows non deixa abrir este programa. Quero o mesmo como páxina web nun só ficheiro HTML, sen instalar nada. Antes de facelo, dime que funcións se perderían».
+2. Próbase a páxina nun ordenador do centro.
+3. Faise chegar ao alumnado como se explica en [Onde publicar](publicar.html).
+
+**Se ten que ser un programa**, porque necesita facer no ordenador algo que unha páxina non pode, pídeselle a quen administra os equipos que o revise e o autorice. Convén explicarlle para que serve e entregarlle o código.
+:::
+
 ::: plegado Funciona nunhas pantallas dixitais da aula e noutras non {#pantallas}
 Cada pantalla pode levar un navegador distinto, ás veces máis antigo que o do ordenador, e ademais manéxase co dedo.
 

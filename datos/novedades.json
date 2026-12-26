@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.13",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "si-algo-falla.html",
+     "es": "Qué hacer si Windows no deja abrir en el centro un programa creado con IA.",
+     "ca": "Què fer si Windows no deixa obrir al centre un programa creat amb IA.",
+     "gl": "Que facer se Windows non deixa abrir no centro un programa creado con IA.",
+     "eu": "Zer egin Windowsek AArekin sortutako programa bat ikastetxean irekitzen uzten ez badu.",
+     "en": "What to do if Windows will not open a program created with AI at school."
+    }
+   ]
+  },
+  {
    "version": "1.12.2",
    "fecha": "2026-12-26",
    "ia": true,

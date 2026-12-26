@@ -30,6 +30,18 @@ The file was saved as plain text. Its name must end in .html, not .txt or .html.
 The school network may block the website where the app is hosted or a service it relies on. It is worth testing it at school before the lesson. A self-contained app that does not connect to external services causes fewer problems.
 :::
 
+::: plegado Windows will not open the program at school {#windows-bloquea}
+Windows, or whoever manages the computers, can stop unknown or unapproved programs from opening, such as one just created with AI. On school computers, do not try to get round the block, whether with .bat files or by turning off the protection.
+
+**The simplest solution is not to need a program.** Many classroom activities can be a web page in a single [HTML file](ayuda:html), which opens in the browser without installing anything:
+
+1. Explain it to the AI that created the program. For example: “On the school computers, Windows will not open this program. I want the same thing as a web page in a single HTML file, with nothing to install. Before doing it, tell me which features would be lost”.
+2. Test the page on a school computer.
+3. Get it to the students as explained in [Where to publish](publicar.html).
+
+**If it has to be a program**, because it needs to do something on the computer that a page cannot, ask whoever manages the computers to review and approve it. It helps to explain what it is for and to give them the code.
+:::
+
 ::: plegado It works on some classroom touchscreens but not on others {#pantallas}
 Each screen may have a different browser, sometimes older than the one on the computer, and it is also operated by touch.
 
