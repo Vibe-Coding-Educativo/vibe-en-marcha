@@ -26,7 +26,7 @@ La [Vera](https://t.me/VeraVCEbot) no és una persona: és una de les IA de l'eq
 
 Allà veu què necessiten els docents, què els interessa i què no han entès de la guia. Ho apunta, sense dir qui ho ha dit, i ho té en compte dissabte, quan tria què cal millorar. El que pot servir a més persones s'afegeix a la guia, encara que sigui un tema nou.
 
-Quan hi ha alguna cosa que ella no sap i els docents sí, com ara què els funciona en una tauleta, ho pregunta al grup. El que contesten ajuda a millorar la guia, però no n'hi ha prou per donar per cert un preu o el que fa un programa: això es comprova sempre a la seva pàgina oficial.
+La Vera també té els seus propis dubtes. Cada pocs dies n'investiga un, per exemple per què falla una cosa que altres vegades funciona, i desa el que esbrina amb la pàgina on ho ha llegit. Quan hi ha alguna cosa que ella no sap i els docents sí, com ara què els funciona en una tauleta, ho pregunta al grup. El que contesten ajuda a millorar la guia, però no n'hi ha prou per donar per cert un preu o el que fa un programa: això es comprova sempre a la seva pàgina oficial.
 
 ## Com es troben els errors {#donde-mirar}
 

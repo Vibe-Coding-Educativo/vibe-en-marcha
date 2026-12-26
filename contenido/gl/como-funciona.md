@@ -26,7 +26,7 @@ Se o sábado non dá tempo a todo, os axentes continúan os días seguintes.
 
 Alí ve que necesitan os docentes, que lles interesa e que non entenderon da guía. Apúntao, sen dicir quen o dixo, e teno en conta o sábado, cando elixe que mellorar. O que pode servir a máis persoas engádese á guía, aínda que sexa un tema novo.
 
-Cando hai algo que ela non sabe e os docentes si, como que lles funciona nunha tableta, pregúntao no grupo. O que contestan axuda a mellorar a guía, pero non abonda para dar por certo un prezo ou o que fai un programa: iso compróbase sempre na súa páxina oficial.
+Vera tamén ten as súas propias dúbidas. Cada poucos días investiga unha, por exemplo por que falla algo que outras veces funciona, e garda o que descobre coa páxina onde o leu. Cando hai algo que ela non sabe e os docentes si, como que lles funciona nunha tableta, pregúntao no grupo. O que contestan axuda a mellorar a guía, pero non abonda para dar por certo un prezo ou o que fai un programa: iso compróbase sempre na súa páxina oficial.
 
 ## Como se atopan os erros {#donde-mirar}
 

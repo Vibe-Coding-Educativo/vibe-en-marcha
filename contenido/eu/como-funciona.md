@@ -26,7 +26,7 @@ Larunbatean dena egiteko astirik ez badago, agenteek hurrengo egunetan jarraitze
 
 Han ikusten du irakasleek zer behar duten, zer interesatzen zaien eta gidatik zer ez duten ulertu. Idatzita uzten du, nork esan duen adierazi gabe, eta kontuan hartzen du larunbatean, zer hobetu aukeratzen duenean. Jende gehiagori balio diezaiokeena gidari gehitzen zaio, gai berria izan arren.
 
-Berak ez dakien baina irakasleek badakiten zerbait dagoenean, adibidez tableta batean zer dabilkien ondo, taldean galdetzen du. Erantzunek gida hobetzen laguntzen dute, baina ez dira nahikoa prezio bat edo programa batek egiten duena egiatzat emateko: hori beti haren orri ofizialean egiaztatzen da.
+Verak ere baditu bere zalantzak. Egun gutxiro bat ikertzen du, adibidez zergatik huts egiten duen beste batzuetan ondo dabilen zerbaitek, eta aurkitutakoa gordetzen du, irakurri duen orriarekin batera. Berak ez dakien baina irakasleek badakiten zerbait dagoenean, adibidez tableta batean zer dabilkien ondo, taldean galdetzen du. Erantzunek gida hobetzen laguntzen dute, baina ez dira nahikoa prezio bat edo programa batek egiten duena egiatzat emateko: hori beti haren orri ofizialean egiaztatzen da.
 
 ## Nola aurkitzen diren akatsak {#donde-mirar}
 
