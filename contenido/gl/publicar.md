@@ -86,6 +86,18 @@ Se a conta non o permite, pódese [preparar a aplicación para outro sitio](si-a
 **Se a aplicación leva IA dentro**, por exemplo para inventar preguntas, non convén publicala así. [As condicións de Google](https://aistudio.google.com/docs/terms) non o permiten se é probable que a usen menores de 18 anos. Ademais, no Espazo Económico Europeo, Suíza e o Reino Unido esixen o servizo de pagamento para ofrecela a outras persoas, tamén adultas. O máis sinxelo é [que leve os contidos incluídos](si-algo-falla.html#sin-ia).
 :::
 
+::: plegado Cambiala despois sen dar outra ligazón {#cambiar}
+Cámbiase a aplicación dentro do sitio onde xa está. Se se publica outra vez desde o principio, sae outra ligazón e quedan dúas versións.
+
+- **Moodle.** Edítase o mesmo recurso: bórrase o ficheiro antigo, arrástrase o novo e gárdase. Se son varios ficheiros, vólvese marcar «index.html» como principal.
+- **Classroom.** Edítase a tarefa ou o material, quítase o ficheiro antigo, engádese o novo e gárdase. Se se publicou en varias clases, repítese en cada unha.
+- **Google Sites.** Ábrese o sitio xa creado, sen pasar por «Abrir con», que crea outro. Quítase a aplicación antiga, [insírese o código novo](#sites) e prémese «Publicar». Se aparecen as dúas versións para comparalas, prémese «Publicar» outra vez.
+- **Netlify.** Éntrase no proxecto que xa existe e arrástrase o cartafol novo ao recadro de «Production deploys».
+- **GitHub.** Pídeselle á IA, co prompt de [Actualizar a páxina](github.html#actualizar-la-pagina).
+
+Despois ábrese a ligazón de sempre nunha xanela privada e compróbase que aparece o cambio. Nunha aula virtual haberá que iniciar sesión. Se sae a versión anterior, [pode tardar uns minutos](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
+:::
+
 ## Privacidade e control {#privacidad}
 
 Unha aplicación publicada queda en mans da empresa ou da institución que xestiona o sitio. **Se non envía datos persoais, o risco é pequeno. Se envía nomes, respostas ou notas a un servidor, ten que ser un autorizado polo centro**, nunca unha web calquera.

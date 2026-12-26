@@ -86,6 +86,18 @@ If the account does not allow it, the app can be [prepared for another platform]
 **If the app has AI inside**, for example to make up questions, it is best not to publish it this way. [Google’s terms](https://aistudio.google.com/docs/terms) do not allow it if people under 18 are likely to use it. In addition, in the European Economic Area, Switzerland and the United Kingdom they require the paid service in order to offer it to other people, including adults. The simplest approach is to [include the content inside the app itself](si-algo-falla.html#sin-ia).
 :::
 
+::: plegado Changing it later without sharing a new link {#cambiar}
+The app is changed in the place where it already is. Publishing it again from scratch creates another link and leaves two versions.
+
+- **Moodle.** The same resource is edited: the old file is deleted, the new one is dragged in and the changes are saved. If there are several files, “index.html” is set as the main file again.
+- **Classroom.** The assignment or material is edited, the old file is removed, the new one is added and the changes are saved. If it was posted to several classes, this is repeated in each one.
+- **Google Sites.** The existing site is opened, without going through “Open with”, which creates another one. The old app is removed, [the new code is embedded](#sites) and “Publish” is clicked. If the two versions appear side by side for comparison, “Publish” is clicked again.
+- **Netlify.** The existing project is opened and the new folder is dragged into the “Production deploys” area.
+- **GitHub.** The AI is asked to do it, with the prompt in [Update the page](github.html#actualizar-la-pagina).
+
+The usual link is then opened in a private window to check that the change appears. In a virtual classroom, signing in will be necessary. If the previous version appears, [the update may take a few minutes](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
+:::
+
 ## Privacy and control {#privacidad}
 
 A published app is in the hands of the company or institution that runs the site. **If it sends no personal data, the risk is small. If it sends names, answers or marks to a server, that server must be one authorised by the school**, never just any website.

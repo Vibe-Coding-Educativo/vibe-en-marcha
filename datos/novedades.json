@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.11",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "publicar.html",
+     "es": "Se explica cómo corregir una aplicación ya compartida sin tener que dar otro enlace, en Moodle, Classroom, Google Sites, Netlify y GitHub.",
+     "ca": "S'explica com corregir una aplicació ja compartida sense haver de donar un altre enllaç, a Moodle, Classroom, Google Sites, Netlify i GitHub.",
+     "gl": "Explícase como corrixir unha aplicación xa compartida sen ter que dar outra ligazón, en Moodle, Classroom, Google Sites, Netlify e GitHub.",
+     "eu": "Lehendik partekatutako aplikazio bat beste esteka bat eman gabe nola zuzendu azaltzen da, Moodlen, Classroomen, Google Sitesen, Netlifyn eta GitHuben.",
+     "en": "The guide now explains how to correct an app that has already been shared without having to give out a new link, in Moodle, Classroom, Google Sites, Netlify and GitHub."
+    }
+   ]
+  },
+  {
    "version": "1.10.1",
    "fecha": "2026-12-26",
    "ia": true,

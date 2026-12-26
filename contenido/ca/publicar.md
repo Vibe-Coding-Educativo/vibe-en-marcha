@@ -86,6 +86,18 @@ Si el compte no ho permet, es pot [preparar l'aplicació per a un altre lloc](si
 **Si l'aplicació porta IA a dins**, per exemple per inventar preguntes, no convé publicar-la així. [Les condicions de Google](https://aistudio.google.com/docs/terms) no ho permeten si és probable que la facin servir menors de 18 anys. A més, a l'Espai Econòmic Europeu, Suïssa i el Regne Unit exigeixen el servei de pagament per oferir-la a altres persones, també adultes. El més senzill és [que porti els continguts inclosos](si-algo-falla.html#sin-ia).
 :::
 
+::: plegado Canviar-la després sense donar un altre enllaç {#cambiar}
+Es canvia l'aplicació dins del lloc on ja és. Si es torna a publicar des del principi, surt un altre enllaç i queden dues versions.
+
+- **Moodle.** S'edita el mateix recurs: s'esborra el fitxer antic, s'arrossega el nou i es desa. Si són diversos fitxers, es torna a marcar «index.html» com a principal.
+- **Classroom.** S'edita la tasca o el material, es treu el fitxer antic, s'afegeix el nou i es desa. Si es va publicar en diverses classes, es repeteix a cadascuna.
+- **Google Sites.** S'obre el lloc ja creat, sense passar per «Obre amb», que en crea un altre. Es treu l'aplicació antiga, [s'insereix el codi nou](#sites) i es prem «Publica». Si apareixen les dues versions per comparar-les, es torna a prémer «Publica».
+- **Netlify.** S'entra al projecte que ja existeix i s'arrossega la carpeta nova al requadre de «Production deploys».
+- **GitHub.** Es demana a la IA, amb el prompt d'[Actualitzar la pàgina](github.html#actualizar-la-pagina).
+
+Després s'obre l'enllaç de sempre en una finestra privada i es comprova que apareix el canvi. En una aula virtual caldrà iniciar sessió. Si surt la versió anterior, [pot trigar uns minuts](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
+:::
+
 ## Privacitat i control {#privacidad}
 
 Una aplicació publicada queda en mans de l'empresa o la institució que gestiona el lloc. **Si no envia dades personals, el risc és petit. Si envia noms, respostes o notes a un servidor, ha de ser un d'autoritzat pel centre**, mai una web qualsevol.

@@ -86,6 +86,18 @@ Si la cuenta no lo permite, se puede [preparar la aplicación para otro sitio](s
 **Si la aplicación lleva IA dentro**, por ejemplo para inventar preguntas, no conviene publicarla así. [Las condiciones de Google](https://aistudio.google.com/docs/terms) no lo permiten si es probable que la usen menores de 18 años. Además, en el Espacio Económico Europeo, Suiza y el Reino Unido exigen el servicio de pago para ofrecerla a otras personas, también adultas. Lo más sencillo es [que lleve los contenidos incluidos](si-algo-falla.html#sin-ia).
 :::
 
+::: plegado Cambiarla después sin dar otro enlace {#cambiar}
+Se cambia la aplicación dentro del sitio donde ya está. Si se publica otra vez desde el principio, sale otro enlace y quedan dos versiones.
+
+- **Moodle.** Se edita el mismo recurso: se borra el archivo antiguo, se arrastra el nuevo y se guarda. Si son varios archivos, se vuelve a marcar «index.html» como principal.
+- **Classroom.** Se edita la tarea o el material, se quita el archivo antiguo, se añade el nuevo y se guarda. Si se publicó en varias clases, se repite en cada una.
+- **Google Sites.** Se abre el sitio ya creado, sin pasar por «Abrir con», que crea otro. Se quita la aplicación antigua, [se inserta el código nuevo](#sites) y se pulsa «Publicar». Si aparecen las dos versiones para compararlas, se pulsa «Publicar» otra vez.
+- **Netlify.** Se entra en el proyecto que ya existe y se arrastra la carpeta nueva al recuadro de «Production deploys».
+- **GitHub.** Se le pide a la IA, con el prompt de [Actualizar la página](github.html#actualizar-la-pagina).
+
+Después se abre el enlace de siempre en una ventana privada y se comprueba que aparece el cambio. En un aula virtual habrá que iniciar sesión. Si sale la versión anterior, [puede tardar unos minutos](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
+:::
+
 ## Privacidad y control {#privacidad}
 
 Una aplicación publicada queda en manos de la empresa o la institución que gestiona el sitio. **Si no envía datos personales, el riesgo es pequeño. Si envía nombres, respuestas o notas a un servidor, tiene que ser uno autorizado por el centro**, nunca una web cualquiera.

@@ -86,6 +86,18 @@ Kontuak ez badu horretarako aukerarik ematen, [aplikazioa beste toki baterako pr
 **Aplikazioak AA barruan badu**, adibidez galderak asmatzeko, ez da komeni horrela argitaratzea. [Googleren baldintzek](https://aistudio.google.com/docs/terms) ez dute onartzen, litekeena bada 18 urtetik beherakoek erabiltzea. Gainera, Europako Esparru Ekonomikoan, Suitzan eta Erresuma Batuan ordainpeko zerbitzua eskatzen dute beste pertsona batzuei eskaintzeko, baita helduei ere. Errazena [edukiak aplikazioan bertan txertatzea](si-algo-falla.html#sin-ia) da.
 :::
 
+::: plegado Geroago aldatzea, beste esteka bat eman gabe {#cambiar}
+Aplikazioa lehendik dagoen tokian bertan aldatzen da. Hasieratik berriro argitaratuz gero, beste esteka bat sortzen da eta bi bertsio geratzen dira.
+
+- **Moodle.** Baliabide bera editatzen da: fitxategi zaharra ezabatu, berria arrastatu eta gorde egiten da. Hainbat fitxategi badira, «index.html» berriro markatzen da nagusi gisa.
+- **Classroom.** Zeregina edo materiala editatzen da: fitxategi zaharra kendu, berria gehitu eta gorde egiten da. Hainbat klasetan argitaratu bazen, bakoitzean errepikatzen da.
+- **Google Sites.** Lehendik sortutako gunea irekitzen da, «Ireki honekin» menua erabili gabe, horrek beste bat sortzen baitu. Aplikazio zaharra kendu, [kode berria txertatu](#sites) eta argitaratzeko botoia sakatzen da. Bi bertsioak alderatzeko agertzen badira, argitaratzeko botoia berriro sakatzen da.
+- **Netlify.** Lehendik dagoen proiektuan sartu eta karpeta berria «Production deploys» ataleko laukira arrastatzen da.
+- **GitHub.** AAri eskatzen zaio, [Orria eguneratzea](github.html#actualizar-la-pagina) ataleko promptarekin.
+
+Ondoren, betiko esteka leiho pribatu batean ireki eta aldaketa agertzen dela egiaztatzen da. Ikasgela birtual batean saioa hasi beharko da. Aurreko bertsioa agertzen bada, [minutu batzuk behar izan ditzake](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
+:::
+
 ## Pribatutasuna eta kontrola {#privacidad}
 
 Argitaratutako aplikazio bat tokia kudeatzen duen enpresaren edo erakundearen esku geratzen da. **Datu pertsonalik bidaltzen ez badu, arriskua txikia da. Izenak, erantzunak edo notak zerbitzari batera bidaltzen baditu, ikastetxeak baimendutakoa izan behar du**, inoiz ez edozein webgune.
