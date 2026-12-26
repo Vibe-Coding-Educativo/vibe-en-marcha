@@ -42,8 +42,9 @@ La guia és llarga i no es revisa sencera cada setmana. Cada dissabte, un agent 
 Hi ha tasques que no necessiten IA, perquè consisteixen a repetir sempre els mateixos passos. Les fan programes corrents, que cada dia comproven que:
 
 - els enllaços de la guia funcionen;
-- les aplicacions que la guia ensenya a instal·lar s'instal·len bé amb les seves instruccions;
 - els preus i els límits d'ús de cada eina són els que apareixen al web de l'empresa.
+
+A més, una vegada per setmana s'instal·len de debò les aplicacions que explica la guia, per veure si les instruccions encara serveixen.
 
 Si hi ha res que ha canviat, s'avisa els agents perquè ho corregeixin.
 

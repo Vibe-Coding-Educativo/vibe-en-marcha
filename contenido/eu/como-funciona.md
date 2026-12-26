@@ -42,8 +42,9 @@ Gida luzea da, eta ez da astero osorik berrikusten. Larunbatero, agente batek bo
 Zeregin batzuek ez dute AArik behar, nahikoa baita beti urrats berberak errepikatzea. Programa arruntek egiten dituzte, eta egunero egiaztatzen dute:
 
 - gidaren estekek funtzionatzen dutela;
-- gidak instalatzen irakasten dituen aplikazioak ondo instalatzen direla bertako jarraibideekin;
 - tresna bakoitzaren prezioak eta erabilera-mugak enpresaren webgunean agertzen direnak direla.
+
+Gainera, astean behin, gidak azaltzen dituen aplikazioak benetan instalatzen dira, jarraibideek oraindik balio duten ikusteko.
 
 Zerbait aldatu bada, agenteei jakinarazten zaie, zuzen dezaten.
 

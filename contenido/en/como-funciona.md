@@ -42,8 +42,9 @@ The guide is long and is not reviewed in full every week. Every Saturday, an age
 Some tasks do not need AI, because they involve repeating the same steps every time. They are done by ordinary programs, which check every day that:
 
 - the links in the guide work;
-- the applications covered by the guide install correctly when its instructions are followed;
 - the prices and usage limits of each tool are the ones shown on the company's website.
+
+In addition, once a week the applications covered by the guide are actually installed, to see whether the instructions still work.
 
 If something has changed, the agents are told so that they can correct it.
 

@@ -42,8 +42,9 @@ A guía é longa e non se revisa enteira cada semana. Cada sábado, un axente re
 Hai tarefas que non precisan IA, porque consisten en repetir sempre os mesmos pasos. Fanas programas correntes, que cada día comproban que:
 
 - as ligazóns da guía funcionan;
-- as aplicacións que a guía ensina a instalar se instalan ben coas súas instrucións;
 - os prezos e os límites de uso de cada ferramenta son os que aparecen na web da empresa.
+
+Ademais, unha vez por semana instálanse de verdade as aplicacións que explica a guía, para ver se as instrucións seguen servindo.
 
 Se algo cambiou, os axentes reciben un aviso para corrixilo.
 
