@@ -110,9 +110,21 @@ Elkarrizketa oso luze batean, baliteke AAk aurrekoa laburtzea eta hasierako bald
 :::
 
 ::: plegado Erabilera-muga agortu da
-Doako planek, eta ordainpekoek ere bai, ordu edo egun batzuk igaro ondoren berritzen den muga bat dute. Itxaron egin daiteke edo beste AA batekin jarraitu: nahikoa da aplikazioaren fitxategiak ematea eta zer falta den kontatzea. Horregatik komeni da [bertsio bakoitza gordetzea](buenas-practicas.html#repetir).
+Doako planek, eta ordainpekoek ere bai, ordu edo egun batzuk igaro ondoren berez berritzen den muga bat dute. Itxaron egin daiteke edo beste AA batekin jarraitu: nahikoa da aplikazioaren fitxategiak ematea eta zer falta den kontatzea. Horregatik komeni da [bertsio bakoitza gordetzea](buenas-practicas.html#repetir).
+
+Clauderen ordainpeko planetan, [«Settings > Usage»](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) atalak adierazten du noiz berritzen den. Batzuetan, [Claudek](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset) eta [Codexek](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) muga doan berrabiarazteko aukera ematen dute plan batzuetan. Komeni da erabilera-atalean halakorik dagoen begiratzea: eskuz aktibatu behar da, eta iraungi egiten da.
 
 Kontu berarekin programaz aldatzeak ez du beti balio: [Claudek eta Claude Codek](https://support.claude.com/en/articles/11145838) muga bera partekatzen dute eta, plan batzuetan, [ChatGPTk eta Codexek](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) ere bai.
+
+**Gehiago iraun dezan:**
+
+- **Elkarrizketa bat aplikazio bakoitzeko.** Zenbat eta luzeagoa izan, orduan eta gehiago gastatzen du. Asko luzatzen bada eta aplikazio berarekin jarraitu nahi bada, beste elkarrizketa bat irekitzen da, fitxategiaren azken bertsioarekin eta [erabakitakoaren zerrendarekin](#olvida).
+- **Lehenik ideiaz hitz egitea**, eta aplikazioa erabakita dagoenean eskatzea.
+- **Aldaketa bakoitza osorik kontatzea, mezu bakar batean**: zer ikusten den eta zer espero zen. Horrela, ez da mezu gehiagorik behar argitzeko.
+- **Eredua aukeratzea, ahal bada**, horrek ere eragina baitu gastuan. Gaitasun handienekoa, aplikazioa sortzeko edo akats zail bat konpontzeko; arinago bat, testuetarako, koloreetarako eta ukituetarako.
+- **Plan handiago bat ordaindu aurretik**, bi astez muga zenbat aldiz agortzen den apuntatzea.
+
+Agenteak lanean badaude, haiek ere gastatzen dute: [Eskura dagoen kreditua kontrolatzea](agentes-cuidados.html#credito) atalean azaltzen da.
 :::
 
 ::: plegado Erantzuna erdian mozten da

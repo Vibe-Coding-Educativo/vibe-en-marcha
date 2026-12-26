@@ -110,9 +110,21 @@ In a very long conversation, the AI may summarise the earlier part and lose a co
 :::
 
 ::: plegado The usage limit has been reached
-Free plans—and paid ones too—have limits that reset after a few hours or days. It is possible to wait or continue with another AI by giving it the app’s files and explaining what is left to do. That is why it pays to [save every working version](buenas-practicas.html#repetir).
+Free plans—and paid ones too—have limits that reset on their own after a few hours or days. It is possible to wait or continue with another AI by giving it the app’s files and explaining what is left to do. That is why it pays to [save every working version](buenas-practicas.html#repetir).
+
+On Claude’s paid plans, [“Settings > Usage”](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) shows when the limit resets. [Claude](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset) and [Codex](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) occasionally offer a free reset on some plans. It is worth checking the usage section for one: it has to be activated by hand, and it expires.
 
 Switching programs with the same account does not always help: [Claude and Claude Code](https://support.claude.com/en/articles/11145838) share the same limit and, on some plans, so do [ChatGPT and Codex](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan).
+
+**To make it last longer:**
+
+- **Use one conversation per app.** The longer it is, the more it uses. If it grows very long and there is more to do on the same app, open another conversation with the latest version of the file and [a list of what has been decided](#olvida).
+- **Talk about the idea first**, and ask for the app once it has been decided.
+- **Explain each change fully in a single message**: what happens and what was expected. That way, no extra messages are needed to clarify it.
+- **Choose the model, where possible**, because it also affects usage. The most capable one is for creating the app or solving a difficult problem; a lighter one is for text, colours and finishing touches.
+- **Before paying for a bigger plan**, note down how many times the limit runs out over a couple of weeks.
+
+Any agents that are running also use up the limit: see [Monitor the remaining usage allowance](agentes-cuidados.html#credito).
 :::
 
 ::: plegado The response cuts off halfway through

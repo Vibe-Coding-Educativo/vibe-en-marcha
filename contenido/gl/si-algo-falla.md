@@ -110,9 +110,21 @@ Nunha conversa moi longa, a IA pode resumir o anterior e perder algunha condici�
 :::
 
 ::: plegado Esgotouse o límite de uso
-Os plans gratuítos, e tamén os de pago, teñen un límite que se renova pasadas unhas horas ou uns días. Pódese esperar ou continuar con outra IA: abonda con darlle os ficheiros da aplicación e contarlle qué falta. Por iso convén [gardar cada versión](buenas-practicas.html#repetir).
+Os plans gratuítos, e tamén os de pago, teñen un límite que se renova só, pasadas unhas horas ou uns días. Pódese esperar ou continuar con outra IA: abonda con darlle os ficheiros da aplicación e contarlle que falta. Por iso convén [gardar cada versión](buenas-practicas.html#repetir).
+
+Nos plans de pago de Claude, o apartado [«Settings > Usage»](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) indica cando se renova. Ás veces, [Claude](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset) e [Codex](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) ofrecen nalgúns plans un reinicio gratuíto. Convén mirar se hai un no apartado de uso: hai que activalo a man e caduca.
 
 Cambiar de programa coa mesma conta non sempre serve: [Claude e Claude Code](https://support.claude.com/en/articles/11145838) gastan do mesmo límite e, nalgúns plans, tamén [ChatGPT e Codex](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan).
+
+**Para que dure máis:**
+
+- **Unha conversa para cada aplicación.** Canto máis longa é, máis gasta. Se se alonga moito e se quere seguir coa mesma aplicación, ábrese outra conversa coa última versión do ficheiro e [unha lista do decidido](#olvida).
+- **Primeiro falar da idea** e pedir a aplicación cando xa estea decidida.
+- **Contar cada cambio completo nunha soa mensaxe**: que se ve e que se esperaba. Así non fan falta máis mensaxes para aclaralo.
+- **Elixir o modelo, se se pode**, porque tamén inflúe no gasto. O máis capaz, para crear a aplicación ou resolver un fallo difícil; un máis lixeiro, para textos, cores e retoques.
+- **Antes de pagar un plan maior**, apuntar durante un par de semanas cantas veces se esgota o límite.
+
+Se hai axentes traballando, tamén gastan: explícase en [Controlar o crédito dispoñible](agentes-cuidados.html#credito).
 :::
 
 ::: plegado A resposta córtase á metade

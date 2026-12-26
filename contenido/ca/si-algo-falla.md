@@ -110,9 +110,21 @@ En una conversa molt llarga, la IA pot resumir el que hi ha abans i perdre algun
 :::
 
 ::: plegado S'ha esgotat el límit d'ús
-Els plans gratuïts, i també els de pagament, tenen un límit que es renova passades unes hores o uns dies. Es pot esperar o continuar amb una altra IA: només cal donar-li els fitxers de l'aplicació i explicar-li què falta. Per això convé [guardar cada versió](buenas-practicas.html#repetir).
+Els plans gratuïts, i també els de pagament, tenen un límit que es renova sol, passades unes hores o uns dies. Es pot esperar o continuar amb una altra IA: només cal donar-li els fitxers de l'aplicació i explicar-li què falta. Per això convé [guardar cada versió](buenas-practicas.html#repetir).
+
+En els plans de pagament de Claude, l'apartat [«Settings > Usage»](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) indica quan es renova. De vegades, [Claude](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset) i [Codex](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) ofereixen en alguns plans un reinici gratuït. Convé mirar si n'hi ha cap a l'apartat d'ús: cal activar-lo a mà i caduca.
 
 Canviar de programa amb el mateix compte no sempre serveix: [Claude i Claude Code](https://support.claude.com/en/articles/11145838) gasten del mateix límit i, en alguns plans, també [ChatGPT i Codex](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan).
+
+**Perquè duri més:**
+
+- **Una conversa per a cada aplicació.** Com més llarga és, més gasta. Si s'allarga molt i es vol continuar amb la mateixa aplicació, s'obre una altra conversa amb l'última versió del fitxer i [una llista del que s'ha decidit](#olvida).
+- **Primer parlar de la idea** i demanar l'aplicació quan ja estigui decidida.
+- **Explicar cada canvi complet en un sol missatge**: què es veu i què s'esperava. Així no calen més missatges per aclarir-ho.
+- **Triar el model, si es pot**, perquè també influeix en la despesa. El més capaç, per crear l'aplicació o resoldre un error difícil; un de més lleuger, per a textos, colors i retocs.
+- **Abans de pagar un pla superior**, apuntar durant un parell de setmanes quantes vegades s'esgota el límit.
+
+Si hi ha agents treballant, també gasten: s'explica a [Controlar el crèdit disponible](agentes-cuidados.html#credito).
 :::
 
 ::: plegado La resposta es talla per la meitat

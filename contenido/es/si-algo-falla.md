@@ -110,9 +110,21 @@ En una conversación muy larga, la IA puede resumir lo anterior y perder alguna 
 :::
 
 ::: plegado Se ha agotado el límite de uso
-Los planes gratuitos, y también los de pago, tienen un límite que se renueva pasadas unas horas o unos días. Se puede esperar o continuar con otra IA: basta con darle los archivos de la aplicación y contarle qué falta. Por eso conviene [guardar cada versión](buenas-practicas.html#repetir).
+Los planes gratuitos, y también los de pago, tienen un límite que se renueva solo, pasadas unas horas o unos días. Se puede esperar o continuar con otra IA: basta con darle los archivos de la aplicación y contarle qué falta. Por eso conviene [guardar cada versión](buenas-practicas.html#repetir).
+
+En los planes de pago de Claude, el apartado [«Settings > Usage»](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) indica cuándo se renueva. A veces, [Claude](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset) y [Codex](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) ofrecen en algunos planes un reinicio gratuito. Conviene mirar si hay uno en el apartado de uso: hay que activarlo a mano y caduca.
 
 Cambiar de programa con la misma cuenta no siempre sirve: [Claude y Claude Code](https://support.claude.com/en/articles/11145838) gastan del mismo límite y, en algunos planes, también [ChatGPT y Codex](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan).
+
+**Para que dure más:**
+
+- **Una conversación para cada aplicación.** Cuanto más larga es, más gasta. Si se alarga mucho y se quiere seguir con la misma aplicación, se abre otra conversación con la última versión del archivo y [una lista de lo decidido](#olvida).
+- **Primero hablar de la idea** y pedir la aplicación cuando ya esté decidida.
+- **Contar cada cambio completo en un solo mensaje**: qué se ve y qué se esperaba. Así no hacen falta más mensajes para aclararlo.
+- **Elegir el modelo, si se puede**, porque también influye en el gasto. El más capaz, para crear la aplicación o resolver un fallo difícil; uno más ligero, para textos, colores y retoques.
+- **Antes de pagar un plan mayor**, apuntar durante un par de semanas cuántas veces se agota el límite.
+
+Si hay agentes trabajando, también gastan: se explica en [Controlar el crédito disponible](agentes-cuidados.html#credito).
 :::
 
 ::: plegado La respuesta se corta a la mitad

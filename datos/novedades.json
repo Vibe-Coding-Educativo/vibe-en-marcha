@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.14",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "si-algo-falla.html",
+     "es": "Se explica cómo hacer que el límite de uso de la IA dure más y qué mirar cuando se agota.",
+     "ca": "S'explica com fer que el límit d'ús de la IA duri més i què cal mirar quan s'esgota.",
+     "gl": "Explícase como facer que o límite de uso da IA dure máis e que mirar cando se esgota.",
+     "eu": "AAren erabilera-mugak gehiago iraun dezan zer egin eta agortzen denean zer begiratu azaltzen da.",
+     "en": "The guide now explains how to make the AI usage limit last longer and what to check when it runs out."
+    }
+   ]
+  },
+  {
    "version": "1.13",
    "fecha": "2026-12-26",
    "ia": true,
