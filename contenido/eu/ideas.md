@@ -58,6 +58,16 @@ Fitxa bat edo apunte batzuk jarduera interaktibo bihur daitezke. Dokumentua txat
 
 Gero, enuntziatuak eta erantzunak jatorrizkoarekin alderatu behar dira, AAk alda ditzakeelako. Dokumentuak ez du ikasleen izenik, notarik edo bestelako daturik izan behar, eta norberarena izan behar du edo egokitzeko aukera ematen duen lizentzia bat eduki.
 
+### Fitxa bera, pantailan betetzeko {#rellenar}
+
+Jolas bat nahi ez bada, baizik eta betiko fitxa, idazteko hutsuneekin:
+
+1. Fitxa (PDFa, dokumentua edo argazkia) txatbot batean erantsi eta norberaren hitzekin eskatzen da. Adibidez: «Bihurtu fitxa hau web-orri, ikasleek pantailan bete dezaten, konexiorik gabe dabilen eta mugikorrean ondo irakurtzen den HTML fitxategi bakar batean. Gorde enuntziatuak eta haien ordena. Ez zuzendu, eta ez jarri notarik. Amaieran, jarri botoi bat fitxa PDFn gordetzeko edo inprimatzeko; erantzunak osorik ikusi behar dira. Ez eskatu izenik, eta ez bidali ezer internetera».
+2. [Fitxategia deskargatu](paso-1.html#descarga), nabigatzailean ireki eta jatorrizko fitxarekin alderatzen da. Gero osorik betetzen da, erantzun luzeren batekin, botoia sakatzen da eta PDFan dena irakurtzen dela begiratzen da.
+3. [Argitaratu](publicar.html) eta ikasleen gailuetan probatzen da. Ikasle bakoitzak bere PDFa gorde eta [ikasgela birtualean entregatzen du](publicar.html#recoger); han badakigu nor den nor. Botoiak gailuren batean ez badu funtzionatzen, pantaila-argazki batek balio du.
+
+Idatzitakoa gal daiteke PDFa gorde aurretik orria ixten bada. Komeni da ikasgelan horren berri ematea.
+
 ## Norberaren ideia bat aurkitzea
 
 Hobeto funtzionatzen dute ikasgelako zailtasun zehatz batetik abiatzen diren ideiek:

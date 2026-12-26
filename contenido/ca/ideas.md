@@ -58,6 +58,16 @@ Una fitxa o uns apunts es poden convertir en una activitat interactiva. S'adjunt
 
 Després cal comparar els enunciats i les solucions amb l'original, perquè la IA els pot canviar. El document no ha de tenir noms, notes ni altres dades de l'alumnat, i ha de ser propi o amb una llicència que permeti adaptar-lo.
 
+### La mateixa fitxa, per emplenar-la a la pantalla {#rellenar}
+
+Si no es vol un joc, sinó la fitxa de sempre amb espais per escriure-hi:
+
+1. S'adjunta la fitxa (PDF, document o foto) en un xatbot i es demana amb paraules pròpies. Per exemple: «Converteix aquesta fitxa en una pàgina web perquè l'alumnat l'empleni a la pantalla, en un sol fitxer HTML que funcioni sense connexió i es llegeixi bé en un mòbil. Conserva els enunciats i el seu ordre. No corregeixis ni posis nota. Al final, posa-hi un botó per desar-la en PDF o imprimir-la amb les respostes senceres. No demanis el nom ni enviïs res a internet».
+2. Es [descarrega el fitxer](paso-1.html#descarga), s'obre al navegador i es compara amb la fitxa original. Després s'emplena sencera, amb alguna resposta llarga, es prem el botó i es mira que al PDF es llegeixi tot.
+3. Es [publica](publicar.html) i es prova en els dispositius de l'alumnat. Cada persona desa el seu PDF i el [lliura a l'aula virtual](publicar.html#recoger), on ja se sap qui és. Si el botó no funciona en algun dispositiu, serveix una captura de pantalla.
+
+El que s'ha escrit es pot perdre si es tanca la pàgina abans de desar el PDF. Convé avisar-ne a classe.
+
 ## Trobar una idea pròpia
 
 Funcionen millor les idees que parteixen d'una dificultat concreta de la classe:

@@ -58,6 +58,16 @@ Unha ficha ou uns apuntamentos poden converterse nunha actividade interactiva. A
 
 Despois hai que comparar os enunciados e as solucións co orixinal, porque a IA pode cambialos. O documento non debe ter nomes, notas nin outros datos do alumnado, e ten que ser propio ou cunha licenza que permita adaptalo.
 
+### A mesma ficha, para cubrila na pantalla {#rellenar}
+
+Se non se quere un xogo, senón a ficha de sempre con ocos onde escribir:
+
+1. Anéxase a ficha (PDF, documento ou foto) nun chatbot e pídese con palabras propias. Por exemplo: «Converte esta ficha nunha páxina web para que o alumnado a cubra na pantalla, nun só ficheiro HTML que funcione sen conexión e se lea ben nun móbil. Conserva os enunciados e a súa orde. Non corrixas nin poñas nota. Ao final, pon un botón para gardala en PDF ou imprimila coas respostas enteiras. Non pidas o nome nin envíes nada a internet».
+2. [Descárgase o ficheiro](paso-1.html#descarga), ábrese no navegador e compárase coa ficha orixinal. Despois cóbrese enteira, con algunha resposta longa, prémese o botón e mírase que no PDF se lea todo.
+3. [Publícase](publicar.html) e próbase nos dispositivos do alumnado. Cada persoa garda o seu PDF e [entrégao na aula virtual](publicar.html#recoger), onde xa se sabe quen é. Se o botón non funciona nalgún dispositivo, serve unha captura de pantalla.
+
+O escrito pode perderse se se pecha a páxina antes de gardar o PDF. Convén avisalo na clase.
+
 ## Atopar unha idea propia
 
 Funcionan mellor as ideas que parten dunha dificultade concreta da clase:

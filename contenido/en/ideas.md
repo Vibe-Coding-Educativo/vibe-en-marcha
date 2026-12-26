@@ -58,6 +58,16 @@ A worksheet or a set of notes can become an interactive activity. The document i
 
 The exercise statements and solutions must then be compared with the original, because the AI may change them. The document must not contain names, marks or other student data, and it must be the teacher’s own or have a licence that allows adaptation.
 
+### The same worksheet, to fill in on screen {#rellenar}
+
+When the aim is not a game but the usual worksheet with spaces to write in:
+
+1. The worksheet (PDF, document or photo) is attached to a chatbot and the request is made in one's own words. For example: “Turn this worksheet into a web page for students to fill in on screen, in a single HTML file that works offline and is easy to read on a phone. Keep the questions and their order. Do not correct or mark anything. At the end, add a button to save it as a PDF or print it with the answers shown in full. Do not ask for a name or send anything over the internet.”
+2. The [file is downloaded](paso-1.html#descarga), opened in the browser and compared with the original worksheet. It is then filled in completely, including a long answer or two, and the button is pressed to check that everything can be read in the PDF.
+3. It is [published](publicar.html) and tested on the students' devices. Each student saves their PDF and [hands it in through the virtual classroom](publicar.html#recoger), where it is already clear who they are. If the button does not work on a device, a screenshot will do.
+
+Answers may be lost if the page is closed before the PDF is saved. It is worth telling the class.
+
 ## Come up with an original idea
 
 The best ideas start from a specific difficulty in class:

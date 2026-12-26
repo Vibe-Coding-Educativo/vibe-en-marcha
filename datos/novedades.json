@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.16.1",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "ideas.html",
+     "es": "Se explica cómo convertir una ficha en una página que el alumnado rellena en la pantalla y entrega en PDF.",
+     "ca": "S'explica com convertir una fitxa en una pàgina que l'alumnat emplena a la pantalla i lliura en PDF.",
+     "gl": "Explícase como converter unha ficha nunha páxina que o alumnado cobre na pantalla e entrega en PDF.",
+     "eu": "Fitxa bat ikasleek pantailan bete eta PDFn entregatzen duten orri bihurtzeko modua azaltzen da.",
+     "en": "The guide now explains how to turn a worksheet into a page that students fill in on screen and hand in as a PDF."
+    }
+   ]
+  },
+  {
    "version": "1.16",
    "fecha": "2026-12-26",
    "ia": true,
