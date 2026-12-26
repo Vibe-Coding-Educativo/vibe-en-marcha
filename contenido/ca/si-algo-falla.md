@@ -60,7 +60,7 @@ S'envia una captura del mòbil i es diu què queda tallat o massa petit. Convé 
 :::
 
 ::: plegado No recorda la feina feta
-Moltes aplicacions no guarden res, i algunes webs, com Google Sites, ho poden impedir. Per conservar el resultat sense recollir dades, es pot demanar un botó que el descarregui en un fitxer i un altre que el recuperi.
+Moltes aplicacions no guarden res, i algunes webs, com Google Sites, ho poden impedir. Per conservar el resultat sense recollir dades, es pot demanar un botó que el descarregui en un fitxer i un altre que el recuperi. Si és perquè el vegi el docent, n'hi ha prou de [lliurar un resum](publicar.html#recoger).
 :::
 
 ## En publicar-la

@@ -100,7 +100,7 @@ The usual link is then opened in a private window to check that the change appea
 
 ## Privacy and control {#privacidad}
 
-A published app is in the hands of the company or institution that runs the site. **If it sends no personal data, the risk is small. If it sends names, answers or marks to a server, that server must be one authorised by the school**, never just any website.
+A published app is in the hands of the company or institution that runs the site. **If it sends no personal data, the risk is small. If it sends names, answers or marks to a server, that server must be one authorised by the school**, never just any website. To see the class’s work, [there is a simpler way](#recoger).
 
 - **Share link from the chatbot or app-building website.** This offers the least control: the company decides how long it works and who can open it. If it requires an account, it also knows who is using it. If the app uses AI, the company also receives whatever is typed into it.
 - **Virtual classroom.** This offers the most control, provided it is run by the school or the education authority: the data stays there and only authorised people have access.
@@ -116,6 +116,18 @@ The app itself can also send data unnoticed, for example when it loads fonts, vi
 {{prompt:revisar-privacidad}}
 
 ## Before sharing the link
+
+::: plegado Collect students’ work {#recoger}
+No database is needed. At the end, the app shows a summary, and each student hands it in through the virtual classroom, where it is already clear who they are.
+
+1. The AI is asked, for example: “At the end, show a summary with the answers and the attempts, and a button to save it as a PDF or print it. Do not ask for a name or send anything over the internet.”
+2. It is tested on the devices that will be used. If the button does not work on one of them, a screenshot of the summary will do.
+3. In Moodle or Classroom, an assignment that accepts files is created, and each student attaches their own.
+
+In a fractions exercise, for example, the summary can show which questions needed a second try, which helps decide what to go over again. It is information for the teacher, not a mark given by the app.
+
+**If the answers really do need to be gathered in a database**, it must be on a service authorised by the school, and the school is consulted before creating it.
+:::
 
 ::: plegado Add the licence and AI-use declaration
 The app’s footer should state who created it, under which [licence](ayuda:licencia) it may be reused, and that it was built with AI.

@@ -60,7 +60,7 @@ A screenshot from the phone can show what is cut off or too small. It helps to m
 :::
 
 ::: plegado It does not remember completed work
-Many apps do not save progress, and some platforms, such as Google Sites, may block storage. To keep results without collecting data, the AI can be asked for a button to download progress as a file and another to load it again.
+Many apps do not save progress, and some platforms, such as Google Sites, may block storage. To keep results without collecting data, the AI can be asked for a button to download progress as a file and another to load it again. If it is for the teacher to see, [handing in a summary](publicar.html#recoger) is enough.
 :::
 
 ## When publishing it

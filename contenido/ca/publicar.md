@@ -100,7 +100,7 @@ Després s'obre l'enllaç de sempre en una finestra privada i es comprova que ap
 
 ## Privacitat i control {#privacidad}
 
-Una aplicació publicada queda en mans de l'empresa o la institució que gestiona el lloc. **Si no envia dades personals, el risc és petit. Si envia noms, respostes o notes a un servidor, ha de ser un d'autoritzat pel centre**, mai una web qualsevol.
+Una aplicació publicada queda en mans de l'empresa o la institució que gestiona el lloc. **Si no envia dades personals, el risc és petit. Si envia noms, respostes o notes a un servidor, ha de ser un d'autoritzat pel centre**, mai una web qualsevol. Per veure la feina de la classe, [hi ha una manera més senzilla](#recoger).
 
 - **Enllaç del xatbot o de la web on s'ha creat.** És on es té menys control: l'empresa decideix quant de temps funciona i quines persones el poden obrir. Si demana un compte, a més sap qui hi entra. Si l'aplicació utilitza IA, també rep el que s'hi escriu.
 - **Aula virtual.** És on hi ha més control, sempre que la gestioni el centre o l'administració educativa: les dades es queden allà i només hi entren les persones autoritzades.
@@ -116,6 +116,18 @@ La mateixa aplicació també pot enviar dades sense que es noti, per exemple en 
 {{prompt:revisar-privacidad}}
 
 ## Abans de donar l'enllaç
+
+::: plegado Recollir la feina de l'alumnat {#recoger}
+No cal cap base de dades. En acabar, l'aplicació mostra un resum, i cada persona el lliura a l'aula virtual, on ja se sap qui és.
+
+1. Es demana a la IA, per exemple: «En acabar, mostra un resum amb les respostes i els intents, i un botó per desar-lo en PDF o imprimir-lo. No demanis el nom ni enviïs res a internet».
+2. Es prova en els dispositius que es faran servir. Si el botó no funciona en algun, serveix una captura de pantalla del resum.
+3. A Moodle o a Classroom es crea una tasca que permeti lliurar fitxers, i cada persona hi adjunta el seu.
+
+En una pràctica de fraccions, per exemple, el resum pot mostrar quins exercicis han necessitat una segona oportunitat, i amb això es decideix què cal repassar. És informació per al docent, no una nota posada per l'aplicació.
+
+**Si de debò cal reunir les respostes en una base de dades**, ha de ser en un servei autoritzat pel centre, i es consulta abans de crear-la.
+:::
 
 ::: plegado Afegir la llicència i l'ús d'IA
 El peu de l'aplicació ha de dir qui l'ha feta, amb quina [llicència](ayuda:licencia) es pot reutilitzar i que s'ha creat amb IA.

@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.12",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "publicar.html",
+     "es": "Se explica cómo recoger el trabajo del alumnado sin base de datos: la aplicación muestra un resumen y cada persona lo entrega en Moodle o en Classroom.",
+     "ca": "S'explica com recollir la feina de l'alumnat sense base de dades: l'aplicació mostra un resum i cada persona el lliura a Moodle o a Classroom.",
+     "gl": "Explícase como recoller o traballo do alumnado sen base de datos: a aplicación mostra un resumo e cada persoa entrégao en Moodle ou en Classroom.",
+     "eu": "Ikasleen lana datu-baserik gabe nola jaso azaltzen da: aplikazioak laburpen bat erakusten du, eta ikasle bakoitzak Moodlen edo Classroomen entregatzen du.",
+     "en": "The guide now explains how to collect students’ work without a database: the app shows a summary and each student hands it in through Moodle or Classroom."
+    }
+   ]
+  },
+  {
    "version": "1.11",
    "fecha": "2026-12-26",
    "ia": true,

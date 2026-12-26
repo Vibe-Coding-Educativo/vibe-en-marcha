@@ -100,7 +100,7 @@ Ondoren, betiko esteka leiho pribatu batean ireki eta aldaketa agertzen dela egi
 
 ## Pribatutasuna eta kontrola {#privacidad}
 
-Argitaratutako aplikazio bat tokia kudeatzen duen enpresaren edo erakundearen esku geratzen da. **Datu pertsonalik bidaltzen ez badu, arriskua txikia da. Izenak, erantzunak edo notak zerbitzari batera bidaltzen baditu, ikastetxeak baimendutakoa izan behar du**, inoiz ez edozein webgune.
+Argitaratutako aplikazio bat tokia kudeatzen duen enpresaren edo erakundearen esku geratzen da. **Datu pertsonalik bidaltzen ez badu, arriskua txikia da. Izenak, erantzunak edo notak zerbitzari batera bidaltzen baditu, ikastetxeak baimendutakoa izan behar du**, inoiz ez edozein webgune. Ikasleen lana ikusteko, [badago modu errazago bat](#recoger).
 
 - **Aplikazioa sortzeko erabili den txatbotaren edo webgunearen esteka.** Hor da kontrola txikiena: enpresak erabakitzen du zenbat denboran ibiliko den eta nork ireki dezakeen. Kontu bat eskatzen badu, gainera, badaki nor sartzen den. Aplikazioak AA erabiltzen badu, bertan idazten dena ere jasotzen du.
 - **Ikasgela birtuala.** Hor da kontrola handiena, ikastetxeak edo hezkuntza-administrazioak kudeatzen badu: datuak bertan geratzen dira eta baimendutako pertsonak bakarrik sartzen dira.
@@ -116,6 +116,18 @@ Aplikazioak berak ere datuak bidal ditzake oharkabean, adibidez beste webgune ba
 {{prompt:revisar-privacidad}}
 
 ## Esteka eman aurretik
+
+::: plegado Ikasleen lana jasotzea {#recoger}
+Ez da datu-baserik behar. Amaitzean, aplikazioak laburpen bat erakusten du, eta ikasle bakoitzak ikasgela birtualean entregatzen du; han badakigu nor den nor.
+
+1. AAri eskatzen zaio, adibidez: «Amaitzean, erakutsi laburpen bat erantzunekin eta saiakerekin, eta jarri botoi bat PDFn gordetzeko edo inprimatzeko. Ez eskatu izenik, eta ez bidali ezer internetera».
+2. Erabiliko diren gailuetan probatzen da. Botoiak gailuren batean ez badu funtzionatzen, laburpenaren pantaila-argazki batek balio du.
+3. Moodlen edo Classroomen, fitxategiak entregatzeko aukera ematen duen zeregin bat sortzen da, eta ikasle bakoitzak berea eransten du han.
+
+Zatikien ariketa batean, adibidez, laburpenak erakuts dezake zein ariketatan behar izan den bigarren aukera bat, eta horren arabera erabakitzen da zer errepasatu. Irakaslearentzako informazioa da, ez aplikazioak jarritako nota bat.
+
+**Erantzunak datu-base batean biltzea benetan beharrezkoa bada**, ikastetxeak baimendutako zerbitzu batean egon behar du, eta sortu aurretik kontsultatzen da.
+:::
 
 ::: plegado Lizentzia gehitzea eta AAren erabilera aitortzea
 Aplikazioaren oinak adierazi behar du nork egin duen, zer [lizentziarekin](ayuda:licencia) berrerabil daitekeen eta AArekin sortu dela.

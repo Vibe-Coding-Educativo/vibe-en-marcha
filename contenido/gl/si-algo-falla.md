@@ -60,7 +60,7 @@ Envíase unha captura do móbil e dise qué queda cortado ou demasiado pequeno. 
 :::
 
 ::: plegado Non lembra o traballo feito
-Moitas aplicacións non gardan nada, e algunhas webs, como Google Sites, poden impedilo. Para conservar o resultado sen recoller datos, pódese pedir un botón que o descargue nun ficheiro e outro que o recupere.
+Moitas aplicacións non gardan nada, e algunhas webs, como Google Sites, poden impedilo. Para conservar o resultado sen recoller datos, pódese pedir un botón que o descargue nun ficheiro e outro que o recupere. Se é para que o vexa o docente, abonda con [entregar un resumo](publicar.html#recoger).
 :::
 
 ## Ao publicala

@@ -100,7 +100,7 @@ Despois ábrese a ligazón de sempre nunha xanela privada e compróbase que apar
 
 ## Privacidade e control {#privacidad}
 
-Unha aplicación publicada queda en mans da empresa ou da institución que xestiona o sitio. **Se non envía datos persoais, o risco é pequeno. Se envía nomes, respostas ou notas a un servidor, ten que ser un autorizado polo centro**, nunca unha web calquera.
+Unha aplicación publicada queda en mans da empresa ou da institución que xestiona o sitio. **Se non envía datos persoais, o risco é pequeno. Se envía nomes, respostas ou notas a un servidor, ten que ser un autorizado polo centro**, nunca unha web calquera. Para ver o traballo da clase, [hai unha forma máis sinxela](#recoger).
 
 - **Ligazón do chatbot ou da web onde se creou.** É onde menos control se ten: a empresa decide canto tempo funciona e que persoas poden abrila. Se pide unha conta, sabe ademais quen entra. Se a aplicación utiliza IA, tamén recibe o que se escribe nela.
 - **Aula virtual.** É onde máis control hai, sempre que a xestione o centro ou a administración educativa: os datos quedan alí e só entran as persoas autorizadas.
@@ -116,6 +116,18 @@ A propia aplicación tamén pode enviar datos sen que se note, por exemplo ao ca
 {{prompt:revisar-privacidad}}
 
 ## Antes de dar a ligazón
+
+::: plegado Recoller o traballo do alumnado {#recoger}
+Non fai falta unha base de datos. Ao rematar, a aplicación mostra un resumo, e cada persoa entrégao na aula virtual, onde xa se sabe quen é.
+
+1. Pídeselle á IA, por exemplo: «Ao rematar, mostra un resumo coas respostas e os intentos, e un botón para gardalo en PDF ou imprimilo. Non pidas o nome nin envíes nada a internet».
+2. Próbase nos dispositivos que se van utilizar. Se o botón non funciona nalgún, serve unha captura de pantalla do resumo.
+3. En Moodle ou en Classroom créase unha tarefa que permita entregar ficheiros, e cada persoa anexa alí o seu.
+
+Nunha práctica de fraccións, por exemplo, o resumo pode mostrar que exercicios necesitaron unha segunda oportunidade, e con iso decídese que repasar. É información para o docente, non unha nota posta pola aplicación.
+
+**Se de verdade fai falta reunir as respostas nunha base de datos**, ten que estar nun servizo autorizado polo centro, e consúltase antes de creala.
+:::
 
 ::: plegado Engadir a licenza e o uso de IA
 O pé da aplicación debe dicir quen a fixo, con que [licenza](ayuda:licencia) se pode reutilizar e que se creou con IA.

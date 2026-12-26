@@ -60,7 +60,7 @@ Mugikorraren pantaila-argazki bat bidaltzen da eta zer geratzen den moztuta edo 
 :::
 
 ::: plegado Ez du egindako lana gogoratzen
-Aplikazio askok ez dute ezer gordetzen, eta webgune batzuek, Google Sitesek adibidez, eragotzi egin dezakete. Datuak bildu gabe emaitza gordetzeko, emaitza fitxategi batean deskargatzeko botoi bat eta berreskuratzeko beste bat eska daitezke.
+Aplikazio askok ez dute ezer gordetzen, eta webgune batzuek, Google Sitesek adibidez, eragotzi egin dezakete. Datuak bildu gabe emaitza gordetzeko, emaitza fitxategi batean deskargatzeko botoi bat eta berreskuratzeko beste bat eska daitezke. Irakasleak ikusteko bada, nahikoa da [laburpen bat entregatzea](publicar.html#recoger).
 :::
 
 ## Argitaratzean
