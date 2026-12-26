@@ -126,6 +126,7 @@
   "buenas-practicas#mientras-se-crea": {"es": "cambios de uno en uno, guardar versiones, accesibilidad, skills peligrosas, instalar skills de otros"},
   "buenas-practicas#antes-de-llevarla-al-aula": {"es": "probar antes de clase, lista antes de usarla con alumnos"},
   "creditos#privacidad": {"es": "cookies, qué datos recoge esta guía"},
+  "creditos#mantenimiento": {"es": "cómo se actualiza la guía, qué agentes la mantienen, cómo funcionan los agentes de la guía", "ca": "com s'actualitza la guia, quins agents la mantenen", "gl": "como se actualiza a guía, que axentes a manteñen", "eu": "nola eguneratzen den gida, zein agentek mantentzen duten", "en": "how is the guide updated, which agents maintain it"},
   "creditos#autoria-y-licencia": {"es": "quién ha hecho la guía, autor, puedo copiar la guía", "en": "who made this guide", "ca": "qui ha fet la guia", "gl": "quen fixo a guía", "eu": "nork egin du gida"},
   "ayuda#agente": {"es": "qué es un agente", "ca": "què és un agent", "gl": "que é un axente", "eu": "zer da agente bat", "en": "what is an agent"},
   "ayuda#repositorio": {"es": "qué es un repositorio", "ca": "què és un repositori", "gl": "que é un repositorio", "eu": "zer da biltegi bat", "en": "what is a repository"},

@@ -18,7 +18,7 @@ D'aquesta experiència en surten tres regles:
 
 ## Una feina serveix de model per a la següent {#modelo}
 
-Els agents que posen al dia aquesta guia es van fer a partir dels del diari. Es va aprofitar que un corregeix i l'altre comprova la feina des de zero, i que cap dels dos no pot publicar pel seu compte. Es va canviar el ritme: el diari surt cada nit, però a la guia un programa vigila les dades i els agents només treballen si hi ha hagut algun canvi.
+Els agents que posen al dia aquesta guia es van fer a partir dels del diari. Es va aprofitar que un corregeix i l'altre comprova la feina des de zero, i que cap dels dos no pot publicar pel seu compte. Es va canviar el ritme: el diari surt cada nit, però a la guia un programa vigila les dades cada dia i els agents treballen [un cop per setmana](creditos.html#mantenimiento).
 
 Per fer el mateix, s'explica la feina nova i s'hi afegeix:
 

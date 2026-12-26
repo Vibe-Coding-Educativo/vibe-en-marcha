@@ -41,7 +41,7 @@ Aquestes són les regles que se segueixen amb els agents del diari i d'aquesta g
 - **Una feina llarga té un límit de consum**, fixat abans de començar. Quan hi arriba, la IA apunta on s'ha quedat i continua un altre dia.
 - **Es mesura el consum**: es mira el crèdit abans i després d'una execució i així se sap quant costa.
 - **Les tasques senzilles les fa un model lleuger**, i les que segueixen regles fixes, un programa sense IA.
-- **L'agent només treballa si hi ha feina.** En aquesta guia, un programa comprova les dades cada dia i crida la IA quan en canvia alguna.
+- **L'agent només treballa si hi ha feina.** En aquesta guia, un programa comprova les dades cada dia i la IA només les corregeix si n'ha canviat alguna.
 
 La conversa també hi influeix: quan és molt llarga, per donar cada resposta la IA torna a llegir tot el que s'ha dit abans i gasta més crèdit.
 

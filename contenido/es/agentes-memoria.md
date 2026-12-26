@@ -18,7 +18,7 @@ De esa experiencia salen tres reglas:
 
 ## Un trabajo sirve de modelo para el siguiente {#modelo}
 
-Los agentes que ponen al día esta guía se hicieron a partir de los del diario. Se aprovechó que uno corrige y otro comprueba desde cero, y que ninguno puede publicar por su cuenta. Se cambió el ritmo: el diario sale cada noche, pero en la guía un programa vigila los datos y los agentes solo trabajan si algo ha cambiado.
+Los agentes que ponen al día esta guía se hicieron a partir de los del diario. Se aprovechó que uno corrige y otro comprueba desde cero, y que ninguno puede publicar por su cuenta. Se cambió el ritmo: el diario sale cada noche, pero en la guía un programa vigila los datos cada día y los agentes trabajan [una vez por semana](creditos.html#mantenimiento).
 
 Para hacer lo mismo, se cuenta el trabajo nuevo y se añade:
 

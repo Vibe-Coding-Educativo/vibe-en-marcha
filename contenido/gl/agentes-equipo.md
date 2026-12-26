@@ -19,6 +19,8 @@ Este é hoxe o percorrido dun artigo:
 
 {{info:equipo}}
 
+Outro exemplo é [o equipo que mantén ao día esta guía](creditos.html#mantenimiento).
+
 ## Comezar por quen revisa {#dos}
 
 O axente que revisa é distinto do que fixo o traballo e volve ás fontes en vez de fiarse do que está escrito.

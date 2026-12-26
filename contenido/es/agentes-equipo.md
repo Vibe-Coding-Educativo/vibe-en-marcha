@@ -19,6 +19,8 @@ Este es hoy el recorrido de un artículo:
 
 {{info:equipo}}
 
+Otro ejemplo es [el equipo que mantiene al día esta guía](creditos.html#mantenimiento).
+
 ## Empezar por quien revisa {#dos}
 
 El agente que revisa no es el que ha hecho el trabajo, y vuelve a las fuentes en lugar de fiarse de lo escrito.

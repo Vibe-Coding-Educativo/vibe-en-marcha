@@ -18,7 +18,7 @@ Three rules came out of that experience.
 
 ## Use previous work as a model {#modelo}
 
-The agents that update this guide were based on the newspaper’s agents. The guide kept the arrangement in which one agent makes corrections, another checks the work from scratch, and neither can publish on its own. The schedule changed. The newspaper is published every night, while a program monitors the guide’s data and calls in the agents only when something changes.
+The agents that update this guide were based on the newspaper’s agents. The guide kept the arrangement in which one agent makes corrections, another checks the work from scratch, and neither can publish on its own. The schedule changed. The newspaper is published every night, while a program monitors the guide’s data every day and the agents work [once a week](creditos.html#mantenimiento).
 
 To do the same, describe the new task and add this prompt.
 

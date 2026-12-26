@@ -18,7 +18,7 @@ Desta experiencia saen tres regras:
 
 ## Un traballo serve de modelo para o seguinte {#modelo}
 
-Os axentes que poñen ao día esta guía fixéronse a partir dos do diario. Aproveitouse que un corrixe e outro comproba de cero, e que ningún pode publicar pola súa conta. Cambiouse o ritmo: o diario sae cada noite, pero na guía un programa vixía os datos e os axentes só traballan cando algo cambia.
+Os axentes que poñen ao día esta guía fixéronse a partir dos do diario. Aproveitouse que un corrixe e outro comproba de cero, e que ningún pode publicar pola súa conta. Cambiouse o ritmo: o diario sae cada noite, pero na guía un programa vixía os datos cada día e os axentes traballan [unha vez por semana](creditos.html#mantenimiento).
 
 Para facer o mesmo, cóntase en que consiste o novo traballo e engádese:
 

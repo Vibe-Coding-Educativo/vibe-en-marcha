@@ -19,6 +19,8 @@ An article now goes through these stages.
 
 {{info:equipo}}
 
+Another example is [the team that keeps this guide up to date](creditos.html#mantenimiento).
+
 ## Start with a separate reviewer {#dos}
 
 A second agent reviews the work by going back to the original sources and checking the claims independently.

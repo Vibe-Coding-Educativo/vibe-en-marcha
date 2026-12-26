@@ -41,7 +41,7 @@ Egunkariko eta gida honetako agenteekin arau hauek betetzen dira:
 - **Lan luzeei muga jartzen zaie** hasi aurretik. Mugara iristean, AAk non gelditu den jasotzen du, eta beste egun batean jarraitzen du.
 - **Gastua neurtzen da**: kreditua lana egin aurretik eta ondoren begiratzen da, zenbat kontsumitu den jakiteko.
 - **Lan errazak eredu arin batek egiten ditu**, eta arau finkoei jarraitzen dietenak, AArik gabeko programa batek.
-- **Agenteak egitekorik dagoenean bakarrik lan egiten du.** Gida honetan, programa batek egunero egiaztatzen ditu datuak, eta daturen bat aldatu denean deitzen dio AAri.
+- **Agenteak egitekorik dagoenean bakarrik lan egiten du.** Gida honetan, programa batek egunero egiaztatzen ditu datuak, eta AAk daturen bat aldatu denean bakarrik zuzentzen ditu.
 
 Elkarrizketak ere badu eragina: oso luzea denean, erantzun bakoitza emateko aurreko guztia berriz irakurtzen da, eta gehiago kontsumitzen da.
 

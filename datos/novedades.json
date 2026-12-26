@@ -3,6 +3,28 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.20",
+   "fecha": "2026-12-26",
+   "cambios": [
+    {
+     "pagina": "creditos.html",
+     "es": "Se explica cómo se mantiene al día la guía: qué hace cada agente, cómo se siguen las dudas y qué páginas se releen antes.",
+     "ca": "S'explica com es manté al dia la guia: què fa cada agent, com se segueixen els dubtes i quines pàgines es rellegeixen abans.",
+     "gl": "Explícase como se mantén ao día a guía: que fai cada axente, como se seguen as dúbidas e que páxinas se relén antes.",
+     "eu": "Gida nola mantentzen den egunean azaltzen da: zer egiten duen agente bakoitzak, zalantzei nola jarraitzen zaien eta zein orri berrirakurtzen diren lehenago.",
+     "en": "The guide now explains how it is kept up to date: what each agent does, how doubts are followed up and which pages are reread first."
+    },
+    {
+     "pagina": "agentes-memoria.html",
+     "es": "Se corrige cuándo trabajan los agentes de la guía: una vez por semana, y no solo si cambia un dato.",
+     "ca": "Es corregeix quan treballen els agents de la guia: un cop per setmana, i no només si canvia una dada.",
+     "gl": "Corríxese cando traballan os axentes da guía: unha vez por semana, e non só se cambia un dato.",
+     "eu": "Gidaren agenteek noiz lan egiten duten zuzendu da: astean behin, eta ez soilik daturen bat aldatzen denean.",
+     "en": "Corrected when the guide's agents work: once a week, and not only when a piece of information changes."
+    }
+   ]
+  },
+  {
    "version": "1.19",
    "fecha": "2026-12-26",
    "ia": true,

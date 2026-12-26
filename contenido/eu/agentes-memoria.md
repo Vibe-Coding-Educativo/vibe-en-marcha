@@ -18,7 +18,7 @@ Esperientzia hartatik hiru arau atera dira:
 
 ## Lan bat hurrengoaren eredu {#modelo}
 
-Gida hau eguneratzen duten agenteak egunkarikoak abiapuntu hartuta sortu ziren. Lan-banaketa bera baliatu zen: batek zuzendu, besteak hutsetik egiaztatu, eta bietako inork ezin du bere kabuz argitaratu. Maiztasuna aldatu zen: egunkaria gauero argitaratzen da; gidan, berriz, programa batek datuak zaintzen ditu eta agenteek zerbait aldatu denean bakarrik lan egiten dute.
+Gida hau eguneratzen duten agenteak egunkarikoak abiapuntu hartuta sortu ziren. Lan-banaketa bera baliatu zen: batek zuzendu, besteak hutsetik egiaztatu, eta bietako inork ezin du bere kabuz argitaratu. Maiztasuna aldatu zen: egunkaria gauero argitaratzen da; gidan, berriz, programa batek egunero zaintzen ditu datuak, eta agenteek [astean behin](creditos.html#mantenimiento) lan egiten dute.
 
 Gauza bera egiteko, lan berria zertan datzan azaltzen da, eta hau eransten zaio:
 

@@ -15,6 +15,23 @@ La guia és de [Juan José de Haro](https://jjdeharo.github.io/), per a la comun
 
 Tot és al [seu repositori de GitHub](https://github.com/Vibe-Coding-Educativo/vibe-en-marcha), amb el motiu de cada decisió.
 
+## Com es manté al dia {#mantenimiento}
+
+Un [agent](paso-5.html) és una IA que rep una feina i les eines necessàries per fer-la. En aquesta guia n'hi ha diversos i cadascun fa només una part. Es posen en marxa cada dissabte i, si no acaben aquell dia, continuen l'endemà:
+
+{{esquema:mantenimiento}}
+
+**Cap agent no aprova la seva pròpia feina.** Si un canvi no supera l'examen, es torna a escriure una vegada. Si tampoc no el supera, no es publica.
+
+Per saber on han de mirar, segueixen dues regles:
+
+- **Els dubtes no s'obliden.** Una dada que no es pot comprovar no es publica: s'apunta i es torna a buscar els dissabtes següents. Si després de tres encara no s'ha aclarit, es deixa.
+- **Les pàgines més dubtoses es rellegeixen abans.** Cada dissabte es rellegeixen cinc parts de la guia. Tres són les que fa més temps que no es llegeixen, perquè cap no quedi enrere. Les altres dues són les que donen més motius per dubtar: s'han hagut de corregir, tenen un dubte pendent o no van aclarir una pregunta del grup.
+
+Quan un error es repeteix, es converteix en [una nota que l'agent llegeix abans de començar](agentes-memoria.html).
+
+Tot el que no necessita criteri ho fan programes sense IA. Cada dia comproven els enllaços, les ordres d'instal·lació i que els preus i els límits continuïn a la seva pàgina oficial. També trien quines pàgines toca rellegir, treuen els noms de les converses dels grups abans que les llegeixin els agents i publiquen els canvis aprovats.
+
 ## Materials d'altres persones
 
 | Material | Autoria | Llicència |

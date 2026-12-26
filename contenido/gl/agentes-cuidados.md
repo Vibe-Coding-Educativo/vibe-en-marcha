@@ -41,7 +41,7 @@ Estas son as regras que se seguen cos axentes do diario e desta guía:
 - **Un traballo longo ten un límite**, fixado antes de comezar. Ao chegar a el, a IA anota en que punto quedou e continúa outro día.
 - **Mídese o consumo**: mírase o crédito antes e despois dunha execución para saber canto custa.
 - **Do traballo sinxelo encárgase un modelo lixeiro**, e do que segue regras fixas encárgase un programa sen IA.
-- **O axente só traballa se hai algo que facer.** Nesta guía, un programa vixía os datos cada día e chama á IA cando algún cambia.
+- **O axente só traballa se hai algo que facer.** Nesta guía, un programa vixía os datos cada día e a IA só os corrixe se algún cambiou.
 
 A conversa tamén inflúe: cando é moi longa, para responder vólvese ler todo o anterior e gástase máis.
 

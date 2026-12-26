@@ -15,6 +15,23 @@ A guía é de [Juan José de Haro](https://jjdeharo.github.io/), para a comunida
 
 Todo está no [seu repositorio de GitHub](https://github.com/Vibe-Coding-Educativo/vibe-en-marcha), co motivo de cada decisión.
 
+## Como se mantén ao día {#mantenimiento}
+
+Un [axente](paso-5.html) é unha IA que recibe un traballo e as ferramentas necesarias para facelo. Nesta guía hai varios e cada un fai só unha parte. Póñense en marcha cada sábado e, se non rematan ese día, seguen ao seguinte:
+
+{{esquema:mantenimiento}}
+
+**Ningún axente aproba o seu propio traballo.** Se un cambio non supera o exame, vólvese escribir unha vez. Se tampouco o supera, non se publica.
+
+Para saber onde mirar seguen dúas regras:
+
+- **As dúbidas non se esquecen.** Un dato que non se pode comprobar non se publica: apúntase e vólvese buscar os sábados seguintes. Se despois de tres segue sen aclararse, déixase.
+- **As páxinas máis dubidosas relense antes.** Cada sábado relense cinco partes da guía. Tres son as que levan máis tempo sen lerse, para que ningunha quede atrás. As outras dúas son as que dan máis motivos para dubidar: houbo que corrixilas, teñen unha dúbida pendente ou non aclararon unha pregunta do grupo.
+
+Cando un fallo se repite, convértese en [unha nota que o axente le antes de comezar](agentes-memoria.html).
+
+Todo o que non precisa criterio fano programas sen IA. Cada día comproban as ligazóns, as ordes de instalación e que os prezos e os límites sigan na súa páxina oficial. Tamén elixen que páxinas toca reler, quitan os nomes das conversas dos grupos antes de que as lean os axentes e publican os cambios aprobados.
+
 ## Materiais doutras persoas
 
 | Material | Autoría | Licenza |

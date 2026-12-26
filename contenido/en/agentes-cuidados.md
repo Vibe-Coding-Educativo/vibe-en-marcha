@@ -41,7 +41,7 @@ The newspaper and this guide follow these rules for their agents.
 - **Set a cap before starting a long task.** When the cap is reached, the AI records its progress and resumes another day.
 - **Measure usage.** Check the remaining allowance before and after a run to see how much it used.
 - **Use a lightweight model for simple tasks** and a program without AI for tasks that follow fixed rules.
-- **Run the agent only when there is work to do.** A program checks this guide daily and calls in the AI when information changes.
+- **Run the agent only when there is work to do.** In this guide, a program checks the data every day and the AI corrects it only if something has changed.
 
 Long conversations also increase usage because the AI processes the earlier conversation again for each reply.
 

@@ -41,7 +41,7 @@ Estas son las reglas que se siguen con los agentes del diario y de esta guía:
 - **Un trabajo largo tiene un tope**, decidido antes de empezar. Al llegar a él, la IA apunta por dónde va y sigue otro día.
 - **Se mide**: se mira el crédito antes y después de una ejecución, y así se sabe cuánto cuesta.
 - **Lo sencillo lo hace un modelo ligero**, y lo que sigue reglas fijas, un programa sin IA.
-- **El agente solo trabaja si hay algo que hacer.** En esta guía, un programa vigila cada día y llama a la IA cuando un dato ha cambiado.
+- **El agente solo trabaja si hay algo que hacer.** En esta guía, un programa vigila los datos cada día y la IA solo los corrige si alguno ha cambiado.
 
 También influye la conversación: cuando es muy larga, cada respuesta vuelve a leer todo lo anterior y gasta más.
 

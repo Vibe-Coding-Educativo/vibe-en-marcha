@@ -19,6 +19,8 @@ Aquest és el recorregut que segueix avui un article:
 
 {{info:equipo}}
 
+Un altre exemple és [l'equip que manté al dia aquesta guia](creditos.html#mantenimiento).
+
 ## Començar per qui revisa {#dos}
 
 La revisió la fa un altre agent, que torna a les fonts en comptes de refiar-se del que s'ha escrit.

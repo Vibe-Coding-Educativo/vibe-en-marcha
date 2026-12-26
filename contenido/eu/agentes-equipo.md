@@ -19,6 +19,8 @@ Hau da gaur egun artikulu batek egiten duen bidea:
 
 {{info:equipo}}
 
+Beste adibide bat [gida hau egunean mantentzen duen taldea](creditos.html#mantenimiento) da.
+
 ## Berrikuslearekin hastea {#dos}
 
 Lana egin duenaz bestelako agente batek berrikusten du emaitza, eta jatorrizko iturrietara jotzen du idatzitakoaz fidatu beharrean.
