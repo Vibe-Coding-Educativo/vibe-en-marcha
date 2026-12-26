@@ -50,6 +50,19 @@ Ktrl + S sakatuta, fitxategi batzuk kanpoan gera daitezke. Hobe da proiektu osoa
 5. **[Argitaratu bertsio propioa](publicar.html)**, bertan adieraziz zein aplikaziotatik abiatzen den, nork egin zuen eta zer lizentziarekin.
 :::
 
+::: plegado Trebatzeko: aldaketa bat, hasieratik amaierara {#practicar}
+Elkarrizketa entseatzeko balio du, badabilen aplikazio batekin eta aurretik norberaren ideiarik izan gabe.
+
+1. **Zer hobetu daitekeen bilatzea.** [«Asmakizunak ordena kronologikoan jartzea»](https://vibe-coding-educativo.github.io/vibe-en-marcha/aplicaciones/es/cronologia.html) ireki, sei txartelak kokatu, horietako bi nahita gaizki, eta «Comprobar» (egiaztatu) sakatzen da. Berehala agertzen dira ordena zuzena eta datak, zuzentzeko beste saiakerarik gabe.
+2. **Kontatzea eta iritzia eskatzea.** Aplikazioa gorde, txatbot batean erantsi eta hitz arruntekin kontatzen zaio. Adibidez: «Huts egiten dutenean, berehala ikusten dute erantzuna, eta ez dute berriro pentsatzen. Zuk zer egingo zenuke? Ez aldatu ezer oraindik».
+3. **Erabakitzea.** Haren proposamenetako bat aukeratzen da, edo kontra egiten zaio arrazoi batekin; esaterako, «Gaizki daudenak markatzen badituzu, ez dute pentsatu behar zein diren. Esan bakarrik zenbat dauden». Gero, aldaketa hori bakarrik eskatzen da.
+4. **Egiaztatzea.** [Bertsio berria deskargatu](paso-1.html#descarga), ireki eta hiru kasu probatzen dira: dena ondo lehenengoan, hutsegite bat eta gero asmatze bat, eta bi hutsegite jarraian.
+
+Lehen hutsegitean jakin behar da zerbait gaizki dagoela, baina ordena zuzena ikusi gabe, eta beste saiakera bat egon behar du. Daten azalpena amaieran dator. Horrela ateratzen ez bada, AAri esaten zaio zer ikusi den eta zer espero zen.
+
+Norberaren aplikazio batekin gauza bera egiten da.
+:::
+
 ## Norberaren material batetik abiatzea {#material}
 
 Fitxa bat edo apunte batzuk jarduera interaktibo bihur daitezke. Dokumentua txatbotean eransten da prompt honekin:

@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.18",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "ideas.html",
+     "es": "Hay un ejercicio para practicar la conversación con la IA: mejorar un juego que ya funciona, con un solo cambio y tres pruebas para comprobarlo.",
+     "ca": "Hi ha un exercici per practicar la conversa amb la IA: millorar un joc que ja funciona, amb un sol canvi i tres proves per comprovar-lo.",
+     "gl": "Hai un exercicio para practicar a conversa coa IA: mellorar un xogo que xa funciona, cun só cambio e tres probas para comprobalo.",
+     "eu": "AArekin hitz egiten trebatzeko ariketa bat dago: badabilen joko bat hobetzea, aldaketa bakar batekin eta hura egiaztatzeko hiru probarekin.",
+     "en": "There is now an exercise for practising the conversation with the AI: improving a game that already works, with a single change and three tests to check it."
+    }
+   ]
+  },
+  {
    "version": "1.17",
    "fecha": "2026-12-26",
    "ia": true,

@@ -50,6 +50,19 @@ Con Ctrl + S poden quedar fóra algúns ficheiros. É mellor descargar o proxect
 5. **[Publicar a versión propia](publicar.html)**, dicindo nela de que aplicación parte, quen a fixo e con que licenza.
 :::
 
+::: plegado Para practicar: un cambio, de principio a fin {#practicar}
+Serve para ensaiar a conversa cunha aplicación que xa funciona, sen ter antes unha idea propia.
+
+1. **Buscar que se pode mellorar.** Ábrese [«Ordenar inventos no tempo»](https://vibe-coding-educativo.github.io/vibe-en-marcha/aplicaciones/es/cronologia.html), colócanse as seis tarxetas, dúas delas mal á mantenta, e prémese «Comprobar». Enseguida saen a orde correcta e as datas, sen outro intento para corrixilo.
+2. **Contalo e pedir opinión.** Gárdase a aplicación, anéxase nun chatbot e cóntaselle con palabras correntes. Por exemplo: «Cando fallan, ven a solución enseguida e non volven pensar. Ti que farías? Non cambies nada aínda».
+3. **Decidir.** Elíxese unha das súas propostas ou lévaselle a contraria cun motivo, como «Se sinalas as que están mal, non teñen que pensar cales son. Di só cantas hai». Despois pídese só ese cambio.
+4. **Comprobar.** [Descárgase a versión nova](paso-1.html#descarga), ábrese e próbanse tres casos: todo ben á primeira, un fallo seguido dun acerto e dous fallos seguidos.
+
+Ao primeiro fallo tense que saber que algo está mal, pero sen ver a orde correcta, e ten que haber outro intento. A explicación coas datas chega ao final. Se non sae así, dise á IA que se viu e que se esperaba.
+
+Cunha aplicación propia faise o mesmo.
+:::
+
 ## Partir dun material propio {#material}
 
 Unha ficha ou uns apuntamentos poden converterse nunha actividade interactiva. Anéxase o documento no chatbot con este prompt:

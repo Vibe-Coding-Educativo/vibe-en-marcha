@@ -50,6 +50,19 @@ Ctrl + S can leave some of its files out. It is better to download the whole pro
 5. **[Publish the new version](publicar.html)**, stating in it which app it is based on, who made it and under what licence.
 :::
 
+::: plegado For practice: one change, from start to finish {#practicar}
+This is a way to rehearse the conversation with an app that already works, without needing an original idea first.
+
+1. **Look for something to improve.** Open [“Place inventions in chronological order”](https://vibe-coding-educativo.github.io/vibe-en-marcha/aplicaciones/es/cronologia.html), place all six cards, two of them wrong on purpose, and press “Comprobar” (Check). The correct order and the dates appear straight away, with no second attempt to put it right.
+2. **Explain it and ask for an opinion.** Save the app, attach it to a chatbot and describe the problem in everyday words. For example: “When they get it wrong, they see the solution straight away and don't think again. What would you do? Don't change anything yet”.
+3. **Decide.** Choose one of its suggestions, or disagree and say why, as in “If you point out the wrong ones, they don't have to work out which they are. Just say how many there are”. Then ask for that change only.
+4. **Check.** [Download the new version](paso-1.html#descarga), open it and test three cases: everything right first time, a wrong answer followed by a correct one, and two wrong answers in a row.
+
+After the first wrong answer, it should be clear that something is wrong, but without showing the correct order, and there should be another attempt. The explanation with the dates comes at the end. If that is not what happens, tell the AI what was seen and what was expected.
+
+The process is the same with an app of one's own.
+:::
+
 ## Start from your own teaching material {#material}
 
 A worksheet or a set of notes can become an interactive activity. The document is attached to the chatbot with this prompt:

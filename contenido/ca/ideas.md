@@ -50,6 +50,19 @@ Amb Ctrl + S poden quedar fora alguns fitxers. És millor descarregar el project
 5. **[Publicar la versió pròpia](publicar.html)**, dient-hi de quina aplicació parteix, qui la va fer i amb quina llicència.
 :::
 
+::: plegado Per practicar: un canvi, de principi a fi {#practicar}
+Serveix per assajar la conversa amb una aplicació que ja funciona, sense tenir abans una idea pròpia.
+
+1. **Buscar què es pot millorar.** S'obre [«Ordenar invents en el temps»](https://vibe-coding-educativo.github.io/vibe-en-marcha/aplicaciones/es/cronologia.html), es col·loquen les sis targetes, dues d'elles malament expressament, i es prem «Comprobar». De seguida surten l'ordre correcte i les dates, sense cap altre intent per corregir-ho.
+2. **Explicar-ho i demanar opinió.** Es desa l'aplicació, s'adjunta en un xatbot i s'hi explica amb paraules corrents. Per exemple: «Quan fallen, veuen la solució de seguida i no tornen a pensar. Tu què faries? No canviïs res encara».
+3. **Decidir.** Es tria una de les seves propostes o se li porta la contrària amb un motiu, com «Si assenyales les que estan malament, no han de pensar quines són. Digues només quantes n'hi ha». Després es demana només aquest canvi.
+4. **Comprovar.** Es [descarrega la versió nova](paso-1.html#descarga), s'obre i es proven tres casos: tot bé a la primera, un error seguit d'un encert i dos errors seguits.
+
+Al primer error s'ha de saber que alguna cosa està malament, però sense veure l'ordre correcte, i hi ha d'haver un altre intent. L'explicació amb les dates arriba al final. Si no surt així, es diu a la IA què s'ha vist i què s'esperava.
+
+Amb una aplicació pròpia es fa el mateix.
+:::
+
 ## Partir d'un material propi {#material}
 
 Una fitxa o uns apunts es poden convertir en una activitat interactiva. S'adjunta el document al xatbot amb aquest prompt:
