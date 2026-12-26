@@ -23,6 +23,20 @@ Lau gauzak eragin zuten aurrera egitea, eta beste edozein elkarrizketatarako ere
 
 Erabakitzen ere jakin behar da: AAk proposatzen du, batzuetan segurtasun handiz, eta pertsonak onartu, aldatu edo baztertzen du. Horrela egindako aplikazio bat [MIAEren 4. mailari](evaluar.html#miae) dagokio, baterako sorkuntzarenari.
 
+### Gainera, polita izan dadila {#bonita}
+
+Ez da AA berezirik behar, ezta diseinuaz jakin beharrik ere: edozein txatbotek balio du, [1. urratsekoek](paso-1.html) adibidez. Itxuraz ezer esaten ez bazaio, beste askoren antzeko diseinua atera daiteke. Horretaz ere hitz egiten da:
+
+1. **Norentzat den eta zer giro bilatzen den esatea**: «Izan dadila ikusgarria, 8 urteko ikasleentzat, ipuin ilustratu bat bezala».
+2. **Aukeratu aurretik hainbat diseinu eskatzea**: «Erakutsi lehen pantailaren hiru estilo desberdin».
+3. **Adibide bat erakustea.** Gustuko orri baten pantaila-argazkia eransten da, eta zergatik gustatzen den esaten zaio: koloreak, letra-mota edo ordena. Estiloa hartzen da, irudiak eta logotipoak kopiatu gabe.
+4. **Ikusten dena kontatzea**, eta aldaketak banan-banan eskatzea: «Badirudi denak garrantzi bera duela» edo «Botoien koloreak motelegiak dira».
+5. **Mugikorrean begiratzea** eta testua atzealdearen gainean ondo irakurtzen dela egiaztatzea.
+
+::: plegado Gehiago jakiteko: aldatu nahi dena pantailan markatzea {#senalar}
+Google AI Studion, [2. urratseko](paso-2.html) webgunean, [oharrak jartzeko modu bat](https://aistudio.google.com/docs/aistudio-build-mode) dago («Annotation mode»): aplikazioaren zati bat markatzen da, eta zer aldaketa nahi den idazten da.
+:::
+
 ## Ondo geratu arte errepikatzea {#repetir}
 
 Ia aplikazio bat ere ez da ondo geratzen lehenengoan. Lehen bertsioak ideiak nola funtzionatzen duen ikusteko balio du; hurrengoek ideia ikasgelara eramateko moduko zerbait bihurtzen dute. **Gakoa modu ordenatuan errepikatzea da.**

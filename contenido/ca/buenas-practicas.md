@@ -23,6 +23,20 @@ Hi ha quatre coses que la van fer avançar, i serveixen per a qualsevol altra:
 
 També cal saber decidir: la IA proposa, de vegades amb molta seguretat, i la persona accepta, canvia o rebutja. Una aplicació feta així correspon al [nivell 4 del MIAE](evaluar.html#miae), el de la cocreació.
 
+### Que a més quedi bonica {#bonita}
+
+No cal una IA especial ni saber disseny: serveix qualsevol xatbot, com els del [pas 1](paso-1.html). Si no se li diu res de l'aspecte, pot sortir un disseny semblant a molts altres. D'això també se'n parla:
+
+1. **Dir per a qui és i quin ambient es busca**: «Que sigui visualment atractiva, per a alumnat de 8 anys, com un conte il·lustrat».
+2. **Demanar diversos dissenys abans de triar**: «Ensenya'm tres estils diferents de la primera pantalla».
+3. **Ensenyar-li un exemple.** S'adjunta una captura d'una pàgina que agradi i se li diu per què: els colors, el tipus de lletra o l'ordre. Se n'agafa l'estil, sense copiar-ne les imatges ni els logotips.
+4. **Explicar el que es veu**, i demanar els canvis d'un en un: «Tot sembla igual d'important» o «Els botons es veuen apagats».
+5. **Mirar-la en un mòbil** i comprovar que el text es llegeix bé sobre el fons.
+
+::: plegado Per saber-ne més: assenyalar a la pantalla el que es vol canviar {#senalar}
+A Google AI Studio, el web del [pas 2](paso-2.html), hi ha un [mode d'anotació](https://aistudio.google.com/docs/aistudio-build-mode) («Annotation mode»): es marca una part de l'aplicació i s'escriu quin canvi es vol.
+:::
+
 ## Repetir fins que quedi bé {#repetir}
 
 Gairebé cap aplicació queda bé a la primera. La primera versió serveix per veure la idea funcionant; les següents la converteixen en un recurs que es pot portar a l'aula. **La clau és repetir amb ordre.**

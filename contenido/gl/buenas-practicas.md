@@ -23,6 +23,20 @@ Hai catro cousas que a fixeron avanzar, e serven para calquera outra:
 
 Tamén hai que saber decidir: a IA propón, ás veces con moita seguridade, e a persoa acepta, cambia ou rexeita. Unha aplicación feita así corresponde ao [nivel 4 do MIAE](evaluar.html#miae), o da cocreación.
 
+### Que ademais quede bonita {#bonita}
+
+Non fai falta unha IA especial nin saber deseño: serve calquera chatbot, como os do [paso 1](paso-1.html). Se non se lle di nada do aspecto, pode saír un deseño parecido a moitos outros. Isto tamén se fala:
+
+1. **Dicir para quen é e que ambiente se busca**: «Que sexa visualmente atractiva, para alumnado de 8 anos, como un conto ilustrado».
+2. **Pedir varios deseños antes de elixir**: «Ensíname tres estilos distintos da primeira pantalla».
+3. **Ensinarlle un exemplo.** Achégase unha captura dunha páxina que guste e díselle por que: as cores, o tipo de letra ou a orde. Tómase o estilo, sen copiar as imaxes nin os logotipos.
+4. **Contar o que se ve**, e pedir os cambios dun en un: «Todo parece igual de importante» ou «Os botóns vense apagados».
+5. **Mirala nun móbil** e comprobar que o texto se le ben sobre o fondo.
+
+::: plegado Para saber máis: sinalar na pantalla o que se quere cambiar {#senalar}
+En Google AI Studio, a web do [paso 2](paso-2.html), hai un [modo de anotación](https://aistudio.google.com/docs/aistudio-build-mode) («Annotation mode»): márcase unha parte da aplicación e escríbese que cambio se quere.
+:::
+
 ## Repetir ata que quede ben {#repetir}
 
 Case ningunha aplicación queda ben á primeira. A primeira versión serve para ver a idea funcionando; as seguintes convértena en algo que se pode levar á aula. **A clave está en repetir con orde.**

@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.12.2",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "buenas-practicas.html",
+     "es": "Se explica cómo conseguir que una aplicación quede bonita hablando con cualquier chatbot, sin saber diseño.",
+     "ca": "S'explica com aconseguir que una aplicació quedi bonica parlant amb qualsevol xatbot, sense saber disseny.",
+     "gl": "Explícase como conseguir que unha aplicación quede bonita falando con calquera chatbot, sen saber deseño.",
+     "eu": "Aplikazio bat polita izatea nola lortu azaltzen da, edozein txatbotekin hitz eginez eta diseinuaz jakin gabe.",
+     "en": "The guide now explains how to make an app look good by talking with any chatbot, with no design skills needed."
+    }
+   ]
+  },
+  {
    "version": "1.12.1",
    "fecha": "2026-12-26",
    "ia": true,

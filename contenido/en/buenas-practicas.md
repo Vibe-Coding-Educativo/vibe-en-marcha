@@ -23,6 +23,20 @@ Four things moved it forward, and they apply to any other conversation:
 
 Deciding matters too: the AI makes suggestions, sometimes very confidently, and the person accepts, changes or rejects them. An app made this way corresponds to [level 4 of the MIAE](evaluar.html#miae), co-creation.
 
+### Making it look good too {#bonita}
+
+No special AI or design skills are needed: any chatbot will do, such as those in [step 1](paso-1.html). If nothing is said about how the app should look, the design may turn out much like many others. This is also something to talk about:
+
+1. **Say who it is for and what mood it should have**: “Make it visually attractive, for 8-year-old students, like an illustrated storybook”.
+2. **Ask for several designs before choosing**: “Show me three different styles for the first screen”.
+3. **Show it an example.** Attach a screenshot of an appealing page and say what makes it work: the colours, the typeface or the layout. The style can be borrowed, but not the images or logos.
+4. **Describe what is on the screen**, and ask for changes one at a time: “Everything looks equally important” or “The buttons look dull”.
+5. **Look at it on a phone** and check that the text is easy to read against the background.
+
+::: plegado Find out more: pointing to what needs changing on the screen {#senalar}
+Google AI Studio, the website used in [step 2](paso-2.html), has an [“Annotation mode”](https://aistudio.google.com/docs/aistudio-build-mode): it lets the user highlight part of the app and describe the change they want.
+:::
+
 ## Iterate until it works well {#repetir}
 
 Hardly any app turns out right on the first try. The first version shows the idea working; the following ones turn it into something ready for the classroom. **The key is to iterate methodically.**
