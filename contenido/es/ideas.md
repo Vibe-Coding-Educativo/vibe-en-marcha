@@ -40,6 +40,16 @@ Muchas veces es más rápido partir de una aplicación hecha. Sirven las doce de
 
 Después de cada cambio conviene probar un acierto, un fallo seguido de un acierto y dos fallos seguidos. Así se ve si el cambio funciona y si lo demás sigue como estaba.
 
+::: plegado La aplicación está en GitHub {#de-github}
+Con Ctrl + S pueden quedarse fuera algunos archivos. Es mejor descargar el proyecto entero.
+
+1. **Ir a su [repositorio](ayuda:repositorio).** Si la dirección de la aplicación es «nombre.github.io/aplicacion», suele estar en «github.com/nombre/aplicacion».
+2. **Mirar la [licencia](ayuda:licencia)**, que GitHub suele mostrar en la parte de arriba de esa página. Dice qué se puede hacer y con qué condiciones, como citar a quien la creó. Si no aparece, puede estar indicada en la propia aplicación o en el texto de esa página. Si no la tiene, no se puede publicar una versión propia sin pedir permiso.
+3. **Descargarla** con el botón «Code» > «Download ZIP» y descomprimirla en una carpeta nueva.
+4. **Abrir esa carpeta** con el programa del [paso 3](paso-3.html) y contar el cambio. Por ejemplo: «Lee esta aplicación y dime qué permite su licencia. Después añade el gallego sin quitar los idiomas que tiene, también en los botones, los mensajes y los ejercicios. Pruébala y dime qué has cambiado». Si es un solo archivo HTML, también se puede adjuntar en un chatbot.
+5. **[Publicar la versión propia](publicar.html)**, diciendo en ella de qué aplicación parte, quién la hizo y con qué licencia.
+:::
+
 ## Partir de un material propio {#material}
 
 Una ficha o unos apuntes pueden convertirse en una actividad interactiva. Se adjunta el documento en el chatbot con este prompt:

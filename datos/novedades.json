@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.10.1",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "ideas.html",
+     "es": "Se explica cómo adaptar o traducir una aplicación que otra persona ha publicado en GitHub, respetando su licencia.",
+     "ca": "S'explica com adaptar o traduir una aplicació que una altra persona ha publicat a GitHub, respectant-ne la llicència.",
+     "gl": "Explícase como adaptar ou traducir unha aplicación que outra persoa publicou en GitHub, respectando a súa licenza.",
+     "eu": "Beste norbaitek GitHuben argitaratutako aplikazio bat, haren lizentzia errespetatuz, nola egokitu edo itzuli azaltzen da.",
+     "en": "The guide now explains how to adapt or translate an app that someone else has published on GitHub, while respecting its licence."
+    }
+   ]
+  },
+  {
    "version": "1.10",
    "fecha": "2026-12-26",
    "ia": true,

@@ -40,6 +40,16 @@ Starting from a finished app is often quicker. The twelve on this page can be us
 
 After each change, it is worth testing a correct answer, a wrong answer followed by a correct one, and two wrong answers in a row. This shows whether the change works and whether everything else is still the same.
 
+::: plegado The app is on GitHub {#de-github}
+Ctrl + S can leave some of its files out. It is better to download the whole project.
+
+1. **Go to its [repository](ayuda:repositorio).** If the app's address is “name.github.io/app”, it is usually at “github.com/name/app”.
+2. **Check the [licence](ayuda:licencia)**, which GitHub usually shows near the top of that page. It says what can be done and on what conditions, such as crediting the author. If it does not appear there, it may be stated in the app itself or in the text on that page. If there is no licence, a version of one's own cannot be published without asking permission.
+3. **Download it** with the “Code” > “Download ZIP” button and unzip it into a new folder.
+4. **Open that folder** with the program from [step 3](paso-3.html) and explain the change. For example: “Read this app and tell me what its licence allows. Then add French without removing the languages it has, including in the buttons, messages and exercises. Test it and tell me what you have changed”. If it is a single HTML file, it can also be attached to a chatbot.
+5. **[Publish the new version](publicar.html)**, stating in it which app it is based on, who made it and under what licence.
+:::
+
 ## Start from your own teaching material {#material}
 
 A worksheet or a set of notes can become an interactive activity. The document is attached to the chatbot with this prompt:

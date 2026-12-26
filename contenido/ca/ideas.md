@@ -40,6 +40,16 @@ Sovint és més ràpid partir d'una aplicació feta. Serveixen les dotze d'aques
 
 Després de cada canvi convé provar un encert, un error seguit d'un encert i dos errors seguits. Així es veu si el canvi funciona i si la resta continua igual.
 
+::: plegado L'aplicació és a GitHub {#de-github}
+Amb Ctrl + S poden quedar fora alguns fitxers. És millor descarregar el projecte sencer.
+
+1. **Anar al seu [repositori](ayuda:repositorio).** Si l'adreça de l'aplicació és «nom.github.io/aplicacio», sol ser a «github.com/nom/aplicacio».
+2. **Mirar la [llicència](ayuda:licencia)**, que GitHub sol mostrar a la part de dalt d'aquella pàgina. Diu què es pot fer i amb quines condicions, com citar qui la va crear. Si no hi apareix, pot estar indicada a la mateixa aplicació o al text d'aquella pàgina. Si no en té, no se'n pot publicar una versió pròpia sense demanar permís.
+3. **Descarregar-la** amb el botó «Code» > «Download ZIP» i descomprimir-la en una carpeta nova.
+4. **Obrir aquella carpeta** amb el programa del [pas 3](paso-3.html) i explicar el canvi. Per exemple: «Llegeix aquesta aplicació i digues-me què permet la seva llicència. Després afegeix-hi el català sense treure els idiomes que té, també als botons, als missatges i als exercicis. Prova-la i digues-me què has canviat». Si és un sol fitxer HTML, també es pot adjuntar en un xatbot.
+5. **[Publicar la versió pròpia](publicar.html)**, dient-hi de quina aplicació parteix, qui la va fer i amb quina llicència.
+:::
+
 ## Partir d'un material propi {#material}
 
 Una fitxa o uns apunts es poden convertir en una activitat interactiva. S'adjunta el document al xatbot amb aquest prompt:
