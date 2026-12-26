@@ -3,6 +3,29 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.16",
+   "fecha": "2026-12-26",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "buenas-practicas.html",
+     "es": "La página de buenas prácticas es más corta: lo principal queda a la vista, y los ejemplos y detalles se abren con un clic.",
+     "ca": "La pàgina de bones pràctiques és més curta: el més important queda a la vista, i els exemples i els detalls s'obren amb un clic.",
+     "gl": "A páxina de boas prácticas é máis curta: o principal queda á vista, e os exemplos e os detalles ábrense cun clic.",
+     "eu": "Jardunbide egokien orria laburragoa da: nagusia bistan dago, eta adibideak eta xehetasunak klik batekin irekitzen dira.",
+     "en": "The best practices page is shorter: the essentials stay in view, and the examples and details open with a click."
+    },
+    {
+     "pagina": "buenas-practicas.html",
+     "es": "La evaluación VCER se explica ahora en un solo sitio, «Evaluar y declarar», y desde las buenas prácticas se llega con un enlace.",
+     "ca": "L'avaluació VCER s'explica ara en un sol lloc, «Avaluar i declarar», i des de les bones pràctiques s'hi arriba amb un enllaç.",
+     "gl": "A avaliación VCER explícase agora nun só sitio, «Avaliar e declarar», e desde as boas prácticas chégase cunha ligazón.",
+     "eu": "VCER ebaluazioa leku bakarrean azaltzen da orain, «Ebaluatu eta aitortu» orrian, eta jardunbide egokietatik esteka batekin iristen da hara.",
+     "en": "The VCER evaluation is now explained in one place, “Evaluate and declare”, with a link to it from the best practices page."
+    }
+   ]
+  },
+  {
    "version": "1.15",
    "fecha": "2026-12-26",
    "ia": true,

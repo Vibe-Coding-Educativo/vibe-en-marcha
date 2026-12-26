@@ -49,12 +49,11 @@ Hardly any app turns out right on the first try. The first version shows the ide
 - **Saving each working version** before asking for the next change.
 - **Knowing when to stop.** The app is finished when it works for class, not when it is perfect.
 
-### A real example
-
+::: plegado A real example: a hint instead of the solution {#un-ejemplo-real}
 {{ejemplo-iteracion}}
+:::
 
-### From the idea to the classroom {#aula}
-
+::: plegado From the idea to the classroom: the whole process in seven points {#aula}
 1. **Choose a specific difficulty**, such as comparing fractions. It should be possible to say in one sentence what will be learned.
 2. **Explain it to the AI**, discuss what it could be like and create the first version, as in [step 1](paso-1.html).
 3. **Test a correct answer and a wrong one.** In both cases, it must be clear what has happened.
@@ -62,12 +61,13 @@ Hardly any app turns out right on the first try. The first version shows the ide
 5. **Repeat the tests** and [check that the content is correct](evaluar.html).
 6. **[Get the link](publicar.html#enlace)** and open it from outside the author’s own account.
 7. **Save a copy of the file** to be able to continue another day.
+:::
 
-### When the AI misses the mark
-
+::: plegado When the AI misses the mark: what to do if the bug is still there {#cuando-la-ia-no-acierta}
 If the bug is still there after two or three attempts, pushing the same request usually makes it worse. It is better to go back to the last working version and ask for a different approach, or start a new conversation with the app and a clear description of the problem.
 
 {{prompt:atasco}}
+:::
 
 ## Before starting
 
@@ -78,27 +78,17 @@ If the bug is still there after two or three attempts, pushing the same request 
 
 ## While building
 
-- **Checking the content personally.** AI presents correct and incorrect information with the same confidence.
 - **Keeping student data out of both the prompt and the files.**
 - **Looking out for anything that was not requested**: sign-ups, counters or connections to external services.
 - **Checking usability** with a keyboard, with large text and without relying on colour alone.
 - [**Install only trusted extensions.**]{#skills} Skills are instructions added to the AI, which simply follows them. Some are fake: in December 2026, the security company JFrog [found around 10,000](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) built to steal passwords on Windows. It is best to install them from the author’s own website, without relying on download counts, and to reject any that ask to run something on installation.
+- **Checking the content personally.** AI presents correct and incorrect information with the same confidence, so the content is always checked by someone who knows the subject. A prompt like this one is a good way to start looking for errors:
 
 {{prompt:revisar}}
 
 ## Evaluate it with VCER {#vcer}
 
-VCER (responsible educational vibe coding) is an evaluation carried out by an AI to find out whether an app is suitable for the classroom. It reviews ten aspects, including content, personal data, functionality, accessibility and licence, and ends with a result: recommended, needs improvement or not recommended.
-
-1. **Open a new conversation**, preferably in a different AI from the one that built the app, so that it does not simply approve its own work.
-2. **Attach two files**: the app’s [HTML file](ayuda:html) and the [evaluation file]({{vcer-md}}), which contains the instructions for the AI.
-3. **Send this prompt**:
-
-{{prompt:evaluar}}
-
-4. **Request the improvements suggested in the report**, one at a time, and evaluate again.
-
-AI can make mistakes, so the content is always checked by someone who knows the subject. [Evaluate and declare](evaluar.html#vcer) has the details, with a real example.
+In the VCER evaluation (responsible educational vibe coding), an AI reviews ten aspects of the app and says whether it is recommended, needs improvement or is not recommended. It is done in a new conversation, and [Evaluate and declare](evaluar.html#vcer) explains how, with the prompt and a real example.
 
 ## Before using it in class
 

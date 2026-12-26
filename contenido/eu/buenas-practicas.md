@@ -49,12 +49,11 @@ Ia aplikazio bat ere ez da ondo geratzen lehenengoan. Lehen bertsioak ideiak nol
 - **Funtzionatzen duen bertsio bakoitza gordetzea**, hurrengo aldaketa eskatu aurretik.
 - **Garaiz gelditzea.** Eskolarako baliagarri denean dago amaituta, ez perfektua denean.
 
-### Benetako adibide bat
-
+::: plegado Benetako adibide bat: erantzunaren ordez, pista bat {#un-ejemplo-real}
 {{ejemplo-iteracion}}
+:::
 
-### Ideiatik ikasgelara {#aula}
-
+::: plegado Ideiatik ikasgelara: ibilbide osoa zazpi puntutan {#aula}
 1. **Zailtasun zehatz bat aukeratzea**, zatikiak alderatzea adibidez. Esaldi batean esan ahal izan behar da zer ikasiko den.
 2. **AAri kontatzea**, nolakoa izan litekeen hitz egitea eta lehen bertsioa sortzea, [1. urratsean](paso-1.html) bezala.
 3. **Asmatze bat eta hutsegite bat probatzea.** Bi kasuetan argi geratu behar da zer gertatu den.
@@ -62,12 +61,13 @@ Ia aplikazio bat ere ez da ondo geratzen lehenengoan. Lehen bertsioak ideiak nol
 5. **Probak errepikatzea** eta [edukia zuzena dela berrikustea](evaluar.html).
 6. **[Esteka lortzea](publicar.html#enlace)** eta norberaren kontutik kanpo irekitzea.
 7. **Fitxategiaren kopia bat gordetzea**, beste egun batean jarraitu ahal izateko.
+:::
 
-### AAk asmatzen ez duenean
-
+::: plegado AAk asmatzen ez duenean: zer egin akatsak hor jarraitzen badu {#cuando-la-ia-no-acierta}
 Bi edo hiru saiakeraren ondoren akatsak hor jarraitzen badu, gauza berarekin tematzeak okertu egin ohi du. Hobe da funtzionatzen zuen azken bertsiora itzultzea eta beste ikuspegi bat eskatzea, edo elkarrizketa berri bat hastea aplikazioarekin eta arazoaren deskribapen argi batekin.
 
 {{prompt:atasco}}
+:::
 
 ## Hasi aurretik
 
@@ -78,27 +78,17 @@ Bi edo hiru saiakeraren ondoren akatsak hor jarraitzen badu, gauza berarekin tem
 
 ## Sortzen den bitartean
 
-- **Edukiak norberak berrikustea.** AAk segurtasun berarekin idazten du zuzena dena eta okerra dena.
 - **Ikasleen daturik ez idaztea**, ez promptean ez fitxategietan.
 - **Eskatu ez denaz ez fidatzea**: erregistroak, kontagailuak edo beste zerbitzuekiko konexioak.
 - **Erabil daitekeela egiaztatzea**: teklatuarekin, letra handiarekin eta kolorearen mende bakarrik egon gabe.
 - [**Konfiantzazko gehigarriak bakarrik instalatzea.**]{#skills} «Skill» direlakoak AAri gehitzen zaizkion argibideak dira, eta AAk besterik gabe betetzen ditu. Batzuk faltsuak dira: 2026ko abenduan, JFrog segurtasun-enpresak [10.000 inguru aurkitu zituen](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/), Windowsen pasahitzak lapurtzeko eginak. Komeni da egilearen webgunetik instalatzea, deskarga kopuruaz fidatu gabe, eta instalatzean zerbait exekutatzeko eskatzen dutenak baztertzea.
+- **Edukiak norberak berrikustea.** AAk segurtasun berarekin idazten du zuzena dena eta okerra dena; beraz, gaia ezagutzen duen norbaitek berrikusi behar ditu beti. Akatsak bilatzen hasteko, honelako prompt batek balio du:
 
 {{prompt:revisar}}
 
 ## VCER bidez ebaluatzea {#vcer}
 
-VCER (hezkuntzako vibe coding arduratsua) AA batek egiten duen ebaluazioa da, aplikazio bat ikasgelarako egokia den jakiteko. Hamar alderdi berrikusten ditu, besteak beste edukia, datu pertsonalak, funtzionamendua, irisgarritasuna eta lizentzia, eta emaitza batekin amaitzen da: gomendagarria, hobetzekoa edo ez gomendagarria.
-
-1. **Elkarrizketa berri bat irekitzea**, hobe aplikazioa sortu duen AA ez den beste batean, bere lana besterik gabe ontzat eman ez dezan.
-2. **Bi fitxategi eranstea**: aplikazioaren [HTML fitxategia](ayuda:html) eta [ebaluazio-fitxategia]({{vcer-md}}), AArentzako argibideak dituena.
-3. **Prompt hau bidaltzea**:
-
-{{prompt:evaluar}}
-
-4. **Txostenak proposatzen dituen hobekuntzak eskatzea**, banan-banan, eta berriro ebaluatzea.
-
-AA oker egon daiteke; beraz, edukia gaia ezagutzen duen pertsona batek berrikusi behar du beti. [Ebaluatu eta aitortu](evaluar.html#vcer) atalean daude xehetasunak, benetako adibide batekin.
+VCER ebaluazioan (hezkuntzako vibe coding arduratsua), AA batek aplikazioaren hamar alderdi berrikusten ditu, eta gomendagarria, hobetzekoa edo ez gomendagarria den esaten du. Elkarrizketa berri batean egiten da, eta [Ebaluatu eta aitortu](evaluar.html#vcer) atalean azaltzen da nola, promptarekin eta benetako adibide batekin.
 
 ## Ikasgelara eraman aurretik
 

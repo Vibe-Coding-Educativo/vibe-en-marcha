@@ -49,12 +49,11 @@ Gairebé cap aplicació queda bé a la primera. La primera versió serveix per v
 - **Guardar cada versió que funciona**, abans de demanar el canvi següent.
 - **Parar a temps.** Està acabada quan serveix per a la classe, no quan és perfecta.
 
-### Un exemple real
-
+::: plegado Un exemple real: una pista en lloc de la resposta {#un-ejemplo-real}
 {{ejemplo-iteracion}}
+:::
 
-### De la idea a l'aula {#aula}
-
+::: plegado De la idea a l'aula: el recorregut complet en set punts {#aula}
 1. **Triar una dificultat concreta**, com comparar fraccions. S'ha de poder dir en una frase què s'aprendrà.
 2. **Explicar-la a la IA**, parlar de com podria ser i crear la primera versió, com en el [pas 1](paso-1.html).
 3. **Provar un encert i un error.** En tots dos casos ha de quedar clar què ha passat.
@@ -62,12 +61,13 @@ Gairebé cap aplicació queda bé a la primera. La primera versió serveix per v
 5. **Repetir les proves** i [revisar que el contingut és correcte](evaluar.html).
 6. **[Aconseguir l'enllaç](publicar.html#enlace)** i obrir-lo des de fora del compte propi.
 7. **Desar una còpia del fitxer** per poder continuar un altre dia.
+:::
 
-### Quan la IA no l'encerta
-
+::: plegado Quan la IA no l'encerta: què fer si l'error continua {#cuando-la-ia-no-acierta}
 Si després de dos o tres intents l'error continua, insistir en el mateix sol empitjorar-ho. Val més tornar a l'última versió que funcionava i demanar un altre enfocament, o començar una conversa nova amb l'aplicació i una descripció clara del problema.
 
 {{prompt:atasco}}
+:::
 
 ## Abans de començar
 
@@ -78,27 +78,17 @@ Si després de dos o tres intents l'error continua, insistir en el mateix sol em
 
 ## Mentre es crea
 
-- **Revisar els continguts en persona.** La IA escriu amb la mateixa seguretat el que és correcte i el que és erroni.
 - **No escriure dades de l'alumnat**, ni al prompt ni als fitxers.
 - **Desconfiar del que no s'ha demanat**: registres, comptadors o connexions amb altres serveis.
 - **Comprovar que es pot fer servir** amb el teclat, amb lletra gran i sense dependre només del color.
 - [**Instal·lar només extensions de confiança.**]{#skills} Les «skills» són instruccions que s'afegeixen a la IA, que les obeeix sense més. Algunes són falses: el desembre de 2026, l'empresa de seguretat JFrog [en va trobar unes 10.000](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/), fetes per robar contrasenyes a Windows. Convé instal·lar-les des de la web de l'autor, sense refiar-se del nombre de descàrregues, i descartar les que demanin executar alguna cosa en instal·lar-se.
+- **Revisar els continguts en persona.** La IA escriu amb la mateixa seguretat el que és correcte i el que és erroni, de manera que els revisa sempre algú que conegui la matèria. Per començar a buscar errors, serveix un prompt com aquest:
 
 {{prompt:revisar}}
 
 ## Avaluar-la amb la VCER {#vcer}
 
-La VCER (vibe coding educatiu responsable) és una avaluació que fa una IA per saber si una aplicació és adequada per a l'aula. Revisa deu aspectes, entre els quals el contingut, les dades personals, el funcionament, l'accessibilitat i la llicència, i acaba amb un resultat: recomanable, millorable o no recomanable.
-
-1. **Obrir una conversa nova**, millor en una IA diferent de la que va crear l'aplicació, perquè no doni per bo el seu propi treball.
-2. **Adjuntar dos fitxers**: el [fitxer HTML](ayuda:html) de l'aplicació i el [fitxer d'avaluació]({{vcer-md}}), que conté les instruccions per a la IA.
-3. **Enviar aquest prompt**:
-
-{{prompt:evaluar}}
-
-4. **Demanar les millores que proposa l'informe**, d'una en una, i tornar a avaluar.
-
-La IA es pot equivocar, de manera que el contingut el revisa sempre una persona que conegui la matèria. A [Avaluar i declarar](evaluar.html#vcer) hi ha el detall, amb un exemple real.
+En l'avaluació VCER (vibe coding educatiu responsable), una IA revisa deu aspectes de l'aplicació i diu si és recomanable, millorable o no recomanable. Es fa en una conversa nova, i a [Avaluar i declarar](evaluar.html#vcer) s'explica com, amb el prompt i un exemple real.
 
 ## Abans de portar-la a l'aula
 

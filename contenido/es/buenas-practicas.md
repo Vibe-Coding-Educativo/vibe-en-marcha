@@ -49,12 +49,11 @@ Casi ninguna aplicación queda bien a la primera. La primera versión sirve para
 - **Guardar cada versión que funciona**, antes de pedir el cambio siguiente.
 - **Parar a tiempo.** Está terminada cuando sirve para la clase, no cuando es perfecta.
 
-### Un ejemplo real
-
+::: plegado Un ejemplo real: una pista en lugar de la respuesta {#un-ejemplo-real}
 {{ejemplo-iteracion}}
+:::
 
-### De la idea al aula {#aula}
-
+::: plegado De la idea al aula: el recorrido completo en siete puntos {#aula}
 1. **Elegir una dificultad concreta**, como comparar fracciones. Se tiene que poder decir en una frase qué se va a aprender.
 2. **Contársela a la IA**, hablar de cómo podría ser y crear la primera versión, como en el [paso 1](paso-1.html).
 3. **Probar un acierto y un fallo.** En los dos casos tiene que quedar claro qué ha pasado.
@@ -62,12 +61,13 @@ Casi ninguna aplicación queda bien a la primera. La primera versión sirve para
 5. **Repetir las pruebas** y [revisar que el contenido es correcto](evaluar.html).
 6. **[Conseguir el enlace](publicar.html#enlace)** y abrirlo desde fuera de la propia cuenta.
 7. **Guardar una copia del archivo** para poder seguir otro día.
+:::
 
-### Cuando la IA no acierta
-
+::: plegado Cuando la IA no acierta: qué hacer si el fallo sigue {#cuando-la-ia-no-acierta}
 Si después de dos o tres intentos el fallo sigue, insistir con lo mismo suele empeorarlo. Es mejor volver a la última versión que funcionaba y pedir otro enfoque, o empezar una conversación nueva con la aplicación y una descripción clara del problema.
 
 {{prompt:atasco}}
+:::
 
 ## Antes de empezar
 
@@ -78,27 +78,17 @@ Si después de dos o tres intentos el fallo sigue, insistir con lo mismo suele e
 
 ## Mientras se crea
 
-- **Revisar los contenidos en persona.** La IA escribe con la misma seguridad lo correcto y lo erróneo.
 - **No escribir datos del alumnado**, ni en el prompt ni en los archivos.
 - **Desconfiar de lo que no se ha pedido**: registros, contadores o conexiones con otros servicios.
 - **Comprobar que se puede usar** con el teclado, con letra grande y sin depender solo del color.
 - [**Instalar solo extensiones de confianza.**]{#skills} Las «skills» son instrucciones que se añaden a la IA, y las obedece sin más. Algunas son falsas: en diciembre de 2026, la empresa de seguridad JFrog [encontró unas 10.000](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/), hechas para robar contraseñas en Windows. Conviene instalarlas desde la web de su autor, sin fiarse del número de descargas, y descartar las que pidan ejecutar algo al instalarse.
+- **Revisar los contenidos en persona.** La IA escribe con la misma seguridad lo correcto y lo erróneo, así que los revisa siempre alguien que conozca la materia. Para empezar a buscar errores, sirve un prompt como este:
 
 {{prompt:revisar}}
 
 ## Evaluarla con la VCER {#vcer}
 
-La VCER (vibe coding educativo responsable) es una evaluación que hace una IA para saber si una aplicación es adecuada para el aula. Revisa diez aspectos, entre ellos el contenido, los datos personales, el funcionamiento, la accesibilidad y la licencia, y termina con un resultado: recomendable, mejorable o no recomendable.
-
-1. **Abrir una conversación nueva**, mejor en una IA distinta de la que creó la aplicación, para que no dé por bueno su propio trabajo.
-2. **Adjuntar dos archivos**: el [archivo HTML](ayuda:html) de la aplicación y el [archivo de evaluación]({{vcer-md}}), que contiene las instrucciones para la IA.
-3. **Enviar este prompt**:
-
-{{prompt:evaluar}}
-
-4. **Pedir las mejoras que propone el informe**, de una en una, y volver a evaluar.
-
-La IA puede equivocarse, así que el contenido lo revisa siempre una persona que conozca la materia. En [Evaluar y declarar](evaluar.html#vcer) está el detalle, con un ejemplo real.
+En la evaluación VCER (vibe coding educativo responsable), una IA revisa diez aspectos de la aplicación y dice si es recomendable, mejorable o no recomendable. Se hace en una conversación nueva, y en [Evaluar y declarar](evaluar.html#vcer) se explica cómo, con el prompt y un ejemplo real.
 
 ## Antes de llevarla al aula
 
