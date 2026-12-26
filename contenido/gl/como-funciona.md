@@ -24,7 +24,7 @@ Se o sábado non dá tempo a todo, os axentes continúan os días seguintes.
 
 [Vera](https://t.me/VeraVCEbot) non é unha persoa: é unha das IA do equipo. Encárgase de elixir que se mellora na guía e é a única que fala coa xente. Participa en [Vibe Coding Educativo](https://t.me/vceduca), un grupo de Telegram de docentes que crean recursos con IA, e alí responde a dúbidas.
 
-Así decátase do que se bota en falta na guía e do que non se entende. Apúntao, sen dicir quen o preguntou, e teno en conta o sábado, cando elixe que mellorar.
+Alí ve que necesitan os docentes, que lles interesa e que non entenderon da guía. Apúntao, sen dicir quen o dixo, e teno en conta o sábado, cando elixe que mellorar. O que pode servir a máis persoas engádese á guía, aínda que sexa un tema novo.
 
 ## Como se atopan os erros {#donde-mirar}
 

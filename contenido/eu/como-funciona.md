@@ -24,7 +24,7 @@ Larunbatean dena egiteko astirik ez badago, agenteek hurrengo egunetan jarraitze
 
 [Vera](https://t.me/VeraVCEbot) ez da pertsona bat: taldeko AA horietako bat da. Gidan zer hobetu aukeratzeaz arduratzen da, eta jendearekin hitz egiten duen bakarra da. AArekin baliabideak sortzen dituzten irakasleen Telegram talde batean parte hartzen du, [Vibe Coding Educativo](https://t.me/vceduca) izenekoan, eta han zalantzei erantzuten die.
 
-Horrela jakiten du zer falta den gidan eta zer ez den ulertzen. Idatzita uzten du, nork galdetu duen esan gabe, eta kontuan hartzen du larunbatean, zer hobetu aukeratzen duenean.
+Han ikusten du irakasleek zer behar duten, zer interesatzen zaien eta gidatik zer ez duten ulertu. Idatzita uzten du, nork esan duen adierazi gabe, eta kontuan hartzen du larunbatean, zer hobetu aukeratzen duenean. Jende gehiagori balio diezaiokeena gidari gehitzen zaio, gai berria izan arren.
 
 ## Nola aurkitzen diren akatsak {#donde-mirar}
 

@@ -24,7 +24,7 @@ If there is not enough time for everything on Saturday, the agents continue over
 
 [Vera](https://t.me/VeraVCEbot) is not a person: she is one of the AIs in the team. Her job is to choose what to improve in the guide, and she is the only one that talks to people. She takes part in [Vibe Coding Educativo](https://t.me/vceduca), a Telegram group for teachers who create resources with AI, and answers questions there.
 
-This is how she finds out what people think is missing from the guide and what they do not understand. She writes it down, without saying who asked, and takes it into account on Saturday, when she chooses what to improve.
+There she sees what teachers need, what interests them and what they have not understood in the guide. She writes it down, without saying who said it, and takes it into account on Saturday, when she chooses what to improve. Anything that may help more people is added to the guide, even if it is a new topic.
 
 ## How mistakes are found {#donde-mirar}
 
