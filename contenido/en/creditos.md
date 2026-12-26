@@ -8,6 +8,8 @@ The guide is by [Juan José de Haro](https://jjdeharo.github.io/), for the [Vibe
 
 **AI writes it and updates it automatically.** Every week, several Claude agents, by Anthropic, look for new developments and outdated parts, check them at the source, correct the guide and publish it, without prior human review. Every change is listed in [What's new](novedades.html). If something is wrong, a message in the [Telegram group](https://t.me/vceduca) is appreciated.
 
+[Vera](https://t.me/VeraVCEbot), an AI, looks after the guide as a whole: she reads all of it, decides what needs improving and takes part in the [Telegram group](https://t.me/vceduca), where she answers questions that have been left without a reply.
+
 - **Texts, drawings and infographics**: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en).
 - **Code and example apps**: [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html).
 

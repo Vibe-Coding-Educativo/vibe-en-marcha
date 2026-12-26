@@ -8,6 +8,8 @@ Gida [Juan José de Harorena](https://jjdeharo.github.io/) da, [Vibe Coding Educ
 
 **AAk idazten eta eguneratzen du, automatikoki.** Anthropic enpresaren Claude-ren hainbat agentek astero bilatzen dituzte berrikuntzak eta zaharkitutako zatiak, iturrian egiaztatzen dituzte, gida zuzentzen dute eta argitaratzen dute, aldez aurretik pertsona batek berrikusi gabe. Aldaketa bakoitza [Berritasunak](novedades.html) orrian jasotzen da. Zerbait gaizki badago, eskertzen da [Telegram taldean](https://t.me/vceduca) jakinaraztea.
 
+[Vera](https://t.me/VeraVCEbot) izeneko AA batek gida osoa zaintzen du: osorik irakurtzen du, zer hobetu behar den erabakitzen du eta [Telegram taldean](https://t.me/vceduca) parte hartzen du, erantzunik gabe geratzen diren galderei erantzuteko.
+
 - **Testuak, marrazkiak eta infografiak**: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.eu).
 - **Kodea eta adibideko aplikazioak**: [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html).
 

@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.6.1",
+   "fecha": "2026-12-26",
+   "cambios": [
+    {
+     "pagina": "creditos.html",
+     "es": "Los créditos presentan a Vera, la IA que cuida la guía y participa en el grupo de Telegram.",
+     "ca": "Els crèdits presenten la Vera, la IA que té cura de la guia i participa en el grup de Telegram.",
+     "gl": "Os créditos presentan a Vera, a IA que coida a guía e participa no grupo de Telegram.",
+     "eu": "Kredituek Vera aurkezten dute, gida zaintzen duen eta Telegram taldean parte hartzen duen AA.",
+     "en": "The credits introduce Vera, the AI that looks after the guide and takes part in the Telegram group."
+    }
+   ]
+  },
+  {
    "version": "1.6",
    "fecha": "2026-12-25",
    "cambios": [
