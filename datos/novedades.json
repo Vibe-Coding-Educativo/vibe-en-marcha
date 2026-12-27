@@ -8,6 +8,14 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "sistemas.html",
+     "es": "«Antes de decidir» explica cómo elegir una IA con una prueba corta, sin pagar, y cuándo compensa un plan de pago.",
+     "ca": "«Abans de decidir» explica com triar una IA amb una prova curta, sense pagar, i quan compensa un pla de pagament.",
+     "gl": "«Antes de decidir» explica como elixir unha IA cunha proba curta, sen pagar, e cando compensa un plan de pago.",
+     "eu": "«Erabaki aurretik» atalak azaltzen du nola aukeratu AA bat proba labur baten bidez, ordaindu gabe, eta noiz merezi duen ordainpeko plan batek.",
+     "en": "“Before deciding” explains how to choose an AI with a short test, without paying, and when a paid plan is worth it."
+    },
+    {
      "pagina": "ideas.html",
      "es": "«Encontrar una idea propia» incluye un ejemplo en 3D: un prompt para crear figuras que se giran y los pasos para probarlas.",
      "ca": "«Trobar una idea pròpia» inclou un exemple en 3D: un prompt per crear figures que es giren i els passos per provar-les.",

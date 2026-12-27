@@ -29,3 +29,16 @@ In conversations in the Vibe Coding Educativo Telegram group between October 202
 - **Free limits change often.** The date of the last check appears above each table.
 - **Minimum age** refers to the people building the app with AI. Students who only use the app do not need an account if the app does not include AI.
 - **Being able to export the files** prevents losing work if a service changes or shuts down.
+
+::: plegado Which one to choose, especially before paying {#pagar}
+There is no need to pay to get started. To choose, a short test with a small app is enough:
+
+1. **Think of one that will be used in class** and [prepare the prompt](paso-1.html#preparar-el-prompt).
+2. **Send the same prompt to two or three chatbots** from [the table](#chatbots), using the free account.
+3. **Open and test each result**, as in [step 1](paso-1.html#probar-la-aplicacion): give right answers, get some wrong on purpose and narrow the window to see how it will look on a phone.
+4. **Ask all of them for the same change**, for example: “When an answer is wrong, give a hint and allow another try before showing the solution.” Test each app again: it should include that change and keep everything else.
+
+The last point matters most, because most of the work is [talking with the AI](buenas-practicas.html#conversar).
+
+**Paying is worth it** when the AI is used often and [the usage limit](si-algo-falla.html#se-ha-agotado-el-limite-de-uso) interrupts the work. Before paying, it is a good idea to check when the plan renews and how to cancel it. It is better to start with a single month than a full year, because the tools change quickly. A paid plan may include more capable AI models than the free one: the test is a guide, but it does not guarantee the same result.
+:::
