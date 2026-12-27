@@ -75,6 +75,26 @@ A screenshot from the phone can show what is cut off or too small. It helps to m
 Many apps do not save progress, and some platforms, such as Google Sites, may block storage. To keep results without collecting data, the AI can be asked for a button to download progress as a file and another to load it again. If it is for the teacher to see, [handing in a summary](publicar.html#recoger) is enough.
 :::
 
+::: plegado The voice has the wrong accent or mispronounces words {#voz}
+Each device and each browser has its own voices. That is why an app can sound right on a computer and have a different accent on a tablet.
+
+1. **Tell the AI which variety is wanted**, in the conversation where the app was created. For example: “The voice reads with an American accent and in class we practise British English. Ask for a British English voice (en-GB), let users choose among those the device has and, if there is none, show a notice instead of using another one.”
+2. **Test the new version on the classroom devices**: press the listen buttons and hear every sentence through to the end. They should sound in the requested variety or, if the device does not have it, the notice should appear.
+3. **If one word goes wrong**, ask for a change only in what the voice reads. For example: “The voice mispronounces this name. Spell it differently for the voice only, without changing what appears on screen.”
+4. **If it still does not sound right, use recorded audio**, which sounds the same on every device, as explained below.
+
+**Record the audio.** A voice identifies the speaker: it is best recorded by an adult who speaks that variety and knows where it will be heard, not by students.
+
+1. Using the phone’s voice recorder, record one audio file per sentence.
+2. Move the files to the computer, into the app’s folder, naming each with its sentence number: 1, 2, 3…
+3. With a program that works in that folder, as in [step 3](paso-3.html), say: “Use these recordings instead of the browser voice. The number of each file is that of its sentence.”
+4. Test it: pressing to listen should play the recorded voice. If a sentence is wrong later, just record that file again with the same name.
+
+**When publishing it**, the audio files must go too: upload the whole folder or, if it has to be a single file, ask the AI to embed them in the HTML.
+
+**For Catalan**, the audio can be created without recording anything, with the [Matxa demo](https://huggingface.co/spaces/projecte-aina/matxa-alvocat-tts-ca), from Projecte Aina. It is free, for non-commercial use only, and has Central, Valencian, Balearic and North-Western voices. The text is sent to that website, so it must not include student data. The page is in English: choose the variety under “Accent”, type the text (up to 500 characters) in “Input text” and press “Submit”. Listen to the audio and, if the player allows downloading it, use it like the recordings.
+:::
+
 ## When publishing it
 
 ::: plegado It worked in Google AI Studio but not on GitHub {#estatica}

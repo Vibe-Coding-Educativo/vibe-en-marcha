@@ -75,6 +75,26 @@ S'envia una captura del mòbil i es diu què queda tallat o massa petit. Convé 
 Moltes aplicacions no guarden res, i algunes webs, com Google Sites, ho poden impedir. Per conservar el resultat sense recollir dades, es pot demanar un botó que el descarregui en un fitxer i un altre que el recuperi. Si és perquè el vegi el docent, n'hi ha prou de [lliurar un resum](publicar.html#recoger).
 :::
 
+::: plegado La veu llegeix amb un altre accent o pronuncia malament {#voz}
+Cada aparell i cada navegador tenen les seves veus. Per això una aplicació pot sonar bé en un ordinador i amb un altre accent en una tauleta.
+
+1. **Dir a la IA quina variant es vol**, a la conversa on es va crear l'aplicació. Per exemple: «La veu llegeix amb accent estatunidenc i a classe practiquem el britànic. Demana la veu en anglès britànic (en-GB), deixa triar entre les que tingui l'aparell i, si no n'hi ha cap, avisa en lloc de fer-ne servir una altra».
+2. **Provar la versió nova als aparells de l'aula**: prémer els botons d'escoltar i sentir totes les frases senceres. Han de sonar amb la variant demanada o, si l'aparell no la té, ha de sortir l'avís.
+3. **Si falla una paraula**, demanar que canviï només el que llegeix la veu. Per exemple: «La veu pronuncia malament aquest nom. Escriu-lo d'una altra manera només per a la veu, sense canviar el que es veu a la pantalla».
+4. **Si continua sense sonar bé, fer servir àudios gravats**, que sonen igual a tots els aparells, com s'explica a sota.
+
+**Gravar els àudios.** La veu identifica qui parla: convé que gravi una persona adulta que parli aquesta variant i que sàpiga on se sentirà, no l'alumnat.
+
+1. Amb la gravadora del mòbil, es grava un àudio per frase.
+2. Es passen a l'ordinador, a la carpeta de l'aplicació, amb el número de cada frase com a nom: 1, 2, 3…
+3. Amb un programa que treballi en aquesta carpeta, com al [pas 3](paso-3.html), se li diu: «Fes servir aquestes gravacions en lloc de la veu del navegador. El número de cada fitxer és el de la seva frase».
+4. Es prova: en prémer per escoltar, ha de sonar la veu gravada. Si després falla una frase, n'hi ha prou de repetir aquell àudio amb el mateix nom.
+
+**En publicar-la**, hi han d'anar també els àudios: es puja la carpeta sencera o, si ha de ser un sol fitxer, es demana a la IA que els posi dins de l'HTML.
+
+**Per al català**, els àudios es poden crear sense gravar res amb la [demostració de Matxa](https://huggingface.co/spaces/projecte-aina/matxa-alvocat-tts-ca), del Projecte Aina. És gratuïta, només per a usos no comercials, i té veus central, valenciana, balear i nord-occidental. El text s'envia a aquella web: no ha de portar dades de l'alumnat. La pàgina és en anglès: es tria la variant a «Accent», s'escriu el text (fins a 500 caràcters) a «Input text» i es prem «Submit», el botó d'enviar. S'escolta l'àudio i, si el reproductor permet descarregar-lo, serveix com les gravacions.
+:::
+
 ## En publicar-la
 
 ::: plegado Funcionava a Google AI Studio i a GitHub no {#estatica}

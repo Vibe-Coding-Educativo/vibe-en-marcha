@@ -75,6 +75,26 @@ Se envía una captura del móvil y se dice qué queda cortado o demasiado peque�
 Muchas aplicaciones no guardan nada, y algunas webs, como Google Sites, pueden impedirlo. Para conservar el resultado sin recoger datos, se puede pedir un botón que lo descargue en un archivo y otro que lo recupere. Si es para que lo vea el docente, basta con [entregar un resumen](publicar.html#recoger).
 :::
 
+::: plegado La voz lee con otro acento o pronuncia mal {#voz}
+Cada aparato y cada navegador tienen sus propias voces. Por eso una aplicación puede sonar bien en un ordenador y con otro acento en una tableta.
+
+1. **Decir a la IA qué variante se quiere**, en la conversación en la que se creó la aplicación. Por ejemplo: «La voz lee con acento estadounidense y en clase practicamos el británico. Pide la voz en inglés británico (en-GB), deja elegir entre las que tenga el aparato y, si no hay ninguna, avisa en lugar de usar otra».
+2. **Probar la versión nueva en los aparatos del aula**: pulsar los botones de escuchar y oír todas las frases enteras. Tienen que sonar con la variante pedida o, si el aparato no la tiene, salir el aviso.
+3. **Si falla una palabra**, pedir que cambie solo lo que lee la voz. Por ejemplo: «La voz pronuncia mal este nombre. Escríbelo de otra forma solo para la voz, sin cambiar lo que se ve en pantalla».
+4. **Si sigue sin sonar bien, usar audios grabados**, que suenan igual en todos los aparatos, como se explica debajo.
+
+**Grabar los audios.** La voz identifica a quien habla: conviene que grabe una persona adulta que hable esa variante y sepa dónde se va a oír, no el alumnado.
+
+1. Con la grabadora del móvil, se graba un audio por frase.
+2. Se pasan al ordenador, a la carpeta de la aplicación, con el número de cada frase como nombre: 1, 2, 3…
+3. Con un programa que trabaje en esa carpeta, como en el [paso 3](paso-3.html), se le dice: «Usa estas grabaciones en lugar de la voz del navegador. El número de cada archivo es el de su frase».
+4. Se prueba: al pulsar para escuchar, tiene que sonar la voz grabada. Si después falla una frase, basta con repetir ese audio con el mismo nombre.
+
+**Al publicarla**, tienen que ir también los audios: se sube la carpeta entera o, si tiene que ser un solo archivo, se le pide a la IA que los meta dentro del HTML.
+
+**Para el catalán**, los audios se pueden crear sin grabar nada con la [demostración de Matxa](https://huggingface.co/spaces/projecte-aina/matxa-alvocat-tts-ca), del Projecte Aina. Es gratuita, solo para usos no comerciales, y tiene voces central, valenciana, balear y noroccidental. El texto se envía a esa web: no debe llevar datos del alumnado. La página está en inglés: se elige la variante en «Accent», se escribe el texto (hasta 500 caracteres) en «Input text» y se pulsa «Submit», el botón de enviar. Se escucha el audio y, si el reproductor permite descargarlo, sirve como las grabaciones.
+:::
+
 ## Al publicarla
 
 ::: plegado Funcionaba en Google AI Studio y en GitHub no {#estatica}

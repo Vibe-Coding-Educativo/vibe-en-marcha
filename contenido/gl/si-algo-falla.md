@@ -75,6 +75,26 @@ Envíase unha captura do móbil e dise qué queda cortado ou demasiado pequeno. 
 Moitas aplicacións non gardan nada, e algunhas webs, como Google Sites, poden impedilo. Para conservar o resultado sen recoller datos, pódese pedir un botón que o descargue nun ficheiro e outro que o recupere. Se é para que o vexa o docente, abonda con [entregar un resumo](publicar.html#recoger).
 :::
 
+::: plegado A voz le con outro acento ou pronuncia mal {#voz}
+Cada aparello e cada navegador teñen as súas propias voces. Por iso unha aplicación pode soar ben nun ordenador e con outro acento nunha tableta.
+
+1. **Dicirlle á IA que variante se quere**, na conversa na que se creou a aplicación. Por exemplo: «A voz le con acento estadounidense e na clase practicamos o británico. Pide a voz en inglés británico (en-GB), deixa elixir entre as que teña o aparello e, se non hai ningunha, avisa en lugar de usar outra».
+2. **Probar a versión nova nos aparellos da aula**: premer os botóns de escoitar e oír todas as frases enteiras. Teñen que soar coa variante pedida ou, se o aparello non a ten, ten que saír o aviso.
+3. **Se falla unha palabra**, pedir que cambie só o que le a voz. Por exemplo: «A voz pronuncia mal este nome. Escríbeo doutra forma só para a voz, sen cambiar o que se ve na pantalla».
+4. **Se segue sen soar ben, usar audios gravados**, que soan igual en todos os aparellos, como se explica debaixo.
+
+**Gravar os audios.** A voz identifica a quen fala: convén que grave unha persoa adulta que fale esa variante e saiba onde se vai oír, non o alumnado.
+
+1. Coa gravadora do móbil, grávase un audio por frase.
+2. Pásanse ao ordenador, ao cartafol da aplicación, co número de cada frase como nome: 1, 2, 3…
+3. Cun programa que traballe nese cartafol, como no [paso 3](paso-3.html), díselle: «Usa estas gravacións en lugar da voz do navegador. O número de cada ficheiro é o da súa frase».
+4. Próbase: ao premer para escoitar, ten que soar a voz gravada. Se despois falla unha frase, abonda con repetir ese audio co mesmo nome.
+
+**Ao publicala**, teñen que ir tamén os audios: súbese o cartafol enteiro ou, se ten que ser un só ficheiro, pídeselle á IA que os meta dentro do HTML.
+
+**Para o catalán**, os audios pódense crear sen gravar nada coa [demostración de Matxa](https://huggingface.co/spaces/projecte-aina/matxa-alvocat-tts-ca), do Projecte Aina. É gratuíta, só para usos non comerciais, e ten voces central, valenciana, balear e noroccidental. O texto envíase a esa web: non debe levar datos do alumnado. A páxina está en inglés: elíxese a variante en «Accent», escríbese o texto (ata 500 caracteres) en «Input text» e prémese «Submit», o botón de enviar. Escóitase o audio e, se o reprodutor permite descargalo, serve como as gravacións.
+:::
+
 ## Ao publicala
 
 ::: plegado Funcionaba en Google AI Studio e en GitHub non {#estatica}

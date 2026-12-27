@@ -75,6 +75,26 @@ Mugikorraren pantaila-argazki bat bidaltzen da eta zer geratzen den moztuta edo 
 Aplikazio askok ez dute ezer gordetzen, eta webgune batzuek, Google Sitesek adibidez, eragotzi egin dezakete. Datuak bildu gabe emaitza gordetzeko, emaitza fitxategi batean deskargatzeko botoi bat eta berreskuratzeko beste bat eska daitezke. Irakasleak ikusteko bada, nahikoa da [laburpen bat entregatzea](publicar.html#recoger).
 :::
 
+::: plegado Ahotsak beste azentu batekin irakurtzen du edo gaizki ahoskatzen du {#voz}
+Gailu eta nabigatzaile bakoitzak bere ahotsak ditu. Horregatik, aplikazio bat ondo entzun daiteke ordenagailu batean, eta beste azentu batekin tableta batean.
+
+1. **AAri zer aldaera nahi den esatea**, aplikazioa sortu zen elkarrizketan. Adibidez: «Ahotsak azentu estatubatuarrarekin irakurtzen du, eta eskolan britainiarra lantzen dugu. Eskatu ahotsa Britainia Handiko ingelesez (en-GB), utzi gailuak dituenen artean aukeratzen eta, bat ere ez badago, eman abisua beste bat erabili beharrean».
+2. **Bertsio berria ikasgelako gailuetan probatzea**: entzuteko botoiak sakatu eta esaldi guztiak osorik entzun. Eskatutako aldaeran entzun behar dira edo, gailuak aldaera hori ez badu, abisua agertu behar da.
+3. **Hitz batek huts egiten badu**, ahotsak irakurtzen duena bakarrik aldatzeko eskatzea. Adibidez: «Ahotsak gaizki ahoskatzen du izen hau. Idatzi beste modu batera ahotsarentzat bakarrik, pantailan ikusten dena aldatu gabe».
+4. **Oraindik ondo entzuten ez bada, grabatutako audioak erabiltzea**, gailu guztietan berdin entzuten baitira, behean azaltzen den bezala.
+
+**Audioak grabatzea.** Ahotsak hizlaria identifikatzen du: komeni da aldaera hori hitz egiten duen eta non entzungo den dakien heldu batek grabatzea, ez ikasleek.
+
+1. Mugikorraren grabagailuarekin, audio bat grabatzen da esaldi bakoitzeko.
+2. Ordenagailura pasatzen dira, aplikazioaren karpetara, eta izen gisa bakoitzari bere esaldiaren zenbakia jartzen zaio: 1, 2, 3…
+3. Karpeta horretan lan egiten duen programa bati, [3. urratsean](paso-3.html) bezala, hau esaten zaio: «Erabili grabazio hauek nabigatzailearen ahotsaren ordez. Fitxategi bakoitzaren zenbakia bere esaldiarena da».
+4. Probatu egiten da: entzuteko sakatzean, grabatutako ahotsa entzun behar da. Gero esaldi batek huts egiten badu, nahikoa da audio hori izen berarekin errepikatzea.
+
+**Argitaratzean**, audioak ere joan behar dira: karpeta osoa igotzen da edo, aplikazioak fitxategi bakarra izan behar badu, AAri audioak HTMLaren barruan sartzeko eskatzen zaio.
+
+**Katalanerako**, ezer grabatu gabe sor daitezke audioak, Projecte Aina proiektuaren [Matxa demoarekin](https://huggingface.co/spaces/projecte-aina/matxa-alvocat-tts-ca). Doakoa da, erabilera ez-komertzialetarako bakarrik, eta erdialdeko, Valentziako, Balearretako eta ipar-mendebaldeko ahotsak ditu. Testua webgune horretara bidaltzen da: ez da ikasleen daturik jarri behar. Orria ingelesez dago: «Accent» atalean aldaera aukeratzen da, «Input text» atalean testua idazten da (500 karaktere gehienez) eta «Submit» botoia sakatzen da, bidaltzekoa. Audioa entzuten da eta, erreproduzitzaileak deskargatzen uzten badu, grabazioek bezala balio du.
+:::
+
 ## Argitaratzean
 
 ::: plegado Google AI Studion bazebilen eta GitHuben ez {#estatica}

@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.5",
+   "fecha": "2026-12-27",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "si-algo-falla.html",
+     "es": "«Si algo falla» explica qué hacer cuando la voz de una aplicación lee con otro acento o pronuncia mal.",
+     "ca": "«Si alguna cosa falla» explica què cal fer quan la veu d'una aplicació llegeix amb un altre accent o pronuncia malament.",
+     "gl": "«Se algo falla» explica que facer cando a voz dunha aplicación le con outro acento ou pronuncia mal.",
+     "eu": "«Zerbait gaizki badoa» orriak azaltzen du zer egin aplikazio baten ahotsak beste azentu batekin irakurtzen duenean edo gaizki ahoskatzen duenean.",
+     "en": "“If something goes wrong” explains what to do when an app’s voice has the wrong accent or mispronounces words."
+    }
+   ]
+  },
+  {
    "version": "1.4",
    "fecha": "2026-12-27",
    "cambios": [
