@@ -41,7 +41,9 @@ The app takes a few minutes to appear. It should be tested just as students woul
 Once the app has been tested, the options are to [share or publish it](publicar.html), [save a copy](#guardar) or, if it grows large, [see other options](#siguiente).
 
 ::: plegado Save a copy {#guardar}
-The app stays in the platform account. Google AI Studio lets users download the code as a ZIP file or export it to [GitHub](ayuda:github). It is worth doing this when finished, so the work does not depend on the website staying the same. The ZIP contains the project, which will not run with a double click. To use it elsewhere, it is necessary to [prepare it first](si-algo-falla.html#estatica).
+The app stays in the platform account. Google AI Studio lets users download the code as a ZIP file or export it to [GitHub](ayuda:github): “Code”, the button with the < > signs, has an “Export” menu. It is worth doing this when finished, so the work does not depend on the website staying the same. The ZIP contains the project, which will not run with a double click. To use it elsewhere, it is necessary to [prepare it first](si-algo-falla.html#estatica).
+
+{{captura:web-exportar.webp|Google AI Studio “Exportar” (Export) menu with the “Download as .zip file” option highlighted|Google AI Studio: the “Export” (“Exportar”) menu appears after opening “Code”.}}
 :::
 
 ::: plegado What data not to enter

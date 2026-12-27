@@ -26,6 +26,10 @@ There are other programs of this kind; these are three of the most widely used.
 ### Open the folder
 
 {{abrir-carpeta}}
+
+{{captura:escritorio-proyecto.webp|Antigravity’s “No Project” menu with the “New Project” option highlighted|In Antigravity, “New Project” is in the “No Project” menu, above the text box.}}
+
+{{captura:escritorio-carpeta.webp|Antigravity’s “Create Project” window with the “Add Folder” button highlighted|Next, “Add Folder” is used to choose the folder.}}
 :::
 
 ::: paso

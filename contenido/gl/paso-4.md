@@ -26,6 +26,8 @@ A [terminal](ayuda:terminal) é unha xanela na que se escriben ordes. Aquí só 
 Pégase esta orde e prémese Intro.
 
 {{instalar}}
+
+{{captura:consola-instalar.webp|Terminal coa orde de instalación de Antigravity xa pegada|A orde de Antigravity pegada na terminal de Linux, antes de premer Intro. Cada consola e cada sistema teñen a súa.}}
 :::
 
 ::: paso

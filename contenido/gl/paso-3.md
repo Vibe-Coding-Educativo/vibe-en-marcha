@@ -26,6 +26,10 @@ Hai máis programas deste tipo; estes son tres dos máis utilizados.
 ### Abrir o cartafol
 
 {{abrir-carpeta}}
+
+{{captura:escritorio-proyecto.webp|Menú «No Project» de Antigravity coa opción «New Project» sinalada|En Antigravity, «New Project» está no menú «No Project», enriba do cadro de texto.}}
+
+{{captura:escritorio-carpeta.webp|Xanela «Create Project» de Antigravity co botón «Add Folder» sinalado|Despois, «Add Folder» permite elixir o cartafol.}}
 :::
 
 ::: paso

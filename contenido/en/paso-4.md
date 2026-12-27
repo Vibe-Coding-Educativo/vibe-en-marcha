@@ -26,6 +26,8 @@ The [terminal](ayuda:terminal) is a window where commands are typed. Only two ne
 The command is pasted into the terminal and run by pressing Enter.
 
 {{instalar}}
+
+{{captura:consola-instalar.webp|Terminal with the Antigravity installation command already pasted|The Antigravity command pasted into the Linux terminal, before pressing Enter. Each console and each system has its own.}}
 :::
 
 ::: paso

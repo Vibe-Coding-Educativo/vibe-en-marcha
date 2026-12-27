@@ -26,6 +26,8 @@ Bien arteko funtsezko aldea autonomia da. Mahaigaineko aplikazio bat ireki egin 
 Agindu hau itsasten da eta Sartu sakatzen da.
 
 {{instalar}}
+
+{{captura:consola-instalar.webp|Terminala, Antigravity instalatzeko agindua itsatsita duela|Antigravityren agindua Linuxeko terminalean itsatsita, Sartu tekla sakatu aurretik. Kontsola eta sistema bakoitzak berea du.}}
 :::
 
 ::: paso

@@ -26,7 +26,7 @@ The link should be opened in a private browser window and on a mobile phone. The
 | **A trial with a group today** | The share link from the chatbot or app-building website | Instant | Depends on that platform, which may not offer a link or may require an account to open it |
 | **Access for students at the school** | The virtual classroom, such as Moodle or Classroom | Stays alongside the rest of the course | Visible only to people with access to the course |
 | **A lasting public website** | [GitHub Pages](github.html) | Free, and keeps every version | On a free account, the files are public |
-| **A public website without GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Dropping the folder generates a link | An account is needed: without one, the page asks for a temporary password |
+| **A public website without GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Dropping the folder generates a link | An account is needed: without one, the page asks for a password and lasts an hour |
 | **Sharing a ZIP or eXeLearning file** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Opens via a link, without needing a website | The file must be hosted somewhere public, such as cloud storage |
 
 There are many others, such as [Codeberg Pages](https://codeberg.page), run by a non-profit association, or [Cloudflare Pages](https://pages.cloudflare.com). When in doubt, **for something intended to last for years, GitHub Pages is a solid choice**: more than half of the apps in the [Vibe Coding Educativo resource repository](https://vibe-coding-educativo.github.io/app_edu/) are published there.
@@ -42,6 +42,10 @@ There are many others, such as [Codeberg Pages](https://codeberg.page), run by a
 4. In the appearance options, “Open” makes it fill the whole window.
 5. The resource is saved and tested with the student role.
 
+{{captura:moodle-recurso.webp|Moodle window for adding an activity or resource, with “Archivo” (File) highlighted|Moodle: with edit mode on, the “+” button in the section opens this window. “File” (“Archivo” in the image) is chosen.}}
+
+{{captura:moodle-apariencia.webp|Resource settings in Moodle: the uploaded file and, under Appearance, the “Abrir” (Open) option highlighted|Moodle: the file is already in the box and, under “Appearance”, “Open” (“Abrir” in the image) has been chosen.}}
+
 If the app has several files, the ZIP is uploaded, unzipped there, and “index.html” is set as the main file.
 :::
 
@@ -49,6 +53,8 @@ If the app has several files, the ZIP is uploaded, unzipped there, and “index.
 1. An assignment or material is created and, under “Attach”, “Upload” is chosen.
 2. The [HTML file](ayuda:html) is added and left on “Students can view file”.
 3. It is posted, opened and checked to make sure the activity appears.
+
+{{captura:classroom-adjuntar.webp|A Classroom material with the HTML file attached and the “Subir” (Upload) and “Publicar” (Post) buttons highlighted|Classroom: “Upload” (“Subir”) attaches the file, which appears below the description. Then “Post” (“Publicar”) is clicked.}}
 
 Since December 2026, [Drive shows the app running](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html) instead of its code. Everything has to be in a single file, which the AI can be asked for. Google announced this for the web browser, so it needs testing on a phone first. If it does not display properly, a link can be attached instead, such as the one from [Google Sites](#sites).
 :::
@@ -61,25 +67,35 @@ Since December 2026, [Drive shows the app running](https://workspaceupdates.goog
 
 {{captura:drive-sites.webp|An app open in Google Drive, with the “Abrir con” (Open with) menu expanded and “Google Sites” highlighted|Google Drive: the app already works when the file is opened, and “Open with” takes it to Google Sites.}}
 
+{{captura:sites-publicar.webp|Google Sites publishing window, with who can view the site and “Publicar” (Publish) highlighted|Google Sites: the end of the address is typed at the top. “Manage” (“Gestionar”) sets who can view the site.}}
+
 If the site already exists, [the app is embedded in one of its pages](https://support.google.com/sites/answer/90569?hl=en): “Insert”, then “Embed”, then “Embed code”, where the full code is pasted.
 
 When it is opened again, the app may have forgotten what it saved. If that needs to be kept, the AI can be asked for a download button.
 :::
 
 ::: plegado Publishing it with Netlify Drop {#netlify}
-1. [Netlify Drop](https://app.netlify.com/drop) is opened with an account. Without one, the page is protected by a temporary password.
+1. [Netlify Drop](https://app.netlify.com/drop) is opened with an account. Without one, the page asks for a password and is deleted after an hour.
 2. The app folder is dragged into the frame. The main file must be called “index.html”.
 3. The link is copied and opened in a private window. If the page does not appear, the project is private and has to be made public in Netlify.
 
 {{captura:netlify-drop.webp|Netlify Drop page with a frame for dragging the project|Netlify Drop: the folder, ZIP or HTML file is dragged into the frame.}}
+
+{{captura:netlify-enlace.webp|Netlify shows the address of the published page, with buttons to copy and open it|Netlify without an account: the link is on the right; the password and the time left are on the left. “Claim this site” saves it to an account.}}
 :::
 
 ::: plegado Publishing it from Google AI Studio {#ai-studio}
 It is free and does not ask for a card, with a maximum of 10 published apps. A personal Google account is needed: school or work accounts (Google Workspace) cannot publish for free, and [neither can some personal ones](https://aistudio.google.com/docs/aistudio-deploying).
 
-1. With the app open, “Publish” is clicked at the top right.
+1. With the app open, “Publish” is clicked at the top right (it may appear in another language, such as “Publicar”).
 2. If “Get started” appears, it is clicked and confirmed with “Continue”. If “Continue with free URL” appears, that option is chosen.
 3. “Publish your app” is clicked, and the link appears when publishing finishes. Anyone with the link can open the app.
+
+{{captura:web-publicar.webp|Google AI Studio top bar with the “Publicar” (Publish) button highlighted|Google AI Studio: the button is at the top right.}}
+
+{{captura:web-publicar-empezar.webp|Google AI Studio panel with the “Get started” button highlighted|The first step in publishing. The conversation and the code stay private.}}
+
+{{captura:web-publicar-sin-plan.webp|“You are not eligible for the Starter Tier” notice and a menu for choosing a Google Cloud project|If “You are not eligible for the Starter Tier” appears, that account cannot publish for free: to continue, Google asks for a paid project.}}
 
 If the account does not allow it, the app can be [prepared for another platform](si-algo-falla.html#estatica).
 

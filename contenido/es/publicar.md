@@ -26,7 +26,7 @@ Se abre en una ventana privada del navegador y en un móvil. Tiene que aparecer 
 | **Probarla hoy con un grupo** | El enlace para compartir del chatbot o de la web donde se ha creado | Es inmediato | Depende de esa plataforma: puede no ofrecerlo o pedir una cuenta para abrirla |
 | **Que la use el alumnado del centro** | El aula virtual, como Moodle o Classroom | Queda junto al resto de la asignatura | Solo la ven las personas con acceso al aula |
 | **Una web pública y duradera** | [GitHub Pages](github.html) | Es gratis, y guarda todas las versiones | Con la cuenta gratuita, los archivos son públicos |
-| **Una web pública sin utilizar GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Se arrastra la carpeta y se obtiene un enlace | Hay que entrar con una cuenta: sin ella, la página pide una contraseña temporal |
+| **Una web pública sin utilizar GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Se arrastra la carpeta y se obtiene un enlace | Hay que entrar con una cuenta: sin ella, la página pide una contraseña y dura una hora |
 | **Compartir un archivo ZIP o de eXeLearning** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Se abre con un enlace, sin tener una web | El archivo debe estar en un sitio público, como una nube |
 
 Hay muchos más, como [Codeberg Pages](https://codeberg.page), de una asociación sin ánimo de lucro, o [Cloudflare Pages](https://pages.cloudflare.com). Ante la duda, **para algo que se va a utilizar durante años conviene GitHub Pages**: es donde están publicadas más de la mitad de las aplicaciones del [repositorio de recursos de Vibe Coding Educativo](https://vibe-coding-educativo.github.io/app_edu/).
@@ -42,6 +42,10 @@ Hay muchos más, como [Codeberg Pages](https://codeberg.page), de una asociació
 4. En las opciones de apariencia, se elige «Abrir» para que ocupe toda la ventana.
 5. Se guarda y se prueba con el rol de estudiante.
 
+{{captura:moodle-recurso.webp|Ventana de Moodle para añadir una actividad o un recurso, con «Archivo» señalado|Moodle: con el modo de edición activado, el botón «+» del tema abre esta ventana. Se elige «Archivo».}}
+
+{{captura:moodle-apariencia.webp|Ajustes del recurso en Moodle: el archivo ya subido y, en Apariencia, la opción «Abrir» señalada|Moodle: el archivo ya está en el recuadro y, en «Apariencia», se ha elegido «Abrir».}}
+
 Si la aplicación tiene varios archivos, se sube el ZIP, se descomprime allí mismo y se marca «index.html» como archivo principal.
 :::
 
@@ -49,6 +53,8 @@ Si la aplicación tiene varios archivos, se sube el ZIP, se descomprime allí mi
 1. Se crea una tarea o un material y, en «Adjuntar», se elige «Subir».
 2. Se añade el [archivo HTML](ayuda:html) y se deja en «Los alumnos pueden ver el archivo».
 3. Se publica, se abre y se comprueba que aparece la actividad.
+
+{{captura:classroom-adjuntar.webp|Un material de Classroom con el archivo HTML adjunto y los botones «Subir» y «Publicar» señalados|Classroom: con «Subir» se adjunta el archivo, que queda debajo de la descripción. Después se pulsa «Publicar».}}
 
 Desde diciembre de 2026, [Drive muestra la aplicación en marcha](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), en vez de su código. Todo tiene que estar en un solo archivo, que se le puede pedir a la IA. Google lo anuncia para el navegador, así que en el móvil hay que probarlo antes. Si no se ve bien, se adjunta un enlace, por ejemplo el de [Google Sites](#sites).
 :::
@@ -61,25 +67,35 @@ Desde diciembre de 2026, [Drive muestra la aplicación en marcha](https://worksp
 
 {{captura:drive-sites.webp|Una aplicación abierta en Google Drive, con el menú «Abrir con» desplegado y «Google Sites» señalado|Google Drive: la aplicación ya funciona al abrir el archivo, y desde «Abrir con» pasa a Google Sites.}}
 
+{{captura:sites-publicar.webp|Ventana «Publicar en la Web» de Google Sites, con «Quién puede ver mi sitio web» y «Publicar» señalados|Google Sites: arriba se escribe el final de la dirección. En «Gestionar» se decide quién puede ver el sitio.}}
+
 Si el sitio ya existe, [se inserta en una de sus páginas](https://support.google.com/sites/answer/90569?hl=es): «Insertar», otra vez «Insertar», «Insertar código», y se pega el código completo.
 
 Al volver a entrar, la aplicación puede haber olvidado lo que guardó. Si hace falta conservarlo, se pide a la IA un botón para descargarlo.
 :::
 
 ::: plegado Publicarla con Netlify Drop {#netlify}
-1. Se entra en [Netlify Drop](https://app.netlify.com/drop) con una cuenta. Sin ella, la página queda protegida con una contraseña temporal.
+1. Se entra en [Netlify Drop](https://app.netlify.com/drop) con una cuenta. Sin ella, la página pide una contraseña y se borra al cabo de una hora.
 2. Se arrastra la carpeta de la aplicación. El archivo principal debe llamarse «index.html».
 3. Se copia el enlace y se abre en una ventana privada. Si no se ve, el proyecto está como privado y hay que hacerlo público en Netlify.
 
 {{captura:netlify-drop.webp|Página de Netlify Drop con un recuadro para arrastrar el proyecto|Netlify Drop: la carpeta, el ZIP o el archivo HTML se arrastra al recuadro.}}
+
+{{captura:netlify-enlace.webp|Netlify muestra la dirección de la página publicada, con los botones para copiarla y abrirla|Netlify, sin cuenta: a la derecha está el enlace, y a la izquierda, la contraseña y el tiempo que queda. Con «Claim this site» se guarda en una cuenta.}}
 :::
 
 ::: plegado Publicarla desde Google AI Studio {#ai-studio}
 Es gratis y no pide tarjeta, con un máximo de 10 aplicaciones publicadas. Hace falta una cuenta personal de Google: con las de centro o de trabajo (Google Workspace) no se puede publicar gratis, y [tampoco con todas las personales](https://aistudio.google.com/docs/aistudio-deploying).
 
-1. Con la aplicación abierta, se pulsa «Publish», arriba a la derecha.
+1. Con la aplicación abierta, se pulsa «Publish» o «Publicar», arriba a la derecha.
 2. Si aparece «Get started», se pulsa y se confirma con «Continue». Si aparece «Continue with free URL», se elige.
 3. Se pulsa «Publish your app» y se espera a que salga el enlace. Cualquiera que lo tenga puede abrir la aplicación.
+
+{{captura:web-publicar.webp|Barra superior de Google AI Studio con el botón «Publicar» señalado|Google AI Studio: el botón está arriba a la derecha.}}
+
+{{captura:web-publicar-empezar.webp|Panel de Google AI Studio con el botón «Get started» señalado|El primer paso para publicar. La conversación y el código siguen siendo privados.}}
+
+{{captura:web-publicar-sin-plan.webp|Aviso «You are not eligible for the Starter Tier» y un menú para elegir un proyecto de Google Cloud|Si aparece «You are not eligible for the Starter Tier», esa cuenta no puede publicar gratis: para seguir, Google pide un proyecto de pago.}}
 
 Si la cuenta no lo permite, se puede [preparar la aplicación para otro sitio](si-algo-falla.html#estatica).
 

@@ -26,6 +26,10 @@ Hi ha més programes d'aquest tipus; aquests són tres dels més utilitzats.
 ### Obrir la carpeta
 
 {{abrir-carpeta}}
+
+{{captura:escritorio-proyecto.webp|Menú «No Project» d'Antigravity amb l'opció «New Project» assenyalada|A Antigravity, «New Project» és al menú «No Project», a sobre del quadre de text.}}
+
+{{captura:escritorio-carpeta.webp|Finestra «Create Project» d'Antigravity amb el botó «Add Folder» assenyalat|Després, «Add Folder» permet triar la carpeta.}}
 :::
 
 ::: paso

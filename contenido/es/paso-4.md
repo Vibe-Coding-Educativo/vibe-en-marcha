@@ -26,6 +26,8 @@ La [terminal](ayuda:terminal) es una ventana en la que se escriben órdenes. Aqu
 Se pega esta orden y se pulsa Intro.
 
 {{instalar}}
+
+{{captura:consola-instalar.webp|Terminal con la orden de instalación de Antigravity ya pegada|La orden de Antigravity pegada en la terminal de Linux, antes de pulsar Intro. Cada consola y cada sistema tienen la suya.}}
 :::
 
 ::: paso

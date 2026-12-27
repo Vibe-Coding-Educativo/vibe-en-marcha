@@ -41,7 +41,9 @@ Aplikazioak minutu batzuk behar ditu agertzeko. Osoa probatu behar da, ikasleek 
 Aplikazioa probatu ondoren, [partekatu edo argitara daiteke](publicar.html), [kopia bat gorde](#guardar) edo, asko hazten bada, [beste aukera batzuk ikusi](#siguiente).
 
 ::: plegado Kopia bat gordetzea {#guardar}
-Aplikazioa plataformako kontuan geratzen da. Google AI Studiok kodea ZIP fitxategi batean deskargatzeko edo [GitHubera](ayuda:github) eramateko aukera ematen du. Komeni da amaitzean egitea, webguneak berdin funtzionatzeari uzten badio ere aplikazioa erabili ahal izateko. ZIPak proiektua dauka barruan, eta ez da klik bikoitza eginez irekitzen: plataformatik kanpo erabiltzeko, [aurretik prestatu behar da](si-algo-falla.html#estatica).
+Aplikazioa plataformako kontuan geratzen da. Google AI Studiok kodea ZIP fitxategi batean deskargatzeko edo [GitHubera](ayuda:github) eramateko aukera ematen du: «Code» atalean sartu (< > ikurrak dituen botoia) eta «Exportar» menua zabaltzen da. Komeni da amaitzean egitea, webguneak berdin funtzionatzeari uzten badio ere aplikazioa erabili ahal izateko. ZIPak proiektua dauka barruan, eta ez da klik bikoitza eginez irekitzen: plataformatik kanpo erabiltzeko, [aurretik prestatu behar da](si-algo-falla.html#estatica).
+
+{{captura:web-exportar.webp|Google AI Studioren «Exportar» menua, «Download as .zip file» aukera nabarmenduta|Google AI Studio: «Exportar» menua «Code» atalean sartzean agertzen da.}}
 :::
 
 ::: plegado Zer datu ez diren idatzi behar

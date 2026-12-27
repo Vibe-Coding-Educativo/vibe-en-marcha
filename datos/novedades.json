@@ -3,6 +3,28 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.6",
+   "fecha": "2026-12-27",
+   "cambios": [
+    {
+     "pagina": "publicar.html",
+     "es": "«Dónde publicar» tiene capturas de cada sitio: Moodle, Classroom, Google Sites, Netlify y Google AI Studio, también de lo que aparece si la cuenta no puede publicar gratis.",
+     "ca": "«On publicar» té captures de cada lloc: Moodle, Classroom, Google Sites, Netlify i Google AI Studio, també del que apareix si el compte no pot publicar gratis.",
+     "gl": "«Onde publicar» ten capturas de cada sitio: Moodle, Classroom, Google Sites, Netlify e Google AI Studio, tamén do que aparece se a conta non pode publicar gratis.",
+     "eu": "«Non argitaratu» orriak toki bakoitzaren irudiak ditu: Moodle, Classroom, Google Sites, Netlify eta Google AI Studio, baita kontuak doan argitaratu ezin duenean agertzen dena ere.",
+     "en": "“Where to publish” has screenshots for each place: Moodle, Classroom, Google Sites, Netlify and Google AI Studio, including what appears if the account cannot publish for free."
+    },
+    {
+     "pagina": "paso-2.html",
+     "es": "Nuevas capturas para descargar la aplicación de Google AI Studio, abrir la carpeta en el programa de escritorio e instalar la consola.",
+     "ca": "Noves captures per descarregar l'aplicació de Google AI Studio, obrir la carpeta al programa d'escriptori i instal·lar la consola.",
+     "gl": "Novas capturas para descargar a aplicación de Google AI Studio, abrir o cartafol no programa de escritorio e instalar a consola.",
+     "eu": "Irudi berriak: aplikazioa Google AI Studiotik deskargatzea, karpeta mahaigaineko programan irekitzea eta kontsola instalatzea.",
+     "en": "New screenshots for downloading the app from Google AI Studio, opening the folder in the desktop program and installing the console."
+    }
+   ]
+  },
+  {
    "version": "1.5",
    "fecha": "2026-12-27",
    "ia": true,

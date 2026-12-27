@@ -26,7 +26,7 @@ Nabigatzailearen leiho pribatu batean eta mugikor batean irekitzen da. Jarduerak
 | **Gaur talde batekin probatzea** | Aplikazioa sortzeko erabili den txatbotak edo webguneak emandako esteka | Berehalakoa da | Plataforma horren mende dago: baliteke estekarik ez eskaintzea edo irekitzeko kontu bat eskatzea |
 | **Ikastetxeko ikasleek erabiltzea** | Ikasgela birtuala, Moodle edo Classroom adibidez | Ikasgaiko gainerako materialarekin batera geratzen da | Ikasgelarako sarbidea duten pertsonek bakarrik ikusten dute |
 | **Webgune publiko eta iraunkor bat** | [GitHub Pages](github.html) | Doakoa da, eta bertsio guztiak gordetzen ditu | Doako kontuarekin, fitxategiak publikoak dira |
-| **Webgune publiko bat GitHub erabili gabe** | [Netlify Drop](https://app.netlify.com/drop) | Karpeta arrastatzen da eta esteka bat lortzen da | Kontu batekin sartu behar da: konturik gabe, orriak aldi baterako pasahitza eskatzen du |
+| **Webgune publiko bat GitHub erabili gabe** | [Netlify Drop](https://app.netlify.com/drop) | Karpeta arrastatzen da eta esteka bat lortzen da | Kontu batekin sartu behar da: konturik gabe, orriak pasahitza eskatzen du eta ordubete irauten du |
 | **ZIP edo eXeLearning fitxategi bat partekatzea** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Esteka batekin irekitzen da, webgunerik eduki gabe | Fitxategiak toki publiko batean egon behar du, hodei batean adibidez |
 
 Beste asko daude, hala nola [Codeberg Pages](https://codeberg.page), irabazi-asmorik gabeko elkarte batena, edo [Cloudflare Pages](https://pages.cloudflare.com). Zalantzarik izanez gero, **urteetan erabiliko den zerbaitetarako, GitHub Pages komeni da**: bertan daude argitaratuta [Vibe Coding Educativoren baliabideen biltegiko](https://vibe-coding-educativo.github.io/app_edu/) aplikazioen erdia baino gehiago.
@@ -42,6 +42,10 @@ Beste asko daude, hala nola [Codeberg Pages](https://codeberg.page), irabazi-asm
 4. Itxuraren aukeretan, «Ireki» hautatzen da, leiho osoa bete dezan.
 5. Gorde eta ikasle-rolarekin probatzen da.
 
+{{captura:moodle-recurso.webp|Moodleren leihoa, jarduera edo baliabide bat gehitzeko, «Archivo» nabarmenduta|Moodle: edizio modua aktibatuta, gaiaren «+» botoiak leiho hau irekitzen du. «Fitxategia» hautatzen da (irudian, «Archivo»).}}
+
+{{captura:moodle-apariencia.webp|Baliabidearen ezarpenak Moodlen: fitxategia igota eta, itxuran, «Abrir» aukera nabarmenduta|Moodle: fitxategia laukian dago eta, itxuraren atalean, «Ireki» hautatu da (irudian, «Abrir»).}}
+
 Aplikazioak hainbat fitxategi baditu, ZIPa igotzen da, bertan deskonprimitzen da eta «index.html» fitxategi nagusi gisa markatzen da.
 :::
 
@@ -49,6 +53,8 @@ Aplikazioak hainbat fitxategi baditu, ZIPa igotzen da, bertan deskonprimitzen da
 1. Zeregin edo material bat sortzen da, eta eranskinen atalean fitxategia igotzeko aukera hautatzen da.
 2. [HTML fitxategia](ayuda:html) gehitzen da, eta ikasleek ikusi bakarrik egin dezaketela uzten da.
 3. Argitaratu, ireki eta jarduera agertzen dela egiaztatzen da.
+
+{{captura:classroom-adjuntar.webp|Classroomeko material bat, HTML fitxategia erantsita eta «Subir» eta «Publicar» botoiak nabarmenduta|Classroom: igotzeko botoiarekin («Subir») fitxategia eransten da, eta deskribapenaren azpian geratzen da. Gero, argitaratzeko botoia («Publicar») sakatzen da.}}
 
 2026ko abendutik, [Drivek aplikazioa martxan erakusten du](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), kodea erakutsi beharrean. Dena fitxategi bakar batean egon behar da, eta hori AAri eska dakioke. Googlek nabigatzailerako iragarri du; beraz, mugikorrean aurrez probatu behar da. Ondo ikusten ez bada, esteka bat eransten da, adibidez [Google Sitesekoa](#sites).
 :::
@@ -61,25 +67,35 @@ Aplikazioak hainbat fitxategi baditu, ZIPa igotzen da, bertan deskonprimitzen da
 
 {{captura:drive-sites.webp|Aplikazio bat Google Driven irekita, «Abrir con» menua zabalik eta «Google Sites» nabarmenduta|Google Drive: aplikazioa badabil fitxategia irekitzean, eta «Ireki honekin» menutik Google Sitesera pasatzen da.}}
 
+{{captura:sites-publicar.webp|Google Sitesen argitaratzeko leihoa, gunea nork ikus dezakeen eta «Publicar» nabarmenduta|Google Sites: goian helbidearen amaiera idazten da. «Gestionar» aukeran, gunea nork ikus dezakeen erabakitzen da.}}
+
 Gunea lehendik badago, [haren orri batean txertatzen da](https://support.google.com/sites/answer/90569?hl=es): txertatzeko fitxan, kodea txertatzeko aukera hautatu eta kode osoa itsasten da.
 
 Berriro sartzean, baliteke aplikazioak gordetakoa ahaztu izana. Gorde behar bada, AAri deskargatzeko botoi bat eskatzen zaio.
 :::
 
 ::: plegado Netlify Droprekin argitaratzea {#netlify}
-1. [Netlify Drop](https://app.netlify.com/drop) orrian kontu batekin sartzen da. Konturik gabe, orria aldi baterako pasahitz batekin babestuta geratzen da.
+1. [Netlify Drop](https://app.netlify.com/drop) orrian kontu batekin sartzen da. Konturik gabe, orriak pasahitza eskatzen du eta ordubete igarotakoan ezabatzen da.
 2. Aplikazioaren karpeta arrastatzen da. Fitxategi nagusiak «index.html» izena izan behar du.
 3. Esteka kopiatu eta leiho pribatu batean irekitzen da. Ikusten ez bada, proiektua pribatu gisa dago eta Netlifyn publiko egin behar da.
 
 {{captura:netlify-drop.webp|Netlify Drop orria, proiektua arrastatzeko laukiarekin|Netlify Drop: karpeta, ZIPa edo HTML fitxategia laukira arrastatzen da.}}
+
+{{captura:netlify-enlace.webp|Netlifyk argitaratutako orriaren helbidea erakusten du, kopiatzeko eta irekitzeko botoiekin|Netlify, konturik gabe: eskuinean esteka dago, eta ezkerrean, pasahitza eta geratzen den denbora. «Claim this site» sakatuta, kontu batean gordetzen da.}}
 :::
 
 ::: plegado Google AI Studiotik argitaratzea {#ai-studio}
 Doakoa da eta ez du txartelik eskatzen; gehienez 10 aplikazio eduki daitezke argitaratuta. Googleren kontu pertsonal bat behar da: ikastetxeko edo laneko kontuekin (Google Workspace) ezin da doan argitaratu, eta [kontu pertsonal guztiekin ere ez](https://aistudio.google.com/docs/aistudio-deploying).
 
-1. Aplikazioa irekita dagoela, «Publish» sakatzen da, goian eskuinean.
+1. Aplikazioa irekita dagoela, «Publish» edo «Publicar» sakatzen da, goian eskuinean.
 2. «Get started» agertzen bada, sakatu eta «Continue» botoiarekin berresten da. «Continue with free URL» agertzen bada, aukera hori hautatzen da.
 3. «Publish your app» sakatzen da, eta esteka agertu arte itxaroten da. Esteka duen edonork ireki dezake aplikazioa.
+
+{{captura:web-publicar.webp|Google AI Studioren goiko barra, «Publicar» botoia nabarmenduta|Google AI Studio: botoia goian eskuinean dago.}}
+
+{{captura:web-publicar-empezar.webp|Google AI Studioren panela, «Get started» botoia nabarmenduta|Argitaratzeko lehen urratsa. Elkarrizketak eta kodeak pribatu izaten jarraitzen dute.}}
+
+{{captura:web-publicar-sin-plan.webp|«You are not eligible for the Starter Tier» oharra eta Google Cloud proiektu bat hautatzeko menua|«You are not eligible for the Starter Tier» agertzen bada, kontu horrek ezin du doan argitaratu: jarraitzeko, Googlek ordainpeko proiektu bat eskatzen du.}}
 
 Kontuak ez badu horretarako aukerarik ematen, [aplikazioa beste toki baterako presta daiteke](si-algo-falla.html#estatica).
 

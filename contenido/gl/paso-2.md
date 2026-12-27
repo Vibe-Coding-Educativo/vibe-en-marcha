@@ -41,7 +41,9 @@ A aplicación tarda uns minutos en aparecer. Hai que percorrela enteira, como o 
 Coa aplicación xa probada, pódese [compartir ou publicar](publicar.html), [gardar unha copia](#guardar) ou, se medra moito, [ver outras opcións](#siguiente).
 
 ::: plegado Gardar unha copia {#guardar}
-A aplicación queda na conta da plataforma. Google AI Studio permite descargar o código nun ficheiro ZIP ou levalo a [GitHub](ayuda:github). Convén facelo ao rematar, para non depender de que a web siga funcionando igual. O ZIP contén o proxecto, que non se abre con dobre clic: para utilizalo fóra hai que [preparalo antes](si-algo-falla.html#estatica).
+A aplicación queda na conta da plataforma. Google AI Studio permite descargar o código nun ficheiro ZIP ou levalo a [GitHub](ayuda:github): éntrase en «Code», o botón cos signos < >, e desprégase «Exportar». Convén facelo ao rematar, para non depender de que a web siga funcionando igual. O ZIP contén o proxecto, que non se abre con dobre clic: para utilizalo fóra hai que [preparalo antes](si-algo-falla.html#estatica).
+
+{{captura:web-exportar.webp|Menú «Exportar» de Google AI Studio coa opción «Download as .zip file» sinalada|Google AI Studio: o menú «Exportar» aparece ao entrar en «Code».}}
 :::
 
 ::: plegado Que datos non hai que escribir

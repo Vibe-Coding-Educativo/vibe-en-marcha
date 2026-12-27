@@ -21,7 +21,7 @@ Todo está en [su repositorio de GitHub](https://github.com/Vibe-Coding-Educativ
 | **Iconos** [Lucide](https://lucide.dev/) | Lucide Icons y colaboradores; algunos proceden de Feather, de Cole Bemis | [ISC y MIT](../recursos/iconos/LICENSE) |
 | **Escudo** del grupo | Comunidad [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
 
-Las capturas de pantalla muestran programas y webs de Anthropic, GitHub, Google, Netlify y OpenAI. Se incluyen solo para explicar cómo se utilizan. Las marcas y los derechos son de esas empresas, y la licencia de la guía no los incluye.
+Las capturas de pantalla muestran programas y webs de Anthropic, GitHub, Google, Moodle, Netlify y OpenAI. Se incluyen solo para explicar cómo se utilizan. Las marcas y los derechos son de esas empresas, y la licencia de la guía no los incluye.
 
 ## Privacidad {#privacidad}
 

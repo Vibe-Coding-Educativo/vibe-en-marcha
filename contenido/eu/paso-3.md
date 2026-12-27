@@ -26,6 +26,10 @@ Badira mota honetako programa gehiago; hauek dira erabilienetako hiru.
 ### Karpeta irekitzea
 
 {{abrir-carpeta}}
+
+{{captura:escritorio-proyecto.webp|Antigravityren «No Project» menua, «New Project» aukera nabarmenduta|Antigravityn, «New Project» aukera «No Project» menuan dago, testu-eremuaren gainean.}}
+
+{{captura:escritorio-carpeta.webp|Antigravityren «Create Project» leihoa, «Add Folder» botoia nabarmenduta|Ondoren, «Add Folder» botoiak karpeta hautatzeko aukera ematen du.}}
 :::
 
 ::: paso
