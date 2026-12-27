@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.7",
+   "fecha": "2026-12-27",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "ideas.html",
+     "es": "«Encontrar una idea propia» incluye un ejemplo en 3D: un prompt para crear figuras que se giran y los pasos para probarlas.",
+     "ca": "«Trobar una idea pròpia» inclou un exemple en 3D: un prompt per crear figures que es giren i els passos per provar-les.",
+     "gl": "«Atopar unha idea propia» inclúe un exemplo en 3D: un prompt para crear figuras que se xiran e os pasos para probalas.",
+     "eu": "«Norberaren ideia bat aurkitzea» atalak 3Dko adibide bat du: biratzen diren irudiak sortzeko prompt bat eta haiek probatzeko urratsak.",
+     "en": "“Come up with an original idea” includes a 3D example: a prompt for creating figures that can be turned and the steps for testing them."
+    }
+   ]
+  },
+  {
    "version": "1.6",
    "fecha": "2026-12-27",
    "cambios": [
