@@ -32,6 +32,14 @@ Starting from a finished app is often quicker. The twelve on this page can be us
 
 ::: plegado Change the language
 {{prompt:adaptar-idioma}}
+
+**If one does not know that language well**, it is worth checking the translation before publishing the app: AI can be wrong even when it sounds very sure.
+
+1. **Ask for a second review.** [Download](paso-1.html#descarga) the translated version and attach it to another AI, or at least to a new conversation. Say, for example: “Check the French in this app, including the buttons, hints and error messages. List anything that is wrong or sounds odd, tell me in English what each sentence means and how you would change it. Don't change anything yet”. With the list to hand, decide what to change, ask for it and download the new version.
+2. **Test the whole app in that language.** Open it and use it with right and wrong answers. Translated text can take up more room than the original: check that nothing is cut off, also with the window narrowed, as on a phone. If answers are typed, check that the correct ones are accepted, with their accents and punctuation.
+3. **Ask someone who speaks the language to use it**, such as another teacher or a family, and tell the AI what they find wrong. This is the most valuable check: another AI's review does not replace it.
+
+If nobody who speaks the language has checked it, ask the AI to say so in the app itself, for example with “Translated with AI, not checked by a speaker”.
 :::
 
 ::: plegado Make it easier to read

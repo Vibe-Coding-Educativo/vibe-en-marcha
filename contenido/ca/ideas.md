@@ -32,6 +32,14 @@ Sovint és més ràpid partir d'una aplicació feta. Serveixen les dotze d'aques
 
 ::: plegado Canviar l'idioma
 {{prompt:adaptar-idioma}}
+
+**Si no es domina aquell idioma**, convé revisar la traducció abans de publicar l'aplicació: la IA es pot equivocar encara que soni molt segura.
+
+1. **Demanar una altra revisió.** Es [descarrega](paso-1.html#descarga) la versió traduïda i s'adjunta en una altra IA, o almenys en una conversa nova. Se li diu, per exemple: «Revisa el francès d'aquesta aplicació, també els botons, les pistes i els missatges d'error. Fes una llista del que estigui malament o soni estrany, digues-me en català què vol dir cada frase i com la canviaries. No canviïs res encara». Amb la llista al davant, es decideix què cal canviar, es demana i es descarrega la versió nova.
+2. **Provar-la sencera en aquell idioma.** S'obre i es fa servir amb encerts i errors. Un text traduït pot ocupar més que l'original: es mira que cap no quedi tallat, també estrenyent la finestra, com en un mòbil. Si s'hi escriuen respostes, es comprova que dona per bones les correctes, amb els seus accents i signes.
+3. **Demanar a algú que parli aquell idioma que la faci servir**, per exemple un altre docent o una família, i explicar a la IA el que hi vegi malament. És la comprovació que més val: la d'una altra IA no la substitueix.
+
+Si no l'ha revisada ningú que parli l'idioma, es demana a la IA que ho digui a la mateixa aplicació, per exemple amb «Traducció feta amb IA, sense revisar per cap parlant».
 :::
 
 ::: plegado Facilitar la lectura

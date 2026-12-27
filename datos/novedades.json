@@ -8,6 +8,14 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "ideas.html",
+     "es": "En «Cambiar el idioma» se explica cómo comprobar una traducción a un idioma que no se domina antes de publicar la aplicación.",
+     "ca": "A «Canviar l'idioma» s'explica com comprovar una traducció a un idioma que no es domina abans de publicar l'aplicació.",
+     "gl": "En «Cambiar o idioma» explícase como comprobar unha tradución a un idioma que non se domina antes de publicar a aplicación.",
+     "eu": "«Hizkuntza aldatzea» atalean azaltzen da nola egiaztatu, aplikazioa argitaratu aurretik, menderatzen ez den hizkuntza bateko itzulpena.",
+     "en": "“Change the language” now explains how to check a translation into a language one does not know well before publishing the app."
+    },
+    {
      "pagina": "agentes-memoria.html",
      "es": "La memoria expandida explica qué hace falta, que se instala una vez en cada ordenador y cómo hacerlo en tres pasos.",
      "ca": "La memòria expandida explica què cal, que s'instal·la una vegada a cada ordinador i com fer-ho en tres passos.",

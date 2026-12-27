@@ -32,6 +32,14 @@ Askotan azkarragoa da egindako aplikazio batetik abiatzea. Orri honetako hamabie
 
 ::: plegado Hizkuntza aldatzea
 {{prompt:adaptar-idioma}}
+
+**Hizkuntza hori menderatzen ez bada**, komeni da itzulpena berrikustea aplikazioa argitaratu aurretik: AAk huts egin dezake, oso seguru mintzatu arren.
+
+1. **Beste berrikuspen bat eskatzea.** Itzulitako bertsioa [deskargatu](paso-1.html#descarga) eta beste AA batean eransten da, edo, gutxienez, elkarrizketa berri batean. Esaterako, hau esaten zaio: «Berrikusi aplikazio honen frantsesa, baita botoiak, arrastoak eta errore-mezuak ere. Egin gaizki dagoenaren edo arraro geratzen denaren zerrenda, eta esan euskaraz esaldi bakoitzak zer esan nahi duen eta nola aldatuko zenukeen. Ez aldatu ezer oraindik». Zerrenda ikusita, zer aldatu erabakitzen da, aldaketak eskatzen dira eta bertsio berria deskargatzen da.
+2. **Hizkuntza horretan osorik probatzea.** Ireki eta asmatzeekin eta hutsegiteekin erabiltzen da. Itzulitako testu batek jatorrizkoak baino leku gehiago har dezake: egiaztatzen da bat ere ez dela moztuta geratzen, leihoa estututa ere, mugikorrean bezala. Erantzunak idatzi behar badira, egiaztatzen da aplikazioak zuzenak ontzat ematen dituela, azentu eta zeinu guztiekin.
+3. **Hizkuntza hori hitz egiten duen norbaiti aplikazioa erabil dezan eskatzea**, adibidez beste irakasle bati edo familia bati, eta gaizki ikusten duena AAri kontatzea. Horixe da egiaztapenik baliotsuena: beste AA baten berrikuspenak ez du ordezten.
+
+Hizkuntza dakien inork berrikusi ez badu, AAri eskatzen zaio aplikazioan bertan adieraz dezala, adibidez honela: «AAk egindako itzulpena, hiztun batek berrikusi gabea».
 :::
 
 ::: plegado Irakurketa erraztea

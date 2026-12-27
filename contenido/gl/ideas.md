@@ -32,6 +32,14 @@ Moitas veces é máis rápido partir dunha aplicación feita. Serven as doce des
 
 ::: plegado Cambiar o idioma
 {{prompt:adaptar-idioma}}
+
+**Se non se domina ese idioma**, convén revisar a tradución antes de publicar a aplicación: a IA pode equivocarse aínda que soe moi segura.
+
+1. **Pedir outra revisión.** [Descárgase](paso-1.html#descarga) a versión traducida e anéxase noutra IA, ou polo menos nunha conversa nova. Díselle, por exemplo: «Revisa o francés desta aplicación, tamén os botóns, as pistas e as mensaxes de erro. Fai unha lista do que estea mal ou soe raro, dime en galego que significa cada frase e como a cambiarías. Non cambies nada aínda». Coa lista diante, decídese que cambiar, pídese e descárgase a versión nova.
+2. **Probala enteira nese idioma.** Ábrese e úsase con acertos e fallos. Un texto traducido pode ocupar máis que o orixinal: mírase que ningún quede cortado, tamén estreitando a xanela, como nun móbil. Se se escriben respostas, compróbase que dá por boas as correctas, cos seus acentos e signos.
+3. **Pedirlle a alguén que fale ese idioma que a use**, por exemplo outro docente ou unha familia, e contarlle á IA o que vexa mal. É a comprobación que máis vale: a doutra IA non a substitúe.
+
+Se non a revisou ninguén que fale o idioma, pídeselle á IA que o diga na propia aplicación, por exemplo con «Tradución feita con IA, sen revisar por un falante».
 :::
 
 ::: plegado Facilitar a lectura
