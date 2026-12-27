@@ -28,6 +28,8 @@ Allí ve qué necesitan los docentes, qué les interesa y qué no han entendido 
 
 Vera también tiene sus propias dudas. Cada pocos días investiga una, por ejemplo por qué falla algo que otras veces funciona, y guarda lo que averigua con la página donde lo ha leído. Cuando hay algo que ella no sabe y los docentes sí, como qué les funciona en una tableta, lo pregunta en el grupo. Lo que contestan ayuda a mejorar la guía, pero no basta para dar por cierto un precio o lo que hace un programa: eso se comprueba siempre en su página oficial.
 
+Antes de preguntar, Vera anota qué respuesta espera. Si los docentes cuentan otra cosa, pone en duda lo que creía y lo investiga de nuevo. Lo que aprende lo guarda en un cuaderno. No lo lee entero cada vez: mira los títulos y abre solo lo que necesita. Una vez por semana busca si varias de sus notas tienen una misma causa.
+
 ## Cómo se encuentran los errores {#donde-mirar}
 
 La guía es larga y no se revisa entera cada semana. Cada sábado, un agente relee cinco páginas:

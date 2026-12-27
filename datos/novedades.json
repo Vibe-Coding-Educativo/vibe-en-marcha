@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.4",
+   "fecha": "2026-12-27",
+   "cambios": [
+    {
+     "pagina": "como-funciona.html",
+     "es": "Se explica cómo aprende Vera de las respuestas que no esperaba y cómo guarda lo que averigua.",
+     "ca": "S'explica com aprèn la Vera de les respostes que no esperava i com desa el que esbrina.",
+     "gl": "Explícase como aprende Vera das respostas que non esperaba e como garda o que descobre.",
+     "eu": "Verak espero ez zituen erantzunetatik nola ikasten duen eta aurkitutakoa nola gordetzen duen azaltzen da.",
+     "en": "The guide now explains how Vera learns from answers she did not expect and how she keeps what she finds."
+    }
+   ]
+  },
+  {
    "version": "1.3",
    "fecha": "2026-12-26",
    "ia": true,

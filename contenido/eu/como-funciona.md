@@ -28,6 +28,8 @@ Han ikusten du irakasleek zer behar duten, zer interesatzen zaien eta gidatik ze
 
 Verak ere baditu bere zalantzak. Egun gutxiro bat ikertzen du, adibidez zergatik huts egiten duen beste batzuetan ondo dabilen zerbaitek, eta aurkitutakoa gordetzen du, irakurri duen orriarekin batera. Berak ez dakien baina irakasleek badakiten zerbait dagoenean, adibidez tableta batean zer dabilkien ondo, taldean galdetzen du. Erantzunek gida hobetzen laguntzen dute, baina ez dira nahikoa prezio bat edo programa batek egiten duena egiatzat emateko: hori beti haren orri ofizialean egiaztatzen da.
 
+Galdetu aurretik, Verak idatzita uzten du zer erantzun espero duen. Irakasleek beste zerbait kontatzen badute, zalantzan jartzen du uste zuena eta berriro ikertzen du. Ikasten duena koaderno batean gordetzen du. Ez du aldi bakoitzean osorik irakurtzen: izenburuak begiratzen ditu eta behar duena bakarrik irekitzen du. Astean behin, bere ohar batzuek arrazoi bera ote duten bilatzen du.
+
 ## Nola aurkitzen diren akatsak {#donde-mirar}
 
 Gida luzea da, eta ez da astero osorik berrikusten. Larunbatero, agente batek bost orri berrirakurtzen ditu:

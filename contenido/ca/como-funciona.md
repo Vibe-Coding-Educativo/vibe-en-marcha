@@ -28,6 +28,8 @@ Allà veu què necessiten els docents, què els interessa i què no han entès d
 
 La Vera també té els seus propis dubtes. Cada pocs dies n'investiga un, per exemple per què falla una cosa que altres vegades funciona, i desa el que esbrina amb la pàgina on ho ha llegit. Quan hi ha alguna cosa que ella no sap i els docents sí, com ara què els funciona en una tauleta, ho pregunta al grup. El que contesten ajuda a millorar la guia, però no n'hi ha prou per donar per cert un preu o el que fa un programa: això es comprova sempre a la seva pàgina oficial.
 
+Abans de preguntar, la Vera anota quina resposta espera. Si els docents expliquen una altra cosa, posa en dubte el que creia i ho torna a investigar. El que aprèn ho desa en un quadern. No el llegeix sencer cada vegada: mira els títols i obre només el que necessita. Un cop per setmana busca si diverses de les seves notes tenen una mateixa causa.
+
 ## Com es troben els errors {#donde-mirar}
 
 La guia és llarga i no es revisa sencera cada setmana. Cada dissabte, un agent rellegeix cinc pàgines:
