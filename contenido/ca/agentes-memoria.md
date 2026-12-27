@@ -32,11 +32,31 @@ Per prendre una feina com a model, la IA ha de poder trobar-la i saber per què 
 
 {{info:memoria}}
 
-Una revisió diària la posa al dia. Funciona al mateix ordinador amb Claude Code, Codex i Antigravity. La IA l'instal·la amb aquest prompt:
+Una revisió diària la posa al dia. Per tenir-la n'hi ha prou amb un agent instal·lat a l'ordinador, d'escriptori o de consola (Claude Code, Codex o Antigravity), sense cap servidor. A les versions web no funciona, perquè no poden llegir ni escriure els fitxers de l'ordinador. S'instal·la **una vegada a cada ordinador**, no dins de cada projecte.
+
+Les notes contenen informació personal: es queden a l'ordinador i no s'han de pujar a cap repositori públic.
+
+::: paso {#instalar-memoria}
+### Obrir una conversa nova
+
+S'obre el [programa de l'ordinador](paso-3.html) o la [consola](paso-4.html) i es comença una conversa nova. Al programa de Claude s'utilitza la pestanya **Code**, amb **Local**, i al de ChatGPT, l'apartat de **Codex**: el xat normal no serveix. No cal fer servir la carpeta de cap projecte: n'hi ha prou amb una de nova i buida.
+:::
+
+::: paso
+### Enganxar el prompt i enviar-lo
 
 {{prompt:memoria-expandida}}
 
-Les notes contenen informació personal. Per això es queden a l'ordinador i no s'han de pujar a cap repositori públic. Convé llegir-les de tant en tant, perquè els agents també segueixen les que són errònies.
+El programa pot demanar [permís](ayuda:permiso) per descarregar, executar o instal·lar Python, que la memòria necessita (versió 3.9 o posterior). Convé llegir què vol fer abans d'acceptar-ho.
+:::
+
+::: paso
+### Contestar i comprovar
+
+Pregunta, d'una en una, només allò que no pot esbrinar. Crea la memòria a la carpeta «memoria-expandida», dins de la carpeta personal (la de l'usuari de l'ordinador); si es prefereix un altre lloc, se li diu. En acabar explica què ha muntat, on és i com es treu. Per comprovar-ho, s'obre una altra conversa i es pregunta: «Què saps de mi?».
+:::
+
+A partir d'aleshores es treballa com sempre, cada projecte a la seva carpeta: cadascun guarda les seves notes i el que serveix per a tots va a la memòria comuna. Si hi ha diversos agents, no cal repetir la instal·lació, que ja afegeix les instruccions a cadascun. Convé llegir les notes de tant en tant, perquè els agents també segueixen les que són errònies.
 
 ## Guardar una manera de treballar {#oficio}
 

@@ -32,11 +32,31 @@ Para tomar un trabajo como modelo, la IA tiene que poder encontrarlo y saber por
 
 {{info:memoria}}
 
-Un repaso diario la mantiene al día. Funciona en el propio ordenador con Claude Code, Codex y Antigravity. La instala la IA con este prompt:
+Un repaso diario la mantiene al día. Para tenerla basta un agente instalado en el ordenador, de escritorio o de consola (Claude Code, Codex o Antigravity), sin servidor. En las versiones web no funciona, porque no pueden leer ni escribir los archivos del ordenador. Se instala **una vez en cada ordenador**, no dentro de cada proyecto.
+
+Las notas contienen información personal: se quedan en el ordenador y no se deben subir a un repositorio público.
+
+::: paso {#instalar-memoria}
+### Abrir una conversación nueva
+
+Se abre el [programa del ordenador](paso-3.html) o la [consola](paso-4.html) y se empieza una conversación nueva. En el programa de Claude se usa la pestaña **Code**, con **Local**, y en el de ChatGPT, la parte de **Codex**: el chat normal no sirve. No hace falta usar la carpeta de ningún proyecto: vale una nueva y vacía.
+:::
+
+::: paso
+### Pegar el prompt y enviarlo
 
 {{prompt:memoria-expandida}}
 
-Las notas contienen información personal: se quedan en el ordenador y no se deben subir a un repositorio público. Conviene leerlas de vez en cuando, porque los agentes siguen también las que están mal.
+El programa puede pedir [permiso](ayuda:permiso) para descargar, ejecutar o instalar Python, que la memoria necesita (versión 3.9 o posterior). Conviene leer qué quiere hacer antes de aceptar.
+:::
+
+::: paso
+### Contestar y comprobar
+
+Pregunta, de una en una, solo lo que no puede averiguar. Crea la memoria en la carpeta «memoria-expandida», dentro de la carpeta personal (la del usuario del ordenador); si se prefiere otro sitio, se le dice. Al terminar cuenta qué ha montado, dónde está y cómo se quita. Para comprobarlo, se abre otra conversación y se pregunta: «¿Qué sabes de mí?».
+:::
+
+Desde entonces se trabaja como siempre, cada proyecto en su carpeta: cada uno guarda sus notas y lo que sirve para todos va a la memoria común. Si hay varios agentes, no hay que repetir la instalación, que ya añade las instrucciones a cada uno. Conviene leer las notas de vez en cuando, porque los agentes siguen también las que están mal.
 
 ## Guardar una forma de trabajar {#oficio}
 

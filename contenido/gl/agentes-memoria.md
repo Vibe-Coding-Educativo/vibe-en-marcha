@@ -32,11 +32,31 @@ Para tomar un traballo como modelo, a IA ten que poder atopalo e saber por que s
 
 {{info:memoria}}
 
-Unha revisión diaria mantena ao día. Funciona no propio ordenador con Claude Code, Codex e Antigravity. A IA instálaa con este prompt:
+Unha revisión diaria mantena ao día. Para tela abonda cun axente instalado no ordenador, de escritorio ou de consola (Claude Code, Codex ou Antigravity), sen servidor. Nas versións web non funciona, porque non poden ler nin escribir os ficheiros do ordenador. Instálase **unha vez en cada ordenador**, non dentro de cada proxecto.
+
+As notas conteñen información persoal: quedan no ordenador e non se deben subir a un repositorio público.
+
+::: paso {#instalar-memoria}
+### Abrir unha conversa nova
+
+Ábrese o [programa do ordenador](paso-3.html) ou a [consola](paso-4.html) e comézase unha conversa nova. No programa de Claude úsase a lapela **Code**, con **Local**, e no de ChatGPT, a parte de **Codex**: o chat normal non serve. Non fai falta usar o cartafol de ningún proxecto: vale un novo e baleiro.
+:::
+
+::: paso
+### Pegar o prompt e envialo
 
 {{prompt:memoria-expandida}}
 
-As notas conteñen información persoal. Por iso quedan no ordenador e non se deben subir a un repositorio público. Convén lelas de cando en vez, porque os axentes seguen tamén as que están mal.
+O programa pode pedir [permiso](ayuda:permiso) para descargar, executar ou instalar Python, que a memoria necesita (versión 3.9 ou posterior). Convén ler o que quere facer antes de aceptar.
+:::
+
+::: paso
+### Contestar e comprobar
+
+Pregunta, dunha en unha, só o que non pode pescudar. Crea a memoria no cartafol «memoria-expandida», dentro do cartafol persoal (o do usuario do ordenador); se se prefire outro sitio, indícaselle. Ao rematar conta que montou, onde está e como se quita. Para comprobalo, ábrese outra conversa e pregúntase: «Que sabes de min?».
+:::
+
+Desde entón trabállase como sempre, cada proxecto no seu cartafol: cada un garda as súas notas e o que serve para todos vai á memoria común. Se hai varios axentes, non hai que repetir a instalación, que xa engade as instrucións a cada un. Convén ler as notas de cando en vez, porque os axentes seguen tamén as que están mal.
 
 ## Gardar un xeito de traballar {#oficio}
 

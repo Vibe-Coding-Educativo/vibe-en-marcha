@@ -8,6 +8,14 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "agentes-memoria.html",
+     "es": "La memoria expandida explica qué hace falta, que se instala una vez en cada ordenador y cómo hacerlo en tres pasos.",
+     "ca": "La memòria expandida explica què cal, que s'instal·la una vegada a cada ordinador i com fer-ho en tres passos.",
+     "gl": "A memoria expandida explica que fai falta, que se instala unha vez en cada ordenador e como facelo en tres pasos.",
+     "eu": "Memoria hedatuaren atalak azaltzen du zer behar den, ordenagailu bakoitzean behin instalatzen dela eta nola egin hiru urratsetan.",
+     "en": "The expanded memory section explains what is needed, that it is set up once on each computer and how to do it in three steps."
+    },
+    {
      "pagina": "si-algo-falla.html",
      "es": "«Si algo falla» explica qué hacer cuando la voz de una aplicación lee con otro acento o pronuncia mal.",
      "ca": "«Si alguna cosa falla» explica què cal fer quan la veu d'una aplicació llegeix amb un altre accent o pronuncia malament.",

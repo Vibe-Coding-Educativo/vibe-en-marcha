@@ -32,11 +32,31 @@ Lan bat eredutzat hartzeko, AAk aurkitu egin behar du, eta jakin zergatik egin z
 
 {{info:memoria}}
 
-Egunero berrikusten da egunean egon dadin. Norberaren ordenagailuan funtzionatzen du, Claude Code, Codex eta Antigravityrekin. AAk prompt honen bidez instalatzen du:
+Egunero berrikusten da egunean egon dadin. Memoria hori izateko, nahikoa da ordenagailuan instalatutako agente bat, mahaigainekoa edo kontsolakoa (Claude Code, Codex edo Antigravity), zerbitzaririk gabe. Web bertsioetan ez dabil, bertsio horiek ezin dituztelako ordenagailuko fitxategiak irakurri eta idatzi. **Ordenagailu bakoitzean behin** instalatzen da, ez proiektu bakoitzaren barruan.
+
+Oharrek informazio pertsonala dute: ordenagailuan geratzen dira eta ez dira biltegi publiko batera igo behar.
+
+::: paso {#instalar-memoria}
+### Elkarrizketa berri bat irekitzea
+
+[Ordenagailuko programa](paso-3.html) edo [kontsola](paso-4.html) irekitzen da, eta elkarrizketa berri bat hasten da. Claude-ren programan **Code** fitxa erabiltzen da, **Local** aukeratuta, eta ChatGPT-renean, **Codex** atala: txat arruntak ez du balio. Ez dago proiektu baten karpeta erabili beharrik: nahikoa da karpeta berri eta huts bat.
+:::
+
+::: paso
+### Prompta itsatsi eta bidaltzea
 
 {{prompt:memoria-expandida}}
 
-Oharrek informazio pertsonala dute: ordenagailuan geratzen dira eta ez dira biltegi publiko batera igo behar. Komeni da tarteka irakurtzea, agenteek oker dauden oharrei ere jarraitzen dietelako.
+Programak [baimena](ayuda:permiso) eska dezake deskargatzeko, exekutatzeko edo Python instalatzeko; memoriak Python behar du (3.9 bertsioa edo berriagoa). Komeni da zer egin nahi duen irakurtzea onartu baino lehen.
+:::
+
+::: paso
+### Erantzutea eta egiaztatzea
+
+AAk, banan-banan, bere kabuz jakin ezin duena bakarrik galdetzen du. Memoria «memoria-expandida» karpetan sortzen du, karpeta pertsonalaren barruan (ordenagailuko erabiltzailearena); beste leku bat nahiago bada, esan egiten zaio. Amaitzean, zer muntatu duen, non dagoen eta nola kentzen den azaltzen du. Egiaztatzeko, beste elkarrizketa bat irekitzen da eta galdetzen da: «Zer dakizu nitaz?».
+:::
+
+Hortik aurrera, beti bezala egiten da lan, proiektu bakoitza bere karpetan: bakoitzak bere oharrak gordetzen ditu, eta guztientzat balio duena memoria komunera doa. Agente bat baino gehiago badago, ez da instalazioa errepikatu behar: instalazioak agente bakoitzari argibideak gehitzen dizkio. Komeni da oharrak tarteka irakurtzea, agenteek oker dauden oharrei ere jarraitzen dietelako.
 
 ## Lan egiteko modu bat gordetzea {#oficio}
 
