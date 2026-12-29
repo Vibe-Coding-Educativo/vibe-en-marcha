@@ -8,6 +8,14 @@
    "cambios": [
     {
      "pagina": "index.html",
+     "es": "Portada nueva: enseña de un vistazo todas las secciones de la guía.",
+     "ca": "Portada nova: mostra d'un cop d'ull totes les seccions de la guia.",
+     "gl": "Portada nova: amosa dunha ollada todas as seccións da guía.",
+     "eu": "Azal berria: gidaren atal guztiak begirada batean erakusten ditu.",
+     "en": "New front page: it shows all the sections of the guide at a glance."
+    },
+    {
+     "pagina": "index.html",
      "es": "Todas las páginas tienen a la izquierda el índice de la guía, con la sección y la página en que se está; en el móvil se despliega arriba.",
      "ca": "Totes les pàgines tenen a l'esquerra l'índex de la guia, amb la secció i la pàgina on s'és; al mòbil es desplega a dalt.",
      "gl": "Todas as páxinas teñen á esquerda o índice da guía, coa sección e a páxina en que se está; no móbil desprégase arriba.",
@@ -39,12 +47,12 @@
      "en": "New page: what a RAG is, with Gemini Notebook as an example, and when one needs to be created."
     },
     {
-     "pagina": "sistemas.html",
-     "es": "Las formas de crear ya no se llaman «pasos», porque no hay que seguirlas en orden: en el chat, en una web, en el ordenador, en la terminal y con agentes.",
-     "ca": "Les maneres de crear ja no es diuen «passos», perquè no cal seguir-les en ordre: al xat, en un web, a l'ordinador, al terminal i amb agents.",
-     "gl": "As formas de crear xa non se chaman «pasos», porque non hai que seguilas en orde: no chat, nunha web, no ordenador, no terminal e con axentes.",
-     "eu": "Sortzeko moduei ez zaie «urrats» deitzen, ez baitira ordenan jarraitu behar: txatean, webgune batean, ordenagailuan, terminalean eta agenteekin.",
-     "en": "The ways to create are no longer called “steps”, because they do not have to be followed in order: in a chat, on a website, on the computer, in the terminal and with agents."
+     "pagina": "por-donde-empezar.html",
+     "es": "Las formas de crear ya no se llaman «pasos», porque no hay que seguirlas en orden: en el chat, en una web, en el ordenador, en la terminal y con agentes. El número indica ahora la autonomía de la IA.",
+     "ca": "Les maneres de crear ja no es diuen «passos», perquè no cal seguir-les en ordre: al xat, en un web, a l'ordinador, al terminal i amb agents. El número indica ara l'autonomia de la IA.",
+     "gl": "As formas de crear xa non se chaman «pasos», porque non hai que seguilas en orde: no chat, nunha web, no ordenador, no terminal e con axentes. O número indica agora a autonomía da IA.",
+     "eu": "Sortzeko moduei ez zaie «urrats» deitzen, ez baitira ordenan jarraitu behar: txatean, webgune batean, ordenagailuan, terminalean eta agenteekin. Zenbakiak AAren autonomia adierazten du orain.",
+     "en": "The ways to create are no longer called “steps”, because they do not have to be followed in order: in a chat, on a website, on the computer, in the terminal and with agents. The number now shows the AI's autonomy."
     }
    ]
   },

@@ -12,6 +12,7 @@ Marcas propias del Markdown:
   {{formulario:x}}           igual, con los campos de tema y edad que lo completan
   {{captura:archivo|alt|pie}}  una imagen de imagenes/, que se amplía
   {{info:x}}                 una infografía con texto: camino, github, reparto, conversacion, agente, oficio, memoria o equipo
+  {{formas}}                 el camino con las cinco formas de crear
   {{esquema:x}}              un esquema de datos/esquemas.json: un recorrido (flujo) o las piezas de algo (tarjetas)
   {{chatbots}} {{selectores}} {{terminal}} {{instalar}} {{arrancar}} {{volver}} {{aviso}}
                              salen de datos/consolas.json
@@ -161,6 +162,7 @@ def bloque(m):
     if n == "abrir-carpeta": return "".join(f'<p data-consola="{k}">{T(v["carpeta"])}</p>' for k, v in DATOS["escritorio"].items())
     if n == "ciclo": return ciclo()
     if n == "dialogo": return dialogo()
+    if n == "formas": return formas()
     if n == "info": return {"camino": camino, "github": en_github, "reparto": reparto, "agente": un_agente, "conversacion": la_conversacion, "oficio": el_oficio, "memoria": la_memoria, "equipo": un_equipo}[arg]()
     if n == "esquema": return esquema(arg)
     if n == "programar": return "".join(f'<p data-consola="{k}">{T(v["programar"])}</p>' for k, v in DATOS["escritorio"].items())
@@ -268,14 +270,14 @@ def en_github():
 
 REPARTO = [("Escribir el código", "IA", "IA", "IA", "IA", "IA"), ("Guardar los archivos", "Persona", "La web", "IA", "IA", "IA"),
            ("Buscar fallos", "Persona", "Persona", "IA y persona", "IA y persona", "IA y persona"), ("Publicar", "Persona", "Persona", "IA", "IA", "IA"),
-           ("Empezar el trabajo", "Persona", "Persona", "Persona", "Persona", "IA"),
+           ("Empezar el trabajo", "Persona", "Persona", "Persona", "Persona u otro programa", "IA"),
            ("Decidir y dar el visto bueno", "Persona", "Persona", "Persona", "Persona", "Persona")]
 
 
 def reparto():
     """Quién hace cada cosa según dónde se crea: se ve que la IA va asumiendo tareas y que decidir no cambia de manos."""
-    clase = {"IA": "ia", "Persona": "pe", "La web": "we", "IA y persona": "am"}
-    cab = "".join(f'<th scope="col" class="p{n}">{T(c)}</th>' for n, c in enumerate(("Chat", "Web", "Ordenador", "Terminal", "Agentes"), 1))
+    clase = {"IA": "ia", "Persona": "pe", "La web": "we", "Persona u otro programa": "we", "IA y persona": "am"}
+    cab = "".join(f'<th scope="col" class="p{n}"><span>{n}</span> {T(c)}</th>' for n, c in enumerate(("Chat", "Web", "Ordenador", "Terminal", "Agentes"), 1))
     fil = "".join(f'<tr><th scope="row">{T(q)}</th>' + "".join(f'<td class="{clase[v]}"><span>{T(v)}</span></td>' for v in vs) + "</tr>" for q, *vs in REPARTO)
     return f'<table class="reparto"><thead><tr><td></td>{cab}</tr></thead><tbody>{fil}</tbody></table>'
 
@@ -486,17 +488,22 @@ def indice_lateral(actual):
             '<script>if(!matchMedia("(min-width: 62rem)").matches)document.currentScript.previousElementSibling.open=false</script></nav>')
 
 
-def toda_la_guia():
-    """El mismo índice, desplegado, debajo del camino de la portada."""
-    return (f'<section class="toda" id="indice"><div class="ancho"><h2>{T("Toda la guía")}</h2><div class="secciones">'
-            + "".join(f'<section><h3>{icono(s["icono"])}{T(s["nombre"])}</h3>{paginas_de(s)}</section>' for s in INDICE_GUIA) + "</div></div></section>")
+def laminas():
+    """El índice de la portada: cada sección, con su dibujo y sus páginas principales; las que cuelgan de otra están en el índice."""
+    return (f'<nav class="laminas" aria-label="{T("Índice de la guía")}">'
+            + "".join(f'<section class="lamina">{dibujo(s["dibujo"])}<div><h2>{T(s["nombre"])}</h2><ul>' + "".join(f"<li>{en_indice(p)}</li>" for p, _ in map(hijas, s["paginas"])) + "</ul></div></section>" for s in INDICE_GUIA) + "</nav>")
+
+
+def autonomia(n):
+    """Cuánto hace la IA por su cuenta en cada forma de crear: es lo que indica su número (ADR 12)."""
+    return (f'<p class="autonomia"><a href="por-donde-empezar.html#quien-hace-cada-cosa">{T("Autonomía de la IA:")} <b>{n} {T("de 5")}</b></a><span aria-hidden="true">' + "".join(f'<i{" class=si" if k <= n else ""}></i>' for k in range(1, 6)) + "</span></p>") if n else ""
 
 
 def franja(a, titulo, entrada="", paso=0, dib=None):
     """La cabeza de la página: en qué sección está, cómo se llama y de qué trata."""
     sec, madre = donde(a)
     migas = T(sec["nombre"]) + (f' <span aria-hidden="true">›</span> <a href="{madre}.html">{e(nombre(madre))}</a>' if madre else f' <span aria-hidden="true">›</span> {e(nombre(a))}' if paso else "")
-    return (f'<div class="franja"><div><p class="migas">{migas}</p><h1>{e(titulo)}</h1>' + (f'<p class="entrada">{entrada}</p>' if entrada else "") + f"</div>{dibujo(dib or DIBUJOS.get(a, a))}</div>")
+    return (f'<div class="franja"><div><p class="migas">{migas}</p><h1>{e(titulo)}</h1>' + (f'<p class="entrada">{entrada}</p>' if entrada else "") + (autonomia(paso) if a.startswith("paso-") else "") + f"</div>{dibujo(dib or DIBUJOS.get(a, a))}</div>")
 
 
 def apartados(h):
@@ -558,13 +565,13 @@ def marco(archivo, titulo, contenido, paso=0):
 <a class="saltar" href="#contenido">{T("Saltar al contenido")}</a>
 <header><div class="ancho">
 <div class="marca"><a class="sitio" href="./"><img src="../recursos/logo.svg" alt="" width="30" height="30"><span>{NOMBRE}</span></a>{sello()}</div>
-<div class="utiles">{f'<a class="al-indice" href="#indice">{icono("layout-grid")}<span>{T("Índice")}</span></a>' if portada else ""}<a class="al-grupo" target="_blank" rel="noopener" href="{GRUPO}" title="{T("El grupo de Telegram")}">{icono("send")}<span>{T("Grupo")}</span></a>{idiomas}<a class="abre-ayuda" href="ayuda.html" title="{T("Glosario")}">{icono("circle-help")}<span>{T("Glosario")}</span></a>
+<div class="utiles"><a class="al-grupo" target="_blank" rel="noopener" href="{GRUPO}" title="{T("El grupo de Telegram")}">{icono("send")}<span>{T("Grupo")}</span></a>{idiomas}<a class="abre-ayuda" href="ayuda.html" title="{T("Glosario")}">{icono("circle-help")}<span>{T("Glosario")}</span></a>
 <button type="button" class="abre-buscar" title="{T("Buscar en la guía")}" aria-keyshortcuts="Control+K /">{icono("search")}<span>{T("Buscar")}</span></button>
 <button type="button" class="tema" aria-label="{T("Cambiar entre tema claro y oscuro")}" title="{T("Cambiar entre tema claro y oscuro")}">{icono("moon")}{icono("sun")}</button></div>
 </div></header>
 {f'<main id="contenido">{contenido}</main>' if portada else f'<div class="ancho libro">{indice_lateral(a)}<main id="contenido">{contenido}{vecinas(a)}</main></div>'}
 {grupo(portada)}
-<footer><div class="ancho"><p>{T("Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.").replace("{autor}", '<a href="https://jjdeharo.github.io/">Juan José de Haro</a>')} © 2026, {T("contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. <a href="como-funciona.html">{T("Cómo funciona esta guía")}</a> · <a href="creditos.html">{T("Créditos y privacidad")}</a> · <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p>{sello()}</div></footer>
+<footer><div class="ancho"><p>{T("Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.").replace("{autor}", '<a href="https://jjdeharo.github.io/">Juan José de Haro</a>')} © 2026, {T("contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. <a href="como-funciona.html">{T("Cómo funciona esta guía")}</a> · <a href="creditos.html">{T("Créditos y privacidad")}</a></p></div></footer>
 <dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">{T("Glosario")}</h2><button type="button" class="cerrar" aria-label="{T("Cerrar el glosario")}">{icono("x")}</button></div><div class="fichas">{ay}</div></dialog>
 <dialog id="buscar" aria-label="{T("Buscar en la guía")}" data-indice="indice.js?v=" data-motor="../recursos/buscador.js?v={huella("recursos/buscador.js")}"><form class="cab" role="search">{icono("search")}<input type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-label="{T("Buscar en la guía")}" placeholder="{T("¿Qué se necesita?")}"><button type="button" class="cerrar" aria-label="{T("Cerrar el buscador")}">{icono("x")}</button></form>
 <div class="hallazgos"><div class="sugerencias"><p>{T("Por ejemplo:")}</p>{"".join(f'<button type="button">{T(x)}</button>' for x in SUGERENCIAS)}</div><p class="parecido" hidden>{T("No hay nada exacto. Lo más parecido:")}</p><p class="nada" hidden>{T("No se ha encontrado nada. Se puede probar con otras palabras o preguntar en el grupo:")} <a target="_blank" rel="noopener" href="{GRUPO}">Vibe Coding Educativo</a></p><ol></ol></div><p class="oculto cuantos" role="status" data-uno="{T("1 resultado")}" data-varios="{T("{n} resultados")}"></p></dialog>
@@ -621,17 +628,21 @@ def indexar(archivo, titulo, entrada, h):
         INDICE.append({"p": archivo, "a": m[1] or m[3] or m[5] or m[7] or m[9], "n": limpio(n), "t": limpio(t), "g": titulo, "s": seccion})
 
 
-def portada():
+def formas():
+    """El camino: las cinco formas de crear, cada una con su dibujo y lo que diría quien la necesita."""
     una = lambda n, s, t, d, r, u: (f'<li class="p{n}"><a href="{u}"><span class="dice"><span class="num">{T(s)}</span><b>{T("«")}{e(T(t))}{T("»")}</b></span><span class="parada">{dibujo(f"parada-{n}")}</span><span class="cuenta"><span class="desc">{e(T(d))}</span>'
                 f'<span class="ir">{T(r)}{icono("arrow-right")}</span></span></a></li>')
-    marco("index.html", NOMBRE, f"""<section class="portada breve"><div class="ancho"><div>
+    return f"""<div class="eleccion"><i class="astro" aria-hidden="true"></i><div class="camino libre">
+<div class="grupo-1"><h3>{T("La primera vez")}</h3><p>{T("Se empieza por aquí.")}</p></div><ul>{una(*PASOS[0])}</ul>
+<div class="grupo-2"><h3>{T("Después, solo si hace falta")}</h3><p>{T("Se elige lo que interese, sin pasar por todo. Para los agentes, conviene conocer antes la terminal.")}</p></div><ul>{"".join(una(*p) for p in PASOS[1:])}</ul></div></div>"""
+
+
+def portada():
+    marco("index.html", NOMBRE, f"""<div class="portada"><div class="ancho"><div class="presenta">
 <h1>{T("Crear recursos educativos hablando con la IA")}</h1>
 <p class="entrada">{T("Para docentes, sin saber programar.")}</p>
-<p class="viva"><b>{T("Una guía viva:")}</b> {T("se actualiza a sí misma con agentes de IA para estar siempre al día.")}</p></div></div></section>
-<section class="eleccion"><i class="astro" aria-hidden="true"></i><div class="camino libre">
-<div class="grupo-1"><h2>{T("La primera vez")}</h2><p>{T("Se empieza por aquí.")}</p></div><ul>{una(*PASOS[0])}</ul>
-<div class="grupo-2"><h2>{T("Después, solo si hace falta")}</h2><p>{T("Se elige lo que interese, sin pasar por todo. Para los agentes, conviene conocer antes la terminal.")}</p></div><ul>{"".join(una(*p) for p in PASOS[1:])}</ul></div></section>
-{toda_la_guia()}""")
+<p class="viva"><b>{T("Una guía viva:")}</b> {T("se actualiza a sí misma con agentes de IA para estar siempre al día.")}</p>
+<a class="escena" href="por-donde-empezar.html"><span class="paradas">{"".join(f'<span class="p{n}">{dibujo(f"parada-{n}")}</span>' for n in range(1, 6))}</span><b>{e(nombre("por-donde-empezar"))}{icono("arrow-right")}</b></a></div>{laminas()}</div></div>""")
 
 
 def pagina(a):

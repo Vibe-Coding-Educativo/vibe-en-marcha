@@ -2,22 +2,6 @@ paso: 0
 titulo: Qué herramienta elegir
 entrada: Con qué se puede crear un recurso, qué ofrece cada opción y para quién es.
 
-## Elegir por la situación
-
-- **Es la primera vez**: un chatbot. No hay que instalar nada. [En el chat](paso-1.html).
-- **Hacen falta varias pantallas**: una web para crear aplicaciones. [En una web](paso-2.html).
-- **La aplicación crece y conviene tener los archivos**: una aplicación de escritorio o un editor. [En el ordenador](paso-3.html).
-- **La IA tiene que probar, corregir y publicar**: [una aplicación de escritorio](paso-3.html) o [una consola](paso-4.html).
-- **La IA tiene que trabajar sola, con un horario**: un agente. [Con agentes](paso-5.html).
-
-Cambiar de sistema es fácil: la aplicación es un conjunto de archivos que otra IA puede leer y continuar.
-
-## Quién hace cada cosa
-
-De izquierda a derecha, la IA se encarga de más tareas. Decidir y comprobar corresponde siempre a la persona.
-
-{{info:reparto}}
-
 {{sistemas}}
 
 ## Qué se utiliza en el grupo

@@ -2,22 +2,6 @@ paso: 0
 titulo: Which tool to choose
 entrada: What can be used to create a resource, what each option offers and who it suits best.
 
-## Choose by situation
-
-- **First time**: a chatbot. No installation required. [In a chat](paso-1.html).
-- **Multiple screens needed**: an app-building website. [On a website](paso-2.html).
-- **The app is growing and local files are needed**: a desktop app or code editor. [On the computer](paso-3.html).
-- **The AI should test, fix and publish**: [a desktop app](paso-3.html) or [a console](paso-4.html).
-- **The AI should work on its own, on a schedule**: an agent. [With agents](paso-5.html).
-
-Switching systems is easy: an app is just a set of files that another AI can read and keep working on.
-
-## Who does what
-
-From left to right, the AI takes on more tasks. Deciding and checking always remain with the person.
-
-{{info:reparto}}
-
 {{sistemas}}
 
 ## What the group uses

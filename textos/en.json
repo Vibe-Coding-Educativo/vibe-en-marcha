@@ -265,8 +265,6 @@
  "Revisar y publicar": "Review and publish",
  "Sobre la guía": "About the guide",
  "Índice de la guía": "Guide contents",
- "Índice": "Contents",
- "Toda la guía": "The whole guide",
  "En esta página": "On this page",
  "Glosario": "Glossary",
  "Cerrar el glosario": "Close the glossary",
@@ -274,5 +272,8 @@
  "Chat": "Chat",
  "Web": "Web",
  "Terminal": "Terminal",
- "Agentes": "Agents"
+ "Agentes": "Agents",
+ "Autonomía de la IA:": "AI autonomy:",
+ "de 5": "out of 5",
+ "Persona u otro programa": "Person or another program"
 }

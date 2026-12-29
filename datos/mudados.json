@@ -1,4 +1,5 @@
 {
+ "sistemas": {"por-donde-empezar": ["elegir-por-la-situacion", "quien-hace-cada-cosa"]},
  "ideas": {
   "adaptar": ["adaptar", "cambiar-la-edad", "anadir-pistas", "graduar-la-dificultad", "poner-otros-ejercicios", "cambiar-el-idioma", "facilitar-la-lectura", "de-github", "practicar"],
   "material": ["material", "hoja", "rellenar"],

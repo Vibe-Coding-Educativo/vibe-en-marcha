@@ -2,22 +2,6 @@ paso: 0
 titulo: Quina eina triar
 entrada: Amb què es pot crear un recurs, què ofereix cada opció i per a qui és.
 
-## Triar segons la situació
-
-- **És la primera vegada**: un xatbot. No cal instal·lar res. [Al xat](paso-1.html).
-- **Calen diverses pantalles**: una web per crear aplicacions. [En un web](paso-2.html).
-- **L'aplicació creix i convé tenir els fitxers**: una aplicació d'escriptori o un editor. [A l'ordinador](paso-3.html).
-- **La IA ha de provar, corregir i publicar**: [una aplicació d'escriptori](paso-3.html) o [una consola](paso-4.html).
-- **La IA ha de treballar sola, amb un horari**: un agent. [Amb agents](paso-5.html).
-
-Canviar de sistema és fàcil: l'aplicació és un conjunt de fitxers que una altra IA pot llegir per continuar treballant-hi.
-
-## Qui fa cada cosa
-
-D'esquerra a dreta, la IA s'encarrega de més tasques. Decidir i comprovar correspon sempre a la persona.
-
-{{info:reparto}}
-
 {{sistemas}}
 
 ## Què es fa servir al grup

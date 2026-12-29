@@ -2,22 +2,6 @@ paso: 0
 titulo: Zein tresna aukeratu
 entrada: Zerekin sor daitekeen baliabide bat, aukera bakoitzak zer eskaintzen duen eta norentzat den.
 
-## Egoeraren arabera aukeratzea
-
-- **Lehen aldia da**: txatbot bat. Ez da ezer instalatu behar. [Txatean](paso-1.html).
-- **Hainbat pantaila behar dira**: aplikazioak sortzeko webgune bat. [Webgune batean](paso-2.html).
-- **Aplikazioa hazten ari da eta fitxategiak edukitzea komeni da**: mahaigaineko aplikazio bat edo editore bat. [Ordenagailuan](paso-3.html).
-- **AAk probatu, zuzendu eta argitaratu behar du**: [mahaigaineko aplikazio bat](paso-3.html) edo [kontsola bat](paso-4.html).
-- **AAk bere kabuz lan egin behar du, ordutegi jakin bati jarraituz**: agente bat. [Agenteekin](paso-5.html).
-
-Sistemaz aldatzea erraza da: aplikazioa fitxategi multzo bat da, eta beste AA batek fitxategiak irakurri eta lanean jarrai dezake.
-
-## Nork egiten duen gauza bakoitza
-
-Ezkerretik eskuinera, AAk zeregin gehiago hartzen ditu bere gain. Erabakitzea eta egiaztatzea beti dagokio pertsonari.
-
-{{info:reparto}}
-
 {{sistemas}}
 
 ## Zer erabiltzen den taldean

@@ -265,8 +265,6 @@
  "Revisar y publicar": "Revisar e publicar",
  "Sobre la guía": "Sobre a guía",
  "Índice de la guía": "Índice da guía",
- "Índice": "Índice",
- "Toda la guía": "Toda a guía",
  "En esta página": "Nesta páxina",
  "Glosario": "Glosario",
  "Cerrar el glosario": "Pechar o glosario",
@@ -274,5 +272,8 @@
  "Chat": "Chat",
  "Web": "Web",
  "Terminal": "Terminal",
- "Agentes": "Axentes"
+ "Agentes": "Axentes",
+ "Autonomía de la IA:": "Autonomía da IA:",
+ "de 5": "de 5",
+ "Persona u otro programa": "Persoa ou outro programa"
 }

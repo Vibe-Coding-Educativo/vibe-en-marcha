@@ -12,15 +12,19 @@ El menú era una barra con los cinco pasos y seis botones al mismo nivel. Al añ
 - **El índice, a la izquierda y siempre a la vista** en el ordenador, con la sección abierta y la página marcada; en pantallas estrechas, plegado encima de la página. Los pasos conservan su número y su color.
 - **Cada página dice dónde está**: la sección, encima del título, y debajo, sus apartados. En pantallas estrechas termina con las demás páginas de su sección.
 - **«Técnicas» reúne lo que sirve con cualquier programa.** Conversar con la IA, adaptar una aplicación y partir de un material propio salen de «Buenas prácticas» e «Ideas»; «Buscar y preguntar» se divide en dos. Los textos se mudan, no se reescriben.
-- **La portada conserva el camino** y añade debajo el índice entero, porque al quitar la barra no quedaba otra forma de llegar desde ella a las demás páginas. Cambia en esto el [ADR 9](0009-los-pasos-se-eligen.md), que la quería sin repetir el menú.
+- **La portada presenta la guía entera**, como la de IA en educación: a la izquierda, el título, la guía viva y el camino en pequeño, que es un solo enlace; a la derecha, las seis secciones con su dibujo. Cambia en esto los ADR [5](0005-un-camino-con-color-y-ejemplos-a-la-vista.md) y [9](0009-los-pasos-se-eligen.md).
+- **El camino completo pasa a «Por dónde empezar»**, la primera página de Empezar, con la tabla «Quién hace cada cosa». Sustituye a «Elegir por la situación», que decía lo mismo.
+- **El número de cada forma de crear indica la autonomía de la IA**, cuánto hace por su cuenta, y se dice que no es un orden. Es lo que enseña la tabla.
+- **Las secciones no llevan color propio**: el color identifica las cinco formas de crear.
 - **Las direcciones ya compartidas siguen valiendo**: `datos/mudados.json` dice a qué página ha ido cada apartado, y el navegador cambia solo de una a otra.
 - **La Ayuda pasa a llamarse Glosario**, que es lo que contiene; «Ayuda» es la sección que la reúne con «Si algo falla».
-- **Las formas de crear se llaman por su sitio, no «paso 1» a «paso 5»**: la palabra daba a entender que se siguen uno detrás de otro, lo contrario del ADR 9. Las direcciones (`paso-3.html`) no cambian.
+- **Las formas de crear se llaman por su sitio** (en el chat, en una web…), no «paso 1» a «paso 5»: la palabra daba a entender que se siguen uno detrás de otro, lo contrario del ADR 9. Las direcciones (`paso-3.html`) no cambian.
 
 ## Alternativas descartadas
 
 - **Añadir un botón más a la barra**: ya ocupaba toda la fila y seguiría sin decir qué relación hay entre las páginas.
 - **Menús que se despliegan desde la barra**: esconden la estructura hasta que se pulsa y no enseñan dónde se está.
+- **«Niveles» o «complejidad» para las formas de crear**: «nivel» se confunde con los del MIAE y también suena a escalera, y no siempre es más difícil la del número mayor.
 
 ## Consecuencias
 

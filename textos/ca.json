@@ -265,8 +265,6 @@
  "Revisar y publicar": "Revisar i publicar",
  "Sobre la guía": "Sobre la guia",
  "Índice de la guía": "Índex de la guia",
- "Índice": "Índex",
- "Toda la guía": "Tota la guia",
  "En esta página": "En aquesta pàgina",
  "Glosario": "Glossari",
  "Cerrar el glosario": "Tancar el glossari",
@@ -274,5 +272,8 @@
  "Chat": "Xat",
  "Web": "Web",
  "Terminal": "Terminal",
- "Agentes": "Agents"
+ "Agentes": "Agents",
+ "Autonomía de la IA:": "Autonomia de la IA:",
+ "de 5": "de 5",
+ "Persona u otro programa": "Persona o un altre programa"
 }

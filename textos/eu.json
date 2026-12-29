@@ -265,8 +265,6 @@
  "Revisar y publicar": "Berrikusi eta argitaratu",
  "Sobre la guía": "Gidari buruz",
  "Índice de la guía": "Gidaren aurkibidea",
- "Índice": "Aurkibidea",
- "Toda la guía": "Gida osoa",
  "En esta página": "Orri honetan",
  "Glosario": "Glosarioa",
  "Cerrar el glosario": "Itxi glosarioa",
@@ -274,5 +272,8 @@
  "Chat": "Txata",
  "Web": "Weba",
  "Terminal": "Terminala",
- "Agentes": "Agenteak"
+ "Agentes": "Agenteak",
+ "Autonomía de la IA:": "AAren autonomia:",
+ "de 5": "/ 5",
+ "Persona u otro programa": "Pertsona edo beste programa bat"
 }

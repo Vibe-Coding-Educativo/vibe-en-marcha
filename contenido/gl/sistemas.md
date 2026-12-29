@@ -2,22 +2,6 @@ paso: 0
 titulo: Que ferramenta elixir
 entrada: Con que se pode crear un recurso, que ofrece cada opción e para quen é.
 
-## Elixir pola situación
-
-- **É a primeira vez**: un chatbot. Non hai que instalar nada. [No chat](paso-1.html).
-- **Fan falta varias pantallas**: unha web para crear aplicacións. [Nunha web](paso-2.html).
-- **A aplicación medra e convén ter os ficheiros**: unha aplicación de escritorio ou un editor. [No ordenador](paso-3.html).
-- **A IA ten que probar, corrixir e publicar**: [unha aplicación de escritorio](paso-3.html) ou [unha consola](paso-4.html).
-- **A IA ten que traballar soa, cun horario**: un axente. [Con axentes](paso-5.html).
-
-Cambiar de sistema é doado: a aplicación é un conxunto de ficheiros que outra IA pode ler para continuar o traballo.
-
-## Quen fai cada cousa
-
-De esquerda a dereita, a IA encárgase de máis tarefas. Decidir e comprobar correspóndelle sempre á persoa.
-
-{{info:reparto}}
-
 {{sistemas}}
 
 ## Que se utiliza no grupo
