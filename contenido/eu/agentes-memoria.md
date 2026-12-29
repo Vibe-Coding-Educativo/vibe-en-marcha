@@ -2,8 +2,6 @@ paso: 5
 titulo: Lehendik egindakotik ikastea
 entrada: Aldi bakoitzean hutsetik hasi behar ez izateko. Agenteak gogoan ditu egindako zuzenketak, eta lan berri bakoitzak aurrekoak hartzen ditu eredutzat.
 
-{{etapas}}
-
 ## Behin zuzentzea, astero zuzendu beharrean
 
 Normalean, saio bakoitza aurrekoa gogoratu gabe hasten da. Diario de IA Educativa egunkarian neurtu zuten: hogei gauetan [234 zuzenketa egin zizkioten idazten duen agenteari](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0119-la-experiencia-de-los-agentes.md), ia beti gauza berberak zuzentzeko. Ordutik, agenteek zuzenketak jasotzen dituzte oharretan, eta hasi aurretik irakurtzen dituzte.
@@ -18,7 +16,7 @@ Esperientzia hartatik hiru arau atera dira:
 
 ## Lan bat hurrengoaren eredu {#modelo}
 
-Gida hau eguneratzen duten agenteak egunkarikoak abiapuntu hartuta sortu ziren. Lan-banaketa bera baliatu zen: batek zuzendu, besteak hutsetik egiaztatu, eta bietako inork ezin du bere kabuz argitaratu. Maiztasuna aldatu zen: egunkaria gauero argitaratzen da; gidan, berriz, programa batek egunero zaintzen ditu datuak, eta agenteek [astean behin](creditos.html#mantenimiento) lan egiten dute.
+Gida hau eguneratzen duten agenteak egunkarikoak abiapuntu hartuta sortu ziren. Lan-banaketa bera baliatu zen: batek zuzendu, besteak hutsetik egiaztatu, eta bietako inork ezin du bere kabuz argitaratu. Maiztasuna aldatu zen: egunkaria gauero argitaratzen da; gidan, berriz, programa batek egunero zaintzen ditu datuak, eta agenteek [astean behin](como-funciona.html#mantenimiento) lan egiten dute.
 
 Gauza bera egiteko, lan berria zertan datzan azaltzen da, eta hau eransten zaio:
 

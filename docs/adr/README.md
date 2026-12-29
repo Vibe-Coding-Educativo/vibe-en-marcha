@@ -13,3 +13,4 @@
 | [9](0009-los-pasos-se-eligen.md) | Los pasos se eligen; solo el primero es para empezar | aceptado |
 | [10](0010-la-guia-se-actualiza-sola-y-lo-dice.md) | La guía se actualiza sola y lo dice | aceptado |
 | [11](0011-un-buscador-que-lleva-al-apartado.md) | Un buscador que lleva al apartado | aceptado |
+| [12](0012-un-indice-por-secciones.md) | Un índice por secciones, a la vista en todas las páginas | aceptado |

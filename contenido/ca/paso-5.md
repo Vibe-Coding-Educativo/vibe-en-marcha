@@ -4,8 +4,6 @@ entrada: Per a persones que ja treballen amb el [terminal](paso-4.html). Crear a
 
 Un agent senzill també es pot crear amb el [programa de l'ordinador](paso-3.html), però en general només treballa mentre l'aplicació és oberta. Per a un equip que funcioni sempre sol és més adequat el terminal: es posa en marxa quan toca, fa la feina i es tanca.
 
-{{etapas}}
-
 ## Encomanar una feina que es faci sola
 
 No cal saber com es munta un [agent](ayuda:agente), ni tan sols demanar-lo amb aquest nom. S'explica què es vol aconseguir i la IA proposa com fer-ho i ho prepara.

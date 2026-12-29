@@ -4,7 +4,7 @@ Guía para que docentes de cualquier país creen recursos educativos con intelig
 
 **Web:** https://vibe-coding-educativo.github.io/vibe-en-marcha/
 
-**Estado:** en línea y con revisiones semanales, en castellano, catalán, gallego, euskera e inglés. Tiene la portada, los cinco pasos, los sistemas más usados, la evaluación con la VCER y el nivel de IA del MIAE, dónde publicar, la publicación con GitHub, las buenas prácticas, doce ideas para empezar, qué hacer si algo falla y la Ayuda.
+**Estado:** en línea y con revisiones semanales, en castellano, catalán, gallego, euskera e inglés. Tiene la portada, los cinco pasos, los sistemas más usados, la evaluación con la VCER y el nivel de IA del MIAE, dónde publicar, la publicación con GitHub, las buenas prácticas, doce ideas para empezar, cinco técnicas (conversar con la IA, adaptar una aplicación, partir de un material propio, un buscador con sinónimos y preguntar a unos documentos), qué hacer si algo falla y un glosario.
 
 ## Generar la web
 

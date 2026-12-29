@@ -7,12 +7,36 @@
    "fecha": "2026-12-29",
    "cambios": [
     {
-     "pagina": "buscar-y-preguntar.html",
-     "es": "Página nueva: cómo pedirle a la IA un buscador que entienda sinónimos y qué es un RAG, con Gemini Notebook como ejemplo.",
-     "ca": "Pàgina nova: com demanar a la IA un cercador que entengui sinònims i què és un RAG, amb Gemini Notebook com a exemple.",
-     "gl": "Páxina nova: como pedirlle á IA un buscador que entenda sinónimos e que é un RAG, con Gemini Notebook como exemplo.",
-     "eu": "Orri berria: nola eskatu AAri sinonimoak ulertzen dituen bilatzaile bat eta zer den RAG bat, Gemini Notebook adibidetzat hartuta.",
-     "en": "New page: how to ask the AI for a search box that understands synonyms and what a RAG is, with Gemini Notebook as an example."
+     "pagina": "index.html",
+     "es": "Todas las páginas tienen a la izquierda el índice de la guía, con la sección y la página en que se está; en el móvil se despliega arriba.",
+     "ca": "Totes les pàgines tenen a l'esquerra l'índex de la guia, amb la secció i la pàgina on s'és; al mòbil es desplega a dalt.",
+     "gl": "Todas as páxinas teñen á esquerda o índice da guía, coa sección e a páxina en que se está; no móbil desprégase arriba.",
+     "eu": "Orri guztiek gidaren aurkibidea dute ezkerrean, zein ataletan eta orritan zauden adierazita; mugikorrean goian zabaltzen da.",
+     "en": "Every page has the guide's contents on the left, showing the current section and page; on a phone it opens at the top."
+    },
+    {
+     "pagina": "conversar.html",
+     "es": "Sección nueva, «Técnicas»: conversar con la IA, adaptar una aplicación y partir de un material propio tienen ahora su página.",
+     "ca": "Secció nova, «Tècniques»: conversar amb la IA, adaptar una aplicació i partir d'un material propi tenen ara la seva pàgina.",
+     "gl": "Sección nova, «Técnicas»: conversar coa IA, adaptar unha aplicación e partir dun material propio teñen agora a súa páxina.",
+     "eu": "Atal berria, «Teknikak»: AArekin solasteak, aplikazio bat egokitzeak eta norberaren material batetik abiatzeak beren orria dute orain.",
+     "en": "New section, “Techniques”: talking with the AI, adapting an app and starting from your own material now have their own pages."
+    },
+    {
+     "pagina": "buscador.html",
+     "es": "Página nueva: cómo pedirle a la IA un buscador que entienda sinónimos.",
+     "ca": "Pàgina nova: com demanar a la IA un cercador que entengui sinònims.",
+     "gl": "Páxina nova: como pedirlle á IA un buscador que entenda sinónimos.",
+     "eu": "Orri berria: nola eskatu AAri sinonimoak ulertzen dituen bilatzaile bat.",
+     "en": "New page: how to ask the AI for a search box that understands synonyms."
+    },
+    {
+     "pagina": "preguntar-a-documentos.html",
+     "es": "Página nueva: qué es un RAG, con Gemini Notebook como ejemplo, y cuándo hace falta crear uno.",
+     "ca": "Pàgina nova: què és un RAG, amb Gemini Notebook com a exemple, i quan cal crear-ne un.",
+     "gl": "Páxina nova: que é un RAG, con Gemini Notebook como exemplo, e cando fai falta crear un.",
+     "eu": "Orri berria: zer den RAG bat, Gemini Notebook adibidetzat hartuta, eta noiz sortu behar den bat.",
+     "en": "New page: what a RAG is, with Gemini Notebook as an example, and when one needs to be created."
     }
    ]
   },
@@ -81,7 +105,7 @@
    "ia": true,
    "cambios": [
     {
-     "pagina": "ideas.html",
+     "pagina": "adaptar.html",
      "es": "En «Cambiar el idioma» se explica cómo comprobar una traducción a un idioma que no se domina antes de publicar la aplicación.",
      "ca": "A «Canviar l'idioma» s'explica com comprovar una traducció a un idioma que no es domina abans de publicar l'aplicació.",
      "gl": "En «Cambiar o idioma» explícase como comprobar unha tradución a un idioma que non se domina antes de publicar a aplicación.",
@@ -142,7 +166,7 @@
      "en": "Corrected when the guide's agents work: once a week, and not only when a piece of information changes."
     },
     {
-     "pagina": "ideas.html",
+     "pagina": "material.html",
      "es": "Se explica cómo convertir una hoja de cálculo en una aplicación, con una copia que solo lleva datos inventados.",
      "ca": "S'explica com convertir un full de càlcul en una aplicació, amb una còpia que només porta dades inventades.",
      "gl": "Explícase como converter unha folla de cálculo nunha aplicación, cunha copia que só leva datos inventados.",
@@ -158,7 +182,7 @@
      "en": "There is now a reminder that made-up data is enough to create and test an app, with a link to how to prepare it."
     },
     {
-     "pagina": "ideas.html",
+     "pagina": "adaptar.html",
      "es": "Hay un ejercicio para practicar la conversación con la IA: mejorar un juego que ya funciona, con un solo cambio y tres pruebas para comprobarlo.",
      "ca": "Hi ha un exercici per practicar la conversa amb la IA: millorar un joc que ja funciona, amb un sol canvi i tres proves per comprovar-lo.",
      "gl": "Hai un exercicio para practicar a conversa coa IA: mellorar un xogo que xa funciona, cun só cambio e tres probas para comprobalo.",
@@ -174,7 +198,7 @@
      "en": "The privacy section is shorter: the rule, the advice to keep a copy of the files and the prompt for checking privacy stay in view, while what each site knows about its visitors is now in a collapsed section."
     },
     {
-     "pagina": "ideas.html",
+     "pagina": "material.html",
      "es": "Se explica cómo convertir una ficha en una página que el alumnado rellena en la pantalla y entrega en PDF.",
      "ca": "S'explica com convertir una fitxa en una pàgina que l'alumnat emplena a la pantalla i lliura en PDF.",
      "gl": "Explícase como converter unha ficha nunha páxina que o alumnado cobre na pantalla e entrega en PDF.",
@@ -222,7 +246,7 @@
      "en": "What to do if Windows will not open a program created with AI at school."
     },
     {
-     "pagina": "buenas-practicas.html",
+     "pagina": "conversar.html",
      "es": "Se explica cómo conseguir que una aplicación quede bonita hablando con cualquier chatbot, sin saber diseño.",
      "ca": "S'explica com aconseguir que una aplicació quedi bonica parlant amb qualsevol xatbot, sense saber disseny.",
      "gl": "Explícase como conseguir que unha aplicación quede bonita falando con calquera chatbot, sen saber deseño.",
@@ -254,7 +278,7 @@
      "en": "The guide now explains how to correct an app that has already been shared without having to give out a new link, in Moodle, Classroom, Google Sites, Netlify and GitHub."
     },
     {
-     "pagina": "ideas.html",
+     "pagina": "adaptar.html",
      "es": "Se explica cómo adaptar o traducir una aplicación que otra persona ha publicado en GitHub, respetando su licencia.",
      "ca": "S'explica com adaptar o traduir una aplicació que una altra persona ha publicat a GitHub, respectant-ne la llicència.",
      "gl": "Explícase como adaptar ou traducir unha aplicación que outra persoa publicou en GitHub, respectando a súa licenza.",

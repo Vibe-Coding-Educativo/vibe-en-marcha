@@ -7,13 +7,12 @@ Uso: python3 construir.py   (necesita pandoc)
 Marcas propias del Markdown:
   ::: paso … :::             una acción numerada, con su título en ###
   ::: plegado Título … :::   un apartado plegado
-  [texto](ayuda:clave)       enlace a una ficha de la Ayuda; se abre sin salir de la página
+  [texto](ayuda:clave)       enlace a una ficha del Glosario; se abre sin salir de la página
   {{prompt:x}}               el prompt prompts/<idioma>/x.txt, con su botón de copiar
   {{formulario:x}}           igual, con los campos de tema y edad que lo completan
   {{captura:archivo|alt|pie}}  una imagen de imagenes/, que se amplía
   {{info:x}}                 una infografía con texto: camino, github, reparto, conversacion, agente, oficio, memoria o equipo
   {{esquema:x}}              un esquema de datos/esquemas.json: un recorrido (flujo) o las piezas de algo (tarjetas)
-  {{etapas}}                 las cuatro páginas del paso 5
   {{chatbots}} {{selectores}} {{terminal}} {{instalar}} {{arrancar}} {{volver}} {{aviso}}
                              salen de datos/consolas.json
 """
@@ -164,7 +163,6 @@ def bloque(m):
     if n == "dialogo": return dialogo()
     if n == "info": return {"camino": camino, "github": en_github, "reparto": reparto, "agente": un_agente, "conversacion": la_conversacion, "oficio": el_oficio, "memoria": la_memoria, "equipo": un_equipo}[arg]()
     if n == "esquema": return esquema(arg)
-    if n == "etapas": return etapas()
     if n == "programar": return "".join(f'<p data-consola="{k}">{T(v["programar"])}</p>' for k, v in DATOS["escritorio"].items())
     if n == "sistemas": return sistemas()
     if n == "niveles": return niveles()
@@ -256,14 +254,6 @@ def un_equipo():
     return flujo([("agente-redaccion", "Redacción", "Escribe el artículo con lo que se habló el día anterior."), ("agente-fuentes", "Revisión", "Abre cada fuente y quita lo que no puede confirmar."),
                   ("agente-ilustracion", "Ilustración", "Dibuja lo que explica el artículo."), ("agente-dibujos", "Revisión de dibujos", "Mira cada dibujo y decide si se entiende."),
                   ("agente-traduccion", "Traducción", "Lo pasa a otras cuatro lenguas."), ("publicar", "Publicación", "Un programa sin IA lo publica a las 7:00.")], "equipo")
-
-
-ETAPAS = [("paso-5", "Pedir un trabajo"), ("agentes-memoria", "Que aprendan"), ("agentes-equipo", "Formar un equipo"), ("agentes-cuidados", "Mantenerlos en marcha")]
-
-
-def etapas():
-    return (f'<nav class="etapas" aria-label="{T("Páginas de este paso")}"><ol>'
-            + "".join(f'<li><a href="{u}.html"{" aria-current=page" if u == PAGINA else ""}>{T(t)}</a></li>' for u, t in ETAPAS) + "</ol></nav>")
 
 
 def camino():
@@ -441,27 +431,97 @@ def novedades():
     if not hay: f.unlink(missing_ok=True); return
     def titulo(u):
         if u == "index.html": return NOMBRE
-        if u in ("ayuda.html",): return T("Ayuda")
+        if u == "ayuda.html": return T("Glosario")
         return re.search(r"^titulo: (.+)$", (RAIZ / f"contenido/{IDIOMA}/{u[:-5]}.md").read_text(encoding="utf-8"), re.M).group(1)
     lista = "".join(f'<section><h2>{T("Versión {v}").replace("{v}", n["version"])} <small>{fecha(n["fecha"])}{" · " + T("Actualización automática de la IA") if n.get("ia") else ""}</small></h2><ul>'
                     + "".join(f'<li>{e(c[IDIOMA])} <a href="{c["pagina"]}">{e(titulo(c["pagina"]))}</a></li>' for c in n["cambios"]) + "</ul></section>" for n in hay)
-    marco("novedades.html", tit, f'<div class="franja"><div class="ancho"><div><h1>{tit}</h1><p class="entrada">{ent}</p></div>{dibujo("buenas")}</div></div><article class="ancho novedades">{lista}</article>')
+    marco("novedades.html", tit, f'{franja("novedades", tit, ent)}<article class="novedades">{lista}</article>')
 
 
 SUGERENCIAS = ("la página sale en blanco", "enviar la aplicación a mis alumnos", "qué puedo usar gratis", "volver atrás", "datos del alumnado")
 
 
-MENU = [("ideas", "lightbulb", "Ideas"), ("sistemas", "layout-grid", "Sistemas"), ("evaluar", "clipboard-check", "Evaluar"),
-        ("publicar", "globe", "Publicar"), ("buenas-practicas", "thumbs-up", "Buenas prácticas"), ("si-algo-falla", "wrench", "Si algo falla")]
+INDICE_GUIA = json.loads((RAIZ / "datos/indice.json").read_text(encoding="utf-8"))
+MUDADOS = json.loads((RAIZ / "datos/mudados.json").read_text(encoding="utf-8"))
+CORTOS = {u[:-5]: s for _, s, *_, u in PASOS} | {"agentes-memoria": "Que aprendan", "agentes-equipo": "Formar un equipo", "agentes-cuidados": "Mantenerlos en marcha", "novedades": "Novedades", "ayuda": "Glosario"}
+
+
+def hijas(p):
+    """Una página del índice y las que cuelgan de ella."""
+    return (p, []) if isinstance(p, str) else p
+
+
+def donde(a):
+    """La sección de una página y, si cuelga de otra, esa otra."""
+    for sec in INDICE_GUIA:
+        for p, hs in map(hijas, sec["paginas"]):
+            if a == p: return sec, None
+            if a in hs: return sec, p
+    raise SystemExit(f"{a} no está en datos/indice.json")
+
+
+def nombre(a):
+    """Cómo se llama una página en el índice: los pasos, por la forma de crear; las demás, por su título."""
+    if a in CORTOS: return T(CORTOS[a])
+    return re.search(r"^titulo: (.+)$", (RAIZ / f"contenido/{IDIOMA}/{a}.md").read_text(encoding="utf-8"), re.M).group(1)
+
+
+def en_indice(a, actual=""):
+    n = re.fullmatch(r"paso-(\d)", a)
+    clase = f' class="p{n[1]}"' if n else ""
+    return (f'<a href="{a}.html"{" aria-current=page" if a == actual else ""}{clase}>'
+            + (f'<i><span class="oculto">{T("Paso")} </span>{n[1]}</i>' if n else "") + f"<span>{e(nombre(a))}</span></a>")
+
+
+def paginas_de(sec, actual=""):
+    return "<ul>" + "".join(f"<li>{en_indice(p, actual)}" + ("<ul>" + "".join(f"<li>{en_indice(h, actual)}</li>" for h in hs) + "</ul>" if hs else "") + "</li>"
+                            for p, hs in map(hijas, sec["paginas"])) + "</ul>"
+
+
+def indice_lateral(actual):
+    """El índice, a la izquierda en todas las páginas menos la portada: su sección, abierta, y la página, marcada (ADR 12)."""
+    aqui = donde(actual)[0]
+    secciones = "".join(f'<details name="indice"{" open" if s is aqui else ""}><summary>{icono(s["icono"])}<span>{T(s["nombre"])}</span></summary>{paginas_de(s, actual)}</details>' for s in INDICE_GUIA)
+    return (f'<nav class="indice" aria-label="{T("Índice de la guía")}"><details class="plegable" open><summary>{icono("layout-grid")}<span>{T("Índice de la guía")}</span></summary><div>{secciones}</div></details>'
+            '<script>if(!matchMedia("(min-width: 62rem)").matches)document.currentScript.previousElementSibling.open=false</script></nav>')
+
+
+def toda_la_guia():
+    """El mismo índice, desplegado, debajo del camino de la portada."""
+    return (f'<section class="toda" id="indice"><div class="ancho"><h2>{T("Toda la guía")}</h2><div class="secciones">'
+            + "".join(f'<section><h3>{icono(s["icono"])}{T(s["nombre"])}</h3>{paginas_de(s)}</section>' for s in INDICE_GUIA) + "</div></div></section>")
+
+
+def franja(a, titulo, entrada="", paso=0, dib=None):
+    """La cabeza de la página: en qué sección está, cómo se llama y de qué trata."""
+    sec, madre = donde(a)
+    migas = T(sec["nombre"]) + (f' <span aria-hidden="true">›</span> <a href="{madre}.html">{T("Paso") + " 5: " if madre == "paso-5" else ""}{e(nombre(madre))}</a>' if madre else f' <span aria-hidden="true">›</span> {T("Paso")} {paso}: {e(nombre(a))}' if paso else "")
+    return (f'<div class="franja"><div><p class="migas">{migas}</p><h1>{e(titulo)}</h1>' + (f'<p class="entrada">{entrada}</p>' if entrada else "") + f"</div>{dibujo(dib or DIBUJOS.get(a, a))}</div>")
+
+
+def apartados(h):
+    """Los apartados de la página, para saber qué hay y saltar a cada uno."""
+    hay = [(i, t) for i, t in re.findall(r'<h2 id="?([\w-]+)"?>(.*?)</h2>', h, re.S)]
+    return f'<nav class="aqui" aria-label="{T("En esta página")}"><b>{T("En esta página")}</b><ul>' + "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in hay) + "</ul></nav>" if len(hay) > 1 else ""
+
+
+def vecinas(a):
+    """En el móvil, al acabar, las demás páginas de la sección: el índice queda lejos, arriba."""
+    sec = donde(a)[0]
+    todas = [x for p, hs in map(hijas, sec["paginas"]) for x in (p, *hs) if x != a]
+    return f'<nav class="vecinas" aria-label="{T(sec["nombre"])}"><b>{T(sec["nombre"])}</b><ul>' + "".join(f"<li>{en_indice(x)}</li>" for x in todas) + "</ul></nav>"
+
+
+def desvio(a):
+    """Los apartados que han cambiado de página siguen abriéndose con su dirección antigua (ADR 12)."""
+    m = {i: p for p, ids in MUDADOS.get(a, {}).items() for i in ids}
+    return f"<script>(function(){{var m={json.dumps(m)},h=location.hash.slice(1).split('~')[0];if(m[h])location.replace(m[h]+'.html'+location.hash)}})()</script>\n" if m else ""
 
 
 def marco(archivo, titulo, contenido, paso=0):
     # El archivo de evaluación se descarga: abierto como texto en el navegador, no se sabe cómo adjuntarlo
     contenido = re.sub(r'<a (?:target="_blank" rel="noopener" )?(href="[^"]*evaluacion-vibe-responsable\.md")', r'<a download \1', contenido)
-    aqui = lambda u: " aria-current=page" if u == archivo or (u, archivo) in (("publicar.html", "github.html"), ("ideas.html", "buscar-y-preguntar.html")) or (u == "paso-5.html" and archivo.startswith("agentes-")) else ""
-    pasos = "".join(f'<li><a class="p{n}" href="{u}"{aqui(u)}><span class="oculto">{T("Paso")} </span>{n}</a></li>' for n, *_, u in PASOS)
-    secciones = "".join(f'<li><a href="{u}.html"{aqui(u + ".html")}>{icono(i)}{T(n)}</a></li>' for u, i, n in MENU)
-    enl = f'<ul class="n-pasos"><li aria-hidden="true">{T("Paso")}</li>{pasos}</ul><ul class="n-mas">{secciones}</ul>'
+    a, portada = archivo[:-5], archivo == "index.html"
     ay = "".join(f'<details data-ficha="{k}"><summary>{e(t)}</summary><div>{c}</div></details>' for k, t, c in fichas())
     f = "" if archivo == "index.html" else archivo
     alternos = "\n".join(f'<link rel="alternate" hreflang="{k}" href="{WEB}{k}/{f}">' for k in LISTOS)
@@ -492,22 +552,20 @@ def marco(archivo, titulo, contenido, paso=0):
 <link rel="icon" href="../recursos/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../recursos/estilos.css?v={huella("recursos/estilos.css")}">
 <script src="../recursos/guia.js?v={huella("recursos/guia.js")}"></script>
-</head>
+{desvio(a)}</head>
 <body data-copiado="{T("Copiado")}">
 <p class="oculto aviso-copiado" role="status"></p>
 <a class="saltar" href="#contenido">{T("Saltar al contenido")}</a>
 <header><div class="ancho">
 <div class="marca"><a class="sitio" href="./"><img src="../recursos/logo.svg" alt="" width="30" height="30"><span>{NOMBRE}</span></a>{sello()}</div>
-<div class="utiles"><a class="al-grupo" target="_blank" rel="noopener" href="{GRUPO}" title="{T("El grupo de Telegram")}">{icono("send")}<span>{T("Grupo")}</span></a>{idiomas}<a class="abre-ayuda" href="ayuda.html" title="{T("Ayuda")}">{icono("circle-help")}<span>{T("Ayuda")}</span></a>
+<div class="utiles">{f'<a class="al-indice" href="#indice">{icono("layout-grid")}<span>{T("Índice")}</span></a>' if portada else ""}<a class="al-grupo" target="_blank" rel="noopener" href="{GRUPO}" title="{T("El grupo de Telegram")}">{icono("send")}<span>{T("Grupo")}</span></a>{idiomas}<a class="abre-ayuda" href="ayuda.html" title="{T("Glosario")}">{icono("circle-help")}<span>{T("Glosario")}</span></a>
 <button type="button" class="abre-buscar" title="{T("Buscar en la guía")}" aria-keyshortcuts="Control+K /">{icono("search")}<span>{T("Buscar")}</span></button>
 <button type="button" class="tema" aria-label="{T("Cambiar entre tema claro y oscuro")}" title="{T("Cambiar entre tema claro y oscuro")}">{icono("moon")}{icono("sun")}</button></div>
-</div><nav aria-label="{T("Secciones")}"><div class="ancho">{enl}</div></nav></header>
-<main id="contenido">
-{contenido}
-{grupo(archivo == "index.html")}
-</main>
+</div></header>
+{f'<main id="contenido">{contenido}</main>' if portada else f'<div class="ancho libro">{indice_lateral(a)}<main id="contenido">{contenido}{vecinas(a)}</main></div>'}
+{grupo(portada)}
 <footer><div class="ancho"><p>{T("Creada y coordinada por {autor}. La IA la escribe y la actualiza de forma automática.").replace("{autor}", '<a href="https://jjdeharo.github.io/">Juan José de Haro</a>')} © 2026, {T("contenidos bajo")} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{IDIOMA}">CC BY-SA 4.0</a>. <a href="como-funciona.html">{T("Cómo funciona esta guía")}</a> · <a href="creditos.html">{T("Créditos y privacidad")}</a> · <a target="_blank" rel="noopener" href="{GRUPO}">{T("El grupo de Telegram")}</a></p>{sello()}</div></footer>
-<dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">{T("Ayuda")}</h2><button type="button" class="cerrar" aria-label="{T("Cerrar la ayuda")}">{icono("x")}</button></div><div class="fichas">{ay}</div></dialog>
+<dialog id="ayuda" aria-labelledby="ayuda-t"><div class="cab"><h2 id="ayuda-t">{T("Glosario")}</h2><button type="button" class="cerrar" aria-label="{T("Cerrar el glosario")}">{icono("x")}</button></div><div class="fichas">{ay}</div></dialog>
 <dialog id="buscar" aria-label="{T("Buscar en la guía")}" data-indice="indice.js?v=" data-motor="../recursos/buscador.js?v={huella("recursos/buscador.js")}"><form class="cab" role="search">{icono("search")}<input type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-label="{T("Buscar en la guía")}" placeholder="{T("¿Qué se necesita?")}"><button type="button" class="cerrar" aria-label="{T("Cerrar el buscador")}">{icono("x")}</button></form>
 <div class="hallazgos"><div class="sugerencias"><p>{T("Por ejemplo:")}</p>{"".join(f'<button type="button">{T(x)}</button>' for x in SUGERENCIAS)}</div><p class="parecido" hidden>{T("No hay nada exacto. Lo más parecido:")}</p><p class="nada" hidden>{T("No se ha encontrado nada. Se puede probar con otras palabras o preguntar en el grupo:")} <a target="_blank" rel="noopener" href="{GRUPO}">Vibe Coding Educativo</a></p><ol></ol></div><p class="oculto cuantos" role="status" data-uno="{T("1 resultado")}" data-varios="{T("{n} resultados")}"></p></dialog>
 <dialog id="visor" aria-label="{T("Imagen ampliada")}"><button type="button" class="cerrar" aria-label="{T("Cerrar la imagen")}">{icono("x")}</button><img alt=""></dialog>
@@ -518,7 +576,7 @@ def marco(archivo, titulo, contenido, paso=0):
     (RAIZ / IDIOMA / archivo).write_text(pag, encoding="utf-8")
 
 
-DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos", "creditos": "evaluar", "como-funciona": "agentes-equipo"}
+DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos", "creditos": "evaluar", "como-funciona": "agentes-equipo", "novedades": "buenas", "preguntar-a-documentos": "buscar-y-preguntar"}
 
 
 APARTADO = re.compile("|".join((
@@ -555,12 +613,12 @@ def con_direccion(a, h):
 
 def indexar(archivo, titulo, entrada, h):
     """Lo que encuentra el buscador: un elemento por apartado, con su página, su título y su texto."""
-    ms = list(APARTADO.finditer(h)); INDICE.append({"p": archivo, "a": "", "n": titulo, "t": limpio(pandoc(entrada) + (h[:ms[0].start()] if ms else h)), "g": titulo})
+    seccion = T(donde(archivo[:-5])[0]["nombre"]); ms = list(APARTADO.finditer(h)); INDICE.append({"p": archivo, "a": "", "n": titulo, "t": limpio(pandoc(entrada) + (h[:ms[0].start()] if ms else h)), "g": titulo, "s": seccion})
     for m, sig in zip(ms, [x.start() for x in ms[1:]] + [len(h)]):
         t, n = h[m.end():sig], m[2] or m[4] or m[6] or m[8] or m[10]; idea = re.search(r"<b>(.*?)</b><small>(.*?)</small>", n)
         if idea: n, t = idea[1], idea[2].replace("<br>", " · ") + ". " + t
         if not limpio(t) or any(x["n"] == limpio(n) and x["t"] == limpio(t) for x in INDICE): continue      # rótulos sin texto y lo que se repite en varias páginas
-        INDICE.append({"p": archivo, "a": m[1] or m[3] or m[5] or m[7] or m[9], "n": limpio(n), "t": limpio(t), "g": titulo})
+        INDICE.append({"p": archivo, "a": m[1] or m[3] or m[5] or m[7] or m[9], "n": limpio(n), "t": limpio(t), "g": titulo, "s": seccion})
 
 
 def portada():
@@ -572,7 +630,8 @@ def portada():
 <p class="viva"><b>{T("Una guía viva:")}</b> {T("se actualiza a sí misma con agentes de IA para estar siempre al día.")}</p></div></div></section>
 <section class="eleccion"><i class="astro" aria-hidden="true"></i><div class="camino libre">
 <div class="grupo-1"><h2>{T("La primera vez")}</h2><p>{T("Se empieza por aquí.")}</p></div><ul>{una(*PASOS[0])}</ul>
-<div class="grupo-2"><h2>{T("Después, solo si hace falta")}</h2><p>{T("Se elige lo que interese, sin pasar por todo. Para los agentes, conviene conocer antes la terminal.")}</p></div><ul>{"".join(una(*p) for p in PASOS[1:])}</ul></div></section>""")
+<div class="grupo-2"><h2>{T("Después, solo si hace falta")}</h2><p>{T("Se elige lo que interese, sin pasar por todo. Para los agentes, conviene conocer antes la terminal.")}</p></div><ul>{"".join(una(*p) for p in PASOS[1:])}</ul></div></section>
+{toda_la_guia()}""")
 
 
 def pagina(a):
@@ -581,13 +640,11 @@ def pagina(a):
     cab, _, md = (RAIZ / f"contenido/{IDIOMA}/{a}.md").read_text(encoding="utf-8").partition("\n\n")
     d = dict(l.split(": ", 1) for l in cab.splitlines())
     n, texto = int(d["paso"]), con_direccion(a, cuerpo(md))
-    num = f'<p class="num">{T("Paso")} {n}</p>' if n else ""
-    marco(a + ".html", d["titulo"], f'<div class="franja"><div class="ancho"><div>{num}<h1>{e(d["titulo"])}</h1><p class="entrada">{pandoc(d["entrada"])[3:-4]}</p></div>{dibujo(DIBUJOS.get(a, a))}</div></div>'
-          f'<article class="ancho">{texto}</article>', n)
+    marco(a + ".html", d["titulo"], f'{franja(a, d["titulo"], pandoc(d["entrada"])[3:-4], n)}{apartados(texto)}<article>{texto}</article>', n)
     indexar(a + ".html", d["titulo"], d["entrada"], texto)
 
 
-PAGINAS = ("paso-1", "paso-2", "paso-3", "paso-4", "paso-5", "agentes-memoria", "agentes-equipo", "agentes-cuidados", "publicar", "github", "ideas", "buscar-y-preguntar", "sistemas", "evaluar", "buenas-practicas", "si-algo-falla", "como-funciona", "creditos")
+PAGINAS = [x for s in INDICE_GUIA for p, hs in map(hijas, s["paginas"]) for x in (p, *hs) if x not in ("ayuda", "novedades")]
 LISTOS = [k for k in IDIOMAS if k == "es" or (RAIZ / f"textos/{k}.json").exists()]
 
 
@@ -598,7 +655,7 @@ def main():
         portada()
         INDICE.clear()
         for a in PAGINAS: pagina(a)
-        for k, t, x in fichas(): INDICE.append({"p": "ayuda.html", "a": k, "n": t, "t": limpio(x), "g": T("Ayuda")})
+        for k, t, x in fichas(): INDICE.append({"p": "ayuda.html", "a": k, "n": t, "t": limpio(x), "g": T("Glosario"), "s": T("Ayuda")})
         d = json.loads((RAIZ / "datos/busqueda.json").read_text(encoding="utf-8")); hay = {f'{x["p"][:-5]}#{x["a"]}' for x in INDICE}
         if set(d["preguntas"]) - hay: raise SystemExit("datos/busqueda.json habla de apartados que no existen: " + ", ".join(sorted(set(d["preguntas"]) - hay)))
         for x in INDICE:
@@ -606,9 +663,13 @@ def main():
             if b: x["b"] = b
         texto = ("window.INDICE=" + json.dumps(INDICE, ensure_ascii=False, separators=(",", ":")) + ";\nwindow.IGUALES=" + json.dumps(d["iguales"], ensure_ascii=False) + ";\n")
         (RAIZ / IDIOMA / "indice.js").write_text(texto, encoding="utf-8"); indice = hashlib.sha256(texto.encode()).hexdigest()[:8]
-        marco("ayuda.html", T("Ayuda"), f'<div class="franja"><div class="ancho"><div><h1>{T("Ayuda")}</h1></div>{dibujo("ayuda")}</div></div><article class="ancho">'
+        marco("ayuda.html", T("Glosario"), franja("ayuda", T("Glosario"), T("Las palabras técnicas que aparecen en la guía, en pocas líneas.")) + "<article>"
               + "".join(f'<section id="{k}"><h2>{e(t)}</h2>{c}</section>' for k, t, c in fichas()) + "</article>")
         novedades()
+        for a in MUDADOS:       # una página que ya no existe lleva a donde está ahora su contenido
+            if a not in PAGINAS:
+                p = next(iter(MUDADOS[a]))
+                (RAIZ / IDIOMA / f"{a}.html").write_text(f'<!DOCTYPE html>\n<html lang="{IDIOMA}"><head><meta charset="utf-8"><title>{NOMBRE}</title><meta name="robots" content="noindex"><link rel="canonical" href="{WEB}{IDIOMA}/{p}.html">\n{desvio(a)}<noscript><meta http-equiv="refresh" content="0; url={p}.html"></noscript></head><body><a href="{p}.html">{e(nombre(p))}</a></body></html>\n', encoding="utf-8")
         for f in (RAIZ / IDIOMA).glob("*.html"): f.write_text(f.read_text(encoding="utf-8").replace('"indice.js?v="', f'"indice.js?v={indice}"'), encoding="utf-8")      # así el navegador no guarda uno viejo
     (RAIZ / "textos").mkdir(exist_ok=True)
     (RAIZ / "textos/fuente.json").write_text(json.dumps(list(USADOS), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

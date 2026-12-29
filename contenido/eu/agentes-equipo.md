@@ -2,8 +2,6 @@ paso: 5
 titulo: Talde bat osatzea
 entrada: Agente bakarrarekin nahikoa ez denean, lana hainbat agenteren artean banatzen da. Taldea pixkanaka hazten da, zer falta den ikusi ahala.
 
-{{etapas}}
-
 ## Arazo bakoitzak erakusten du zer gehitu {#crecer}
 
 [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) gauero idazten du agentez osatutako erredakzio batek. Zazpi agenterekin hasi zen, eta zazpi aste geroago 18 ditu. Hauek dira taldea handitu zuten arazoetako batzuk:

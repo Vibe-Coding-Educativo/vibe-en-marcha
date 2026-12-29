@@ -7,4 +7,4 @@ El prompt només dona la primera versió. El que la converteix en l'aplicació q
 - **Portar-li la contrària, amb el motiu**: «Això és difícil per a aquesta edat. Busca una cosa més senzilla».
 - **Preguntar el que no s'entengui** abans de donar-ho per bo.
 
-Gairebé mai no surt bé a la primera, i no és senyal d'haver-ho fet malament. Es parla d'un sol canvi cada vegada i, després de cadascun, es torna a provar. A [Bones pràctiques](buenas-practicas.html#conversar) hi ha una conversa real, de la idea a l'aplicació, i a [Si alguna cosa falla](si-algo-falla.html), els problemes més habituals.
+Gairebé mai no surt bé a la primera, i no és senyal d'haver-ho fet malament. Es parla d'un sol canvi cada vegada i, després de cadascun, es torna a provar. A [Conversar amb la IA](conversar.html) hi ha una conversa real, de la idea a l'aplicació, i a [Si alguna cosa falla](si-algo-falla.html), els problemes més habituals.

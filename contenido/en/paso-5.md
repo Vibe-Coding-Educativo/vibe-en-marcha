@@ -4,8 +4,6 @@ entrada: For anyone who already works with the [terminal](paso-4.html). Creating
 
 A simple agent can also be created with the [program on the computer](paso-3.html), but it generally works only while the app is open. For a team that always runs on its own, the terminal is a better choice: it starts when it is due, does the job and closes.
 
-{{etapas}}
-
 ## Ask for a task to run on its own
 
 There is no need to know how to set up an [agent](ayuda:agente) or even to ask for one by name. Once the goal is described, the AI suggests an approach and sets it up.

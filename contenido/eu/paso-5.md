@@ -4,8 +4,6 @@ entrada: Dagoeneko [terminalarekin](paso-4.html) lan egiten dutenentzat. Agentea
 
 Agente soil bat [ordenagailuko programarekin](paso-3.html) ere sor daiteke, baina, oro har, aplikazioa irekita dagoen bitartean bakarrik egiten du lan. Beti bere kabuz arituko den talde baterako, egokiagoa da terminala: dagokionean abiarazten da, lana egiten du eta itxi egiten da.
 
-{{etapas}}
-
 ## Lan bat bere kabuz egiteko eskatzea
 
 Ez da jakin behar [agente](ayuda:agente) bat nola sortzen den, eta ez da izen hori erabili beharrik ere. Zer lortu nahi den azaltzen da, eta AAk nola egin proposatu eta prestatu egiten du.

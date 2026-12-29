@@ -2,8 +2,6 @@ paso: 5
 titulo: Formar un equipo
 entrada: Cuando un agente se queda corto, el trabajo se reparte entre varios. El equipo crece poco a poco, a medida que se ve qué falta.
 
-{{etapas}}
-
 ## Cada problema indica qué añadir {#crecer}
 
 El [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) lo escribe cada noche una redacción de agentes. Empezó con siete y, siete semanas después, tiene 18. Estos son algunos de los problemas que la hicieron crecer:

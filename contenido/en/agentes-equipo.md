@@ -2,8 +2,6 @@ paso: 5
 titulo: Build a team
 entrada: When one agent is no longer enough, the work can be shared among several. The team grows gradually as gaps become apparent.
 
-{{etapas}}
-
 ## Each problem shows what to add {#crecer}
 
 A newsroom of agents writes the [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) every night. It started with seven agents and grew to 18 in seven weeks. These are some of the problems that prompted it to grow.

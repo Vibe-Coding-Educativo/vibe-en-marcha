@@ -112,7 +112,7 @@ A publicación pode tardar uns minutos, e o navegador pode mostrar a versión an
 ## Ao traballar coa IA
 
 ::: plegado Arranxa unha cousa e estraga outra {#atasco}
-É o sinal de que convén volver á última versión que funcionaba e pedir os cambios dun en un, como se explica en [Boas prácticas](buenas-practicas.html#repetir).
+É o sinal de que convén volver á última versión que funcionaba e pedir os cambios dun en un, como se explica en [Conversar coa IA](conversar.html#repetir).
 
 {{prompt:atasco}}
 :::
@@ -130,7 +130,7 @@ Nunha conversa moi longa, a IA pode resumir o anterior e perder algunha condici�
 :::
 
 ::: plegado Esgotouse o límite de uso
-Os plans gratuítos, e tamén os de pago, teñen un límite que se renova só, pasadas unhas horas ou uns días. Pódese esperar ou continuar con outra IA: abonda con darlle os ficheiros da aplicación e contarlle que falta. Por iso convén [gardar cada versión](buenas-practicas.html#repetir).
+Os plans gratuítos, e tamén os de pago, teñen un límite que se renova só, pasadas unhas horas ou uns días. Pódese esperar ou continuar con outra IA: abonda con darlle os ficheiros da aplicación e contarlle que falta. Por iso convén [gardar cada versión](conversar.html#repetir).
 
 Nos plans de pago de Claude, o apartado [«Settings > Usage»](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) indica cando se renova. Ás veces, [Claude](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset) e [Codex](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) ofrecen nalgúns plans un reinicio gratuíto. Convén mirar se hai un no apartado de uso: hai que activalo a man e caduca.
 

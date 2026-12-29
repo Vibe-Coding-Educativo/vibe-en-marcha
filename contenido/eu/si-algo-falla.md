@@ -112,7 +112,7 @@ Argitaratzeko minutu batzuk behar izan daitezke, eta nabigatzaileak aurreko bert
 ## AArekin lan egitean
 
 ::: plegado Gauza bat konpondu eta bestea hondatzen du {#atasco}
-Funtzionatzen zuen azken bertsiora itzultzea eta aldaketak banan-banan eskatzea komeni den seinale da, [Jardunbide egokietan](buenas-practicas.html#repetir) azaltzen den bezala.
+Funtzionatzen zuen azken bertsiora itzultzea eta aldaketak banan-banan eskatzea komeni den seinale da, [AArekin solastea](conversar.html#repetir) orrian azaltzen den bezala.
 
 {{prompt:atasco}}
 :::
@@ -130,7 +130,7 @@ Elkarrizketa oso luze batean, baliteke AAk aurrekoa laburtzea eta hasierako bald
 :::
 
 ::: plegado Erabilera-muga agortu da
-Doako planek, eta ordainpekoek ere bai, ordu edo egun batzuk igaro ondoren berez berritzen den muga bat dute. Itxaron egin daiteke edo beste AA batekin jarraitu: nahikoa da aplikazioaren fitxategiak ematea eta zer falta den kontatzea. Horregatik komeni da [bertsio bakoitza gordetzea](buenas-practicas.html#repetir).
+Doako planek, eta ordainpekoek ere bai, ordu edo egun batzuk igaro ondoren berez berritzen den muga bat dute. Itxaron egin daiteke edo beste AA batekin jarraitu: nahikoa da aplikazioaren fitxategiak ematea eta zer falta den kontatzea. Horregatik komeni da [bertsio bakoitza gordetzea](conversar.html#repetir).
 
 Clauderen ordainpeko planetan, [«Settings > Usage»](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) atalak adierazten du noiz berritzen den. Batzuetan, [Claudek](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset) eta [Codexek](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) muga doan berrabiarazteko aukera ematen dute plan batzuetan. Komeni da erabilera-atalean halakorik dagoen begiratzea: eskuz aktibatu behar da, eta iraungi egiten da.
 

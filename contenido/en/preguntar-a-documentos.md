@@ -1,0 +1,36 @@
+paso: 0
+titulo: Ask some documents (RAG)
+entrada: What a RAG is, with Gemini Notebook as an example, and when it is worth creating one.
+
+## What a RAG is {#rag}
+
+The best-known example is **[Gemini Notebook](https://notebook.google.com/)**, formerly called NotebookLM. It is given some documents, it is asked a question and it answers from them, with citations that lead to the original passage.
+
+When there are many documents, [it extracts what matters most for that question and uses it to prepare the answer](https://support.google.com/gemininotebook/answer/16164461?hl=en). That is a RAG: **first it searches, then it answers**. The letters stand for “retrieval-augmented generation”.
+
+{{esquema:rag}}
+
+## How to use it better {#utilizar}
+
+- **A specific question works better** than a general one, because the search is more accurate.
+- **Not finding something does not prove it is not there.** The question can be asked in other words.
+- **Counting or going through everything is what it does worst.** Asked “how many times are mobile phones mentioned?”, it may count only the passages it has found.
+- **It also makes mistakes.** Before accepting an answer, the citation should be opened and read.
+
+The documents are uploaded to Google's servers: they must not contain student data, and there must be a right to use them.
+
+## When a custom one is needed {#propio}
+
+Gemini Notebook is almost always enough. The notebook [can be shared with a link](https://support.google.com/gemininotebook/answer/16322204?hl=en), and that link goes in the application or on the website. Anyone opening it needs a Google account.
+
+A custom RAG makes sense in two cases: if the documents cannot leave the computer, or if the answer has to appear inside the application. Before starting, it is worth talking it over with the AI:
+
+“I have the school's rules and documents as PDFs and I want people to be able to ask them questions. It must answer only with what they say, give the document and the page, and say it doesn't know if the answer isn't there. Don't do anything yet: tell me whether Gemini Notebook is enough, what I would gain with a custom one, how much it would cost each month and where the documents would go.”
+
+If it is then created, there are three things to watch:
+
+- **The answer is written by an AI**, and that service is usually paid for according to use. If the application is open to everyone, so is the spending: a limit has to be set.
+- **The key to that service cannot go in the page**, because anyone could copy it. A server is needed to keep it.
+- **It has to be tested with questions whose answer is known**, and also with one that is not in the documents, to see whether it admits it or makes up an answer.
+
+If finding the passage is enough, without a written answer, a [search box](buscador.html) will do: it is simpler, costs nothing and does not make up answers.

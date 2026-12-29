@@ -7,4 +7,4 @@ Promptak lehen bertsioa baino ez du ematen. Bilatzen zen aplikazio bihurtzen due
 - **Kontra egitea, arrazoia emanda**: «Hori zaila da adin honetarako. Bilatu zerbait errazagoa».
 - **Ulertzen ez dena galdetzea**, ontzat eman aurretik.
 
-Ia inoiz ez da ondo ateratzen lehenengoan, eta hori ez da gaizki egin izanaren seinale. Aldi bakoitzean aldaketa bakar bati buruz hitz egiten da, eta bakoitzaren ondoren berriro probatzen da. [Jardunbide egokietan](buenas-practicas.html#conversar) benetako elkarrizketa bat dago, ideiatik aplikaziora, eta [Zerbait gaizki badoa](si-algo-falla.html) atalean, ohiko arazoak.
+Ia inoiz ez da ondo ateratzen lehenengoan, eta hori ez da gaizki egin izanaren seinale. Aldi bakoitzean aldaketa bakar bati buruz hitz egiten da, eta bakoitzaren ondoren berriro probatzen da. [AArekin solastea](conversar.html) orrian benetako elkarrizketa bat dago, ideiatik aplikaziora, eta [Zerbait gaizki badoa](si-algo-falla.html) atalean, ohiko arazoak.

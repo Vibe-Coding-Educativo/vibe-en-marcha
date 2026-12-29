@@ -4,8 +4,6 @@ entrada: Para personas que ya trabajan con la [terminal](paso-4.html). Crear age
 
 Un agente sencillo también se puede crear con el [programa del ordenador](paso-3.html), pero en general solo trabaja mientras la aplicación está abierta. Para un equipo que funcione siempre solo es más adecuada la terminal: se pone en marcha cuando toca, hace el trabajo y se cierra.
 
-{{etapas}}
-
 ## Pedir un trabajo que se haga solo
 
 No hay que saber cómo se monta un [agente](ayuda:agente), ni siquiera pedirlo con ese nombre. Se cuenta qué se quiere conseguir, y la IA propone cómo hacerlo y lo prepara.

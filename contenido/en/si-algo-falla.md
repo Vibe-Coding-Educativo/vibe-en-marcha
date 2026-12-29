@@ -112,7 +112,7 @@ Publishing can take a few minutes, and the browser may still show the older vers
 ## When working with the AI
 
 ::: plegado Fixing one thing breaks another {#atasco}
-This is a sign that it is worth going back to the last working version and asking for changes one at a time, as explained in [Best practices](buenas-practicas.html#repetir).
+This is a sign that it is worth going back to the last working version and asking for changes one at a time, as explained in [Talking with the AI](conversar.html#repetir).
 
 {{prompt:atasco}}
 :::
@@ -130,7 +130,7 @@ In a very long conversation, the AI may summarise the earlier part and lose a co
 :::
 
 ::: plegado The usage limit has been reached
-Free plans—and paid ones too—have limits that reset on their own after a few hours or days. It is possible to wait or continue with another AI by giving it the app’s files and explaining what is left to do. That is why it pays to [save every working version](buenas-practicas.html#repetir).
+Free plans—and paid ones too—have limits that reset on their own after a few hours or days. It is possible to wait or continue with another AI by giving it the app’s files and explaining what is left to do. That is why it pays to [save every working version](conversar.html#repetir).
 
 On Claude’s paid plans, [“Settings > Usage”](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) shows when the limit resets. [Claude](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset) and [Codex](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) occasionally offer a free reset on some plans. It is worth checking the usage section for one: it has to be activated by hand, and it expires.
 

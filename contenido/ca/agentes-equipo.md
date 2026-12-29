@@ -2,8 +2,6 @@ paso: 5
 titulo: Formar un equip
 entrada: Quan amb un sol agent no n'hi ha prou, es reparteix la feina entre diversos agents. L'equip creix de mica en mica, a mesura que es veu què falta.
 
-{{etapas}}
-
 ## Cada problema indica què cal afegir {#crecer}
 
 Cada nit, una redacció d'agents escriu el [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html). Va començar amb set agents i, set setmanes després, en té 18. Aquests són alguns dels problemes que la van fer créixer:

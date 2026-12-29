@@ -2,8 +2,6 @@ paso: 5
 titulo: Que aprendan do que xa se fixo
 entrada: Para non comezar de cero cada vez. O axente lembra o que se lle corrixiu e cada traballo novo toma como modelo os anteriores.
 
-{{etapas}}
-
 ## Corrixir unha vez, non cada semana
 
 Normalmente, cada sesión comeza sen lembrar a anterior. No Diario de IA Educativa mediuse: en vinte noites houbo [234 correccións ao axente que redacta](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0119-la-experiencia-de-los-agentes.md), case sempre sobre o mesmo. Desde entón, os axentes anotan o que se lles corrixe e len esas notas antes de comezar.
@@ -18,7 +16,7 @@ Desta experiencia saen tres regras:
 
 ## Un traballo serve de modelo para o seguinte {#modelo}
 
-Os axentes que poñen ao día esta guía fixéronse a partir dos do diario. Aproveitouse que un corrixe e outro comproba de cero, e que ningún pode publicar pola súa conta. Cambiouse o ritmo: o diario sae cada noite, pero na guía un programa vixía os datos cada día e os axentes traballan [unha vez por semana](creditos.html#mantenimiento).
+Os axentes que poñen ao día esta guía fixéronse a partir dos do diario. Aproveitouse que un corrixe e outro comproba de cero, e que ningún pode publicar pola súa conta. Cambiouse o ritmo: o diario sae cada noite, pero na guía un programa vixía os datos cada día e os axentes traballan [unha vez por semana](como-funciona.html#mantenimiento).
 
 Para facer o mesmo, cóntase en que consiste o novo traballo e engádese:
 

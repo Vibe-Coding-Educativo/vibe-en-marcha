@@ -1,0 +1,36 @@
+paso: 0
+titulo: Dokumentu batzuei galdetzea (RAG)
+entrada: Zer den RAG bat, Gemini Notebook adibidetzat hartuta, eta noiz merezi duen bat sortzea.
+
+## Zer den RAG bat {#rag}
+
+Adibiderik ezagunena **[Gemini Notebook](https://notebook.google.com/)** da, lehen NotebookLM izena zuena. Dokumentu batzuk ematen zaizkio, galdera bat egiten zaio eta haietan oinarrituta erantzuten du, jatorrizko zatira eramaten duten aipuekin.
+
+Dokumentu asko daudenean, [galdera horretarako garrantzitsuena ateratzen du, eta horrekin prestatzen du erantzuna](https://support.google.com/gemininotebook/answer/16164461?hl=es). Hori da RAG bat: **lehenik bilatu eta gero erantzun**. Siglek, ingelesez, «berreskuratze bidez areagotutako sorkuntza» esan nahi dute.
+
+{{esquema:rag}}
+
+## Nola erabili hobeto {#utilizar}
+
+- **Galdera zehatz batek hobeto funtzionatzen du** orokor batek baino, bilaketak gehiago asmatzen duelako.
+- **Ez aurkitzeak ez du frogatzen ez dagoenik.** Beste hitz batzuekin galde daiteke.
+- **Zenbatzea edo dena errepasatzea da okerren egiten duena.** «Zenbat aldiz hitz egiten da mugikorrei buruz?» galdetuta, baliteke aurkitu dituen zatiak bakarrik zenbatzea.
+- **Oker ere badabil batzuetan.** Erantzun bat ontzat eman aurretik, aipua ireki eta irakurri egiten da.
+
+Dokumentuak Googleren zerbitzarietara igotzen dira: ez dute ikasleen daturik izan behar, eta erabiltzeko eskubidea eduki behar da.
+
+## Noiz behar den propio bat {#propio}
+
+Ia beti nahikoa da Gemini Notebook. Koadernoa [esteka batekin parteka daiteke](https://support.google.com/gemininotebook/answer/16322204?hl=es), eta esteka hori aplikazioan edo webgunean jartzen da. Irekitzen duenak Googleko kontu bat behar du.
+
+RAG propio batek bi kasutan du zentzua: dokumentuak ordenagailutik atera ezin badira edo erantzunak aplikazioaren barruan agertu behar badu. Hasi aurretik, komeni da AArekin hitz egitea:
+
+«Ikastetxeko arauak eta dokumentuak PDFn ditut, eta haiei galderak egin ahal izatea nahi dut. Haiek diotenarekin bakarrik erantzun behar du, dokumentua eta orrialdea adierazi, eta ez badago, ez dakiela esan. Ez egin ezer oraindik: esan nahikoa dudan Gemini Notebookekin, zer irabaziko nukeen propio batekin, zenbat kostatuko litzatekeen hilean eta nora joango liratekeen dokumentuak».
+
+Gero sortzen bada, hiru gauza zaindu behar dira:
+
+- **Erantzuna AA batek idazten du**, eta zerbitzu hori erabileraren arabera ordaintzen da normalean. Aplikazioa edonorentzat irekita badago, gastua ere bai: muga bat jarri behar da.
+- **Zerbitzu horren gakoa ezin da orrian joan**, edonork kopiatu ahal izango lukeelako. Gakoa gordeko duen zerbitzari bat behar da.
+- **Erantzuna ezaguna duten galderekin probatu behar da**, eta dokumentuetan ez dagoen batekin ere bai, hori onartzen duen edo asmatu egiten duen ikusteko.
+
+Nahikoa bada zatia aurkitzea, idatzitako erantzunik gabe, aski da [bilatzaile bat](buscador.html): errazagoa da, ez du ezer kostatzen eta ez du erantzunik asmatzen.

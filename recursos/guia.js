@@ -9,6 +9,7 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+    if (!$('.tema')) return;    // la página se está cambiando por otra (desvío de una dirección antigua)
     $('.tema').onclick = () => { const t = (raiz.dataset.theme || sis()) === 'dark' ? 'light' : 'dark'; raiz.dataset.theme = t; try { sessionStorage.setItem('tema', t + '|' + sis()); } catch (_) {} };
 
     // Tema y edad: completan el prompt mientras se escriben
@@ -18,12 +19,9 @@
     // Declaración del MIAE: el nivel elegido entra en la frase
     const niv = $('select[data-nivel]');
     if (niv) niv.onchange = () => { const m = $('mark[data-campo=nivel]'); m.textContent = m.dataset.plantilla.replace('{n}', niv.value).replace('{nombre}', niv.selectedOptions[0].dataset.nombre); };
-    const nav = $('nav .ancho'), aqui = nav && $('[aria-current]', nav);
-    if (nav) {
-      if (aqui) { const n = nav.getBoundingClientRect(), a = aqui.getBoundingClientRect(); if (a.right > n.right - 40) nav.scrollLeft = a.left - n.left - (n.width - a.width) / 2; }
-      const fin = () => nav.classList.toggle('fin', nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4);
-      nav.addEventListener('scroll', fin, { passive: true }); addEventListener('resize', fin); fin();
-    }
+    // El índice: a la vista en pantallas anchas y plegado en las demás
+    const ind = $('.plegable'), ancha = matchMedia('(min-width: 62rem)');
+    if (ind) { ancha.addEventListener('change', () => ind.open = ancha.matches); const a = $('[aria-current]', ind), caja = ind.parentElement; if (ancha.matches && a) caja.scrollTop = Math.max(0, a.offsetTop - caja.clientHeight / 2); }
     const idi = $('.idiomas');
     if (idi) { document.addEventListener('click', e => { if (!idi.contains(e.target)) idi.open = false; }); idi.addEventListener('keydown', e => { if (e.key === 'Escape') { idi.open = false; $('summary', idi).focus(); } }); }
 
@@ -55,7 +53,7 @@
         const li = document.createElement('li'), a = document.createElement('a'), b = document.createElement('b'), g = document.createElement('small'), s = document.createElement('span'), x1 = BUSCADOR.extracto(x.n, r.directas, 200), x2 = BUSCADOR.extracto(x.t, BUSCADOR.extracto(x.t, r.directas).si.length ? r.directas : r.marca);
         const palabras = [...new Set([...$$('mark', senala(x2.trozo, x2.si, x2.base))].map(m => BUSCADOR.llano(m.textContent)))];
         a.href = x.p + (x.a ? '#' + x.a : ''); a.dataset.palabras = palabras.join(','); b.append(senala(x1.trozo, x1.si, x1.base));
-        g.textContent = x.g === x.n ? '' : x.g; s.append(x2.antes ? '… ' : '', senala(x2.trozo, x2.si, x2.base), x2.despues ? '…' : '');
+        g.textContent = [x.s, x.g === x.n ? '' : x.g].filter(Boolean).join(' › '); s.append(x2.antes ? '… ' : '', senala(x2.trozo, x2.si, x2.base), x2.despues ? '…' : '');
         a.append(b, g, s); li.append(a); return li; }));
       $('.sugerencias', cuadro).hidden = hay; $('.parecido', cuadro).hidden = !hay || !n || r.exacto; $('.nada', cuadro).hidden = !hay || n > 0; $('.hallazgos', cuadro).scrollTop = 0;
       clearTimeout(pon.t); const c = $('.cuantos', cuadro); pon.t = setTimeout(() => c.textContent = !hay || !n ? '' : n === 1 ? c.dataset.uno : c.dataset.varios.replace('{n}', n), 500);

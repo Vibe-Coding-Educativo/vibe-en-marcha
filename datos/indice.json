@@ -1,0 +1,8 @@
+[
+ {"id": "empezar", "nombre": "Empezar", "icono": "lightbulb", "paginas": ["ideas", "sistemas"]},
+ {"id": "crear", "nombre": "Formas de crear", "icono": "layout-grid", "paginas": ["paso-1", "paso-2", "paso-3", "paso-4", ["paso-5", ["agentes-memoria", "agentes-equipo", "agentes-cuidados"]]]},
+ {"id": "tecnicas", "nombre": "Técnicas", "icono": "puzzle", "paginas": ["conversar", "adaptar", "material", "buscador", "preguntar-a-documentos"]},
+ {"id": "revisar", "nombre": "Revisar y publicar", "icono": "clipboard-check", "paginas": ["buenas-practicas", "evaluar", ["publicar", ["github"]]]},
+ {"id": "ayuda", "nombre": "Ayuda", "icono": "wrench", "paginas": ["si-algo-falla", "ayuda"]},
+ {"id": "sobre", "nombre": "Sobre la guía", "icono": "book-open", "paginas": ["como-funciona", "novedades", "creditos"]}
+]

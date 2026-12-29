@@ -112,7 +112,7 @@ La publicació pot trigar uns minuts, i el navegador pot mostrar la versió ante
 ## En treballar amb la IA
 
 ::: plegado Arregla una cosa i n'espatlla una altra {#atasco}
-És el senyal que convé tornar a l'última versió que funcionava i demanar els canvis d'un en un, com s'explica a [Bones pràctiques](buenas-practicas.html#repetir).
+És el senyal que convé tornar a l'última versió que funcionava i demanar els canvis d'un en un, com s'explica a [Conversar amb la IA](conversar.html#repetir).
 
 {{prompt:atasco}}
 :::
@@ -130,7 +130,7 @@ En una conversa molt llarga, la IA pot resumir el que hi ha abans i perdre algun
 :::
 
 ::: plegado S'ha esgotat el límit d'ús
-Els plans gratuïts, i també els de pagament, tenen un límit que es renova sol, passades unes hores o uns dies. Es pot esperar o continuar amb una altra IA: només cal donar-li els fitxers de l'aplicació i explicar-li què falta. Per això convé [guardar cada versió](buenas-practicas.html#repetir).
+Els plans gratuïts, i també els de pagament, tenen un límit que es renova sol, passades unes hores o uns dies. Es pot esperar o continuar amb una altra IA: només cal donar-li els fitxers de l'aplicació i explicar-li què falta. Per això convé [guardar cada versió](conversar.html#repetir).
 
 En els plans de pagament de Claude, l'apartat [«Settings > Usage»](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) indica quan es renova. De vegades, [Claude](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset) i [Codex](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) ofereixen en alguns plans un reinici gratuït. Convé mirar si n'hi ha cap a l'apartat d'ús: cal activar-lo a mà i caduca.
 

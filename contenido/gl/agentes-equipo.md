@@ -2,8 +2,6 @@ paso: 5
 titulo: Formar un equipo
 entrada: Cando cun axente non abonda, repártese o traballo entre varios. O equipo medra pouco a pouco, a medida que se ve que falta.
 
-{{etapas}}
-
 ## Cada problema indica que engadir {#crecer}
 
 O [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) escríbeo cada noite unha redacción de axentes. Comezou con sete e, sete semanas despois, ten 18. Estes son algúns dos problemas que a fixeron medrar:

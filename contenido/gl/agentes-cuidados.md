@@ -2,8 +2,6 @@ paso: 5
 titulo: Mantelos en marcha
 entrada: Que hai que vixiar cando os axentes traballan sen ninguén diante: a seguridade, os fallos e o crédito que gastan.
 
-{{etapas}}
-
 ## Antes de deixalos sós {#antes}
 
 {{prompt:agente-seguridad}}

@@ -1,0 +1,9 @@
+{
+ "ideas": {
+  "adaptar": ["adaptar", "cambiar-la-edad", "anadir-pistas", "graduar-la-dificultad", "poner-otros-ejercicios", "cambiar-el-idioma", "facilitar-la-lectura", "de-github", "practicar"],
+  "material": ["material", "hoja", "rellenar"],
+  "buscador": ["encontrar"]
+ },
+ "buenas-practicas": {"conversar": ["conversar", "bonita", "senalar", "repetir", "un-ejemplo-real", "aula", "cuando-la-ia-no-acierta"]},
+ "buscar-y-preguntar": {"buscador": ["", "elegir", "sinonimos", "significado"], "preguntar-a-documentos": ["rag", "propio"]}
+}

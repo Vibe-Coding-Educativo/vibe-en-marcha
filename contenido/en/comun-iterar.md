@@ -7,4 +7,4 @@ The prompt only produces the first version. What turns it into the app that was 
 - **Disagreeing, and saying why**: “That is too hard for this age. Find something simpler”.
 - **Asking about anything unclear** before accepting it.
 
-It rarely comes out right on the first try, and that does not mean it was done badly. It helps to discuss one change at a time and to test again after each one. [Best practices](buenas-practicas.html#conversar) includes a real conversation, from the idea to the app, and [If something goes wrong](si-algo-falla.html) covers the most common problems.
+It rarely comes out right on the first try, and that does not mean it was done badly. It helps to discuss one change at a time and to test again after each one. [Talking with the AI](conversar.html) includes a real conversation, from the idea to the app, and [If something goes wrong](si-algo-falla.html) covers the most common problems.

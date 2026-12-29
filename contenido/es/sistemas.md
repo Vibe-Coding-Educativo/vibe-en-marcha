@@ -1,5 +1,5 @@
 paso: 0
-titulo: Sistemas más usados
+titulo: Qué herramienta elegir
 entrada: Con qué se puede crear un recurso, qué ofrece cada opción y para quién es.
 
 ## Elegir por la situación
@@ -38,7 +38,7 @@ Para empezar no hace falta pagar. Para elegir, sirve una prueba corta con una ap
 3. **Abrir y probar cada resultado**, como en el [paso 1](paso-1.html#probar-la-aplicacion): acertar, fallar a propósito y estrechar la ventana para ver cómo quedará en un móvil.
 4. **Pedir a todos el mismo cambio**, por ejemplo: «Al fallar, da una pista y deja intentarlo otra vez antes de enseñar la solución». Se prueba de nuevo cada aplicación: tiene que incluir ese cambio y conservar todo lo demás.
 
-El último punto es el que más cuenta, porque la mayor parte del trabajo es [conversar con la IA](buenas-practicas.html#conversar).
+El último punto es el que más cuenta, porque la mayor parte del trabajo es [conversar con la IA](conversar.html).
 
 **Pagar compensa** cuando se utiliza a menudo y [el límite de uso](si-algo-falla.html#se-ha-agotado-el-limite-de-uso) corta el trabajo. Antes de hacerlo, conviene mirar cuándo se renueva el plan y cómo se cancela. Es mejor empezar por un mes suelto que por un año, porque las herramientas cambian deprisa. El plan de pago puede incluir modelos de IA más capaces que el gratuito: la prueba orienta, pero no asegura el mismo resultado.
 :::

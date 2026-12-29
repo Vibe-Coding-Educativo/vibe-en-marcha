@@ -2,8 +2,6 @@ paso: 5
 titulo: Mantenir-los en marxa
 entrada: Què cal vigilar quan els agents treballen sense ningú al davant: la seguretat, les fallades i el crèdit que gasten.
 
-{{etapas}}
-
 ## Abans de deixar-los sols {#antes}
 
 {{prompt:agente-seguridad}}

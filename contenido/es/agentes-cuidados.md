@@ -2,8 +2,6 @@ paso: 5
 titulo: Mantenerlos en marcha
 entrada: Qué hay que vigilar cuando los agentes trabajan sin nadie delante: la seguridad, los fallos y el crédito que gastan.
 
-{{etapas}}
-
 ## Antes de dejarlos solos {#antes}
 
 {{prompt:agente-seguridad}}

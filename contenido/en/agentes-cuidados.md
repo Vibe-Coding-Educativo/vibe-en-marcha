@@ -2,8 +2,6 @@ paso: 5
 titulo: Keep agents running
 entrada: What to monitor when agents work unattended, including security, failures and how much of the usage allowance they consume.
 
-{{etapas}}
-
 ## Before leaving agents to work on their own {#antes}
 
 {{prompt:agente-seguridad}}

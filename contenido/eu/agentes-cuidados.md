@@ -2,8 +2,6 @@ paso: 5
 titulo: Martxan mantentzea
 entrada: Agenteek inor aurrean izan gabe lan egiten dutenean zer zaindu behar den: segurtasuna, hutsegiteak eta kontsumitzen duten kreditua.
 
-{{etapas}}
-
 ## Bere kabuz lanean utzi aurretik {#antes}
 
 {{prompt:agente-seguridad}}

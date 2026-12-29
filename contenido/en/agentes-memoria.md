@@ -2,8 +2,6 @@ paso: 5
 titulo: Help agents learn from previous work
 entrada: So there is no need to start from scratch each time. The agent remembers corrections, and each new task builds on previous work.
 
-{{etapas}}
-
 ## Make each correction once
 
 Each session usually starts without any memory of the previous one. The Diario de IA Educativa measured the effect. Over twenty nights, [the writing agent was corrected 234 times](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0119-la-experiencia-de-los-agentes.md), usually about the same things. The agents now record corrections and read them before starting work.
@@ -18,7 +16,7 @@ Three rules came out of that experience.
 
 ## Use previous work as a model {#modelo}
 
-The agents that update this guide were based on the newspaper’s agents. The guide kept the arrangement in which one agent makes corrections, another checks the work from scratch, and neither can publish on its own. The schedule changed. The newspaper is published every night, while a program monitors the guide’s data every day and the agents work [once a week](creditos.html#mantenimiento).
+The agents that update this guide were based on the newspaper’s agents. The guide kept the arrangement in which one agent makes corrections, another checks the work from scratch, and neither can publish on its own. The schedule changed. The newspaper is published every night, while a program monitors the guide’s data every day and the agents work [once a week](como-funciona.html#mantenimiento).
 
 To do the same, describe the new task and add this prompt.
 

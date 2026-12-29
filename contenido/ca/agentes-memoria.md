@@ -2,8 +2,6 @@ paso: 5
 titulo: Que aprenguin del que ja s'ha fet
 entrada: Per no haver de començar de zero cada vegada. L'agent recorda les correccions que se li han fet i cada feina nova pren les anteriors com a model.
 
-{{etapas}}
-
 ## Corregir-ho una vegada, no cada setmana
 
 Normalment, cada sessió comença sense recordar l'anterior. Al Diario de IA Educativa ho van comptar: en vint nits es van fer [234 correccions a l'agent que redacta](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0119-la-experiencia-de-los-agentes.md), gairebé sempre sobre el mateix. Des d'aleshores, els agents anoten les correccions que se'ls fan i les llegeixen abans de començar.
@@ -18,7 +16,7 @@ D'aquesta experiència en surten tres regles:
 
 ## Una feina serveix de model per a la següent {#modelo}
 
-Els agents que posen al dia aquesta guia es van fer a partir dels del diari. Es va aprofitar que un corregeix i l'altre comprova la feina des de zero, i que cap dels dos no pot publicar pel seu compte. Es va canviar el ritme: el diari surt cada nit, però a la guia un programa vigila les dades cada dia i els agents treballen [un cop per setmana](creditos.html#mantenimiento).
+Els agents que posen al dia aquesta guia es van fer a partir dels del diari. Es va aprofitar que un corregeix i l'altre comprova la feina des de zero, i que cap dels dos no pot publicar pel seu compte. Es va canviar el ritme: el diari surt cada nit, però a la guia un programa vigila les dades cada dia i els agents treballen [un cop per setmana](como-funciona.html#mantenimiento).
 
 Per fer el mateix, s'explica la feina nova i s'hi afegeix:
 

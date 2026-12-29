@@ -1,5 +1,5 @@
 paso: 0
-titulo: Sistemes més utilitzats
+titulo: Quina eina triar
 entrada: Amb què es pot crear un recurs, què ofereix cada opció i per a qui és.
 
 ## Triar segons la situació
@@ -38,7 +38,7 @@ Per començar no cal pagar. Per triar, serveix una prova curta amb una aplicaci�
 3. **Obrir i provar cada resultat**, com al [pas 1](paso-1.html#probar-la-aplicacion): encertar, fallar expressament i estrènyer la finestra per veure com quedarà en un mòbil.
 4. **Demanar a tots el mateix canvi**, per exemple: «En fallar, dona una pista i deixa tornar-ho a intentar abans d'ensenyar la solució». Es torna a provar cada aplicació: ha d'incloure aquest canvi i conservar tota la resta.
 
-L'últim punt és el que més compta, perquè la major part de la feina és [conversar amb la IA](buenas-practicas.html#conversar).
+L'últim punt és el que més compta, perquè la major part de la feina és [conversar amb la IA](conversar.html).
 
 **Pagar compensa** quan es fa servir sovint i [el límit d'ús](si-algo-falla.html#se-ha-agotado-el-limite-de-uso) talla la feina. Abans de fer-ho, convé mirar quan es renova el pla i com es cancel·la. És millor començar per un sol mes que per un any, perquè les eines canvien de pressa. El pla de pagament pot incloure models d'IA més capaços que el gratuït: la prova orienta, però no assegura el mateix resultat.
 :::

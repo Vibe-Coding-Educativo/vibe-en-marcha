@@ -1,5 +1,5 @@
 paso: 0
-titulo: Sistemas máis usados
+titulo: Que ferramenta elixir
 entrada: Con que se pode crear un recurso, que ofrece cada opción e para quen é.
 
 ## Elixir pola situación
@@ -38,7 +38,7 @@ Para comezar non fai falta pagar. Para elixir, serve unha proba curta cunha apli
 3. **Abrir e probar cada resultado**, como no [paso 1](paso-1.html#probar-la-aplicacion): acertar, fallar a propósito e estreitar a xanela para ver como quedará nun móbil.
 4. **Pedirlles a todos o mesmo cambio**, por exemplo: «Ao fallar, dá unha pista e deixa intentalo outra vez antes de ensinar a solución». Próbase de novo cada aplicación: ten que incluír ese cambio e conservar todo o demais.
 
-O último punto é o que máis conta, porque a maior parte do traballo é [conversar coa IA](buenas-practicas.html#conversar).
+O último punto é o que máis conta, porque a maior parte do traballo é [conversar coa IA](conversar.html).
 
 **Pagar compensa** cando se utiliza a miúdo e [o límite de uso](si-algo-falla.html#se-ha-agotado-el-limite-de-uso) corta o traballo. Antes de facelo, convén mirar cando se renova o plan e como se cancela. É mellor empezar por un só mes que por un ano, porque as ferramentas cambian axiña. O plan de pago pode incluír modelos de IA máis capaces que o gratuíto: a proba orienta, pero non asegura o mesmo resultado.
 :::

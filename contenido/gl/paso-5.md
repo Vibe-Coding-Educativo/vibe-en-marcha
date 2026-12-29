@@ -4,8 +4,6 @@ entrada: Para persoas que xa traballan co [terminal](paso-4.html). Crear axentes
 
 Un axente sinxelo tamén se pode crear co [programa do ordenador](paso-3.html), pero en xeral só traballa mentres a aplicación está aberta. Para un equipo que funcione sempre só é máis axeitado o terminal: ponse en marcha cando toca, fai o traballo e péchase.
 
-{{etapas}}
-
 ## Pedir que un traballo se faga só
 
 Non cómpre saber como se monta un [axente](ayuda:agente), nin sequera pedilo con ese nome. Cóntase que se quere conseguir e a IA propón como facelo e prepárao.
