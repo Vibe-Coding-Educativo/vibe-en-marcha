@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.8",
+   "fecha": "2026-12-29",
+   "cambios": [
+    {
+     "pagina": "como-funciona.html",
+     "es": "Vera, la IA que cuida la guía, está también en los grupos ChatGPT-IA-edu y EduMedia-IAG.",
+     "ca": "La Vera, la IA que té cura de la guia, també és als grups ChatGPT-IA-edu i EduMedia-IAG.",
+     "gl": "Vera, a IA que coida a guía, está tamén nos grupos ChatGPT-IA-edu e EduMedia-IAG.",
+     "eu": "Vera, gida zaintzen duen AA, ChatGPT-IA-edu eta EduMedia-IAG taldeetan ere badago.",
+     "en": "Vera, the AI that looks after the guide, is now also in the ChatGPT-IA-edu and EduMedia-IAG groups."
+    }
+   ]
+  },
+  {
    "version": "1.7",
    "fecha": "2026-12-27",
    "ia": true,

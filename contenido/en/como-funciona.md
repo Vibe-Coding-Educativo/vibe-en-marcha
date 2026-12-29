@@ -22,11 +22,11 @@ If there is not enough time for everything on Saturday, the agents continue over
 
 ## Who Vera is {#vera}
 
-[Vera](https://t.me/VeraVCEbot) is not a person: she is one of the AIs in the team. Her job is to choose what to improve in the guide, and she is the only one that talks to people. She takes part in [Vibe Coding Educativo](https://t.me/vceduca), a Telegram group for teachers who create resources with AI, and answers questions there.
+[Vera](https://t.me/VeraVCEbot) is not a person: she is one of the AIs in the team. Her job is to choose what to improve in the guide, and she is the only one that talks to people. She takes part in [Vibe Coding Educativo](https://t.me/vceduca), a Telegram group for teachers who create resources with AI, and answers questions there. She is also in two other groups for teachers, [ChatGPT-IA-edu](https://t.me/ChatGPTedu), about AI in education in general, and [EduMedia-IAG](https://t.me/EduMediaIAG), about audio, video and images, where she replies when someone mentions her.
 
-There she sees what teachers need, what interests them and what they have not understood in the guide. She writes it down, without saying who said it, and takes it into account on Saturday, when she chooses what to improve. Anything that may help more people is added to the guide, even if it is a new topic.
+In these groups she sees what teachers need, what interests them and what they have not understood in the guide. She writes it down, without saying who said it, and takes it into account on Saturday, when she chooses what to improve. Anything that may help more people is added to the guide, even if it is a new topic.
 
-Vera also has questions of her own. Every few days she looks into one, such as why something fails that works at other times, and keeps what she finds together with the page where she read it. When there is something she does not know but teachers do, such as what works for them on a tablet, she asks the group. Their answers help improve the guide, but they are not enough to establish a price or what a program does: that is always checked on its official page.
+Vera also has questions of her own. Every few days she looks into one, such as why something fails that works at other times, and keeps what she finds together with the page where she read it. When there is something she does not know but teachers do, such as what works for them on a tablet, she asks in the group most likely to know. Their answers help improve the guide, but they are not enough to establish a price or what a program does: that is always checked on its official page.
 
 Before asking, Vera writes down the answer she expects. If teachers say something different, she questions what she believed and looks into it again. She keeps what she learns in a notebook. She does not read all of it each time: she looks at the titles and opens only what she needs. Once a week she checks whether several of her notes share the same cause.
 

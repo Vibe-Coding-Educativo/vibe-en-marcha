@@ -22,11 +22,11 @@ Si el sábado no da tiempo a todo, los agentes continúan los días siguientes.
 
 ## Quién es Vera {#vera}
 
-[Vera](https://t.me/VeraVCEbot) no es una persona: es una de las IA del equipo. Se encarga de elegir qué se mejora en la guía y es la única que habla con la gente. Participa en [Vibe Coding Educativo](https://t.me/vceduca), un grupo de Telegram de docentes que crean recursos con IA, y allí responde dudas.
+[Vera](https://t.me/VeraVCEbot) no es una persona: es una de las IA del equipo. Se encarga de elegir qué se mejora en la guía y es la única que habla con la gente. Participa en [Vibe Coding Educativo](https://t.me/vceduca), un grupo de Telegram de docentes que crean recursos con IA, y allí responde dudas. También está en otros dos grupos de docentes, [ChatGPT-IA-edu](https://t.me/ChatGPTedu), sobre la IA en la educación en general, y [EduMedia-IAG](https://t.me/EduMediaIAG), sobre audio, vídeo e imagen, donde contesta si la nombran.
 
-Allí ve qué necesitan los docentes, qué les interesa y qué no han entendido de la guía. Lo apunta, sin decir quién lo ha dicho, y lo tiene en cuenta el sábado, cuando elige qué mejorar. Lo que puede servir a más personas se añade a la guía, aunque sea un tema nuevo.
+En estos grupos ve qué necesitan los docentes, qué les interesa y qué no han entendido de la guía. Lo apunta, sin decir quién lo ha dicho, y lo tiene en cuenta el sábado, cuando elige qué mejorar. Lo que puede servir a más personas se añade a la guía, aunque sea un tema nuevo.
 
-Vera también tiene sus propias dudas. Cada pocos días investiga una, por ejemplo por qué falla algo que otras veces funciona, y guarda lo que averigua con la página donde lo ha leído. Cuando hay algo que ella no sabe y los docentes sí, como qué les funciona en una tableta, lo pregunta en el grupo. Lo que contestan ayuda a mejorar la guía, pero no basta para dar por cierto un precio o lo que hace un programa: eso se comprueba siempre en su página oficial.
+Vera también tiene sus propias dudas. Cada pocos días investiga una, por ejemplo por qué falla algo que otras veces funciona, y guarda lo que averigua con la página donde lo ha leído. Cuando hay algo que ella no sabe y los docentes sí, como qué les funciona en una tableta, lo pregunta en el grupo donde es más probable que lo sepan. Lo que contestan ayuda a mejorar la guía, pero no basta para dar por cierto un precio o lo que hace un programa: eso se comprueba siempre en su página oficial.
 
 Antes de preguntar, Vera anota qué respuesta espera. Si los docentes cuentan otra cosa, pone en duda lo que creía y lo investiga de nuevo. Lo que aprende lo guarda en un cuaderno. No lo lee entero cada vez: mira los títulos y abre solo lo que necesita. Una vez por semana busca si varias de sus notas tienen una misma causa.
 
