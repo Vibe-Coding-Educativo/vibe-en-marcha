@@ -48,11 +48,11 @@
     },
     {
      "pagina": "preguntar-a-documentos.html",
-     "es": "Página nueva: qué es un RAG, con Gemini Notebook como ejemplo, y cuándo hace falta crear uno.",
-     "ca": "Pàgina nova: què és un RAG, amb Gemini Notebook com a exemple, i quan cal crear-ne un.",
-     "gl": "Páxina nova: que é un RAG, con Gemini Notebook como exemplo, e cando fai falta crear un.",
-     "eu": "Orri berria: zer den RAG bat, Gemini Notebook adibidetzat hartuta, eta noiz sortu behar den bat.",
-     "en": "New page: what a RAG is, with Gemini Notebook as an example, and when one needs to be created."
+     "es": "Página nueva: qué es un RAG, con Gemini Notebook como ejemplo, cuándo hace falta crear uno y cómo hacer que los agentes consulten los documentos.",
+     "ca": "Pàgina nova: què és un RAG, amb Gemini Notebook com a exemple, quan cal crear-ne un i com fer que els agents consultin els documents.",
+     "gl": "Páxina nova: que é un RAG, con Gemini Notebook como exemplo, cando fai falta crear un e como facer que os axentes consulten os documentos.",
+     "eu": "Orri berria: zer den RAG bat, Gemini Notebook adibidetzat hartuta, noiz sortu behar den bat eta nola lortu agenteek dokumentuak kontsultatzea.",
+     "en": "New page: what a RAG is, with Gemini Notebook as an example, when one needs to be created and how to have agents consult the documents."
     },
     {
      "pagina": "por-donde-empezar.html",

@@ -23,7 +23,7 @@ Dokumentuak Googleren zerbitzarietara igotzen dira: ez dute ikasleen daturik iza
 
 Ia beti nahikoa da Gemini Notebook. Koadernoa [esteka batekin parteka daiteke](https://support.google.com/gemininotebook/answer/16322204?hl=es), eta esteka hori aplikazioan edo webgunean jartzen da. Irekitzen duenak Googleko kontu bat behar du.
 
-RAG propio batek bi kasutan du zentzua: dokumentuak ordenagailutik atera ezin badira edo erantzunak aplikazioaren barruan agertu behar badu. Hasi aurretik, komeni da AArekin hitz egitea:
+RAG propio batek hiru kasutan du zentzua: dokumentuak ordenagailutik atera ezin badira, erantzunak aplikazioaren barruan agertu behar badu edo agente batek lanean ari dela kontsultatu behar baditu. Hasi aurretik, komeni da AArekin hitz egitea:
 
 «Ikastetxeko arauak eta dokumentuak PDFn ditut, eta haiei galderak egin ahal izatea nahi dut. Haiek diotenarekin bakarrik erantzun behar du, dokumentua eta orrialdea adierazi, eta ez badago, ez dakiela esan. Ez egin ezer oraindik: esan nahikoa dudan Gemini Notebookekin, zer irabaziko nukeen propio batekin, doan egin daitekeen eta nora joango liratekeen dokumentuak».
 
@@ -34,3 +34,15 @@ Gero sortzen bada, hiru gauza zaindu behar dira:
 - **Erantzuna ezaguna duten galderekin probatu behar da**, eta dokumentuetan ez dagoen batekin ere bai, hori onartzen duen edo asmatu egiten duen ikusteko.
 
 Nahikoa bada zatia aurkitzea, idatzitako erantzunik gabe, aski da [bilatzaile bat](buscador.html): errazagoa da, ez du ezer kostatzen eta ez du erantzunik asmatzen.
+
+## Agenteek kontsulta dezaten {#agentes}
+
+Ordenagailuan lan egiten duen [agente](paso-5.html) batek karpeta bateko fitxategiak ireki eta haietan hitzak bila ditzake. Gutxi badira, ez da beste ezer behar. Ehunka dokumenturekin denbora gehiago behar du, eta beste hitz batzuekin esandakoak ihes egiten dio.
+
+Konponbidea esanahiaren arabera bilatzen duen eta agenteak erabil dezakeen bilatzaile bat da. Horrela, jarduera bat prestatzean, lehenik gordetako gidetan, arauetan eta materialetan bilatzen du, eta gauza bakoitza zein dokumentutatik eta orrialdetatik ateratzen den esaten du. Zuzenean galdetzeko ere balio du.
+
+Honela eska dakioke:
+
+«Dokumentu asko ditut karpeta honetan, eta nirekin lan egiten duzunean kontsultatzea nahi dut. Prestatu bilatzaile bat, beste hitz batzuekin esandakoa ere aurkituko duena, nire ordenagailuan eta kosturik gabe funtzionatuko duena, eta dokumentuak gehitzen ditudanean eguneratuko dena. Idatzi zure jarraibideetan interneten bilatu aurretik erabiltzeko eta dokumentua eta orrialdea aipatzeko. Egin aurretik, azaldu zer instalatuko duzun».
+
+Bilatzaileak osorik ordenagailuan funtziona dezake, baina **aurkitzen dituen zatiak agenteak irakurtzen ditu**, eta horrek ia beti esan nahi du agentea eskaintzen duen enpresari bidaltzea. Karpeta horretan ez da ikasleen daturik egon behar.
