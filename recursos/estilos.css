@@ -194,7 +194,7 @@ html { scroll-padding-top: 5rem; }
 ol[type] { max-width: 72ch; } ol[type] li { margin-bottom: .45rem; }
 .marca { display: flex; align-items: center; flex-wrap: wrap; gap: 0 .9rem; margin-right: auto; min-width: 0; } .marca .sitio { margin: 0; }
 .version { color: var(--suave); font-size: .88rem; white-space: nowrap; } a.version { color: var(--enlace, inherit); text-underline-offset: .2em; }
-footer .ancho { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1.5rem; }
+footer p { max-width: none; text-align: center; text-wrap: balance; }
 .novedades section { padding-bottom: .6rem; } .novedades h2 small { font-size: .62em; font-weight: 400; color: var(--suave); margin-left: .5rem; } .novedades li { margin-bottom: .5rem; }
 @media (max-width: 40rem) { .marca { flex: 1; } .marca .sitio { flex: 0 1 auto; } .marca .version { font-size: .8rem; } .marca .version span { display: none; } }
 @media (max-width: 24rem) { header > .ancho { column-gap: .4rem; } .utiles { gap: .2rem; } .marca .sitio { font-size: .86rem; } .marca .version { font-size: .76rem; } }
