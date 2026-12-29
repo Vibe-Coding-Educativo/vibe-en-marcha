@@ -1,6 +1,6 @@
 paso: 0
 titulo: Best practices
-entrada: Habits that save time and prevent problems. They apply across all five steps.
+entrada: Habits that save time and prevent problems. They apply to every way of creating.
 
 ## Before starting
 

@@ -86,5 +86,5 @@ Clauden, adibidez, ordainpeko plan batekin artefaktu gisa gordetzen da, «Compar
 :::
 
 ::: plegado Beste zerbait behar bada {#siguiente}
-Jarduera askotarako, nahikoa da txata. Hainbat pantailatarako, ezer instalatu gabe, [2. urratsa](paso-2.html). Fitxategiak ordenagailuan izateko, edo AA zati batzuk aldatzean beste batzuk hondatzen hasten bada, [3. urratsa](paso-3.html) edo, terminala nahiago bada, [4.a](paso-4.html). Ez da beharrezkoa batetik igarotzea bestera iristeko.
+Jarduera askotarako, nahikoa da txata. Hainbat pantailatarako, ezer instalatu gabe, [sortzeko webgune bat](paso-2.html). Fitxategiak ordenagailuan izateko, edo AA zati batzuk aldatzean beste batzuk hondatzen hasten bada, [ordenagailuko programa bat](paso-3.html) edo, nahiago bada, [terminala](paso-4.html). Ez da beharrezkoa batetik igarotzea bestera iristeko.
 :::

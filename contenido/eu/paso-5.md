@@ -95,5 +95,5 @@ Ikasleen lanak zuzentzea edo ikasleak kalifikatzea kanpo geratzen da: ikasleen d
 Lana bere kabuz egiten da jada. Hurrengo urratsa [lehendik egindakotik ikastea](agentes-memoria.html) da.
 
 ::: plegado Zertan bereizten dira agentea, txatbota eta bota?
-Txatbotak idazten zaionean erantzuten du. Bota beste plataforma batean, Telegramen adibidez, erantzuten duen programa bat da, eta AA izan dezake edo ez. Agenteak helburu bat jasotzen du, eman beharreko urratsak erabakitzen ditu, fitxategiak eta programak erabiltzen ditu eta egindakoa egiaztatzen du. 3. edo 4. urratseko programa erabilera orokorreko agentea da jada; hemen berariazko zeregin bat esleitzen zaio.
+Txatbotak idazten zaionean erantzuten du. Bota beste plataforma batean, Telegramen adibidez, erantzuten duen programa bat da, eta AA izan dezake edo ez. Agenteak helburu bat jasotzen du, eman beharreko urratsak erabakitzen ditu, fitxategiak eta programak erabiltzen ditu eta egindakoa egiaztatzen du. Ordenagailuko programa edo kontsola erabilera orokorreko agentea da jada; hemen berariazko zeregin bat esleitzen zaio.
 :::

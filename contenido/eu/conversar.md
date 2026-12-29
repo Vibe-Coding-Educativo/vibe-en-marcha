@@ -41,7 +41,7 @@ Ia aplikazio bat ere ez da ondo geratzen lehenengoan. Lehen bertsioak ideiak nol
 
 ::: plegado Ideiatik ikasgelara: ibilbide osoa zazpi puntutan {#aula}
 1. **Zailtasun zehatz bat aukeratzea**, zatikiak alderatzea adibidez. Esaldi batean esan ahal izan behar da zer ikasiko den.
-2. **AAri kontatzea**, nolakoa izan litekeen hitz egitea eta lehen bertsioa sortzea, [1. urratsean](paso-1.html) bezala.
+2. **AAri kontatzea**, nolakoa izan litekeen hitz egitea eta lehen bertsioa sortzea, [txatean](paso-1.html) bezala.
 3. **Asmatze bat eta hutsegite bat probatzea.** Bi kasuetan argi geratu behar da zer gertatu den.
 4. **AArekin arazo bakar bati buruz hitz egitea**, adibidez, lehen hutsegitean erantzuna ematen duela, eta aldaketa erabakitzea.
 5. **Probak errepikatzea** eta [edukia zuzena dela berrikustea](evaluar.html).
@@ -57,7 +57,7 @@ Bi edo hiru saiakeraren ondoren akatsak hor jarraitzen badu, gauza berarekin tem
 
 ## Gainera, polita izan dadila {#bonita}
 
-Ez da AA berezirik behar, ezta diseinuaz jakin beharrik ere: edozein txatbotek balio du, [1. urratsekoek](paso-1.html) adibidez. Itxuraz ezer esaten ez bazaio, beste askoren antzeko diseinua atera daiteke. Horretaz ere hitz egiten da:
+Ez da AA berezirik behar, ezta diseinuaz jakin beharrik ere: edozein txatbotek balio du, [Txatean](paso-1.html) orrikoek adibidez. Itxuraz ezer esaten ez bazaio, beste askoren antzeko diseinua atera daiteke. Horretaz ere hitz egiten da:
 
 1. **Norentzat den eta zer giro bilatzen den esatea**: «Izan dadila ikusgarria, 8 urteko ikasleentzat, ipuin ilustratu bat bezala».
 2. **Aukeratu aurretik hainbat diseinu eskatzea**: «Erakutsi lehen pantailaren hiru estilo desberdin».
@@ -66,5 +66,5 @@ Ez da AA berezirik behar, ezta diseinuaz jakin beharrik ere: edozein txatbotek b
 5. **Mugikorrean begiratzea** eta testua atzealdearen gainean ondo irakurtzen dela egiaztatzea.
 
 ::: plegado Gehiago jakiteko: aldatu nahi dena pantailan markatzea {#senalar}
-Google AI Studion, [2. urratseko](paso-2.html) webgunean, [oharrak jartzeko modu bat](https://aistudio.google.com/docs/aistudio-build-mode) dago («Annotation mode»): aplikazioaren zati bat markatzen da, eta zer aldaketa nahi den idazten da.
+Google AI Studion, [ezer instalatu gabe sortzeko](paso-2.html) webguneetako batean, [oharrak jartzeko modu bat](https://aistudio.google.com/docs/aistudio-build-mode) dago («Annotation mode»): aplikazioaren zati bat markatzen da, eta zer aldaketa nahi den idazten da.
 :::

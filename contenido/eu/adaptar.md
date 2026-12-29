@@ -47,7 +47,7 @@ Ktrl + S sakatuta, fitxategi batzuk kanpoan gera daitezke. Hobe da proiektu osoa
 1. **Joan bere [biltegira](ayuda:repositorio).** Aplikazioaren helbidea «izena.github.io/aplikazioa» bada, «github.com/izena/aplikazioa» helbidean egon ohi da.
 2. **Begiratu [lizentzia](ayuda:licencia)**, GitHubek orri horren goialdean erakutsi ohi duena. Zer egin daitekeen eta zer baldintzarekin esaten du, hala nola egilea aipatzea. Han agertzen ez bada, baliteke aplikazioan bertan edo orri horretako testuan adierazita egotea. Lizentziarik ez badu, ezin da bertsio propiorik argitaratu baimena eskatu gabe.
 3. **Deskargatu** «Code» > «Download ZIP» botoiarekin, eta deskonprimitu karpeta berri batean.
-4. **Ireki karpeta hori** [3. urratseko](paso-3.html) programarekin eta kontatu aldaketa. Adibidez: «Irakurri aplikazio hau eta esan zer baimentzen duen bere lizentziak. Ondoren, gehitu euskara, dituen hizkuntzak kendu gabe, baita botoietan, mezuetan eta ariketetan ere. Probatu eta esan zer aldatu duzun». HTML fitxategi bakarra bada, txatbot batean ere erants daiteke.
+4. **Ireki karpeta hori** [ordenagailuko programa](paso-3.html) batekin eta kontatu aldaketa. Adibidez: «Irakurri aplikazio hau eta esan zer baimentzen duen bere lizentziak. Ondoren, gehitu euskara, dituen hizkuntzak kendu gabe, baita botoietan, mezuetan eta ariketetan ere. Probatu eta esan zer aldatu duzun». HTML fitxategi bakarra bada, txatbot batean ere erants daiteke.
 5. **[Argitaratu bertsio propioa](publicar.html)**, bertan adieraziz zein aplikaziotatik abiatzen den, nork egin zuen eta zer lizentziarekin.
 
 ## Trebatzeko: aldaketa bat, hasieratik amaierara {#practicar}

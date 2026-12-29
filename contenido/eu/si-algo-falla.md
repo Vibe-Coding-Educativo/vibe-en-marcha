@@ -87,7 +87,7 @@ Gailu eta nabigatzaile bakoitzak bere ahotsak ditu. Horregatik, aplikazio bat on
 
 1. Mugikorraren grabagailuarekin, audio bat grabatzen da esaldi bakoitzeko.
 2. Ordenagailura pasatzen dira, aplikazioaren karpetara, eta izen gisa bakoitzari bere esaldiaren zenbakia jartzen zaio: 1, 2, 3…
-3. Karpeta horretan lan egiten duen programa bati, [3. urratsean](paso-3.html) bezala, hau esaten zaio: «Erabili grabazio hauek nabigatzailearen ahotsaren ordez. Fitxategi bakoitzaren zenbakia bere esaldiarena da».
+3. Karpeta horretan lan egiten duen programa bati, [ordenagailuan](paso-3.html) instalatzen direnen antzekoari, hau esaten zaio: «Erabili grabazio hauek nabigatzailearen ahotsaren ordez. Fitxategi bakoitzaren zenbakia bere esaldiarena da».
 4. Probatu egiten da: entzuteko sakatzean, grabatutako ahotsa entzun behar da. Gero esaldi batek huts egiten badu, nahikoa da audio hori izen berarekin errepikatzea.
 
 **Argitaratzean**, audioak ere joan behar dira: karpeta osoa igotzen da edo, aplikazioak fitxategi bakarra izan behar badu, AAri audioak HTMLaren barruan sartzeko eskatzen zaio.
@@ -98,7 +98,7 @@ Gailu eta nabigatzaile bakoitzak bere ahotsak ditu. Horregatik, aplikazio bat on
 ## Argitaratzean
 
 ::: plegado Google AI Studion bazebilen eta GitHuben ez {#estatica}
-Aplikazio batzuk argitaratu aurretik prestatu behar dira, eta beste batzuek zerbitzaria behar dute. GitHub Pagesek aurretik prestatutako orriak bakarrik onartzen ditu. Fitxategiekin lan egiten duen AA bati eska dakioke, [3. urratsean](paso-3.html) edo [4. urratsean](paso-4.html) bezala:
+Aplikazio batzuk argitaratu aurretik prestatu behar dira, eta beste batzuek zerbitzaria behar dute. GitHub Pagesek aurretik prestatutako orriak bakarrik onartzen ditu. Fitxategiekin lan egiten duen AA bati eska dakioke, [ordenagailuan](paso-3.html) edo [terminalean](paso-4.html) bezala:
 
 {{prompt:estatica}}
 
@@ -126,7 +126,7 @@ Elkarrizketa oso luze batean, baliteke AAk aurrekoa laburtzea eta hasierako bald
 2. Aplikazioaren funtzionatzen duen azken bertsioa deskargatzen da.
 3. Elkarrizketa berri bat irekitzen da, fitxategi hori erantsi eta zerrenda itsasten da.
 
-**Karpeta batean lan egiten duen programa batekin** ([3. urratsa](paso-3.html) edo [4. urratsa](paso-4.html)), baldintzak AAk hasieran irakurtzen duen fitxategi batean idatzita uzten dira. Nahikoa da hau esatea: «Idatzi baldintza hauek proiektuaren jarraibideetan, beti kontuan izateko». Komeni da denak daudela egiaztatzea.
+**Karpeta batean lan egiten duen programa batekin** ([ordenagailuan](paso-3.html) edo [terminalean](paso-4.html)), baldintzak AAk hasieran irakurtzen duen fitxategi batean idatzita uzten dira. Nahikoa da hau esatea: «Idatzi baldintza hauek proiektuaren jarraibideetan, beti kontuan izateko». Komeni da denak daudela egiaztatzea.
 :::
 
 ::: plegado Erabilera-muga agortu da
@@ -148,7 +148,7 @@ Agenteak lanean badaude, haiek ere gastatzen dute: [Eskura dagoen kreditua kontr
 :::
 
 ::: plegado Erantzuna erdian mozten da
-«Jarraitu» idazten da. Fitxategia osatu gabe geratzen bada, osoa emateko eskatzen zaio. Maiz gertatzen denean, aplikazioa luzeegia da txaterako eta komeni da [3. urratsera](paso-3.html) pasatzea.
+«Jarraitu» idazten da. Fitxategia osatu gabe geratzen bada, osoa emateko eskatzen zaio. Maiz gertatzen denean, aplikazioa luzeegia da txaterako eta komeni da [ordenagailuko programa](paso-3.html) batera pasatzea.
 :::
 
 ## Konpontzen ez bada

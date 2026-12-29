@@ -86,5 +86,5 @@ A Claude, per exemple, amb un pla de pagament es desa com a artefacte, es prem �
 :::
 
 ::: plegado Si cal alguna cosa més {#siguiente}
-Per a moltes activitats, el xat és suficient. Per a diverses pantalles sense instal·lar res, el [pas 2](paso-2.html). Per tenir els fitxers a l'ordinador, o si la IA comença a espatllar unes parts en canviar-ne d'altres, el [pas 3](paso-3.html) o, si es prefereix el terminal, el [4](paso-4.html). No cal passar per un per arribar a un altre.
+Per a moltes activitats, el xat és suficient. Per a diverses pantalles sense instal·lar res, [un web per crear](paso-2.html). Per tenir els fitxers a l'ordinador, o si la IA comença a espatllar unes parts en canviar-ne d'altres, [un programa a l'ordinador](paso-3.html) o, si es prefereix, [el terminal](paso-4.html). No cal passar per un per arribar a un altre.
 :::

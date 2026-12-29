@@ -4,7 +4,7 @@ entrada: Para cando non se sabe que crear. Cada idea ten un prompt para comezar.
 
 ## Elixir unha idea
 
-Cópiase o prompt e pégase nun chatbot, como no [paso 1](paso-1.html), ou en calquera dos outros pasos. O resultado é un punto de partida: despois próbase e [séguese falando coa IA](conversar.html).
+Cópiase o prompt e pégase [nun chatbot](paso-1.html) ou noutro dos programas da guía. O resultado é un punto de partida: despois próbase e [séguese falando coa IA](conversar.html).
 
 Cada idea inclúe a aplicación que se obtivo con ese prompt, para probala antes. Con outra IA, ou ao repetilo, o resultado será distinto.
 

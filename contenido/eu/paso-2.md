@@ -51,5 +51,5 @@ Google AI Studio erabiltzeko gutxienez 18 urte izan behar dira. Europako Esparru
 :::
 
 ::: plegado Beste zerbait behar bada {#siguiente}
-Norberaren ordenagailuko fitxategiekin lan egiteko, hainbat aplikazio mantentzeko edo webgune baten mende ez egoteko, [3. urratsa](paso-3.html) edo, terminala nahiago bada, [4.a](paso-4.html). Horrelakorik behar ez bada, hemen jarrai daiteke.
+Norberaren ordenagailuko fitxategiekin lan egiteko, hainbat aplikazio mantentzeko edo webgune baten mende ez egoteko, [ordenagailuko programa bat](paso-3.html) edo, nahiago bada, [terminala](paso-4.html). Horrelakorik behar ez bada, hemen jarrai daiteke.
 :::

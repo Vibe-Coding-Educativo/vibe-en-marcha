@@ -51,5 +51,5 @@ Per utilitzar Google AI Studio cal tenir 18 anys. Fora de l'Espai Econòmic Euro
 :::
 
 ::: plegado Si cal alguna cosa més {#siguiente}
-Per treballar amb els fitxers a l'ordinador propi, mantenir diverses aplicacions o no dependre d'un web, el [pas 3](paso-3.html) o, si es prefereix el terminal, el [4](paso-4.html). Si no es necessita res d'això, es pot continuar aquí.
+Per treballar amb els fitxers a l'ordinador propi, mantenir diverses aplicacions o no dependre d'un web, [un programa a l'ordinador](paso-3.html) o, si es prefereix, [el terminal](paso-4.html). Si no es necessita res d'això, es pot continuar aquí.
 :::

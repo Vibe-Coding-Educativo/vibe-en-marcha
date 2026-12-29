@@ -1,5 +1,4 @@
 {
- "Paso": "Urratsa",
  "«": "«",
  "Nunca he creado un recurso con IA": "Inoiz ez dut baliabiderik sortu AArekin",
  "»": "»",
@@ -271,5 +270,9 @@
  "En esta página": "Orri honetan",
  "Glosario": "Glosarioa",
  "Cerrar el glosario": "Itxi glosarioa",
- "Las palabras técnicas que aparecen en la guía, en pocas líneas.": "Gidan agertzen diren hitz teknikoak, lerro gutxitan."
+ "Las palabras técnicas que aparecen en la guía, en pocas líneas.": "Gidan agertzen diren hitz teknikoak, lerro gutxitan.",
+ "Chat": "Txata",
+ "Web": "Weba",
+ "Terminal": "Terminala",
+ "Agentes": "Agenteak"
 }

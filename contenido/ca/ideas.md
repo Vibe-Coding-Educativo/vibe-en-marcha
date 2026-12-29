@@ -4,7 +4,7 @@ entrada: Per quan no se sap què crear. Cada idea té un prompt per començar. E
 
 ## Triar una idea
 
-Es copia el prompt i s'enganxa en un xatbot, com al [pas 1](paso-1.html), o en qualsevol dels altres passos. El resultat és un punt de partida: després es prova i [es continua parlant amb la IA](conversar.html).
+Es copia el prompt i s'enganxa [en un xatbot](paso-1.html) o en un altre dels programes de la guia. El resultat és un punt de partida: després es prova i [es continua parlant amb la IA](conversar.html).
 
 Cada idea inclou l'aplicació que es va obtenir amb aquell prompt, per provar-la abans. Amb una altra IA, o en repetir-lo, el resultat serà diferent.
 

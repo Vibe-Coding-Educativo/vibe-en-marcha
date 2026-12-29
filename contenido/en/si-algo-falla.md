@@ -87,7 +87,7 @@ Each device and each browser has its own voices. That is why an app can sound ri
 
 1. Using the phone’s voice recorder, record one audio file per sentence.
 2. Move the files to the computer, into the app’s folder, naming each with its sentence number: 1, 2, 3…
-3. With a program that works in that folder, as in [step 3](paso-3.html), say: “Use these recordings instead of the browser voice. The number of each file is that of its sentence.”
+3. With a program that works in that folder, like those installed [on the computer](paso-3.html), say: “Use these recordings instead of the browser voice. The number of each file is that of its sentence.”
 4. Test it: pressing to listen should play the recorded voice. If a sentence is wrong later, just record that file again with the same name.
 
 **When publishing it**, the audio files must go too: upload the whole folder or, if it has to be a single file, ask the AI to embed them in the HTML.
@@ -98,7 +98,7 @@ Each device and each browser has its own voices. That is why an app can sound ri
 ## When publishing it
 
 ::: plegado It worked in Google AI Studio but not on GitHub {#estatica}
-Some apps have to be built before publishing, and others need a server. GitHub Pages only hosts ready-to-serve static pages. An AI that can work with files can help, as in [step 3](paso-3.html) or [step 4](paso-4.html):
+Some apps have to be built before publishing, and others need a server. GitHub Pages only hosts ready-to-serve static pages. An AI that can work with files can help, as [on the computer](paso-3.html) or [in the terminal](paso-4.html):
 
 {{prompt:estatica}}
 
@@ -126,7 +126,7 @@ In a very long conversation, the AI may summarise the earlier part and lose a co
 2. The latest version of the app that works is downloaded.
 3. A new conversation is opened, that file is attached and the list is pasted.
 
-**With a program that works in a folder** ([step 3](paso-3.html) or [step 4](paso-4.html)), the conditions are written down in a file that the AI reads when it starts. It is enough to say: “Note these conditions in the project instructions, so they are always taken into account”. It is worth checking that they are all there.
+**With a program that works in a folder** ([on the computer](paso-3.html) or [in the terminal](paso-4.html)), the conditions are written down in a file that the AI reads when it starts. It is enough to say: “Note these conditions in the project instructions, so they are always taken into account”. It is worth checking that they are all there.
 :::
 
 ::: plegado The usage limit has been reached
@@ -148,7 +148,7 @@ Any agents that are running also use up the limit: see [Monitor the remaining us
 :::
 
 ::: plegado The response cuts off halfway through
-The first step is to type “continue”. If the file ends up incomplete, the AI can be asked for the full file. When this happens often, the app has grown too large for a chat and it is worth moving to [step 3](paso-3.html).
+The first step is to type “continue”. If the file ends up incomplete, the AI can be asked for the full file. When this happens often, the app has grown too large for a chat and it is worth moving to [a program on the computer](paso-3.html).
 :::
 
 ## If it still cannot be solved

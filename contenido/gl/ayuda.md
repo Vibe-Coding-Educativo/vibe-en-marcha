@@ -26,7 +26,7 @@ O cartafol dun proxecto dentro de GitHub, co historial de todos os seus cambios.
 O permiso que explica que poden facer outras persoas cunha obra. Con CC BY-SA 4.0 pódese utilizar, copiar e adaptar se se cita a autoría e se comparte coa mesma licenza.
 
 ## agente | Axente
-Unha IA á que se lle encarga un traballo completo. Decide os pasos, utiliza ficheiros e programas e comproba o que fixo. Cun horario, pode comezar sen que ninguén llo pida. Explícase no [paso 5](paso-5.html).
+Unha IA á que se lle encarga un traballo completo. Decide os pasos, utiliza ficheiros e programas e comproba o que fixo. Cun horario, pode comezar sen que ninguén llo pida. Explícase en [Con axentes](paso-5.html).
 
 ## skill | «Skill»
 Unhas instrucións gardadas que lle ensinan á IA a facer algo concreto sempre do mesmo xeito. Pódense utilizar en varios proxectos.

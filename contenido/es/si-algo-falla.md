@@ -87,7 +87,7 @@ Cada aparato y cada navegador tienen sus propias voces. Por eso una aplicación 
 
 1. Con la grabadora del móvil, se graba un audio por frase.
 2. Se pasan al ordenador, a la carpeta de la aplicación, con el número de cada frase como nombre: 1, 2, 3…
-3. Con un programa que trabaje en esa carpeta, como en el [paso 3](paso-3.html), se le dice: «Usa estas grabaciones en lugar de la voz del navegador. El número de cada archivo es el de su frase».
+3. Con un programa que trabaje en esa carpeta, como los que se instalan [en el ordenador](paso-3.html), se le dice: «Usa estas grabaciones en lugar de la voz del navegador. El número de cada archivo es el de su frase».
 4. Se prueba: al pulsar para escuchar, tiene que sonar la voz grabada. Si después falla una frase, basta con repetir ese audio con el mismo nombre.
 
 **Al publicarla**, tienen que ir también los audios: se sube la carpeta entera o, si tiene que ser un solo archivo, se le pide a la IA que los meta dentro del HTML.
@@ -98,7 +98,7 @@ Cada aparato y cada navegador tienen sus propias voces. Por eso una aplicación 
 ## Al publicarla
 
 ::: plegado Funcionaba en Google AI Studio y en GitHub no {#estatica}
-Algunas aplicaciones hay que prepararlas antes de publicarlas, y otras necesitan un servidor. GitHub Pages solo admite páginas ya preparadas. Se puede pedir a una IA que trabaje con los archivos, como en el [paso 3](paso-3.html) o el [paso 4](paso-4.html):
+Algunas aplicaciones hay que prepararlas antes de publicarlas, y otras necesitan un servidor. GitHub Pages solo admite páginas ya preparadas. Se puede pedir a una IA que trabaje con los archivos, como [en el ordenador](paso-3.html) o [en la terminal](paso-4.html):
 
 {{prompt:estatica}}
 
@@ -126,7 +126,7 @@ En una conversación muy larga, la IA puede resumir lo anterior y perder alguna 
 2. Se descarga la última versión de la aplicación que funciona.
 3. Se abre una conversación nueva, se adjunta ese archivo y se pega la lista.
 
-**Con un programa que trabaja en una carpeta** ([paso 3](paso-3.html) o [paso 4](paso-4.html)), las condiciones se dejan escritas en un archivo que la IA lee al empezar. Basta con decirle: «Apunta estas condiciones en las instrucciones del proyecto, para tenerlas siempre en cuenta». Conviene comprobar que están todas.
+**Con un programa que trabaja en una carpeta** ([en el ordenador](paso-3.html) o [en la terminal](paso-4.html)), las condiciones se dejan escritas en un archivo que la IA lee al empezar. Basta con decirle: «Apunta estas condiciones en las instrucciones del proyecto, para tenerlas siempre en cuenta». Conviene comprobar que están todas.
 :::
 
 ::: plegado Se ha agotado el límite de uso
@@ -148,7 +148,7 @@ Si hay agentes trabajando, también gastan: se explica en [Controlar el crédito
 :::
 
 ::: plegado La respuesta se corta a la mitad
-Se escribe «continúa». Si el archivo queda incompleto, se le pide que lo entregue entero. Cuando ocurre a menudo, la aplicación es demasiado larga para el chat y conviene pasar al [paso 3](paso-3.html).
+Se escribe «continúa». Si el archivo queda incompleto, se le pide que lo entregue entero. Cuando ocurre a menudo, la aplicación es demasiado larga para el chat y conviene pasar a [un programa en el ordenador](paso-3.html).
 :::
 
 ## Si no se resuelve

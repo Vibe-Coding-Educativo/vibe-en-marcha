@@ -4,17 +4,17 @@ entrada: Con que se pode crear un recurso, que ofrece cada opción e para quen �
 
 ## Elixir pola situación
 
-- **É a primeira vez**: un chatbot. Non hai que instalar nada. [Paso 1](paso-1.html).
-- **Fan falta varias pantallas**: unha web para crear aplicacións. [Paso 2](paso-2.html).
-- **A aplicación medra e convén ter os ficheiros**: unha aplicación de escritorio ou un editor. [Paso 3](paso-3.html).
-- **A IA ten que probar, corrixir e publicar**: unha aplicación de escritorio ([paso 3](paso-3.html)) ou unha consola ([paso 4](paso-4.html)).
-- **A IA ten que traballar soa, cun horario**: un axente. [Paso 5](paso-5.html).
+- **É a primeira vez**: un chatbot. Non hai que instalar nada. [No chat](paso-1.html).
+- **Fan falta varias pantallas**: unha web para crear aplicacións. [Nunha web](paso-2.html).
+- **A aplicación medra e convén ter os ficheiros**: unha aplicación de escritorio ou un editor. [No ordenador](paso-3.html).
+- **A IA ten que probar, corrixir e publicar**: [unha aplicación de escritorio](paso-3.html) ou [unha consola](paso-4.html).
+- **A IA ten que traballar soa, cun horario**: un axente. [Con axentes](paso-5.html).
 
 Cambiar de sistema é doado: a aplicación é un conxunto de ficheiros que outra IA pode ler para continuar o traballo.
 
 ## Quen fai cada cousa
 
-Con cada paso, a IA encárgase de máis tarefas. Decidir e comprobar correspóndelle sempre á persoa.
+De esquerda a dereita, a IA encárgase de máis tarefas. Decidir e comprobar correspóndelle sempre á persoa.
 
 {{info:reparto}}
 
@@ -35,7 +35,7 @@ Para comezar non fai falta pagar. Para elixir, serve unha proba curta cunha apli
 
 1. **Pensar unha que se vaia utilizar na clase** e [preparar o prompt](paso-1.html#preparar-el-prompt).
 2. **Enviar o mesmo prompt a dous ou tres chatbots** da [táboa](#chatbots), coa conta gratuíta.
-3. **Abrir e probar cada resultado**, como no [paso 1](paso-1.html#probar-la-aplicacion): acertar, fallar a propósito e estreitar a xanela para ver como quedará nun móbil.
+3. **Abrir e probar cada resultado**, como [no chat](paso-1.html#probar-la-aplicacion): acertar, fallar a propósito e estreitar a xanela para ver como quedará nun móbil.
 4. **Pedirlles a todos o mesmo cambio**, por exemplo: «Ao fallar, dá unha pista e deixa intentalo outra vez antes de ensinar a solución». Próbase de novo cada aplicación: ten que incluír ese cambio e conservar todo o demais.
 
 O último punto é o que máis conta, porque a maior parte do traballo é [conversar coa IA](conversar.html).

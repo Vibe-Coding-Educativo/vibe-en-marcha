@@ -1,5 +1,4 @@
 {
- "Paso": "Step",
  "«": "“",
  "Nunca he creado un recurso con IA": "I have never created a resource with AI",
  "»": "”",
@@ -271,5 +270,9 @@
  "En esta página": "On this page",
  "Glosario": "Glossary",
  "Cerrar el glosario": "Close the glossary",
- "Las palabras técnicas que aparecen en la guía, en pocas líneas.": "The technical words used in the guide, in a few lines."
+ "Las palabras técnicas que aparecen en la guía, en pocas líneas.": "The technical words used in the guide, in a few lines.",
+ "Chat": "Chat",
+ "Web": "Web",
+ "Terminal": "Terminal",
+ "Agentes": "Agents"
 }

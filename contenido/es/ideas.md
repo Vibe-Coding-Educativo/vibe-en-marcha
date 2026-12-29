@@ -4,7 +4,7 @@ entrada: Para cuando no se sabe qué crear. Cada idea tiene un prompt para empez
 
 ## Elegir una idea
 
-Se copia el prompt y se pega en un chatbot, como en el [paso 1](paso-1.html), o en cualquiera de los otros pasos. El resultado es un punto de partida: después se prueba y [se sigue hablando con la IA](conversar.html).
+Se copia el prompt y se pega [en un chatbot](paso-1.html) o en otro de los programas de la guía. El resultado es un punto de partida: después se prueba y [se sigue hablando con la IA](conversar.html).
 
 Cada idea incluye la aplicación que se obtuvo con ese prompt, para probarla antes. Con otra IA, o al repetirlo, el resultado será distinto.
 

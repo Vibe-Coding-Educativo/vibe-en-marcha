@@ -9,7 +9,7 @@ entrada: Para ter as aplicacións no ordenador, melloralas ou crear outras novas
 ::: paso
 ### Preparar o cartafol
 
-Créase un cartafol novo, por exemplo «primeira-aplicacion», e cópiase dentro a aplicación que xa se ten: o [ficheiro HTML](ayuda:html) do paso 1 ou o contido do ZIP do paso 2. Nese [cartafol](ayuda:carpeta) non debe haber nada máis.
+Créase un cartafol novo, por exemplo «primeira-aplicacion», e cópiase dentro a aplicación que xa se ten: o [ficheiro HTML](ayuda:html) creado no chat ou o contido do ZIP descargado da web. Nese [cartafol](ayuda:carpeta) non debe haber nada máis.
 :::
 
 ::: paso
@@ -75,5 +75,5 @@ Non fai falta para crear aplicacións. Para velo e seguir cada cambio, pódese a
 :::
 
 ::: plegado Se se necesita algo máis {#siguiente}
-Para a maioría das aplicacións, este paso é suficiente, sen necesidade de pasar ao [paso 4](paso-4.html). O terminal interesa a quen o prefire, traballa nun servidor ou quere que a IA traballe sen ninguén diante: pode poñerse en marcha a unha hora ou desde outro programa, facer o encargo e pecharse. Tamén convén coñecelo antes de [crear axentes](paso-5.html).
+Para a maioría das aplicacións, isto é suficiente, sen necesidade de pasar [ao terminal](paso-4.html). O terminal interesa a quen o prefire, traballa nun servidor ou quere que a IA traballe sen ninguén diante: pode poñerse en marcha a unha hora ou desde outro programa, facer o encargo e pecharse. Tamén convén coñecelo antes de [crear axentes](paso-5.html).
 :::

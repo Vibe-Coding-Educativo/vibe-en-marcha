@@ -1,6 +1,6 @@
 paso: 0
 titulo: Bones pràctiques
-entrada: Costums que estalvien temps i eviten problemes. Serveixen per als cinc passos.
+entrada: Costums que estalvien temps i eviten problemes. Serveixen per a qualsevol manera de crear.
 
 ## Abans de començar
 

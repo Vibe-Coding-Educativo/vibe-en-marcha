@@ -51,5 +51,5 @@ Para utilizar Google AI Studio hay que tener 18 años. Fuera del Espacio Económ
 :::
 
 ::: plegado Si se necesita algo más {#siguiente}
-Para trabajar con los archivos en el propio ordenador, mantener varias aplicaciones o no depender de una web, el [paso 3](paso-3.html) o, si se prefiere la terminal, el [4](paso-4.html). Si no se necesita nada de esto, se puede seguir aquí.
+Para trabajar con los archivos en el propio ordenador, mantener varias aplicaciones o no depender de una web, [un programa en el ordenador](paso-3.html) o, si se prefiere, [la terminal](paso-4.html). Si no se necesita nada de esto, se puede seguir aquí.
 :::

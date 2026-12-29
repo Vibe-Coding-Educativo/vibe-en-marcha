@@ -1,12 +1,12 @@
 paso: 4
 titulo: AAk ordenagailuan lan egiten du
-entrada: Terminalarekin lan egitea nahiago duten eta ordenagailuan programak instala ditzaketen pertsonentzat. Lehen aldian errazagoa da [1. urratsetik](paso-1.html) hastea.
+entrada: Terminalarekin lan egitea nahiago duten eta ordenagailuan programak instala ditzaketen pertsonentzat. Lehen aldian errazagoa da [txatean](paso-1.html) hastea.
 
 ## Kontsolatik aplikazio bat sortzea
 
 [Kontsola](ayuda:consola) txat batean bezala AAri idazteko programa bat da. Aldea da fitxategiak sortzen dituela, aplikazioa probatzen duela eta bere akatsak zuzentzen dituela.
 
-[3. urratseko](paso-3.html) mahaigaineko aplikazioek ere sortu, probatu, zuzendu eta argitaratu dezakete. Dagoeneko bat erabiltzen bada, ez dago kontsola instalatu beharrik: nahikoa da karpeta berri bat irekitzea eta [orri honetako prompta](#pedir) itsastea.
+[Mahaigaineko aplikazioek](paso-3.html) ere sortu, probatu, zuzendu eta argitaratu dezakete. Dagoeneko bat erabiltzen bada, ez dago kontsola instalatu beharrik: nahikoa da karpeta berri bat irekitzea eta [orri honetako prompta](#pedir) itsastea.
 
 Bien arteko funtsezko aldea autonomia da. Mahaigaineko aplikazio bat ireki egin behar da eta lana agindu behar zaio, eta programatutako zereginek irekita jarraitzea behar izaten dute. Kontsola, berriz, ordenagailuak berak abiaraz dezake ordu jakin batean, edo beste programa batek behar denean: enkargua jaso, egin eta itxi egiten da. Ordenagailua piztuta egotea eta aldez aurretik baimenak emanda izatea besterik ez da behar. Horrela egiten dute lan [agenteek](paso-5.html).
 

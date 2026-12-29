@@ -1,12 +1,12 @@
 paso: 4
 titulo: La IA treballa a l'ordinador
-entrada: Per a qui prefereix treballar amb el terminal i pot instal·lar programes al seu ordinador. La primera vegada és més fàcil començar pel [pas 1](paso-1.html).
+entrada: Per a qui prefereix treballar amb el terminal i pot instal·lar programes al seu ordinador. La primera vegada és més fàcil començar [al xat](paso-1.html).
 
 ## Crear una aplicació des de la consola
 
 La [consola](ayuda:consola) és un programa on s'escriu a la IA igual que en un xat. La diferència és que crea els fitxers, prova l'aplicació i corregeix els seus errors.
 
-Les aplicacions d'escriptori del [pas 3](paso-3.html) també poden crear, provar, corregir i publicar. Si ja se n'utilitza una, no cal instal·lar la consola: n'hi ha prou d'obrir una carpeta nova i enganxar [el prompt d'aquesta pàgina](#pedir).
+Les [aplicacions d'escriptori](paso-3.html) també poden crear, provar, corregir i publicar. Si ja se n'utilitza una, no cal instal·lar la consola: n'hi ha prou d'obrir una carpeta nova i enganxar [el prompt d'aquesta pàgina](#pedir).
 
 La diferència fonamental entre totes dues és l'autonomia. Una aplicació d'escriptori s'ha d'obrir i se li ha d'encarregar la feina, i les seves tasques programades solen necessitar que continuï oberta. La consola la pot posar en marxa el mateix ordinador a una hora, o un altre programa quan calgui: rep l'encàrrec, el fa i es tanca. Només cal que l'ordinador estigui encès i que se li hagin donat abans els permisos. Així treballen els [agents](paso-5.html).
 

@@ -95,5 +95,5 @@ Corrixir ou cualificar o alumnado queda fóra: habería que darlle á IA os seus
 O traballo xa se fai só. O seguinte paso é [que o axente aprenda do que xa se fixo](agentes-memoria.html).
 
 ::: plegado Que diferenza hai cun chatbot ou cun bot
-Un chatbot responde cando se lle escribe. Un bot é un programa que responde noutro sitio, como Telegram, e pode levar IA ou non. Un axente recibe un obxectivo, decide os pasos, utiliza ficheiros e programas e comproba o que fixo. O programa do paso 3 ou 4 xa é un axente de propósito xeral. Aquí encárgaselle un traballo propio.
+Un chatbot responde cando se lle escribe. Un bot é un programa que responde noutro sitio, como Telegram, e pode levar IA ou non. Un axente recibe un obxectivo, decide os pasos, utiliza ficheiros e programas e comproba o que fixo. O programa do ordenador ou a consola xa é un axente de propósito xeral. Aquí encárgaselle un traballo propio.
 :::

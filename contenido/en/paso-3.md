@@ -9,7 +9,7 @@ entrada: For keeping apps on the computer, improving them or creating new ones. 
 ::: paso
 ### Prepare the folder
 
-The existing app goes into a new folder, for example “my-app”: the [HTML file](ayuda:html) from step 1 or the contents of the ZIP from step 2. There should be nothing else in that [folder](ayuda:carpeta).
+The existing app goes into a new folder, for example “my-app”: the [HTML file](ayuda:html) created in the chat or the contents of the ZIP downloaded from the website. There should be nothing else in that [folder](ayuda:carpeta).
 :::
 
 ::: paso
@@ -75,5 +75,5 @@ This is not necessary to create apps. To inspect the code and follow every chang
 :::
 
 ::: plegado If something more is needed {#siguiente}
-For most apps, this step is enough, with no need to move on to [step 4](paso-4.html). The terminal suits anyone who prefers it, works on a server or wants the AI to work with nobody present: it can be started at a set time or by another program, do the job and close. It is also worth getting familiar with the terminal before [creating agents](paso-5.html).
+For most apps, this is enough, with no need to move on to [the terminal](paso-4.html). The terminal suits anyone who prefers it, works on a server or wants the AI to work with nobody present: it can be started at a set time or by another program, do the job and close. It is also worth getting familiar with the terminal before [creating agents](paso-5.html).
 :::

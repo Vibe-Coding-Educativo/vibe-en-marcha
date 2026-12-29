@@ -1,10 +1,10 @@
 # Vibe coding en marcha
 
-Guía para que docentes de cualquier país creen recursos educativos con inteligencia artificial y sigan después hasta donde necesiten. Está organizada en cinco pasos, del chat a la consola, y no hace falta seguirlos todos: el primero es para empezar y los demás se eligen según lo que se necesite.
+Guía para que docentes de cualquier país creen recursos educativos con inteligencia artificial y sigan después hasta donde necesiten. Presenta cinco formas de crear, del chat a los agentes, y no hace falta pasar por todas: la primera es para empezar y las demás se eligen según lo que se necesite.
 
 **Web:** https://vibe-coding-educativo.github.io/vibe-en-marcha/
 
-**Estado:** en línea y con revisiones semanales, en castellano, catalán, gallego, euskera e inglés. Tiene la portada, los cinco pasos, los sistemas más usados, la evaluación con la VCER y el nivel de IA del MIAE, dónde publicar, la publicación con GitHub, las buenas prácticas, doce ideas para empezar, cinco técnicas (conversar con la IA, adaptar una aplicación, partir de un material propio, un buscador con sinónimos y preguntar a unos documentos), qué hacer si algo falla y un glosario.
+**Estado:** en línea y con revisiones semanales, en castellano, catalán, gallego, euskera e inglés. Tiene la portada, las cinco formas de crear, los sistemas más usados, la evaluación con la VCER y el nivel de IA del MIAE, dónde publicar, la publicación con GitHub, las buenas prácticas, doce ideas para empezar, cinco técnicas (conversar con la IA, adaptar una aplicación, partir de un material propio, un buscador con sinónimos y preguntar a unos documentos), qué hacer si algo falla y un glosario.
 
 ## Generar la web
 

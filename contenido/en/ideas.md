@@ -4,7 +4,7 @@ entrada: For anyone unsure what to build. Each idea comes with a prompt to get s
 
 ## Choose an idea
 
-The prompt can be copied into a chatbot, as in [step 1](paso-1.html), or used in any of the other steps. The result is a starting point: the next step is to test it and [keep talking with the AI](conversar.html).
+The prompt can be copied [into a chatbot](paso-1.html) or into another of the programs in this guide. The result is a starting point: the next step is to test it and [keep talking with the AI](conversar.html).
 
 Each idea includes the app produced from that prompt so it can be tried out first. With a different AI, or on another run, the result will vary.
 

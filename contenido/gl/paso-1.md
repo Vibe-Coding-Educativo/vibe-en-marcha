@@ -86,5 +86,5 @@ En Claude, por exemplo, cun plan de pagamento gárdase como artefacto, prémese 
 :::
 
 ::: plegado Se se necesita algo máis {#siguiente}
-Para moitas actividades, o chat é suficiente. Para varias pantallas sen instalar nada, o [paso 2](paso-2.html). Para ter os ficheiros no ordenador, ou se a IA comeza a estragar unhas partes ao cambiar outras, o [paso 3](paso-3.html) ou, se se prefire o terminal, o [4](paso-4.html). Non fai falta pasar por un para chegar a outro.
+Para moitas actividades, o chat é suficiente. Para varias pantallas sen instalar nada, [unha web para crear](paso-2.html). Para ter os ficheiros no ordenador, ou se a IA comeza a estragar unhas partes ao cambiar outras, [un programa no ordenador](paso-3.html) ou, se se prefire, [o terminal](paso-4.html). Non fai falta pasar por un para chegar a outro.
 :::

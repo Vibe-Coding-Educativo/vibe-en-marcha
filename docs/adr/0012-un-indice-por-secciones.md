@@ -15,6 +15,7 @@ El menú era una barra con los cinco pasos y seis botones al mismo nivel. Al añ
 - **La portada conserva el camino** y añade debajo el índice entero, porque al quitar la barra no quedaba otra forma de llegar desde ella a las demás páginas. Cambia en esto el [ADR 9](0009-los-pasos-se-eligen.md), que la quería sin repetir el menú.
 - **Las direcciones ya compartidas siguen valiendo**: `datos/mudados.json` dice a qué página ha ido cada apartado, y el navegador cambia solo de una a otra.
 - **La Ayuda pasa a llamarse Glosario**, que es lo que contiene; «Ayuda» es la sección que la reúne con «Si algo falla».
+- **Las formas de crear se llaman por su sitio, no «paso 1» a «paso 5»**: la palabra daba a entender que se siguen uno detrás de otro, lo contrario del ADR 9. Las direcciones (`paso-3.html`) no cambian.
 
 ## Alternativas descartadas
 

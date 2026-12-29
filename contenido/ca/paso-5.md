@@ -95,5 +95,5 @@ Corregir o qualificar l'alumnat en queda fora: caldria donar-ne les dades a l'ag
 La feina ja es fa sola. El pas següent és [fer que l'agent aprengui del que ja ha fet](agentes-memoria.html).
 
 ::: plegado Quina diferència hi ha entre un xatbot, un bot i un agent
-Un xatbot respon quan se li escriu. Un bot és un programa que respon en un altre servei, com Telegram, i pot incorporar IA o no. Un agent rep un objectiu, decideix els passos, fa servir fitxers i programes i comprova què ha fet. El programa del pas 3 o 4 ja és un agent d'ús general; aquí se li encomana una feina concreta.
+Un xatbot respon quan se li escriu. Un bot és un programa que respon en un altre servei, com Telegram, i pot incorporar IA o no. Un agent rep un objectiu, decideix els passos, fa servir fitxers i programes i comprova què ha fet. El programa de l'ordinador o la consola ja són un agent d'ús general; aquí se li encomana una feina concreta.
 :::

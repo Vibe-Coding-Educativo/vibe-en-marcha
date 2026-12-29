@@ -95,5 +95,5 @@ Corregir o calificar al alumnado queda fuera: exige darle sus datos y es una dec
 El trabajo ya se hace solo. Lo siguiente es [que aprenda de lo ya hecho](agentes-memoria.html).
 
 ::: plegado Qué diferencia hay con un chatbot o un bot
-Un chatbot contesta cuando se le escribe. Un bot es un programa que responde en otro sitio, como Telegram, y puede llevar IA o no. Un agente recibe un objetivo, decide los pasos, utiliza archivos y programas, y comprueba lo que ha hecho. El programa del paso 3 o 4 ya es un agente general; aquí se le encarga un trabajo propio.
+Un chatbot contesta cuando se le escribe. Un bot es un programa que responde en otro sitio, como Telegram, y puede llevar IA o no. Un agente recibe un objetivo, decide los pasos, utiliza archivos y programas, y comprueba lo que ha hecho. El programa del ordenador o la consola ya son un agente general; aquí se le encarga un trabajo propio.
 :::

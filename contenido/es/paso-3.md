@@ -9,7 +9,7 @@ entrada: Para tener las aplicaciones en el ordenador, mejorarlas o crear otras n
 ::: paso
 ### Preparar la carpeta
 
-Se crea una carpeta nueva, por ejemplo «mi-aplicacion», y se copia dentro la aplicación que ya se tiene: el [archivo HTML](ayuda:html) del paso 1 o el contenido del ZIP del paso 2. En esa [carpeta](ayuda:carpeta) no debe haber nada más.
+Se crea una carpeta nueva, por ejemplo «mi-aplicacion», y se copia dentro la aplicación que ya se tiene: el [archivo HTML](ayuda:html) creado en el chat o el contenido del ZIP descargado de la web. En esa [carpeta](ayuda:carpeta) no debe haber nada más.
 :::
 
 ::: paso
@@ -75,5 +75,5 @@ No hace falta para crear aplicaciones. Para verlo y seguir cada cambio, se puede
 :::
 
 ::: plegado Si se necesita algo más {#siguiente}
-Para la mayoría de las aplicaciones, este paso es suficiente, sin necesidad de pasar al [paso 4](paso-4.html). La terminal interesa a quien la prefiere, trabaja en un servidor o quiere que la IA trabaje sin nadie delante: puede ponerse en marcha a una hora o desde otro programa, hacer el encargo y cerrarse. También conviene conocerla antes de [crear agentes](paso-5.html).
+Para la mayoría de las aplicaciones, esto es suficiente, sin necesidad de pasar a [la terminal](paso-4.html). La terminal interesa a quien la prefiere, trabaja en un servidor o quiere que la IA trabaje sin nadie delante: puede ponerse en marcha a una hora o desde otro programa, hacer el encargo y cerrarse. También conviene conocerla antes de [crear agentes](paso-5.html).
 :::

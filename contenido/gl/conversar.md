@@ -41,7 +41,7 @@ Case ningunha aplicación queda ben á primeira. A primeira versión serve para 
 
 ::: plegado Da idea á aula: o percorrido completo en sete puntos {#aula}
 1. **Elixir unha dificultade concreta**, como comparar fraccións. Tense que poder dicir nunha frase que se vai aprender.
-2. **Contarlla á IA**, falar de como podería ser e crear a primeira versión, como no [paso 1](paso-1.html).
+2. **Contarlla á IA**, falar de como podería ser e crear a primeira versión, como [no chat](paso-1.html).
 3. **Probar un acerto e un fallo.** Nos dous casos ten que quedar claro que pasou.
 4. **Falar coa IA dun só problema**, por exemplo que dá a solución ao primeiro fallo, e decidir o cambio.
 5. **Repetir as probas** e [revisar que o contido é correcto](evaluar.html).
@@ -57,7 +57,7 @@ Se despois de dous ou tres intentos o fallo segue, insistir co mesmo adoita empe
 
 ## Que ademais quede bonita {#bonita}
 
-Non fai falta unha IA especial nin saber deseño: serve calquera chatbot, como os do [paso 1](paso-1.html). Se non se lle di nada do aspecto, pode saír un deseño parecido a moitos outros. Isto tamén se fala:
+Non fai falta unha IA especial nin saber deseño: serve calquera chatbot, como os de [No chat](paso-1.html). Se non se lle di nada do aspecto, pode saír un deseño parecido a moitos outros. Isto tamén se fala:
 
 1. **Dicir para quen é e que ambiente se busca**: «Que sexa visualmente atractiva, para alumnado de 8 anos, como un conto ilustrado».
 2. **Pedir varios deseños antes de elixir**: «Ensíname tres estilos distintos da primeira pantalla».
@@ -66,5 +66,5 @@ Non fai falta unha IA especial nin saber deseño: serve calquera chatbot, como o
 5. **Mirala nun móbil** e comprobar que o texto se le ben sobre o fondo.
 
 ::: plegado Para saber máis: sinalar na pantalla o que se quere cambiar {#senalar}
-En Google AI Studio, a web do [paso 2](paso-2.html), hai un [modo de anotación](https://aistudio.google.com/docs/aistudio-build-mode) («Annotation mode»): márcase unha parte da aplicación e escríbese que cambio se quere.
+En Google AI Studio, unha das webs para [crear sen instalar nada](paso-2.html), hai un [modo de anotación](https://aistudio.google.com/docs/aistudio-build-mode) («Annotation mode»): márcase unha parte da aplicación e escríbese que cambio se quere.
 :::

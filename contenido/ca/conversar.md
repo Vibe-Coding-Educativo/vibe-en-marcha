@@ -41,7 +41,7 @@ Gairebé cap aplicació queda bé a la primera. La primera versió serveix per v
 
 ::: plegado De la idea a l'aula: el recorregut complet en set punts {#aula}
 1. **Triar una dificultat concreta**, com comparar fraccions. S'ha de poder dir en una frase què s'aprendrà.
-2. **Explicar-la a la IA**, parlar de com podria ser i crear la primera versió, com en el [pas 1](paso-1.html).
+2. **Explicar-la a la IA**, parlar de com podria ser i crear la primera versió, com [al xat](paso-1.html).
 3. **Provar un encert i un error.** En tots dos casos ha de quedar clar què ha passat.
 4. **Parlar amb la IA d'un sol problema**, per exemple que dona la solució al primer error, i decidir el canvi.
 5. **Repetir les proves** i [revisar que el contingut és correcte](evaluar.html).
@@ -57,7 +57,7 @@ Si després de dos o tres intents l'error continua, insistir en el mateix sol em
 
 ## Que a més quedi bonica {#bonita}
 
-No cal una IA especial ni saber disseny: serveix qualsevol xatbot, com els del [pas 1](paso-1.html). Si no se li diu res de l'aspecte, pot sortir un disseny semblant a molts altres. D'això també se'n parla:
+No cal una IA especial ni saber disseny: serveix qualsevol xatbot, com els d'[Al xat](paso-1.html). Si no se li diu res de l'aspecte, pot sortir un disseny semblant a molts altres. D'això també se'n parla:
 
 1. **Dir per a qui és i quin ambient es busca**: «Que sigui visualment atractiva, per a alumnat de 8 anys, com un conte il·lustrat».
 2. **Demanar diversos dissenys abans de triar**: «Ensenya'm tres estils diferents de la primera pantalla».
@@ -66,5 +66,5 @@ No cal una IA especial ni saber disseny: serveix qualsevol xatbot, com els del [
 5. **Mirar-la en un mòbil** i comprovar que el text es llegeix bé sobre el fons.
 
 ::: plegado Per saber-ne més: assenyalar a la pantalla el que es vol canviar {#senalar}
-A Google AI Studio, el web del [pas 2](paso-2.html), hi ha un [mode d'anotació](https://aistudio.google.com/docs/aistudio-build-mode) («Annotation mode»): es marca una part de l'aplicació i s'escriu quin canvi es vol.
+A Google AI Studio, un dels webs per [crear sense instal·lar res](paso-2.html), hi ha un [mode d'anotació](https://aistudio.google.com/docs/aistudio-build-mode) («Annotation mode»): es marca una part de l'aplicació i s'escriu quin canvi es vol.
 :::

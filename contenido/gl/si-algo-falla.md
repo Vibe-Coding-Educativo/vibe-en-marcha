@@ -87,7 +87,7 @@ Cada aparello e cada navegador teñen as súas propias voces. Por iso unha aplic
 
 1. Coa gravadora do móbil, grávase un audio por frase.
 2. Pásanse ao ordenador, ao cartafol da aplicación, co número de cada frase como nome: 1, 2, 3…
-3. Cun programa que traballe nese cartafol, como no [paso 3](paso-3.html), díselle: «Usa estas gravacións en lugar da voz do navegador. O número de cada ficheiro é o da súa frase».
+3. Cun programa que traballe nese cartafol, como os que se instalan [no ordenador](paso-3.html), díselle: «Usa estas gravacións en lugar da voz do navegador. O número de cada ficheiro é o da súa frase».
 4. Próbase: ao premer para escoitar, ten que soar a voz gravada. Se despois falla unha frase, abonda con repetir ese audio co mesmo nome.
 
 **Ao publicala**, teñen que ir tamén os audios: súbese o cartafol enteiro ou, se ten que ser un só ficheiro, pídeselle á IA que os meta dentro do HTML.
@@ -98,7 +98,7 @@ Cada aparello e cada navegador teñen as súas propias voces. Por iso unha aplic
 ## Ao publicala
 
 ::: plegado Funcionaba en Google AI Studio e en GitHub non {#estatica}
-Algunhas aplicacións hai que preparalas antes de publicalas, e outras necesitan un servidor. GitHub Pages só admite páxinas xa preparadas. Pódeselle pedir a unha IA que traballe cos ficheiros, como no [paso 3](paso-3.html) ou no [paso 4](paso-4.html):
+Algunhas aplicacións hai que preparalas antes de publicalas, e outras necesitan un servidor. GitHub Pages só admite páxinas xa preparadas. Pódeselle pedir a unha IA que traballe cos ficheiros, como [no ordenador](paso-3.html) ou [no terminal](paso-4.html):
 
 {{prompt:estatica}}
 
@@ -126,7 +126,7 @@ Nunha conversa moi longa, a IA pode resumir o anterior e perder algunha condici�
 2. Descárgase a última versión da aplicación que funciona.
 3. Ábrese unha conversa nova, achégase ese ficheiro e pégase a lista.
 
-**Cun programa que traballa nun cartafol** ([paso 3](paso-3.html) ou [paso 4](paso-4.html)), as condicións déixanse escritas nun ficheiro que a IA le ao comezar. Abonda con dicirlle: «Apunta estas condicións nas instrucións do proxecto, para telas sempre en conta». Convén comprobar que están todas.
+**Cun programa que traballa nun cartafol** ([no ordenador](paso-3.html) ou [no terminal](paso-4.html)), as condicións déixanse escritas nun ficheiro que a IA le ao comezar. Abonda con dicirlle: «Apunta estas condicións nas instrucións do proxecto, para telas sempre en conta». Convén comprobar que están todas.
 :::
 
 ::: plegado Esgotouse o límite de uso
@@ -148,7 +148,7 @@ Se hai axentes traballando, tamén gastan: explícase en [Controlar o crédito d
 :::
 
 ::: plegado A resposta córtase á metade
-Escríbese «continúa». Se o ficheiro queda incompleto, pídeselle que o entregue enteiro. Cando ocorre a miúdo, a aplicación é demasiado longa para o chat e convén pasar ao [paso 3](paso-3.html).
+Escríbese «continúa». Se o ficheiro queda incompleto, pídeselle que o entregue enteiro. Cando ocorre a miúdo, a aplicación é demasiado longa para o chat e convén pasar a [un programa no ordenador](paso-3.html).
 :::
 
 ## Se non se resolve

@@ -9,7 +9,7 @@ entrada: Aplikazioak ordenagailuan izateko, hobetzeko edo berriak sortzeko. Prog
 ::: paso
 ### Karpeta prestatzea
 
-Karpeta berri bat sortzen da, adibidez «nire-aplikazioa», eta barruan kopiatzen da lehendik dagoen aplikazioa: 1. urratseko [HTML fitxategia](ayuda:html) edo 2. urratseko ZIParen edukia. [Karpeta](ayuda:carpeta) horretan ez da beste ezer egon behar.
+Karpeta berri bat sortzen da, adibidez «nire-aplikazioa», eta barruan kopiatzen da lehendik dagoen aplikazioa: txatean sortutako [HTML fitxategia](ayuda:html) edo webgunetik deskargatutako ZIParen edukia. [Karpeta](ayuda:carpeta) horretan ez da beste ezer egon behar.
 :::
 
 ::: paso
@@ -75,5 +75,5 @@ Ez da beharrezkoa aplikazioak sortzeko. Ikusteko eta aldaketa bakoitzari jarrait
 :::
 
 ::: plegado Beste zerbait behar bada {#siguiente}
-Aplikazio gehienetarako, urrats hau nahikoa da, [4. urratsera](paso-4.html) pasatu beharrik gabe. Terminala interesgarria da nahiago duenarentzat, zerbitzari batean lan egiten duenarentzat edo AAk inor aurrean egon gabe lan egitea nahi duenarentzat: ordu jakin batean edo beste programa batetik abiarazi, enkargua egin eta itxi daiteke. Komeni da, halaber, [agenteak sortu](paso-5.html) aurretik ezagutzea.
+Aplikazio gehienetarako, hau nahikoa da, [terminalera](paso-4.html) pasatu beharrik gabe. Terminala interesgarria da nahiago duenarentzat, zerbitzari batean lan egiten duenarentzat edo AAk inor aurrean egon gabe lan egitea nahi duenarentzat: ordu jakin batean edo beste programa batetik abiarazi, enkargua egin eta itxi daiteke. Komeni da, halaber, [agenteak sortu](paso-5.html) aurretik ezagutzea.
 :::

@@ -47,7 +47,7 @@ Amb Ctrl + S poden quedar fora alguns fitxers. És millor descarregar el project
 1. **Anar al seu [repositori](ayuda:repositorio).** Si l'adreça de l'aplicació és «nom.github.io/aplicacio», sol ser a «github.com/nom/aplicacio».
 2. **Mirar la [llicència](ayuda:licencia)**, que GitHub sol mostrar a la part de dalt d'aquella pàgina. Diu què es pot fer i amb quines condicions, com citar qui la va crear. Si no hi apareix, pot estar indicada a la mateixa aplicació o al text d'aquella pàgina. Si no en té, no se'n pot publicar una versió pròpia sense demanar permís.
 3. **Descarregar-la** amb el botó «Code» > «Download ZIP» i descomprimir-la en una carpeta nova.
-4. **Obrir aquella carpeta** amb el programa del [pas 3](paso-3.html) i explicar el canvi. Per exemple: «Llegeix aquesta aplicació i digues-me què permet la seva llicència. Després afegeix-hi el català sense treure els idiomes que té, també als botons, als missatges i als exercicis. Prova-la i digues-me què has canviat». Si és un sol fitxer HTML, també es pot adjuntar en un xatbot.
+4. **Obrir aquella carpeta** amb un [programa de l'ordinador](paso-3.html) i explicar el canvi. Per exemple: «Llegeix aquesta aplicació i digues-me què permet la seva llicència. Després afegeix-hi el català sense treure els idiomes que té, també als botons, als missatges i als exercicis. Prova-la i digues-me què has canviat». Si és un sol fitxer HTML, també es pot adjuntar en un xatbot.
 5. **[Publicar la versió pròpia](publicar.html)**, dient-hi de quina aplicació parteix, qui la va fer i amb quina llicència.
 
 ## Per practicar: un canvi, de principi a fi {#practicar}

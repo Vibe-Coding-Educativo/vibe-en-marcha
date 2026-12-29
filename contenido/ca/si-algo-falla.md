@@ -87,7 +87,7 @@ Cada aparell i cada navegador tenen les seves veus. Per això una aplicació pot
 
 1. Amb la gravadora del mòbil, es grava un àudio per frase.
 2. Es passen a l'ordinador, a la carpeta de l'aplicació, amb el número de cada frase com a nom: 1, 2, 3…
-3. Amb un programa que treballi en aquesta carpeta, com al [pas 3](paso-3.html), se li diu: «Fes servir aquestes gravacions en lloc de la veu del navegador. El número de cada fitxer és el de la seva frase».
+3. Amb un programa que treballi en aquesta carpeta, com els que s'instal·len [a l'ordinador](paso-3.html), se li diu: «Fes servir aquestes gravacions en lloc de la veu del navegador. El número de cada fitxer és el de la seva frase».
 4. Es prova: en prémer per escoltar, ha de sonar la veu gravada. Si després falla una frase, n'hi ha prou de repetir aquell àudio amb el mateix nom.
 
 **En publicar-la**, hi han d'anar també els àudios: es puja la carpeta sencera o, si ha de ser un sol fitxer, es demana a la IA que els posi dins de l'HTML.
@@ -98,7 +98,7 @@ Cada aparell i cada navegador tenen les seves veus. Per això una aplicació pot
 ## En publicar-la
 
 ::: plegado Funcionava a Google AI Studio i a GitHub no {#estatica}
-Algunes aplicacions cal preparar-les abans de publicar-les, i d'altres necessiten un servidor. GitHub Pages només admet pàgines ja preparades. Es pot demanar a una IA que treballi amb els fitxers, com al [pas 3](paso-3.html) o al [pas 4](paso-4.html):
+Algunes aplicacions cal preparar-les abans de publicar-les, i d'altres necessiten un servidor. GitHub Pages només admet pàgines ja preparades. Es pot demanar a una IA que treballi amb els fitxers, com [a l'ordinador](paso-3.html) o [al terminal](paso-4.html):
 
 {{prompt:estatica}}
 
@@ -126,7 +126,7 @@ En una conversa molt llarga, la IA pot resumir el que hi ha abans i perdre algun
 2. Es descarrega l'última versió de l'aplicació que funciona.
 3. S'obre una conversa nova, s'adjunta aquest fitxer i s'hi enganxa la llista.
 
-**Amb un programa que treballa en una carpeta** ([pas 3](paso-3.html) o [pas 4](paso-4.html)), les condicions es deixen escrites en un fitxer que la IA llegeix en començar. N'hi ha prou amb dir-li: «Apunta aquestes condicions a les instruccions del projecte, per tenir-les sempre en compte». Convé comprovar que hi són totes.
+**Amb un programa que treballa en una carpeta** ([a l'ordinador](paso-3.html) o [al terminal](paso-4.html)), les condicions es deixen escrites en un fitxer que la IA llegeix en començar. N'hi ha prou amb dir-li: «Apunta aquestes condicions a les instruccions del projecte, per tenir-les sempre en compte». Convé comprovar que hi són totes.
 :::
 
 ::: plegado S'ha esgotat el límit d'ús
@@ -148,7 +148,7 @@ Si hi ha agents treballant, també gasten: s'explica a [Controlar el crèdit dis
 :::
 
 ::: plegado La resposta es talla per la meitat
-S'escriu «continua». Si el fitxer queda incomplet, se li demana que el lliuri sencer. Quan passa sovint, l'aplicació és massa llarga per al xat i convé passar al [pas 3](paso-3.html).
+S'escriu «continua». Si el fitxer queda incomplet, se li demana que el lliuri sencer. Quan passa sovint, l'aplicació és massa llarga per al xat i convé passar a [un programa a l'ordinador](paso-3.html).
 :::
 
 ## Si no es resol

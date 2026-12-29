@@ -95,5 +95,5 @@ Marking or grading students’ work is kept out of this process. It would requir
 The task now runs on its own. The next step is to [help the agent learn from previous work](agentes-memoria.html).
 
 ::: plegado How agents differ from chatbots and bots
-A chatbot replies to messages. A bot is a program that responds on a service such as Telegram and may or may not use AI. An agent is given a goal, decides what steps to take, uses files and programs, and checks its work. The program from step 3 or 4 is already a general-purpose agent. This step gives it a job of its own.
+A chatbot replies to messages. A bot is a program that responds on a service such as Telegram and may or may not use AI. An agent is given a goal, decides what steps to take, uses files and programs, and checks its work. The program on the computer or the console is already a general-purpose agent. Here it is given a job of its own.
 :::

@@ -1,6 +1,6 @@
 paso: 0
 titulo: Buenas prácticas
-entrada: Costumbres que ahorran tiempo y evitan problemas. Sirven para los cinco pasos.
+entrada: Costumbres que ahorran tiempo y evitan problemas. Sirven para cualquier forma de crear.
 
 ## Antes de empezar
 

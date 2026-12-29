@@ -1,5 +1,4 @@
 {
- "Paso": "Paso",
  "«": "«",
  "Nunca he creado un recurso con IA": "Nunca creei un recurso con IA",
  "»": "»",
@@ -271,5 +270,9 @@
  "En esta página": "Nesta páxina",
  "Glosario": "Glosario",
  "Cerrar el glosario": "Pechar o glosario",
- "Las palabras técnicas que aparecen en la guía, en pocas líneas.": "As palabras técnicas que aparecen na guía, en poucas liñas."
+ "Las palabras técnicas que aparecen en la guía, en pocas líneas.": "As palabras técnicas que aparecen na guía, en poucas liñas.",
+ "Chat": "Chat",
+ "Web": "Web",
+ "Terminal": "Terminal",
+ "Agentes": "Axentes"
 }

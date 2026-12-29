@@ -9,7 +9,7 @@ entrada: Per tenir les aplicacions a l'ordinador, millorar-les o crear-ne de nov
 ::: paso
 ### Preparar la carpeta
 
-Es crea una carpeta nova, per exemple «la-meva-aplicacio», i s'hi copia l'aplicació que ja es té: el [fitxer HTML](ayuda:html) del pas 1 o el contingut del ZIP del pas 2. En aquesta [carpeta](ayuda:carpeta) no hi ha d'haver res més.
+Es crea una carpeta nova, per exemple «la-meva-aplicacio», i s'hi copia l'aplicació que ja es té: el [fitxer HTML](ayuda:html) creat al xat o el contingut del ZIP descarregat del web. En aquesta [carpeta](ayuda:carpeta) no hi ha d'haver res més.
 :::
 
 ::: paso
@@ -75,5 +75,5 @@ No cal per crear aplicacions. Per veure'l i seguir cada canvi, es pot obrir la m
 :::
 
 ::: plegado Si cal alguna cosa més {#siguiente}
-Per a la majoria de les aplicacions, aquest pas és suficient, sense necessitat de passar al [pas 4](paso-4.html). El terminal interessa a qui el prefereix, treballa en un servidor o vol que la IA treballi sense ningú al davant: es pot posar en marxa a una hora o des d'un altre programa, fer l'encàrrec i tancar-se. També convé conèixer-lo abans de [crear agents](paso-5.html).
+Per a la majoria de les aplicacions, això és suficient, sense necessitat de passar [al terminal](paso-4.html). El terminal interessa a qui el prefereix, treballa en un servidor o vol que la IA treballi sense ningú al davant: es pot posar en marxa a una hora o des d'un altre programa, fer l'encàrrec i tancar-se. També convé conèixer-lo abans de [crear agents](paso-5.html).
 :::

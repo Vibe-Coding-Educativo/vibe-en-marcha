@@ -51,5 +51,5 @@ Google AI Studio requires users to be at least 18 years old. Outside the Europea
 :::
 
 ::: plegado If something more is needed {#siguiente}
-To work with files on the computer, maintain several apps or avoid depending on a website, there is [step 3](paso-3.html) or, for those who prefer the terminal, [step 4](paso-4.html). If none of this is needed, it is fine to stay here.
+To work with files on the computer, maintain several apps or avoid depending on a website, there are [programs for the computer](paso-3.html) or, for those who prefer it, [the terminal](paso-4.html). If none of this is needed, it is fine to stay here.
 :::

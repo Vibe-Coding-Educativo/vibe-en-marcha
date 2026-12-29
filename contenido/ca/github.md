@@ -1,6 +1,6 @@
 paso: 0
 titulo: Publicar amb GitHub
-entrada: Per a aplicacions creades als passos 3 i 4. GitHub guarda el projecte, en conserva totes les versions i el publica com a pàgina web. No cal aprendre a fer-lo servir: es demana a la IA i se li pregunta el que no s'entengui.
+entrada: Per a aplicacions creades a l'ordinador o al terminal. GitHub guarda el projecte, en conserva totes les versions i el publica com a pàgina web. No cal aprendre a fer-lo servir: es demana a la IA i se li pregunta el que no s'entengui.
 
 {{info:github}}
 

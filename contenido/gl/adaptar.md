@@ -47,7 +47,7 @@ Con Ctrl + S poden quedar fóra algúns ficheiros. É mellor descargar o proxect
 1. **Ir ao seu [repositorio](ayuda:repositorio).** Se o enderezo da aplicación é «nome.github.io/aplicacion», adoita estar en «github.com/nome/aplicacion».
 2. **Mirar a [licenza](ayuda:licencia)**, que GitHub adoita amosar na parte de arriba desa páxina. Di que se pode facer e con que condicións, como citar a quen a creou. Se non aparece, pode estar indicada na propia aplicación ou no texto desa páxina. Se non a ten, non se pode publicar unha versión propia sen pedir permiso.
 3. **Descargala** co botón «Code» > «Download ZIP» e descomprimila nun cartafol novo.
-4. **Abrir ese cartafol** co programa do [paso 3](paso-3.html) e contar o cambio. Por exemplo: «Le esta aplicación e dime que permite a súa licenza. Despois engade o galego sen quitar os idiomas que ten, tamén nos botóns, nas mensaxes e nos exercicios. Próbaa e dime que cambiaches». Se é un só ficheiro HTML, tamén se pode anexar nun chatbot.
+4. **Abrir ese cartafol** cun [programa do ordenador](paso-3.html) e contar o cambio. Por exemplo: «Le esta aplicación e dime que permite a súa licenza. Despois engade o galego sen quitar os idiomas que ten, tamén nos botóns, nas mensaxes e nos exercicios. Próbaa e dime que cambiaches». Se é un só ficheiro HTML, tamén se pode anexar nun chatbot.
 5. **[Publicar a versión propia](publicar.html)**, dicindo nela de que aplicación parte, quen a fixo e con que licenza.
 
 ## Para practicar: un cambio, de principio a fin {#practicar}

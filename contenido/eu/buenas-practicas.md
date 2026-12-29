@@ -1,6 +1,6 @@
 paso: 0
 titulo: Jardunbide egokiak
-entrada: Denbora aurrezten eta arazoak saihesten dituzten ohiturak. Bost urratsetarako balio dute.
+entrada: Denbora aurrezten eta arazoak saihesten dituzten ohiturak. Sortzeko edozein modutarako balio dute.
 
 ## Hasi aurretik
 

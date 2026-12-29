@@ -273,9 +273,9 @@ REPARTO = [("Escribir el código", "IA", "IA", "IA", "IA", "IA"), ("Guardar los 
 
 
 def reparto():
-    """Quién hace cada cosa en cada paso: se ve que la IA va asumiendo tareas y que decidir no cambia de manos."""
+    """Quién hace cada cosa según dónde se crea: se ve que la IA va asumiendo tareas y que decidir no cambia de manos."""
     clase = {"IA": "ia", "Persona": "pe", "La web": "we", "IA y persona": "am"}
-    cab = "".join(f'<th scope="col" class="p{n}"><span class="pal">{T("Paso")} </span>{n}</th>' for n in range(1, 6))
+    cab = "".join(f'<th scope="col" class="p{n}">{T(c)}</th>' for n, c in enumerate(("Chat", "Web", "Ordenador", "Terminal", "Agentes"), 1))
     fil = "".join(f'<tr><th scope="row">{T(q)}</th>' + "".join(f'<td class="{clase[v]}"><span>{T(v)}</span></td>' for v in vs) + "</tr>" for q, *vs in REPARTO)
     return f'<table class="reparto"><thead><tr><td></td>{cab}</tr></thead><tbody>{fil}</tbody></table>'
 
@@ -470,7 +470,7 @@ def en_indice(a, actual=""):
     n = re.fullmatch(r"paso-(\d)", a)
     clase = f' class="p{n[1]}"' if n else ""
     return (f'<a href="{a}.html"{" aria-current=page" if a == actual else ""}{clase}>'
-            + (f'<i><span class="oculto">{T("Paso")} </span>{n[1]}</i>' if n else "") + f"<span>{e(nombre(a))}</span></a>")
+            + (f'<i aria-hidden="true">{n[1]}</i>' if n else "") + f"<span>{e(nombre(a))}</span></a>")
 
 
 def paginas_de(sec, actual=""):
@@ -495,7 +495,7 @@ def toda_la_guia():
 def franja(a, titulo, entrada="", paso=0, dib=None):
     """La cabeza de la página: en qué sección está, cómo se llama y de qué trata."""
     sec, madre = donde(a)
-    migas = T(sec["nombre"]) + (f' <span aria-hidden="true">›</span> <a href="{madre}.html">{T("Paso") + " 5: " if madre == "paso-5" else ""}{e(nombre(madre))}</a>' if madre else f' <span aria-hidden="true">›</span> {T("Paso")} {paso}: {e(nombre(a))}' if paso else "")
+    migas = T(sec["nombre"]) + (f' <span aria-hidden="true">›</span> <a href="{madre}.html">{e(nombre(madre))}</a>' if madre else f' <span aria-hidden="true">›</span> {e(nombre(a))}' if paso else "")
     return (f'<div class="franja"><div><p class="migas">{migas}</p><h1>{e(titulo)}</h1>' + (f'<p class="entrada">{entrada}</p>' if entrada else "") + f"</div>{dibujo(dib or DIBUJOS.get(a, a))}</div>")
 
 

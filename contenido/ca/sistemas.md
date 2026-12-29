@@ -4,17 +4,17 @@ entrada: Amb què es pot crear un recurs, què ofereix cada opció i per a qui �
 
 ## Triar segons la situació
 
-- **És la primera vegada**: un xatbot. No cal instal·lar res. [Pas 1](paso-1.html).
-- **Calen diverses pantalles**: una web per crear aplicacions. [Pas 2](paso-2.html).
-- **L'aplicació creix i convé tenir els fitxers**: una aplicació d'escriptori o un editor. [Pas 3](paso-3.html).
-- **La IA ha de provar, corregir i publicar**: una aplicació d'escriptori ([pas 3](paso-3.html)) o una consola ([pas 4](paso-4.html)).
-- **La IA ha de treballar sola, amb un horari**: un agent. [Pas 5](paso-5.html).
+- **És la primera vegada**: un xatbot. No cal instal·lar res. [Al xat](paso-1.html).
+- **Calen diverses pantalles**: una web per crear aplicacions. [En un web](paso-2.html).
+- **L'aplicació creix i convé tenir els fitxers**: una aplicació d'escriptori o un editor. [A l'ordinador](paso-3.html).
+- **La IA ha de provar, corregir i publicar**: [una aplicació d'escriptori](paso-3.html) o [una consola](paso-4.html).
+- **La IA ha de treballar sola, amb un horari**: un agent. [Amb agents](paso-5.html).
 
 Canviar de sistema és fàcil: l'aplicació és un conjunt de fitxers que una altra IA pot llegir per continuar treballant-hi.
 
 ## Qui fa cada cosa
 
-Amb cada pas, la IA s'encarrega de més tasques. Decidir i comprovar correspon sempre a la persona.
+D'esquerra a dreta, la IA s'encarrega de més tasques. Decidir i comprovar correspon sempre a la persona.
 
 {{info:reparto}}
 
@@ -35,7 +35,7 @@ Per començar no cal pagar. Per triar, serveix una prova curta amb una aplicaci�
 
 1. **Pensar-ne una que s'hagi d'utilitzar a classe** i [preparar el prompt](paso-1.html#preparar-el-prompt).
 2. **Enviar el mateix prompt a dos o tres xatbots** de [la taula](#chatbots), amb el compte gratuït.
-3. **Obrir i provar cada resultat**, com al [pas 1](paso-1.html#probar-la-aplicacion): encertar, fallar expressament i estrènyer la finestra per veure com quedarà en un mòbil.
+3. **Obrir i provar cada resultat**, com [al xat](paso-1.html#probar-la-aplicacion): encertar, fallar expressament i estrènyer la finestra per veure com quedarà en un mòbil.
 4. **Demanar a tots el mateix canvi**, per exemple: «En fallar, dona una pista i deixa tornar-ho a intentar abans d'ensenyar la solució». Es torna a provar cada aplicació: ha d'incloure aquest canvi i conservar tota la resta.
 
 L'últim punt és el que més compta, perquè la major part de la feina és [conversar amb la IA](conversar.html).

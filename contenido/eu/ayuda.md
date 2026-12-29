@@ -26,7 +26,7 @@ Proiektu baten karpeta GitHuben barruan, aldaketa guztien historiarekin. Publiko
 Obra batekin beste pertsonek zer egin dezaketen azaltzen duen baimena. CC BY-SA 4.0 lizentziarekin erabili, kopiatu eta egokitu daiteke, egiletza aipatuta eta lizentzia berarekin partekatuta.
 
 ## agente | Agentea
-Lan bat esleitzen zaion AA bat da. Urratsak erabakitzen ditu, fitxategiak eta programak erabiltzen ditu eta egindakoa egiaztatzen du. Ordutegi bat ezarrita, bere kabuz has daiteke. [5. urratsean](paso-5.html) azaltzen da.
+Lan bat esleitzen zaion AA bat da. Urratsak erabakitzen ditu, fitxategiak eta programak erabiltzen ditu eta egindakoa egiaztatzen du. Ordutegi bat ezarrita, bere kabuz has daiteke. [Agenteekin](paso-5.html) orrian azaltzen da.
 
 ## skill | «Skill»
 AAri zeregin zehatz bat beti modu berean egiten irakasten dioten argibide gordeak dira. Hainbat proiektutan erabil daitezke.

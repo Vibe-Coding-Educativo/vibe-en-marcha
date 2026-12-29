@@ -4,17 +4,17 @@ entrada: What can be used to create a resource, what each option offers and who 
 
 ## Choose by situation
 
-- **First time**: a chatbot. No installation required. [Step 1](paso-1.html).
-- **Multiple screens needed**: an app-building website. [Step 2](paso-2.html).
-- **The app is growing and local files are needed**: a desktop app or code editor. [Step 3](paso-3.html).
-- **The AI should test, fix and publish**: a desktop app ([step 3](paso-3.html)) or a console ([step 4](paso-4.html)).
-- **The AI should work on its own, on a schedule**: an agent. [Step 5](paso-5.html).
+- **First time**: a chatbot. No installation required. [In a chat](paso-1.html).
+- **Multiple screens needed**: an app-building website. [On a website](paso-2.html).
+- **The app is growing and local files are needed**: a desktop app or code editor. [On the computer](paso-3.html).
+- **The AI should test, fix and publish**: [a desktop app](paso-3.html) or [a console](paso-4.html).
+- **The AI should work on its own, on a schedule**: an agent. [With agents](paso-5.html).
 
 Switching systems is easy: an app is just a set of files that another AI can read and keep working on.
 
 ## Who does what
 
-With each step, the AI takes on more tasks. Deciding and checking always remain with the person.
+From left to right, the AI takes on more tasks. Deciding and checking always remain with the person.
 
 {{info:reparto}}
 
@@ -35,7 +35,7 @@ There is no need to pay to get started. To choose, a short test with a small app
 
 1. **Think of one that will be used in class** and [prepare the prompt](paso-1.html#preparar-el-prompt).
 2. **Send the same prompt to two or three chatbots** from [the table](#chatbots), using the free account.
-3. **Open and test each result**, as in [step 1](paso-1.html#probar-la-aplicacion): give right answers, get some wrong on purpose and narrow the window to see how it will look on a phone.
+3. **Open and test each result**, as [in a chat](paso-1.html#probar-la-aplicacion): give right answers, get some wrong on purpose and narrow the window to see how it will look on a phone.
 4. **Ask all of them for the same change**, for example: “When an answer is wrong, give a hint and allow another try before showing the solution.” Test each app again: it should include that change and keep everything else.
 
 The last point matters most, because most of the work is [talking with the AI](conversar.html).

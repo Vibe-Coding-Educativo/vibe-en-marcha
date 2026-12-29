@@ -86,5 +86,5 @@ In Claude, for example, on a paid plan the app is saved as an artifact, then “
 :::
 
 ::: plegado If something more is needed {#siguiente}
-For many activities, a chat is enough. For several screens with nothing to install, there is [step 2](paso-2.html). To keep the files on the computer, or if the AI starts breaking one part when changing another, there is [step 3](paso-3.html) or, for those who prefer the terminal, [step 4](paso-4.html). There is no need to go through one step to reach another.
+For many activities, a chat is enough. For several screens with nothing to install, there are [websites for creating](paso-2.html). To keep the files on the computer, or if the AI starts breaking one part when changing another, there are [programs for the computer](paso-3.html) or, for those who prefer it, [the terminal](paso-4.html). There is no need to go through one to reach another.
 :::

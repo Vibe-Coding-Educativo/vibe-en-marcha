@@ -4,7 +4,7 @@ entrada: Zer sortu ez dakienarentzat. Ideia bakoitzak hasteko prompt bat du. Tal
 
 ## Ideia bat aukeratzea
 
-Prompta kopiatu eta txatbot batean itsasten da, [1. urratsean](paso-1.html) bezala, edo gainerako urratsetako edozeinetan. Emaitza abiapuntua da: gero probatu eta [AArekin hitz egiten jarraitzen da](conversar.html).
+Prompta kopiatu eta [txatbot batean](paso-1.html) edo gidako beste programa batean itsasten da. Emaitza abiapuntua da: gero probatu eta [AArekin hitz egiten jarraitzen da](conversar.html).
 
 Ideia bakoitzak prompt horrekin lortutako aplikazioa dakar, aurretik probatzeko. Beste AA batekin, edo errepikatzean, emaitza ezberdina izango da.
 

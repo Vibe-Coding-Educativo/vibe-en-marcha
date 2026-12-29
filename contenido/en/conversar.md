@@ -41,7 +41,7 @@ Hardly any app turns out right on the first try. The first version shows the ide
 
 ::: plegado From the idea to the classroom: the whole process in seven points {#aula}
 1. **Choose a specific difficulty**, such as comparing fractions. It should be possible to say in one sentence what will be learned.
-2. **Explain it to the AI**, discuss what it could be like and create the first version, as in [step 1](paso-1.html).
+2. **Explain it to the AI**, discuss what it could be like and create the first version, as [in a chat](paso-1.html).
 3. **Test a correct answer and a wrong one.** In both cases, it must be clear what has happened.
 4. **Discuss a single problem with the AI**, for example that it gives the solution after the first mistake, and decide on the change.
 5. **Repeat the tests** and [check that the content is correct](evaluar.html).
@@ -57,7 +57,7 @@ If the bug is still there after two or three attempts, pushing the same request 
 
 ## Making it look good too {#bonita}
 
-No special AI or design skills are needed: any chatbot will do, such as those in [step 1](paso-1.html). If nothing is said about how the app should look, the design may turn out much like many others. This is also something to talk about:
+No special AI or design skills are needed: any chatbot will do, such as those listed in [In a chat](paso-1.html). If nothing is said about how the app should look, the design may turn out much like many others. This is also something to talk about:
 
 1. **Say who it is for and what mood it should have**: “Make it visually attractive, for 8-year-old students, like an illustrated storybook”.
 2. **Ask for several designs before choosing**: “Show me three different styles for the first screen”.
@@ -66,5 +66,5 @@ No special AI or design skills are needed: any chatbot will do, such as those in
 5. **Look at it on a phone** and check that the text is easy to read against the background.
 
 ::: plegado Find out more: pointing to what needs changing on the screen {#senalar}
-Google AI Studio, the website used in [step 2](paso-2.html), has an [“Annotation mode”](https://aistudio.google.com/docs/aistudio-build-mode): it lets the user highlight part of the app and describe the change they want.
+Google AI Studio, one of the websites for [creating with nothing to install](paso-2.html), has an [“Annotation mode”](https://aistudio.google.com/docs/aistudio-build-mode): it lets the user highlight part of the app and describe the change they want.
 :::
