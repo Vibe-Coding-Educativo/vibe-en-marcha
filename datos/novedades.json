@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.9",
+   "fecha": "2026-12-29",
+   "cambios": [
+    {
+     "pagina": "buscar-y-preguntar.html",
+     "es": "Página nueva: cómo pedirle a la IA un buscador que entienda sinónimos y qué es un RAG, con Gemini Notebook como ejemplo.",
+     "ca": "Pàgina nova: com demanar a la IA un cercador que entengui sinònims i què és un RAG, amb Gemini Notebook com a exemple.",
+     "gl": "Páxina nova: como pedirlle á IA un buscador que entenda sinónimos e que é un RAG, con Gemini Notebook como exemplo.",
+     "eu": "Orri berria: nola eskatu AAri sinonimoak ulertzen dituen bilatzaile bat eta zer den RAG bat, Gemini Notebook adibidetzat hartuta.",
+     "en": "New page: how to ask the AI for a search box that understands synonyms and what a RAG is, with Gemini Notebook as an example."
+    }
+   ]
+  },
+  {
    "version": "1.8",
    "fecha": "2026-12-29",
    "cambios": [

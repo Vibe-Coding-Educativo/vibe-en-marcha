@@ -30,3 +30,6 @@ An AI given a job to do. It decides what steps to take, uses files and programs,
 
 ## skill | Skill
 A set of saved instructions that teaches the AI how to do a specific task consistently. A skill can be used in several projects.
+
+## rag | RAG
+A program that, before answering, searches some documents for the passages about the question and answers from them. Gemini Notebook is the best known. It is explained in [Search and ask](buscar-y-preguntar.html#rag).

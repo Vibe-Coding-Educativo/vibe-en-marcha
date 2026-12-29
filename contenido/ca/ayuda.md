@@ -30,3 +30,6 @@ Una IA a la qual s'encarrega una feina, més enllà de respondre una pregunta. D
 
 ## skill | «Skill»
 Un conjunt d'instruccions guardades que ensenyen a la IA a fer una tasca concreta sempre de la mateixa manera. Es pot fer servir en diversos projectes.
+
+## rag | RAG
+Un programa que, abans de respondre, cerca en uns documents els fragments que tracten de la pregunta i respon a partir d'aquests. Gemini Notebook és el més conegut. S'explica a [Cercar i preguntar](buscar-y-preguntar.html#rag).

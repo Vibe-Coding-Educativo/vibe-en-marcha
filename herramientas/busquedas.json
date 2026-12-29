@@ -341,5 +341,13 @@
 {"l": "en", "q": "who made this guide", "vale": ["creditos#autoria-y-licencia"]},
 {"l": "es", "q": "subir la app a classroom", "vale": ["publicar#classroom"]},
 {"l": "es", "q": "como la inserto en google sites", "vale": ["publicar#sites"]},
-{"l": "es", "q": "html en google drive", "vale": ["publicar#sites", "publicar#classroom"]}
+{"l": "es", "q": "html en google drive", "vale": ["publicar#sites", "publicar#classroom"]},
+{"l": "es", "q": "quiero un buscador en mi pagina que entienda sinonimos", "vale": ["buscar-y-preguntar#sinonimos", "buscar-y-preguntar#"]},
+{"l": "es", "q": "que es un rag", "vale": ["buscar-y-preguntar#rag", "ayuda#rag"]},
+{"l": "es", "q": "quiero hacer preguntas a unos pdf del centro", "vale": ["buscar-y-preguntar#rag", "buscar-y-preguntar#propio", "buscar-y-preguntar#elegir"]},
+{"l": "es", "q": "meter gemini notebook en mi web", "vale": ["buscar-y-preguntar#propio", "buscar-y-preguntar#rag"]},
+{"l": "ca", "q": "un cercador que entengui sinònims", "vale": ["buscar-y-preguntar#sinonimos", "buscar-y-preguntar#"]},
+{"l": "gl", "q": "preguntar aos meus documentos", "vale": ["buscar-y-preguntar#rag", "buscar-y-preguntar#elegir", "buscar-y-preguntar#propio"]},
+{"l": "eu", "q": "zer da rag bat", "vale": ["buscar-y-preguntar#rag", "ayuda#rag"]},
+{"l": "en", "q": "search box that understands synonyms", "vale": ["buscar-y-preguntar#sinonimos", "buscar-y-preguntar#"]}
 ]

@@ -30,3 +30,6 @@ Lan bat esleitzen zaion AA bat da. Urratsak erabakitzen ditu, fitxategiak eta pr
 
 ## skill | «Skill»
 AAri zeregin zehatz bat beti modu berean egiten irakasten dioten argibide gordeak dira. Hainbat proiektutan erabil daitezke.
+
+## rag | RAG
+Erantzun aurretik, dokumentu batzuetan galderari buruzko zatiak bilatu eta haietan oinarrituta erantzuten duen programa bat. Gemini Notebook da ezagunena. [Bilatu eta galdetu](buscar-y-preguntar.html#rag) orrian azaltzen da.

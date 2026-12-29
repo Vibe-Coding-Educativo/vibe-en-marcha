@@ -33,5 +33,25 @@
     "Un programa pone el cambio en la web."
    ]
   ]
+ },
+ "rag": {
+  "forma": "flujo",
+  "partes": [
+   [
+    "paso-1",
+    "Llega una pregunta",
+    "«¿Se puede llevar el móvil a una excursión?»"
+   ],
+   [
+    "agente-fuentes",
+    "Busca los fragmentos",
+    "Encuentra, en las normas del centro, lo que se dice de móviles y de salidas."
+   ],
+   [
+    "agente-redaccion",
+    "Contesta con ellos",
+    "Redacta la respuesta y pone la cita, para poder comprobarla."
+   ]
+  ]
  }
 }

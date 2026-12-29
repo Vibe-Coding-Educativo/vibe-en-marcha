@@ -128,3 +128,7 @@ Amb altres temes, com una molècula o un relleu, cal comparar a més la figura a
 :::
 
 Al [repositori de recursos de Vibe Coding Educativo](https://vibe-coding-educativo.github.io/app_edu/) hi ha aplicacions d'altres docents que també serveixen d'inspiració.
+
+## Trobar o preguntar {#encontrar}
+
+Si un web ja té moltes fitxes, o si es vol preguntar a uns documents, a [Cercar i preguntar](buscar-y-preguntar.html) s'explica com demanar un cercador que entengui sinònims i què és un [RAG](ayuda:rag), com Gemini Notebook.

@@ -458,7 +458,7 @@ MENU = [("ideas", "lightbulb", "Ideas"), ("sistemas", "layout-grid", "Sistemas")
 def marco(archivo, titulo, contenido, paso=0):
     # El archivo de evaluación se descarga: abierto como texto en el navegador, no se sabe cómo adjuntarlo
     contenido = re.sub(r'<a (?:target="_blank" rel="noopener" )?(href="[^"]*evaluacion-vibe-responsable\.md")', r'<a download \1', contenido)
-    aqui = lambda u: " aria-current=page" if u == archivo or (u, archivo) == ("publicar.html", "github.html") or (u == "paso-5.html" and archivo.startswith("agentes-")) else ""
+    aqui = lambda u: " aria-current=page" if u == archivo or (u, archivo) in (("publicar.html", "github.html"), ("ideas.html", "buscar-y-preguntar.html")) or (u == "paso-5.html" and archivo.startswith("agentes-")) else ""
     pasos = "".join(f'<li><a class="p{n}" href="{u}"{aqui(u)}><span class="oculto">{T("Paso")} </span>{n}</a></li>' for n, *_, u in PASOS)
     secciones = "".join(f'<li><a href="{u}.html"{aqui(u + ".html")}>{icono(i)}{T(n)}</a></li>' for u, i, n in MENU)
     enl = f'<ul class="n-pasos"><li aria-hidden="true">{T("Paso")}</li>{pasos}</ul><ul class="n-mas">{secciones}</ul>'
@@ -587,7 +587,7 @@ def pagina(a):
     indexar(a + ".html", d["titulo"], d["entrada"], texto)
 
 
-PAGINAS = ("paso-1", "paso-2", "paso-3", "paso-4", "paso-5", "agentes-memoria", "agentes-equipo", "agentes-cuidados", "publicar", "github", "ideas", "sistemas", "evaluar", "buenas-practicas", "si-algo-falla", "como-funciona", "creditos")
+PAGINAS = ("paso-1", "paso-2", "paso-3", "paso-4", "paso-5", "agentes-memoria", "agentes-equipo", "agentes-cuidados", "publicar", "github", "ideas", "buscar-y-preguntar", "sistemas", "evaluar", "buenas-practicas", "si-algo-falla", "como-funciona", "creditos")
 LISTOS = [k for k in IDIOMAS if k == "es" or (RAIZ / f"textos/{k}.json").exists()]
 
 

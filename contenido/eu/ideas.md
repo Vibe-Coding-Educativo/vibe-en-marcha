@@ -128,3 +128,7 @@ Beste gai batzuekin, hala nola molekula batekin edo erliebe batekin, irudia itur
 :::
 
 [Vibe Coding Educativoren baliabideen biltegian](https://vibe-coding-educativo.github.io/app_edu/) beste irakasle batzuen aplikazioak daude, inspirazio gisa ere balio dutenak.
+
+## Aurkitu edo galdetu {#encontrar}
+
+Webgune batek fitxa asko baditu jada, edo dokumentu batzuei galdetu nahi bazaie, [Bilatu eta galdetu](buscar-y-preguntar.html) orrian azaltzen da nola eskatu sinonimoak ulertzen dituen bilatzaile bat eta zer den [RAG](ayuda:rag) bat, Gemini Notebook adibidez.

@@ -30,3 +30,6 @@ Unha IA á que se lle encarga un traballo completo. Decide os pasos, utiliza fic
 
 ## skill | «Skill»
 Unhas instrucións gardadas que lle ensinan á IA a facer algo concreto sempre do mesmo xeito. Pódense utilizar en varios proxectos.
+
+## rag | RAG
+Un programa que, antes de contestar, busca nuns documentos os fragmentos que tratan da pregunta e responde a partir deles. Gemini Notebook é o máis coñecido. Explícase en [Buscar e preguntar](buscar-y-preguntar.html#rag).

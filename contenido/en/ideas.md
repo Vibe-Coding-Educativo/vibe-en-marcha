@@ -128,3 +128,7 @@ With other topics, such as a molecule or a landscape, the figure must also be co
 :::
 
 The [Vibe Coding Educativo resource repository](https://vibe-coding-educativo.github.io/app_edu/) also has apps created by other teachers for inspiration.
+
+## Find or ask {#encontrar}
+
+If a website already has many cards, or if some documents need to answer questions, [Search and ask](buscar-y-preguntar.html) explains how to ask for a search box that understands synonyms and what a [RAG](ayuda:rag) is, such as Gemini Notebook.
