@@ -10,6 +10,7 @@ El menú era una barra con los cinco pasos y seis botones al mismo nivel. Al añ
 
 - **Seis secciones** (`datos/indice.json`): Empezar, Formas de crear, Técnicas, Revisar y publicar, Ayuda y Sobre la guía. Cada página está en una sola.
 - **El índice, a la izquierda y siempre a la vista** en el ordenador, con la sección abierta y la página marcada; en pantallas estrechas, plegado encima de la página. Los pasos conservan su número y su color.
+- **Cada sección tiene su página**, `seccion-<id>.html`: de qué trata y qué hay en cada una de sus páginas. Pulsar el nombre de la sección solo desplegaba el índice, y Juan José de Haro esperaba encontrar allí la explicación. En el índice, el nombre abre la página y la flecha despliega. No se escribe aparte: reúne las entradas que las páginas ya tienen.
 - **Cada página dice dónde está**: la sección, encima del título, y debajo, sus apartados. En pantallas estrechas termina con las demás páginas de su sección.
 - **«Técnicas» reúne lo que sirve con cualquier programa.** Conversar con la IA, adaptar una aplicación y partir de un material propio salen de «Buenas prácticas» e «Ideas»; «Buscar y preguntar» se divide en dos. Los textos se mudan, no se reescriben.
 - **La portada presenta la guía entera**, como la de IA en educación: a la izquierda, el título, la guía viva y el camino en pequeño, que es un solo enlace; a la derecha, las seis secciones con su dibujo. Cambia en esto los ADR [5](0005-un-camino-con-color-y-ejemplos-a-la-vista.md) y [9](0009-los-pasos-se-eligen.md).

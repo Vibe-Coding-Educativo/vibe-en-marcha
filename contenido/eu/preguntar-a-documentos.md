@@ -25,12 +25,12 @@ Ia beti nahikoa da Gemini Notebook. Koadernoa [esteka batekin parteka daiteke](h
 
 RAG propio batek bi kasutan du zentzua: dokumentuak ordenagailutik atera ezin badira edo erantzunak aplikazioaren barruan agertu behar badu. Hasi aurretik, komeni da AArekin hitz egitea:
 
-«Ikastetxeko arauak eta dokumentuak PDFn ditut, eta haiei galderak egin ahal izatea nahi dut. Haiek diotenarekin bakarrik erantzun behar du, dokumentua eta orrialdea adierazi, eta ez badago, ez dakiela esan. Ez egin ezer oraindik: esan nahikoa dudan Gemini Notebookekin, zer irabaziko nukeen propio batekin, zenbat kostatuko litzatekeen hilean eta nora joango liratekeen dokumentuak».
+«Ikastetxeko arauak eta dokumentuak PDFn ditut, eta haiei galderak egin ahal izatea nahi dut. Haiek diotenarekin bakarrik erantzun behar du, dokumentua eta orrialdea adierazi, eta ez badago, ez dakiela esan. Ez egin ezer oraindik: esan nahikoa dudan Gemini Notebookekin, zer irabaziko nukeen propio batekin, doan egin daitekeen eta nora joango liratekeen dokumentuak».
 
 Gero sortzen bada, hiru gauza zaindu behar dira:
 
-- **Erantzuna AA batek idazten du**, eta zerbitzu hori erabileraren arabera ordaintzen da normalean. Aplikazioa edonorentzat irekita badago, gastua ere bai: muga bat jarri behar da.
-- **Zerbitzu horren gakoa ezin da orrian joan**, edonork kopiatu ahal izango lukeelako. Gakoa gordeko duen zerbitzari bat behar da.
+- **Erantzuna AA batek idazten du.** Ordenagailuan instalatutako bat izan daiteke: ez du ezer kostatzen eta ez ditu dokumentuak inora bidaltzen, baina ordenagailu indartsua behar du eta okerrago erantzun ohi du. Interneteko zerbitzu bat bada, doako zati bat izan dezake; hortik aurrera erabileraren arabera ordaintzen da, eta komeni da muga bat jartzea.
+- **Interneteko zerbitzu bat erabiltzen bada, haren gakoa ezin da orrian joan**, edonork kopiatu ahal izango lukeelako. Gakoa gordeko duen zerbitzari bat behar da.
 - **Erantzuna ezaguna duten galderekin probatu behar da**, eta dokumentuetan ez dagoen batekin ere bai, hori onartzen duen edo asmatu egiten duen ikusteko.
 
 Nahikoa bada zatia aurkitzea, idatzitako erantzunik gabe, aski da [bilatzaile bat](buscador.html): errazagoa da, ez du ezer kostatzen eta ez du erantzunik asmatzen.

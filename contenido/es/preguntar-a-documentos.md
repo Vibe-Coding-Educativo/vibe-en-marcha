@@ -25,12 +25,12 @@ Casi siempre basta con Gemini Notebook. El cuaderno [se puede compartir con un e
 
 Un RAG propio tiene sentido en dos casos: si los documentos no pueden salir del ordenador o si la respuesta tiene que aparecer dentro de la aplicación. Antes de empezar, conviene hablarlo con la IA:
 
-«Tengo las normas y los documentos del centro en PDF y quiero que se les puedan hacer preguntas. Tiene que contestar solo con lo que digan, indicar el documento y la página, y decir que no lo sabe si no está. No hagas nada todavía: dime si me basta con Gemini Notebook, qué ganaría con uno propio, cuánto costaría cada mes y adónde irían los documentos».
+«Tengo las normas y los documentos del centro en PDF y quiero que se les puedan hacer preguntas. Tiene que contestar solo con lo que digan, indicar el documento y la página, y decir que no lo sabe si no está. No hagas nada todavía: dime si me basta con Gemini Notebook, qué ganaría con uno propio, si se puede hacer gratis y adónde irían los documentos».
 
 Si después se crea, hay tres cosas que vigilar:
 
-- **La respuesta la escribe una IA**, y ese servicio suele pagarse según el uso. Con la aplicación abierta a todo el mundo, el gasto también lo está: hay que poner un límite.
-- **La clave de ese servicio no puede ir en la página**, porque cualquiera podría copiarla. Hace falta un servidor que la guarde.
+- **La respuesta la escribe una IA.** Puede ser una instalada en el ordenador, que no cuesta nada y no envía los documentos a ningún sitio, aunque necesita un equipo potente y suele responder peor. Si es un servicio de internet, puede tener una parte gratuita; a partir de ahí se paga según el uso, y conviene poner un límite.
+- **Si se utiliza un servicio de internet, su clave no puede ir en la página**, porque cualquiera podría copiarla. Hace falta un servidor que la guarde.
 - **Hay que probarlo con preguntas cuya respuesta se conoce**, y también con alguna que no esté en los documentos, para ver si lo reconoce o se la inventa.
 
 Si basta con encontrar el fragmento, sin una respuesta redactada, es suficiente un [buscador](buscador.html): es más sencillo, no cuesta nada y no se inventa respuestas.

@@ -25,12 +25,12 @@ Gemini Notebook is almost always enough. The notebook [can be shared with a link
 
 A custom RAG makes sense in two cases: if the documents cannot leave the computer, or if the answer has to appear inside the application. Before starting, it is worth talking it over with the AI:
 
-“I have the school's rules and documents as PDFs and I want people to be able to ask them questions. It must answer only with what they say, give the document and the page, and say it doesn't know if the answer isn't there. Don't do anything yet: tell me whether Gemini Notebook is enough, what I would gain with a custom one, how much it would cost each month and where the documents would go.”
+“I have the school's rules and documents as PDFs and I want people to be able to ask them questions. It must answer only with what they say, give the document and the page, and say it doesn't know if the answer isn't there. Don't do anything yet: tell me whether Gemini Notebook is enough, what I would gain with a custom one, whether it can be done for free and where the documents would go.”
 
 If it is then created, there are three things to watch:
 
-- **The answer is written by an AI**, and that service is usually paid for according to use. If the application is open to everyone, so is the spending: a limit has to be set.
-- **The key to that service cannot go in the page**, because anyone could copy it. A server is needed to keep it.
+- **The answer is written by an AI.** It can be one installed on the computer, which costs nothing and does not send the documents anywhere, although it needs a powerful machine and usually gives poorer answers. If it is an internet service, it may have a free allowance; beyond that it is paid for according to use, and it is wise to set a limit.
+- **If an internet service is used, its key cannot go in the page**, because anyone could copy it. A server is needed to keep it.
 - **It has to be tested with questions whose answer is known**, and also with one that is not in the documents, to see whether it admits it or makes up an answer.
 
 If finding the passage is enough, without a written answer, a [search box](buscador.html) will do: it is simpler, costs nothing and does not make up answers.

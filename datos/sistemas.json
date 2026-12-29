@@ -425,7 +425,7 @@
    "nombre": "Antigravity",
    "empresa": "Google",
    "tipo": "escritorio",
-   "url": "https://antigravity.google/",
+   "url": "https://antigravity.google/download",
    "gratis": "Sí, con límite de uso",
    "edad": "18 años",
    "exporta": "Trabaja con los archivos del ordenador",
@@ -460,10 +460,10 @@
   },
   {
    "id": "chatgpt-codex",
-   "nombre": "ChatGPT con Codex",
+   "nombre": "ChatGPT (con Codex)",
    "empresa": "OpenAI",
    "tipo": "escritorio",
-   "url": "https://chatgpt.com/codex",
+   "url": "https://chatgpt.com/download",
    "gratis": "Sí, con uso muy limitado",
    "edad": "13 años, según el país, con permiso familiar hasta los 18",
    "exporta": "Trabaja con los archivos del ordenador",
@@ -513,10 +513,177 @@
   },
   {
    "id": "claude-code",
-   "nombre": "Claude Code",
+   "nombre": "Claude (con Claude Code)",
    "empresa": "Anthropic",
    "tipo": "escritorio",
-   "url": "https://claude.com/product/claude-code",
+   "url": "https://claude.com/download",
+   "gratis": "No, requiere una suscripción",
+   "edad": "18 años",
+   "exporta": "Trabaja con los archivos del ordenador",
+   "datos": "Se usan para entrenar la IA, salvo que se desactive",
+   "fuentes": [
+    {
+     "dato": "exporta",
+     "url": "https://code.claude.com/docs/en/overview",
+     "cita": "Claude Code works directly with git."
+    },
+    {
+     "dato": "gratis",
+     "url": "https://code.claude.com/docs/en/desktop-quickstart",
+     "cita": "You need a Pro, Max, Ultra, Team, or Enterprise subscription to follow along."
+    },
+    {
+     "dato": "edad",
+     "url": "https://www.anthropic.com/legal/consumer-terms",
+     "cita": "You must be at least 18 years old to use the Services."
+    },
+    {
+     "dato": "datos",
+     "url": "https://code.claude.com/docs/en/data-usage",
+     "cita": "Consumer users (Free, Pro, Max, and Ultra plans): We give you the choice to allow your data to be used to improve future Claude models."
+    },
+    {
+     "dato": "datos",
+     "url": "https://code.claude.com/docs/en/data-usage",
+     "cita": "We will train new models using data from Free, Pro, Max, and Ultra accounts when this setting is on (including when you use Claude Code from these accounts)."
+    }
+   ]
+  },
+  {
+   "id": "opencode",
+   "nombre": "OpenCode",
+   "empresa": "Software libre",
+   "tipo": "escritorio",
+   "url": "https://opencode.ai/product",
+   "gratis": "Sí; se conecta con distintas IA, algunas gratuitas",
+   "edad": "Depende de la IA que se conecte",
+   "exporta": "Trabaja con los archivos del ordenador",
+   "datos": "Depende de la IA que se conecte",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://opencode.ai/product",
+     "cita": "OpenCode comes with a set of free models that you can use without creating an account."
+    },
+    {
+     "dato": "gratis",
+     "url": "https://opencode.ai/docs/console/models/",
+     "cita": "DeepSeek V4.1 Flash 1214 Free is free on OpenCode for a limited time."
+    },
+    {
+     "dato": "edad",
+     "url": "https://opencode.ai/legal/privacy-policy",
+     "cita": "As noted in the Terms of Use, we do not knowingly collect or solicit Personal Data from children under 18 years of age; if you are a child under the age of 18, please do not attempt to register for or otherwise use the Services or send us any Personal Data."
+    },
+    {
+     "dato": "edad",
+     "url": "https://opencode.ai/legal/terms-of-service",
+     "cita": "if you are a child under 13 years of age, please do not attempt to register for or otherwise use the Services"
+    },
+    {
+     "dato": "datos",
+     "url": "https://opencode.ai/legal/terms-of-service",
+     "cita": "In addition, if you are using the Services through an unpaid account, we may use Content to further develop and improve our Services, except Content obtained or derived from a Connected Service (as defined in our Privacy Policy), which we never use for that purpose."
+    },
+    {
+     "dato": "datos",
+     "url": "https://opencode.ai/docs/console/models/",
+     "cita": "Your use is logged for security purposes and to improve NVIDIA products and services."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://opencode.ai/docs/",
+     "cita": "It’s available as a terminal-based interface, desktop app, or web app."
+    }
+   ]
+  },
+  {
+   "id": "antigravity-cli",
+   "nombre": "Antigravity CLI",
+   "empresa": "Google",
+   "tipo": "consola",
+   "url": "https://antigravity.google/product/antigravity-cli",
+   "gratis": "Sí, con límite de uso",
+   "edad": "18 años",
+   "exporta": "Trabaja con los archivos del ordenador",
+   "datos": "Se usan para entrenar la IA, salvo que se desactive",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://antigravity.google/docs/plans",
+     "cita": "| **Free and Google AI Plus** | Weekly rate limit | Gemini Helium and Gemini Hydrogen | Not available |"
+    },
+    {
+     "dato": "edad",
+     "url": "https://antigravity.google/docs/faq",
+     "cita": "Age: Antigravity is unavailable to users under 18."
+    },
+    {
+     "dato": "datos",
+     "url": "https://antigravity.google/terms/",
+     "cita": "We use Interactions to evaluate, develop, and improve Google and Alphabet research, products, services and machine learning technologies."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://antigravity.google/product/antigravity-cli",
+     "cita": "navigate to your target project directory"
+    }
+   ]
+  },
+  {
+   "id": "codex-cli",
+   "nombre": "Codex CLI",
+   "empresa": "OpenAI",
+   "tipo": "consola",
+   "url": "https://learn.chatgpt.com/docs/codex/cli",
+   "gratis": "Sí, con uso muy limitado",
+   "edad": "13 años, según el país, con permiso familiar hasta los 18",
+   "exporta": "Trabaja con los archivos del ordenador",
+   "datos": "Se usan para entrenar la IA, salvo que se desactive",
+   "fuentes": [
+    {
+     "dato": "gratis",
+     "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+     "cita": "Codex is included across ChatGPT plans, including Free and Go."
+    },
+    {
+     "dato": "gratis",
+     "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+     "cita": "It is not included with Free or Go."
+    },
+    {
+     "dato": "edad",
+     "url": "https://openai.com/policies/eu-terms-of-use/",
+     "cita": "You must be at least 13 years old or the minimum age required in your country to consent to use the Services."
+    },
+    {
+     "dato": "edad",
+     "url": "https://openai.com/policies/eu-terms-of-use/",
+     "cita": "If you are under 18, you must have your parent or legal guardian’s permission to use the Services and ask them to read these Terms with you."
+    },
+    {
+     "dato": "datos",
+     "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+     "cita": "When you use our services for individuals (Free, Plus, Pro), we may use your content to train our models."
+    },
+    {
+     "dato": "datos",
+     "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+     "cita": "You can choose whether your conversations help improve our models."
+    },
+    {
+     "dato": "exporta",
+     "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+     "cita": "Codex CLI lets you work with code from your terminal."
+    }
+   ]
+  },
+  {
+   "id": "claude-code-cli",
+   "nombre": "Claude Code",
+   "empresa": "Anthropic",
+   "tipo": "consola",
+   "url": "https://code.claude.com/docs/en/quickstart",
    "gratis": "No, requiere una suscripción",
    "edad": "18 años",
    "exporta": "Trabaja con los archivos del ordenador",
@@ -550,11 +717,11 @@
    ]
   },
   {
-   "id": "opencode",
+   "id": "opencode-cli",
    "nombre": "OpenCode",
    "empresa": "Software libre",
-   "tipo": "escritorio",
-   "url": "https://opencode.ai/",
+   "tipo": "consola",
+   "url": "https://opencode.ai/docs/",
    "gratis": "Sí; se conecta con distintas IA, algunas gratuitas",
    "edad": "Depende de la IA que se conecte",
    "exporta": "Trabaja con los archivos del ordenador",

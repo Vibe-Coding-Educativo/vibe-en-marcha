@@ -23,6 +23,14 @@
      "en": "Every page has the guide's contents on the left, showing the current section and page; on a phone it opens at the top."
     },
     {
+     "pagina": "seccion-empezar.html",
+     "es": "Cada sección tiene una página que explica de qué trata y qué hay en ella. Se abre al pulsar su nombre en el índice o en la portada.",
+     "ca": "Cada secció té una pàgina que explica de què tracta i què hi ha. S'obre en prémer el seu nom a l'índex o a la portada.",
+     "gl": "Cada sección ten unha páxina que explica de que trata e que hai nela. Ábrese ao premer o seu nome no índice ou na portada.",
+     "eu": "Atal bakoitzak orri bat du, zertaz diharduen eta zer dagoen azaltzen duena. Aurkibidean edo azalean haren izena sakatuta irekitzen da.",
+     "en": "Each section has a page explaining what it is about and what it contains. It opens by clicking its name in the index or on the home page."
+    },
+    {
      "pagina": "conversar.html",
      "es": "Sección nueva, «Técnicas»: conversar con la IA, adaptar una aplicación y partir de un material propio tienen ahora su página.",
      "ca": "Secció nova, «Tècniques»: conversar amb la IA, adaptar una aplicació i partir d'un material propi tenen ara la seva pàgina.",
@@ -53,6 +61,14 @@
      "gl": "As formas de crear xa non se chaman «pasos», porque non hai que seguilas en orde: no chat, nunha web, no ordenador, no terminal e con axentes. O número indica agora a autonomía da IA.",
      "eu": "Sortzeko moduei ez zaie «urrats» deitzen, ez baitira ordenan jarraitu behar: txatean, webgune batean, ordenagailuan, terminalean eta agenteekin. Zenbakiak AAren autonomia adierazten du orain.",
      "en": "The ways to create are no longer called “steps”, because they do not have to be followed in order: in a chat, on a website, on the computer, in the terminal and with agents. The number now shows the AI's autonomy."
+    },
+    {
+     "pagina": "sistemas.html",
+     "es": "Las aplicaciones de escritorio y las consolas van en tablas separadas, cada una con su enlace, y cada tipo de herramienta lleva una captura de ejemplo.",
+     "ca": "Les aplicacions d'escriptori i les consoles van en taules separades, cadascuna amb el seu enllaç, i cada tipus d'eina porta una captura d'exemple.",
+     "gl": "As aplicacións de escritorio e as consolas van en táboas separadas, cada unha coa súa ligazón, e cada tipo de ferramenta leva unha captura de exemplo.",
+     "eu": "Mahaigaineko aplikazioak eta kontsolak taula banatan daude, bakoitza bere estekarekin, eta tresna mota bakoitzak adibidezko pantaila-argazki bat du.",
+     "en": "Desktop apps and consoles are in separate tables, each with its own link, and each type of tool has an example screenshot."
     }
    ]
   },

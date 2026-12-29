@@ -4,7 +4,7 @@
 
 - **Fuentes**: textos en `contenido/<idioma>/`, prompts en `prompts/<idioma>/`, consolas, aplicaciones de escritorio, precios y órdenes de instalación en `datos/consolas.json`. Las carpetas `es/`, `ca/`, `gl/`, `eu/`, `en/` e `index.html` se generan con `python3 construir.py` y no se editan a mano.
 - **Idiomas**: el castellano es el original; un cambio de texto se lleva en el mismo trabajo a `ca`, `gl`, `eu` y `en` (`contenido/`, `prompts/` y `textos/<idioma>.json`, que traduce los rótulos y los textos de `datos/`; la clave es el castellano y `construir.py` avisa de lo que falta). Las aplicaciones de ejemplo y las capturas se quedan en castellano.
-- **Sistemas más usados**: `datos/sistemas.json`; cada dato lleva su cita literal y su página oficial, para poder comprobar cada día que sigue allí.
+- **Sistemas más usados**: `datos/sistemas.json`; cada dato lleva su cita literal y su página oficial, para poder comprobar cada día que sigue allí. Un programa con versión de escritorio y de consola va dos veces (`escritorio` y `consola`), cada una con el enlace a la suya, y cada tipo lleva una captura de ejemplo (Juanjo, 29-12-2026).
 - **Recursos educativos**: la guía es para crear recursos educativos, y así lo dicen el título, las descripciones y lo que se ve al compartirla. «Aplicación» se reserva para el programa concreto que se crea, se abre o se publica.
 - **Hacer antes que leer**: cada paso empieza por crear una aplicación; lo demás va plegado o en el Glosario. Lo técnico (GitHub, publicar, volver atrás) se le pide a la IA, no se explica a mano.
 - **El diálogo, antes que los prompts** (ADR 8): es la idea que recorre toda la guía. Un prompt abre la conversación; la aplicación se hace hablando: contar la dificultad, pedir opinión, llevar la contraria, probar y volver. Al escribir o cambiar cualquier página, el prompt se presenta como un ejemplo o un punto de partida, nunca como una fórmula, y no se añaden plantillas con huecos para pedir cambios o contar fallos: se dan frases corrientes. La conversación de `conversar.md` (`contenido/<idioma>/dialogo.md`, `{{dialogo}}`) es real; no se retoca, salvo para abreviarla con «[…]», y si se cambia es por otra real.
@@ -25,7 +25,7 @@
   - *Ayuda*: algo falla o no se entiende una palabra.
   - *Sobre la guía*: quién la hace y cómo.
 
-  No se añade a una página lo que es de otra sección. Una página nueva se pone en `datos/indice.json`, con su dibujo; si no, no se construye.
+  No se añade a una página lo que es de otra sección. Una página nueva se pone en `datos/indice.json`, con su dibujo; si no, no se construye. Cada sección tiene su página, `seccion-<id>.html`, que sale sola del `trata` de `datos/indice.json` y de la `entrada` de cada página: la entrada tiene que decir qué se encuentra en ella.
 - **Direcciones que cambian de página**: un apartado que se muda conserva su `{#clave}` y se apunta en `datos/mudados.json`, para que los enlaces ya compartidos sigan llegando.
 - **Grupo de Telegram**: cabecera y franja final (`grupo()`) de todas las páginas; en el pie no, que repite el botón. La versión, solo en la cabecera (Juanjo, 29-12-2026).
 - **Cómo funciona esta guía**: `contenido/<idioma>/como-funciona.md`, en el pie. Explica el mantenimiento con agentes; va aparte de los créditos y la privacidad. Se escribe para quien no sabe nada de cómo está montado: cada frase dice quién hace qué, sin palabras internas («dudas», «examen», «relectura») (Juanjo, 26-12-2026).

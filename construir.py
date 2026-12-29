@@ -309,21 +309,28 @@ def declaracion():
             + copiable(frase, rotulo=T("Copiar la declaración")))
 
 
-TIPOS = [("chat", "Chatbots", "Para una página o una actividad sencilla."), ("web", "Webs para crear aplicaciones", "Para varias pantallas, sin instalar nada."),
-         ("escritorio", "Aplicaciones de escritorio y consolas", "Para trabajar con los archivos del ordenador."), ("editor", "Editores de código", "Para ver el código mientras la IA lo cambia.")]
+TIPOS = [("chat", "Chatbots", "Para una página o una actividad sencilla.", "chat-resultado", "ChatGPT: la respuesta incluye la actividad y el botón para descargarla."),
+         ("web", "Webs para crear aplicaciones", "Para varias pantallas, sin instalar nada.", "web-resultado", "Google AI Studio: la aplicación se ve en el navegador mientras se crea."),
+         ("escritorio", "Aplicaciones de escritorio", "Tienen ventanas y botones, y trabajan con los archivos del ordenador.", "sistema-escritorio", "OpenCode: ha leído la aplicación que hay en la carpeta y propone dos cambios."),
+         ("consola", "Consolas", "Se utilizan escribiendo en la terminal, y también trabajan con los archivos del ordenador.", "consola-trabajando", "Antigravity CLI: se escribe el encargo y la IA muestra lo que va haciendo."),
+         ("editor", "Editores de código", "Muestran el código mientras la IA lo cambia. Trabajan con los archivos del ordenador.", "sistema-editor", "Visual Studio Code: los archivos a la izquierda, el código en el centro y la conversación con la IA a la derecha.")]
+GUIAS = {"escritorio": "paso-3", "consola": "paso-4"}       # dónde se explica cómo se instalan y se utilizan
 
 
 def sistemas():
+    """Una tabla por tipo, con una captura de ejemplo. Un dato igual en todas las filas lo dice la frase del tipo y no ocupa columna."""
     d = json.loads((RAIZ / "datos/sistemas.json").read_text(encoding="utf-8"))
     a, m, dia = d["comprobado"].split("-")
     sal = []
-    for k, tit, para in TIPOS:
-        filas = "".join(
-            f'<tr id="sis-{s["id"]}"><td data-t=""><a target="_blank" rel="noopener" href="{s["url"]}"><b>{e(s["nombre"])}</b></a><small>{e(s["empresa"])}</small></td>'
-            f'<td data-t="{T("Gratis")}">{e(T(s["gratis"]))}</td><td data-t="{T("Edad mínima")}">{e(T(s["edad"] or "No consta"))}</td>'
-            f'<td data-t="{T("Sacar los archivos")}">{e(T(s["exporta"] or "No consta"))}</td><td data-t="{T("Datos")}">{e(T(s["datos"] or "No consta"))}</td></tr>'
-            for s in d["sistemas"] if s["tipo"] == k)
-        sal.append(f'<h2>{T(tit)}</h2><p>{T(para)} {T("Comprobado el")} {int(dia)}/{int(m)}/{a}.</p><table class="sistemas"><thead><tr><th>{T("Sistema")}</th><th>{T("Gratis")}</th><th>{T("Edad mínima")}</th><th>{T("Sacar los archivos")}</th><th>{T("Datos")}</th></tr></thead><tbody>{filas}</tbody></table>')
+    for k, tit, para, img, pie in TIPOS:
+        de = [s for s in d["sistemas"] if s["tipo"] == k]
+        cols = [(c, r) for c, r in (("gratis", "Gratis"), ("edad", "Edad mínima"), ("exporta", "Sacar los archivos"), ("datos", "Datos")) if c != "exporta" or len({s[c] for s in de}) > 1]
+        filas = "".join(f'<tr id="sis-{s["id"]}"><td data-t=""><a target="_blank" rel="noopener" href="{s["url"]}"><b>{e(T(s["nombre"]) if "(" in s["nombre"] else s["nombre"])}</b></a><small>{e(s["empresa"])}</small></td>'
+                        + "".join(f'<td data-t="{T(r)}">{e(T(s[c] or "No consta"))}</td>' for c, r in cols) + "</tr>" for s in de)
+        guia = f' <a href="{GUIAS[k]}.html">{T("Cómo se instalan y se utilizan")}</a>.' if k in GUIAS else ""
+        antes = '<span id="aplicaciones-de-escritorio-y-consolas"></span>' if k == "escritorio" else ""     # la dirección de cuando iban juntas
+        sal.append(f'{antes}<h2>{T(tit)}</h2><p>{T(para)}{guia}</p>{bloque(re.match(r"(.*)", f"captura:{img}.webp|{T(pie)}|{T(pie)}"))}<table class="sistemas"><caption>{T("Comprobado el")} {int(dia)}/{int(m)}/{a}.</caption><thead><tr><th>{T("Sistema")}</th>'
+                   + "".join(f"<th>{T(r)}</th>" for _, r in cols) + f"</tr></thead><tbody>{filas}</tbody></table>")
     return "".join(sal)
 
 
@@ -426,6 +433,18 @@ def sello():
     return f'<a class="version" href="novedades.html" title="{T("Novedades")}">{t}</a>' if hay else f'<span class="version">{t}</span>'
 
 
+DE_QUE = {"ayuda": "Las palabras técnicas que aparecen en la guía, en pocas líneas.", "novedades": "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo."}
+def seccion(sec):
+    """La página de cada sección: de qué trata y qué hay en cada una de sus páginas, con la entrada que ya llevan."""
+    a, tit, trata = "seccion-" + sec["id"], T(sec["nombre"]), T(sec["trata"])
+    def entrada(p):
+        if p in DE_QUE: return e(T(DE_QUE[p]))
+        return pandoc(re.search(r"^entrada: (.+)$", (RAIZ / f"contenido/{IDIOMA}/{p}.md").read_text(encoding="utf-8"), re.M)[1])[3:-4]
+    fichas_ = "".join(f'<li>{dibujo(DIBUJOS.get(p, p))}<div><h2>{en_indice(p)}</h2><p>{entrada(p)}</p>' + ("<ul>" + "".join(f"<li>{en_indice(h)}</li>" for h in hs) + "</ul>" if hs else "") + "</div></li>" for p, hs in map(hijas, sec["paginas"]))
+    marco(a + ".html", tit, f'{franja(a, tit, e(trata), dib=sec["dibujo"])}<ul class="contenidos">{fichas_}</ul>')
+    INDICE.append({"p": a + ".html", "a": "", "n": tit, "t": trata, "g": tit, "s": tit})
+
+
 def novedades():
     """La página aparece con el primer cambio; antes no hay nada que contar."""
     tit, ent = T("Novedades"), T("Qué ha cambiado en la guía, de lo más reciente a lo más antiguo. Las actualizaciones automáticas las escribe y las publica la IA, sin que antes las revise una persona.")
@@ -433,6 +452,7 @@ def novedades():
     if not hay: f.unlink(missing_ok=True); return
     def titulo(u):
         if u == "index.html": return NOMBRE
+        if u.startswith("seccion-"): return nombre(u[:-5])
         if u == "ayuda.html": return T("Glosario")
         return re.search(r"^titulo: (.+)$", (RAIZ / f"contenido/{IDIOMA}/{u[:-5]}.md").read_text(encoding="utf-8"), re.M).group(1)
     lista = "".join(f'<section><h2>{T("Versión {v}").replace("{v}", n["version"])} <small>{fecha(n["fecha"])}{" · " + T("Actualización automática de la IA") if n.get("ia") else ""}</small></h2><ul>'
@@ -456,6 +476,7 @@ def hijas(p):
 def donde(a):
     """La sección de una página y, si cuelga de otra, esa otra."""
     for sec in INDICE_GUIA:
+        if a == "seccion-" + sec["id"]: return sec, None
         for p, hs in map(hijas, sec["paginas"]):
             if a == p: return sec, None
             if a in hs: return sec, p
@@ -464,6 +485,7 @@ def donde(a):
 
 def nombre(a):
     """Cómo se llama una página en el índice: los pasos, por la forma de crear; las demás, por su título."""
+    if a.startswith("seccion-"): return T(donde(a)[0]["nombre"])
     if a in CORTOS: return T(CORTOS[a])
     return re.search(r"^titulo: (.+)$", (RAIZ / f"contenido/{IDIOMA}/{a}.md").read_text(encoding="utf-8"), re.M).group(1)
 
@@ -483,7 +505,7 @@ def paginas_de(sec, actual=""):
 def indice_lateral(actual):
     """El índice, a la izquierda en todas las páginas menos la portada: su sección, abierta, y la página, marcada (ADR 12)."""
     aqui = donde(actual)[0]
-    secciones = "".join(f'<details name="indice"{" open" if s is aqui else ""}><summary>{icono(s["icono"])}<span>{T(s["nombre"])}</span></summary>{paginas_de(s, actual)}</details>' for s in INDICE_GUIA)
+    secciones = "".join(f'<section><a class="a-seccion" href="seccion-{s["id"]}.html"{" aria-current=page" if actual == "seccion-" + s["id"] else ""}>{icono(s["icono"])}<span>{T(s["nombre"])}</span></a><details name="indice"{" open" if s is aqui else ""}><summary><span class="oculto">{T("Mostrar las páginas de esta sección:")} {T(s["nombre"])}</span></summary>{paginas_de(s, actual)}</details></section>' for s in INDICE_GUIA)
     return (f'<nav class="indice" aria-label="{T("Índice de la guía")}"><details class="plegable" open><summary>{icono("layout-grid")}<span>{T("Índice de la guía")}</span></summary><div>{secciones}</div></details>'
             '<script>if(!matchMedia("(min-width: 62rem)").matches)document.currentScript.previousElementSibling.open=false</script></nav>')
 
@@ -491,7 +513,7 @@ def indice_lateral(actual):
 def laminas():
     """El índice de la portada: cada sección, con su dibujo y sus páginas principales; las que cuelgan de otra están en el índice."""
     return (f'<nav class="laminas" aria-label="{T("Índice de la guía")}">'
-            + "".join(f'<section class="lamina">{dibujo(s["dibujo"])}<div><h2>{T(s["nombre"])}</h2><ul>' + "".join(f"<li>{en_indice(p)}</li>" for p, _ in map(hijas, s["paginas"])) + "</ul></div></section>" for s in INDICE_GUIA) + "</nav>")
+            + "".join(f'<section class="lamina">{dibujo(s["dibujo"])}<div><h2><a href="seccion-{s["id"]}.html">{T(s["nombre"])}</a></h2><ul>' + "".join(f"<li>{en_indice(p)}</li>" for p, _ in map(hijas, s["paginas"])) + "</ul></div></section>" for s in INDICE_GUIA) + "</nav>")
 
 
 def autonomia(n):
@@ -502,7 +524,8 @@ def autonomia(n):
 def franja(a, titulo, entrada="", paso=0, dib=None):
     """La cabeza de la página: en qué sección está, cómo se llama y de qué trata."""
     sec, madre = donde(a)
-    migas = T(sec["nombre"]) + (f' <span aria-hidden="true">›</span> <a href="{madre}.html">{e(nombre(madre))}</a>' if madre else f' <span aria-hidden="true">›</span> {e(nombre(a))}' if paso else "")
+    if a.startswith("seccion-"): migas, madre = T("Sección"), None
+    else: migas = f'<a href="seccion-{sec["id"]}.html">{T(sec["nombre"])}</a>' + (f' <span aria-hidden="true">›</span> <a href="{madre}.html">{e(nombre(madre))}</a>' if madre else f' <span aria-hidden="true">›</span> {e(nombre(a))}' if paso else "")
     return (f'<div class="franja"><div><p class="migas">{migas}</p><h1>{e(titulo)}</h1>' + (f'<p class="entrada">{entrada}</p>' if entrada else "") + (autonomia(paso) if a.startswith("paso-") else "") + f"</div>{dibujo(dib or DIBUJOS.get(a, a))}</div>")
 
 
@@ -514,9 +537,10 @@ def apartados(h):
 
 def vecinas(a):
     """En el móvil, al acabar, las demás páginas de la sección: el índice queda lejos, arriba."""
+    if a.startswith("seccion-"): return ""
     sec = donde(a)[0]
     todas = [x for p, hs in map(hijas, sec["paginas"]) for x in (p, *hs) if x != a]
-    return f'<nav class="vecinas" aria-label="{T(sec["nombre"])}"><b>{T(sec["nombre"])}</b><ul>' + "".join(f"<li>{en_indice(x)}</li>" for x in todas) + "</ul></nav>"
+    return f'<nav class="vecinas" aria-label="{T(sec["nombre"])}"><b><a href="seccion-{sec["id"]}.html">{T(sec["nombre"])}</a></b><ul>' + "".join(f"<li>{en_indice(x)}</li>" for x in todas) + "</ul></nav>"
 
 
 def desvio(a):
@@ -666,6 +690,7 @@ def main():
         portada()
         INDICE.clear()
         for a in PAGINAS: pagina(a)
+        for s in INDICE_GUIA: seccion(s)
         for k, t, x in fichas(): INDICE.append({"p": "ayuda.html", "a": k, "n": t, "t": limpio(x), "g": T("Glosario"), "s": T("Ayuda")})
         d = json.loads((RAIZ / "datos/busqueda.json").read_text(encoding="utf-8")); hay = {f'{x["p"][:-5]}#{x["a"]}' for x in INDICE}
         if set(d["preguntas"]) - hay: raise SystemExit("datos/busqueda.json habla de apartados que no existen: " + ", ".join(sorted(set(d["preguntas"]) - hay)))

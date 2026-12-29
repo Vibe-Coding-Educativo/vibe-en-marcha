@@ -25,12 +25,12 @@ Case sempre abonda con Gemini Notebook. O caderno [pódese compartir cunha ligaz
 
 Un RAG propio ten sentido en dous casos: se os documentos non poden saír do ordenador ou se a resposta ten que aparecer dentro da aplicación. Antes de empezar, convén falalo coa IA:
 
-«Teño as normas e os documentos do centro en PDF e quero que se lles poidan facer preguntas. Ten que contestar só co que digan, indicar o documento e a páxina, e dicir que non o sabe se non está. Non fagas nada aínda: dime se me chega con Gemini Notebook, que gañaría cun propio, canto custaría cada mes e a onde irían os documentos».
+«Teño as normas e os documentos do centro en PDF e quero que se lles poidan facer preguntas. Ten que contestar só co que digan, indicar o documento e a páxina, e dicir que non o sabe se non está. Non fagas nada aínda: dime se me chega con Gemini Notebook, que gañaría cun propio, se se pode facer gratis e a onde irían os documentos».
 
 Se despois se crea, hai tres cousas que vixiar:
 
-- **A resposta escríbea unha IA**, e ese servizo adoita pagarse segundo o uso. Coa aplicación aberta a todo o mundo, o gasto tamén o está: hai que poñer un límite.
-- **A clave dese servizo non pode ir na páxina**, porque calquera podería copiala. Fai falta un servidor que a garde.
+- **A resposta escríbea unha IA.** Pode ser unha instalada no ordenador, que non custa nada e non envía os documentos a ningún sitio, aínda que necesita un equipo potente e adoita responder peor. Se é un servizo de internet, pode ter unha parte gratuíta; a partir de aí págase segundo o uso, e convén poñer un límite.
+- **Se se utiliza un servizo de internet, a súa clave non pode ir na páxina**, porque calquera podería copiala. Fai falta un servidor que a garde.
 - **Hai que probalo con preguntas das que se coñece a resposta**, e tamén con algunha que non estea nos documentos, para ver se o recoñece ou a inventa.
 
 Se abonda con atopar o fragmento, sen unha resposta redactada, é suficiente un [buscador](buscador.html): é máis sinxelo, non custa nada e non inventa respostas.

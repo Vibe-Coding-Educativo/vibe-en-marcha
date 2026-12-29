@@ -25,12 +25,12 @@ Gairebé sempre n'hi ha prou amb Gemini Notebook. El quadern [es pot compartir a
 
 Un RAG propi té sentit en dos casos: si els documents no poden sortir de l'ordinador o si la resposta ha d'aparèixer dins de l'aplicació. Abans de començar, convé parlar-ne amb la IA:
 
-«Tinc les normes i els documents del centre en PDF i vull que s'hi puguin fer preguntes. Ha de respondre només amb el que diguin, indicar el document i la pàgina, i dir que no ho sap si no hi és. No facis res encara: digue'm si en tinc prou amb Gemini Notebook, què guanyaria amb un de propi, quant costaria cada mes i on anirien els documents».
+«Tinc les normes i els documents del centre en PDF i vull que s'hi puguin fer preguntes. Ha de respondre només amb el que diguin, indicar el document i la pàgina, i dir que no ho sap si no hi és. No facis res encara: digue'm si en tinc prou amb Gemini Notebook, què guanyaria amb un de propi, si es pot fer gratis i on anirien els documents».
 
 Si després es crea, hi ha tres coses que cal vigilar:
 
-- **La resposta l'escriu una IA**, i aquest servei se sol pagar segons l'ús. Amb l'aplicació oberta a tothom, la despesa també ho està: cal posar-hi un límit.
-- **La clau d'aquest servei no pot anar a la pàgina**, perquè qualsevol la podria copiar. Cal un servidor que la guardi.
+- **La resposta l'escriu una IA.** Pot ser una d'instal·lada a l'ordinador, que no costa res i no envia els documents enlloc, tot i que necessita un equip potent i sol respondre pitjor. Si és un servei d'internet, pot tenir una part gratuïta; a partir d'aquí es paga segons l'ús, i convé posar-hi un límit.
+- **Si es fa servir un servei d'internet, la seva clau no pot anar a la pàgina**, perquè qualsevol la podria copiar. Cal un servidor que la guardi.
 - **Cal provar-lo amb preguntes de resposta coneguda**, i també amb alguna que no sigui als documents, per veure si ho reconeix o se la inventa.
 
 Si només cal trobar el fragment, sense una resposta redactada, n'hi ha prou amb un [cercador](buscador.html): és més senzill, no costa res i no s'inventa respostes.
