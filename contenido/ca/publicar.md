@@ -114,9 +114,64 @@ Es canvia l'aplicació dins del lloc on ja és. Si es torna a publicar des del p
 Després s'obre l'enllaç de sempre en una finestra privada i es comprova que apareix el canvi. En una aula virtual caldrà iniciar sessió. Si surt la versió anterior, [pot trigar uns minuts](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
 :::
 
+## Treballar amb dades de l'alumnat {#datos}
+
+El més segur és que l'aplicació no les demani. Si calen, es tria la primera opció que serveixi:
+
+1. **Sense dades.** L'aplicació mostra un resum i cada persona [el lliura a l'aula virtual](#recoger), on ja se sap qui és.
+2. **Només al dispositiu.** Serveix per a un quadern o una agenda del docent. Es fa servir un equip autoritzat pel centre i es demanen a la IA dos botons: un per desar una còpia xifrada, que només s'obre amb una contrasenya, i un altre per recuperar-la. Si s'esborren les dades del navegador, sense aquesta còpia es pot perdre tot. Abans de fer servir l'aplicació de debò, es prova de recuperar una còpia amb dades inventades.
+3. **Lliuraments xifrats.** Amb un programa com [OpenWorksheets](https://openworksheets.github.io/), les respostes d'una fitxa arriben en un fitxer o un enllaç que només s'obre [amb la contrasenya del professorat](#entregas-cifradas).
+4. **Una base de dades o un full de càlcul a internet.** Només amb autorització del centre. El full [no es publica mai al web](#hoja-datos).
+
+**Triar una aplicació que faci servir dades de l'alumnat no correspon al docent en solitari**: pot [proposar-la al centre](#proteccion-datos). Un codi o un número de llista tampoc fa anònimes les dades, si es pot saber de qui són.
+
+Per crear i provar l'aplicació es fan servir sempre [dades inventades](material.html#hoja). Abans d'utilitzar-la, es demana a la IA [que revisi quines dades demana i on van](#privacidad).
+
+::: plegado Recollir la feina de l'alumnat {#recoger}
+No cal cap base de dades. En acabar, l'aplicació mostra un resum, i cada persona el lliura a l'aula virtual, on ja se sap qui és.
+
+1. Es demana a la IA, per exemple: «En acabar, mostra un resum amb les respostes i els intents, i un botó per desar-lo en PDF o imprimir-lo. No demanis el nom ni enviïs res a internet».
+2. Es prova en els dispositius que es faran servir. Si el botó no funciona en algun, serveix una captura de pantalla del resum.
+3. A Moodle o a Classroom es crea una tasca que permeti lliurar fitxers, i cada persona hi adjunta el seu.
+
+En una pràctica de fraccions, per exemple, el resum pot mostrar quins exercicis han necessitat una segona oportunitat, i amb això es decideix què cal repassar. És informació per al docent, no una nota posada per l'aplicació.
+:::
+
+::: plegado Rebre lliuraments xifrats amb OpenWorksheets {#entregas-cifradas}
+OpenWorksheets és un programa lliure, del mateix autor que aquesta guia, que converteix un PDF o una imatge en una fitxa interactiva. No rep les respostes: cada persona envia les seves al docent, millor per l'aula virtual.
+
+1. Amb la fitxa oberta a [l'editor](https://openworksheets.github.io/editor.html), s'entra a «Arxiu», «Ajustos de la fitxa» i «Privacitat i seguretat».
+2. Es marca «Xifrar l'arxiu de lliurament amb els resultats de l'alumnat», s'escriu una contrasenya llarga a «Contrasenya de xifratge» i es prem «Desar». Sense aquest pas, els lliuraments no van xifrats.
+3. La contrasenya s'apunta en un lloc segur. Si es perd, els lliuraments no es poden recuperar.
+4. Després es desa la fitxa, des d'«Arxiu», i el fitxer es puja a Google Drive. Com que allà la podrà obrir qualsevol persona, no ha de portar noms ni altres dades de l'alumnat. A Drive es comparteix amb qualsevol persona que tingui l'enllaç i es copia aquest enllaç. A l'editor es prem «Compartir», una icona de dalt a la dreta, s'hi enganxa l'enllaç i es prem «Generar enllaç». El que surt és el que es dona a l'alumnat.
+5. Els lliuraments rebuts s'obren a [la pàgina de lliuraments](https://openworksheets.github.io/entregas.html), amb «Obrir fitxers de lliurament» i la contrasenya. Hi apareixen la puntuació i les respostes.
+
+{{captura:openworksheets-menu.webp|Editor d'OpenWorksheets amb el menú «Archivo» obert i «Ajustes de la ficha» assenyalat|OpenWorksheets: els ajustos són al menú «Arxiu» («Archivo» a la imatge).}}
+
+{{captura:openworksheets-cifrar.webp|Ajustos de la fitxa a OpenWorksheets, a «Privacidad y seguridad», amb la casella per xifrar els lliuraments i la contrasenya assenyalades|OpenWorksheets: en marcar la casella apareix el lloc per escriure la contrasenya.}}
+
+{{captura:openworksheets-compartir.webp|Tauler «Compartir con el alumnado» d'OpenWorksheets, amb la casella «URL pública de la ficha» i el botó «Generar enlace» assenyalats|OpenWorksheets: la icona «Compartir» obre aquest tauler. S'hi enganxa l'enllaç de Google Drive i es genera el de l'alumnat.}}
+
+{{captura:openworksheets-entregas.webp|Pàgina de lliuraments d'OpenWorksheets amb el botó «Abrir archivos de entrega (.owsub)» assenyalat|OpenWorksheets: amb aquest botó s'obren els fitxers que envia l'alumnat.}}
+
+El xifratge impedeix que altres persones llegeixin les respostes, però no demostra qui les ha escrit: una persona amb coneixements tècnics podria preparar un lliurament fals.
+:::
+
+::: plegado Si es fa servir un full de càlcul {#hoja-datos}
+Als fulls de Google, [«Publica al web»](https://support.google.com/docs/answer/183965?hl=ca) pot deixar el full a la vista de qualsevol persona. No es fa servir amb dades de l'alumnat en cap format, tampoc en CSV, que és un fitxer amb totes les dades de la taula.
+
+Amb [Apps Script](https://developers.google.com/apps-script/guides/web), el sistema de Google per programar els seus documents, el full pot continuar sent privat: el programa l'obre amb el permís del seu propietari. Per això es pregunta a la IA qui pot llegir les dades a través de l'aplicació, qui hi pot escriure i si algú podria enviar dades falses. Es prova amb dades inventades.
+:::
+
+::: plegado Per saber-ne més: què diu la protecció de dades {#proteccion-datos}
+A Espanya, la [guia per a l'àmbit educatiu](https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf) de l'Agència Espanyola de Protecció de Dades (AEPD), del novembre del 2026, diu que un docent excedeix les seves competències si decideix pel seu compte fer servir plataformes digitals a l'aula sense complir els requisits legals. Aquests requisits els fixa el responsable del tractament, és a dir, qui respon davant la llei de l'ús de les dades.
+
+L'AEPD també explica que les dades en què el nom s'ha canviat per un codi [continuen protegides per la llei](https://www.aepd.es/prensa-y-comunicacion/blog/anonimizacion-y-seudonimizacion). En altres països cal consultar les normes pròpies.
+:::
+
 ## Privacitat i control {#privacidad}
 
-Una aplicació publicada queda en mans de l'empresa o la institució que gestiona el lloc. **Si no envia dades personals, el risc és petit. Si envia noms, respostes o notes a un servidor, ha de ser un d'autoritzat pel centre**, mai una web qualsevol. Per veure la feina de la classe, [hi ha una manera més senzilla](#recoger).
+Una aplicació publicada queda en mans de l'empresa o la institució que gestiona el lloc. **Si no envia dades personals, el risc és petit. Si envia noms, respostes o notes a un servidor, ha de ser un d'autoritzat pel centre**, mai una web qualsevol. Si calen dades de l'alumnat, convé veure abans [quines opcions hi ha](#datos).
 
 **Per no dependre de cap lloc, convé desar sempre una còpia dels fitxers a l'ordinador.** Si l'empresa canvia les condicions o tanca, l'aplicació es pot portar a un altre lloc.
 
@@ -134,18 +189,6 @@ La mateixa aplicació també pot enviar dades sense que es noti, per exemple en 
 :::
 
 ## Abans de donar l'enllaç
-
-::: plegado Recollir la feina de l'alumnat {#recoger}
-No cal cap base de dades. En acabar, l'aplicació mostra un resum, i cada persona el lliura a l'aula virtual, on ja se sap qui és.
-
-1. Es demana a la IA, per exemple: «En acabar, mostra un resum amb les respostes i els intents, i un botó per desar-lo en PDF o imprimir-lo. No demanis el nom ni enviïs res a internet».
-2. Es prova en els dispositius que es faran servir. Si el botó no funciona en algun, serveix una captura de pantalla del resum.
-3. A Moodle o a Classroom es crea una tasca que permeti lliurar fitxers, i cada persona hi adjunta el seu.
-
-En una pràctica de fraccions, per exemple, el resum pot mostrar quins exercicis han necessitat una segona oportunitat, i amb això es decideix què cal repassar. És informació per al docent, no una nota posada per l'aplicació.
-
-**Si de debò cal reunir les respostes en una base de dades**, ha de ser en un servei autoritzat pel centre, i es consulta abans de crear-la.
-:::
 
 ::: plegado Afegir la llicència i l'ús d'IA
 El peu de l'aplicació ha de dir qui l'ha feta, amb quina [llicència](ayuda:licencia) es pot reutilitzar i que s'ha creat amb IA.

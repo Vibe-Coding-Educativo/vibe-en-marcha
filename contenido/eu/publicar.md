@@ -114,9 +114,64 @@ Aplikazioa lehendik dagoen tokian bertan aldatzen da. Hasieratik berriro argitar
 Ondoren, betiko esteka leiho pribatu batean ireki eta aldaketa agertzen dela egiaztatzen da. Ikasgela birtual batean saioa hasi beharko da. Aurreko bertsioa agertzen bada, [minutu batzuk behar izan ditzake](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
 :::
 
+## Ikasleen datuekin lan egitea {#datos}
+
+Seguruena da aplikazioak daturik ez eskatzea. Datuak behar badira, balio duen lehen aukera hautatzen da:
+
+1. **Daturik gabe.** Aplikazioak laburpen bat erakusten du, eta ikasle bakoitzak [ikasgela birtualean entregatzen du](#recoger); han badakigu nor den nor.
+2. **Gailuan bakarrik.** Irakaslearen koaderno edo agenda baterako balio du. Ikastetxeak baimendutako gailu bat erabiltzen da, eta AAri bi botoi eskatzen zaizkio: bata, kopia zifratu bat gordetzeko, pasahitz batekin bakarrik irekitzen dena; bestea, kopia hori berreskuratzeko. Nabigatzaileko datuak ezabatzen badira, kopia hori gabe dena gal daiteke. Aplikazioa benetan erabili aurretik, datu asmatuak dituen kopia bat berreskuratzen probatzen da.
+3. **Entrega zifratuak.** [OpenWorksheets](https://openworksheets.github.io/) bezalako programa batekin, fitxa bateko erantzunak fitxategi edo esteka batean iristen dira, eta [irakaslearen pasahitzarekin](#entregas-cifradas) bakarrik ireki daitezke.
+4. **Datu-base bat edo kalkulu-orri bat interneten.** Ikastetxearen baimenarekin bakarrik. Kalkulu-orria [ez da inoiz webean argitaratzen](#hoja-datos).
+
+**Ikasleen datuak erabiltzen dituen aplikazio bat aukeratzea ez dagokio irakasleari bakarrik**: [ikastetxeari proposa diezaioke](#proteccion-datos). Kode batek edo zerrendako zenbaki batek ere ez ditu datuak anonimo bihurtzen, norenak diren jakin badaiteke.
+
+Aplikazioa sortzeko eta probatzeko, beti [datu asmatuak](material.html#hoja) erabiltzen dira. Erabili aurretik, AAri [zer datu eskatzen dituen eta nora doazen berrikusteko](#privacidad) eskatzen zaio.
+
+::: plegado Ikasleen lana jasotzea {#recoger}
+Ez da datu-baserik behar. Amaitzean, aplikazioak laburpen bat erakusten du, eta ikasle bakoitzak ikasgela birtualean entregatzen du; han badakigu nor den nor.
+
+1. AAri eskatzen zaio, adibidez: «Amaitzean, erakutsi laburpen bat erantzunekin eta saiakerekin, eta jarri botoi bat PDFn gordetzeko edo inprimatzeko. Ez eskatu izenik, eta ez bidali ezer internetera».
+2. Erabiliko diren gailuetan probatzen da. Botoiak gailuren batean ez badu funtzionatzen, laburpenaren pantaila-argazki batek balio du.
+3. Moodlen edo Classroomen, fitxategiak entregatzeko aukera ematen duen zeregin bat sortzen da, eta ikasle bakoitzak berea eransten du han.
+
+Zatikien ariketa batean, adibidez, laburpenak erakuts dezake zein ariketatan behar izan den bigarren aukera bat, eta horren arabera erabakitzen da zer errepasatu. Irakaslearentzako informazioa da, ez aplikazioak jarritako nota bat.
+:::
+
+::: plegado Entrega zifratuak OpenWorksheetsekin jasotzea {#entregas-cifradas}
+OpenWorksheets programa librea da, gida honen egile berarena, eta PDF bat edo irudi bat fitxa interaktibo bihurtzen du. Programak ez ditu erantzunak jasotzen: ikasle bakoitzak bereak bidaltzen dizkio irakasleari, hobe ikasgela birtualaren bidez.
+
+1. Fitxa [editorean](https://openworksheets.github.io/editor.html) irekita dagoela, «Fitxategia», «Fitxaren ezarpenak» eta «Pribatutasuna eta segurtasuna» sakatzen dira.
+2. «Ikasleen emaitzak dituen entrega-fitxategia zifratu» markatzen da, pasahitz luze bat idazten da «Zifratzeko pasahitza» laukian, eta «Gorde» sakatzen da. Urrats hau gabe, entregak ez dira zifratuta bidaltzen.
+3. Pasahitza toki seguru batean apuntatzen da. Galtzen bada, entregak ezin dira berreskuratu.
+4. Ondoren, fitxa «Fitxategia» menutik gordetzen da, eta fitxategia Google Drivera igotzen da. Han edonork ireki ahal izango duenez, fitxak ez du izan behar ikasleen izenik, ezta bestelako daturik ere. Driven, esteka duen edonorekin partekatzen da, eta esteka hori kopiatzen da. Editorean, «Partekatu» sakatzen da (goian eskuineko ikono bat), esteka itsasten da, eta «Esteka sortu» sakatzen da. Hortik ateratzen den esteka ematen zaie ikasleei.
+5. Jasotako entregak [entregen orrian](https://openworksheets.github.io/entregas.html) irekitzen dira, «Entrega-fitxategiak ireki» botoiarekin eta pasahitzarekin. Puntuazioa eta erantzunak agertzen dira.
+
+{{captura:openworksheets-menu.webp|OpenWorksheetsen editorea, «Archivo» menua irekita eta «Ajustes de la ficha» nabarmenduta|OpenWorksheets: ezarpenak «Fitxategia» menuan daude (irudian, «Archivo»).}}
+
+{{captura:openworksheets-cifrar.webp|Fitxaren ezarpenak OpenWorksheetsen, «Privacidad y seguridad» atalean, entregak zifratzeko laukitxoa eta pasahitza nabarmenduta|OpenWorksheets: laukitxoa markatzean, pasahitza idazteko tokia agertzen da.}}
+
+{{captura:openworksheets-compartir.webp|OpenWorksheetsen «Compartir con el alumnado» panela, «URL pública de la ficha» laukia eta «Generar enlace» botoia nabarmenduta|OpenWorksheets: «Partekatu» ikonoak («Compartir») panel hau irekitzen du. Google Driveko esteka itsatsi eta ikasleentzakoa sortzen da.}}
+
+{{captura:openworksheets-entregas.webp|OpenWorksheetsen entregen orria, «Abrir archivos de entrega (.owsub)» botoia nabarmenduta|OpenWorksheets: botoi honekin irekitzen dira ikasleek bidalitako fitxategiak.}}
+
+Zifratzeak eragozten du beste batzuek erantzunak irakurtzea, baina ez du frogatzen nork idatzi dituen: ezagutza teknikoak dituen pertsona batek entrega faltsu bat presta lezake.
+:::
+
+::: plegado Kalkulu-orri bat erabiltzen bada {#hoja-datos}
+Googleren kalkulu-orrietan, webean argitaratzeko aukerak ([«Publicar en la Web»](https://support.google.com/docs/answer/183965?hl=es), gaztelaniaz) orria edonoren bistan utz dezake. Ez da ikasleen datuekin erabiltzen, inongo formatutan, ezta CSVn ere; CSVa taulako datu guztiak dituen fitxategi bat da.
+
+[Apps Script](https://developers.google.com/apps-script/guides/web) Googlek bere dokumentuak programatzeko duen sistema da. Harekin, kalkulu-orriak pribatua izaten jarrai dezake: programak jabearen baimenarekin irekitzen du. Horregatik, AAri galdetzen zaio nork irakur ditzakeen datuak aplikazioaren bidez, nork idatz dezakeen eta norbaitek datu faltsuak bidal ditzakeen. Datu asmatuekin probatzen da.
+:::
+
+::: plegado Gehiago jakiteko: zer dioen datuen babesak {#proteccion-datos}
+Espainian, Datuak Babesteko Espainiako Agentziak (AEPD) 2026ko azaroan argitaratutako [hezkuntza-esparrurako gidak](https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf) dio irakasle batek bere eskumenak gainditzen dituela, ikasgelan plataforma digitalak erabiltzea bere kabuz erabakitzen badu legezko baldintzak bete gabe. Baldintza horiek tratamenduaren arduradunak ezartzen ditu, hau da, datuen erabileraz legearen aurrean erantzuten duenak.
+
+AEPDk azaltzen duenez, izenaren ordez kode bat duten datuak ere [legeak babestuta daude](https://www.aepd.es/prensa-y-comunicacion/blog/anonimizacion-y-seudonimizacion). Beste herrialdeetan, bertako arauak kontsultatu behar dira.
+:::
+
 ## Pribatutasuna eta kontrola {#privacidad}
 
-Argitaratutako aplikazio bat tokia kudeatzen duen enpresaren edo erakundearen esku geratzen da. **Datu pertsonalik bidaltzen ez badu, arriskua txikia da. Izenak, erantzunak edo notak zerbitzari batera bidaltzen baditu, ikastetxeak baimendutakoa izan behar du**, inoiz ez edozein webgune. Ikasleen lana ikusteko, [badago modu errazago bat](#recoger).
+Argitaratutako aplikazio bat tokia kudeatzen duen enpresaren edo erakundearen esku geratzen da. **Datu pertsonalik bidaltzen ez badu, arriskua txikia da. Izenak, erantzunak edo notak zerbitzari batera bidaltzen baditu, ikastetxeak baimendutakoa izan behar du**, inoiz ez edozein webgune. Ikasleen datuak behar badira, komeni da aurretik [zer aukera dauden](#datos) ikustea.
 
 **Inongo tokiren mende ez egoteko, komeni da beti fitxategien kopia bat ordenagailuan gordetzea.** Enpresak baldintzak aldatzen baditu edo ixten badu, aplikazioa beste toki batera eraman daiteke.
 
@@ -134,18 +189,6 @@ Aplikazioak berak ere datuak bidal ditzake oharkabean, adibidez beste webgune ba
 :::
 
 ## Esteka eman aurretik
-
-::: plegado Ikasleen lana jasotzea {#recoger}
-Ez da datu-baserik behar. Amaitzean, aplikazioak laburpen bat erakusten du, eta ikasle bakoitzak ikasgela birtualean entregatzen du; han badakigu nor den nor.
-
-1. AAri eskatzen zaio, adibidez: «Amaitzean, erakutsi laburpen bat erantzunekin eta saiakerekin, eta jarri botoi bat PDFn gordetzeko edo inprimatzeko. Ez eskatu izenik, eta ez bidali ezer internetera».
-2. Erabiliko diren gailuetan probatzen da. Botoiak gailuren batean ez badu funtzionatzen, laburpenaren pantaila-argazki batek balio du.
-3. Moodlen edo Classroomen, fitxategiak entregatzeko aukera ematen duen zeregin bat sortzen da, eta ikasle bakoitzak berea eransten du han.
-
-Zatikien ariketa batean, adibidez, laburpenak erakuts dezake zein ariketatan behar izan den bigarren aukera bat, eta horren arabera erabakitzen da zer errepasatu. Irakaslearentzako informazioa da, ez aplikazioak jarritako nota bat.
-
-**Erantzunak datu-base batean biltzea benetan beharrezkoa bada**, ikastetxeak baimendutako zerbitzu batean egon behar du, eta sortu aurretik kontsultatzen da.
-:::
 
 ::: plegado Lizentzia gehitzea eta AAren erabilera aitortzea
 Aplikazioaren oinak adierazi behar du nork egin duen, zer [lizentziarekin](ayuda:licencia) berrerabil daitekeen eta AArekin sortu dela.

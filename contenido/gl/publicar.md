@@ -114,9 +114,64 @@ Cámbiase a aplicación dentro do sitio onde xa está. Se se publica outra vez d
 Despois ábrese a ligazón de sempre nunha xanela privada e compróbase que aparece o cambio. Nunha aula virtual haberá que iniciar sesión. Se sae a versión anterior, [pode tardar uns minutos](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
 :::
 
+## Traballar con datos do alumnado {#datos}
+
+O máis seguro é que a aplicación non os pida. Se fan falta, elíxese a primeira opción que sirva:
+
+1. **Sen datos.** A aplicación mostra un resumo e cada persoa [entrégao na aula virtual](#recoger), onde xa se sabe quen é.
+2. **Só no dispositivo.** Serve para un caderno ou unha axenda do docente. Úsase un equipo autorizado polo centro e pídenselle á IA dous botóns: un para gardar unha copia cifrada, que só se abre cun contrasinal, e outro para recuperala. Se se borran os datos do navegador, sen esa copia pódese perder todo. Antes de usar a aplicación de verdade, próbase a recuperar unha copia con datos inventados.
+3. **Entregas cifradas.** Cun programa como [OpenWorksheets](https://openworksheets.github.io/), as respostas dunha ficha chegan nun ficheiro ou nunha ligazón que só se abre [co contrasinal do profesorado](#entregas-cifradas).
+4. **Unha base de datos ou unha folla de cálculo en internet.** Só con autorización do centro. A folla [non se publica nunca na Web](#hoja-datos).
+
+**Elixir unha aplicación que use datos do alumnado non lle corresponde ao docente en solitario**: pode [propoñela ao centro](#proteccion-datos). Un código ou un número de lista tampouco fai anónimos os datos, se se pode saber de quen son.
+
+Para crear e probar a aplicación úsanse sempre [datos inventados](material.html#hoja). Antes de utilizala, pídeselle á IA [que revise que datos pide e a onde van](#privacidad).
+
+::: plegado Recoller o traballo do alumnado {#recoger}
+Non fai falta unha base de datos. Ao rematar, a aplicación mostra un resumo, e cada persoa entrégao na aula virtual, onde xa se sabe quen é.
+
+1. Pídeselle á IA, por exemplo: «Ao rematar, mostra un resumo coas respostas e os intentos, e un botón para gardalo en PDF ou imprimilo. Non pidas o nome nin envíes nada a internet».
+2. Próbase nos dispositivos que se van utilizar. Se o botón non funciona nalgún, serve unha captura de pantalla do resumo.
+3. En Moodle ou en Classroom créase unha tarefa que permita entregar ficheiros, e cada persoa anexa alí o seu.
+
+Nunha práctica de fraccións, por exemplo, o resumo pode mostrar que exercicios necesitaron unha segunda oportunidade, e con iso decídese que repasar. É información para o docente, non unha nota posta pola aplicación.
+:::
+
+::: plegado Recibir entregas cifradas con OpenWorksheets {#entregas-cifradas}
+OpenWorksheets é un programa libre, do mesmo autor que esta guía, que converte un PDF ou unha imaxe nunha ficha interactiva. Non recibe as respostas: cada persoa envía as súas ao docente, mellor pola aula virtual.
+
+1. Coa ficha aberta no [editor](https://openworksheets.github.io/editor.html), éntrase en «Arquivo», «Axustes da ficha» e «Privacidade e seguridade».
+2. Márcase «Cifrar o arquivo de entrega cos resultados do alumnado», escríbese un contrasinal longo en «Contrasinal de cifrado» e prémese «Gardar». Sen este paso, as entregas non van cifradas.
+3. O contrasinal apúntase nun lugar seguro. Se se perde, as entregas non se poden recuperar.
+4. Despois gárdase a ficha, desde «Arquivo», e o ficheiro súbese a Google Drive. Como alí poderá abrila calquera, non debe levar nomes nin outros datos do alumnado. En Drive compártese con calquera persoa que teña a ligazón e cópiase esa ligazón. No editor prémese «Compartir», unha icona de arriba á dereita, pégase a ligazón e prémese «Xerar enlace». A que sae é a que se lle dá ao alumnado.
+5. As entregas recibidas ábrense na [páxina de entregas](https://openworksheets.github.io/entregas.html), con «Abrir ficheiros de entrega» e o contrasinal. Aparecen a puntuación e as respostas.
+
+{{captura:openworksheets-menu.webp|Editor de OpenWorksheets co menú «Archivo» aberto e «Ajustes de la ficha» sinalado|OpenWorksheets: os axustes están no menú «Arquivo» («Archivo» na imaxe).}}
+
+{{captura:openworksheets-cifrar.webp|Axustes da ficha en OpenWorksheets, en «Privacidad y seguridad», coa casa para cifrar as entregas e o contrasinal sinalados|OpenWorksheets: ao marcar a casa aparece o sitio para escribir o contrasinal.}}
+
+{{captura:openworksheets-compartir.webp|Panel «Compartir con el alumnado» de OpenWorksheets, coa casa «URL pública de la ficha» e o botón «Generar enlace» sinalados|OpenWorksheets: a icona «Compartir» abre este panel. Pégase a ligazón de Google Drive e xérase a do alumnado.}}
+
+{{captura:openworksheets-entregas.webp|Páxina de entregas de OpenWorksheets co botón «Abrir archivos de entrega (.owsub)» sinalado|OpenWorksheets: con este botón ábrense os ficheiros que envía o alumnado.}}
+
+O cifrado impide que outras persoas lean as respostas, pero non demostra quen as escribiu: unha persoa con coñecementos técnicos podería preparar unha entrega falsa.
+:::
+
+::: plegado Se se usa unha folla de cálculo {#hoja-datos}
+Nas follas de Google, a opción de publicar na Web ([«Publicar en la Web»](https://support.google.com/docs/answer/183965?hl=es), en castelán) pode deixar a folla á vista de calquera. Non se usa con datos do alumnado en ningún formato, tampouco en CSV, que é un ficheiro con todos os datos da táboa.
+
+Con [Apps Script](https://developers.google.com/apps-script/guides/web), o sistema de Google para programar os seus documentos, a folla pode seguir sendo privada: o programa ábrea co permiso do seu dono. Por iso se lle pregunta á IA quen pode ler os datos a través da aplicación, quen pode escribir e se alguén podería enviar datos falsos. Próbase con datos inventados.
+:::
+
+::: plegado Para saber máis: que di a protección de datos {#proteccion-datos}
+En España, a [guía para o ámbito educativo](https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf) da Axencia Española de Protección de Datos (AEPD), de novembro de 2026, di que un docente excede as súas competencias se decide pola súa conta usar plataformas dixitais na aula sen cumprir os requisitos legais. Eses requisitos fíxaos o responsable do tratamento, é dicir, quen responde ante a lei do uso dos datos.
+
+A AEPD tamén explica que os datos nos que o nome se cambiou por un código [seguen protexidos pola lei](https://www.aepd.es/prensa-y-comunicacion/blog/anonimizacion-y-seudonimizacion). Noutros países hai que consultar as normas propias.
+:::
+
 ## Privacidade e control {#privacidad}
 
-Unha aplicación publicada queda en mans da empresa ou da institución que xestiona o sitio. **Se non envía datos persoais, o risco é pequeno. Se envía nomes, respostas ou notas a un servidor, ten que ser un autorizado polo centro**, nunca unha web calquera. Para ver o traballo da clase, [hai unha forma máis sinxela](#recoger).
+Unha aplicación publicada queda en mans da empresa ou da institución que xestiona o sitio. **Se non envía datos persoais, o risco é pequeno. Se envía nomes, respostas ou notas a un servidor, ten que ser un autorizado polo centro**, nunca unha web calquera. Se fan falta datos do alumnado, convén ver antes [que opcións hai](#datos).
 
 **Para non depender de ningún sitio, convén gardar sempre unha copia dos ficheiros no ordenador.** Se a empresa cambia as condicións ou pecha, a aplicación pódese levar a outro lugar.
 
@@ -134,18 +189,6 @@ A propia aplicación tamén pode enviar datos sen que se note, por exemplo ao ca
 :::
 
 ## Antes de dar a ligazón
-
-::: plegado Recoller o traballo do alumnado {#recoger}
-Non fai falta unha base de datos. Ao rematar, a aplicación mostra un resumo, e cada persoa entrégao na aula virtual, onde xa se sabe quen é.
-
-1. Pídeselle á IA, por exemplo: «Ao rematar, mostra un resumo coas respostas e os intentos, e un botón para gardalo en PDF ou imprimilo. Non pidas o nome nin envíes nada a internet».
-2. Próbase nos dispositivos que se van utilizar. Se o botón non funciona nalgún, serve unha captura de pantalla do resumo.
-3. En Moodle ou en Classroom créase unha tarefa que permita entregar ficheiros, e cada persoa anexa alí o seu.
-
-Nunha práctica de fraccións, por exemplo, o resumo pode mostrar que exercicios necesitaron unha segunda oportunidade, e con iso decídese que repasar. É información para o docente, non unha nota posta pola aplicación.
-
-**Se de verdade fai falta reunir as respostas nunha base de datos**, ten que estar nun servizo autorizado polo centro, e consúltase antes de creala.
-:::
 
 ::: plegado Engadir a licenza e o uso de IA
 O pé da aplicación debe dicir quen a fixo, con que [licenza](ayuda:licencia) se pode reutilizar e que se creou con IA.

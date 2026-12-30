@@ -114,9 +114,64 @@ The app is changed in the place where it already is. Publishing it again from sc
 The usual link is then opened in a private window to check that the change appears. In a virtual classroom, signing in will be necessary. If the previous version appears, [the update may take a few minutes](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
 :::
 
+## Working with student data {#datos}
+
+The safest option is for the app not to ask for any. If data is needed, the first option that does the job is chosen:
+
+1. **No data.** The app shows a summary and each student [hands it in through the virtual classroom](#recoger), where it is already clear who they are.
+2. **Only on the device.** This suits a teacher’s notebook or planner. A device authorised by the school is used, and the AI is asked for two buttons: one to save an encrypted copy, which can only be opened with a password, and another to restore it. If the browser data is cleared, everything may be lost without that copy. Before the app is used for real, restoring a copy is tested with made-up data.
+3. **Encrypted submissions.** With a program such as [OpenWorksheets](https://openworksheets.github.io/), the answers to a worksheet arrive in a file or link that can only be opened [with the teacher’s password](#entregas-cifradas).
+4. **An online database or spreadsheet.** Only with the school’s authorisation. The spreadsheet [is never published to the web](#hoja-datos).
+
+**Choosing an app that uses student data is not a decision for a teacher to make alone**: it can be [proposed to the school](#proteccion-datos). A code or a register number does not make data anonymous either, if it is possible to tell whose it is.
+
+The app is always created and tested with [made-up data](material.html#hoja). Before it is used, the AI is asked [to check what data it requests and where it goes](#privacidad).
+
+::: plegado Collect students’ work {#recoger}
+No database is needed. At the end, the app shows a summary, and each student hands it in through the virtual classroom, where it is already clear who they are.
+
+1. The AI is asked, for example: “At the end, show a summary with the answers and the attempts, and a button to save it as a PDF or print it. Do not ask for a name or send anything over the internet.”
+2. It is tested on the devices that will be used. If the button does not work on one of them, a screenshot of the summary will do.
+3. In Moodle or Classroom, an assignment that accepts files is created, and each student attaches their own.
+
+In a fractions exercise, for example, the summary can show which questions needed a second try, which helps decide what to go over again. It is information for the teacher, not a mark given by the app.
+:::
+
+::: plegado Receive encrypted submissions with OpenWorksheets {#entregas-cifradas}
+OpenWorksheets is a free, open-source program, by the same author as this guide, that turns a PDF or an image into an interactive worksheet. It does not receive the answers: each student sends their own to the teacher, preferably through the virtual classroom.
+
+1. With the worksheet open in [the editor](https://openworksheets.github.io/editor.html), “File”, “Worksheet settings” and “Privacy & security” are clicked.
+2. “Encrypt the submission file with the student's results” is ticked, a long password is typed under “Encryption password”, and “Save” is clicked. Without this step, submissions are not encrypted.
+3. The password is written down somewhere safe. If it is lost, the submissions cannot be recovered.
+4. The worksheet is then saved, from “File”, and the file is uploaded to Google Drive. As anyone will be able to open it there, it must not contain names or any other student data. In Drive, it is shared with “Anyone with the link” and that link is copied. In the editor, “Share”, an icon at the top right, is clicked, the link is pasted and “Generate link” is clicked. The resulting link is the one given to students.
+5. The submissions received are opened on [the submissions page](https://openworksheets.github.io/entregas.html), with “Open submission files” and the password. The score and the answers appear.
+
+{{captura:openworksheets-menu.webp|OpenWorksheets editor with the “Archivo” (File) menu open and “Ajustes de la ficha” (Worksheet settings) highlighted|OpenWorksheets: the settings are in the “File” menu (“Archivo” in the image).}}
+
+{{captura:openworksheets-cifrar.webp|Worksheet settings in OpenWorksheets, under “Privacidad y seguridad” (Privacy & security), with the box for encrypting submissions and the password highlighted|OpenWorksheets: ticking the box brings up the place to type the password.}}
+
+{{captura:openworksheets-compartir.webp|OpenWorksheets “Compartir con el alumnado” (Share with students) panel, with the “URL pública de la ficha” (Public worksheet URL) box and the “Generar enlace” (Generate link) button highlighted|OpenWorksheets: the “Share” icon (“Compartir”) opens this panel. The Google Drive link is pasted in and the one for students is generated.}}
+
+{{captura:openworksheets-entregas.webp|OpenWorksheets submissions page with the “Abrir archivos de entrega (.owsub)” (Open submission files) button highlighted|OpenWorksheets: this button opens the files sent by students.}}
+
+Encryption stops other people reading the answers, but it does not prove who wrote them: someone with technical knowledge could prepare a fake submission.
+:::
+
+::: plegado If a spreadsheet is used {#hoja-datos}
+In Google Sheets, [“Publish to web”](https://support.google.com/docs/answer/183965?hl=en) can leave the spreadsheet in full view of anyone. It is not used with student data in any format, including CSV, which is a file with all the data in the table.
+
+With [Apps Script](https://developers.google.com/apps-script/guides/web), Google’s system for programming its documents, the spreadsheet can stay private: the program opens it with its owner’s permission. For this reason, the AI is asked who can read the data through the app, who can write to it and whether anyone could send false data. It is tested with made-up data.
+:::
+
+::: plegado Find out more: what data protection rules say {#proteccion-datos}
+In Spain, the [guide for education](https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf) from the Spanish Data Protection Agency (AEPD), dated November 2026, says that teachers exceed their powers if they decide on their own to use digital platforms in the classroom without meeting the legal requirements. Those requirements are set by the data controller, that is, whoever is legally responsible for how the data is used.
+
+The AEPD also explains that data in which the name has been replaced by a code [is still protected by law](https://www.aepd.es/prensa-y-comunicacion/blog/anonimizacion-y-seudonimizacion). In other countries, the local rules need to be checked.
+:::
+
 ## Privacy and control {#privacidad}
 
-A published app is in the hands of the company or institution that runs the site. **If it sends no personal data, the risk is small. If it sends names, answers or marks to a server, that server must be one authorised by the school**, never just any website. To see the class’s work, [there is a simpler way](#recoger).
+A published app is in the hands of the company or institution that runs the site. **If it sends no personal data, the risk is small. If it sends names, answers or marks to a server, that server must be one authorised by the school**, never just any website. If student data is needed, it is best to look first at [what options there are](#datos).
 
 **To avoid depending on any one site, it is advisable to always keep a copy of the files on a computer.** If the company changes its terms or closes, the app can be moved elsewhere.
 
@@ -134,18 +189,6 @@ The app itself can also send data unnoticed, for example when it loads fonts, vi
 :::
 
 ## Before sharing the link
-
-::: plegado Collect students’ work {#recoger}
-No database is needed. At the end, the app shows a summary, and each student hands it in through the virtual classroom, where it is already clear who they are.
-
-1. The AI is asked, for example: “At the end, show a summary with the answers and the attempts, and a button to save it as a PDF or print it. Do not ask for a name or send anything over the internet.”
-2. It is tested on the devices that will be used. If the button does not work on one of them, a screenshot of the summary will do.
-3. In Moodle or Classroom, an assignment that accepts files is created, and each student attaches their own.
-
-In a fractions exercise, for example, the summary can show which questions needed a second try, which helps decide what to go over again. It is information for the teacher, not a mark given by the app.
-
-**If the answers really do need to be gathered in a database**, it must be on a service authorised by the school, and the school is consulted before creating it.
-:::
 
 ::: plegado Add the licence and AI-use declaration
 The app’s footer should state who created it, under which [licence](ayuda:licencia) it may be reused, and that it was built with AI.

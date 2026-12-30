@@ -8,6 +8,30 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "publicar.html",
+     "es": "Un apartado nuevo ayuda a decidir qué hacer si una aplicación necesita datos del alumnado, con cuatro opciones que empiezan por no pedirlos.",
+     "ca": "Un apartat nou ajuda a decidir què cal fer si una aplicació necessita dades de l'alumnat, amb quatre opcions que comencen per no demanar-les.",
+     "gl": "Un apartado novo axuda a decidir que facer se unha aplicación necesita datos do alumnado, con catro opcións que empezan por non pedilos.",
+     "eu": "Atal berri batek erabakitzen laguntzen du zer egin aplikazio batek ikasleen datuak behar baditu; lau aukera ditu, eta lehena datuak ez eskatzea da.",
+     "en": "A new section helps decide what to do if an app needs student data, with four options that start with not asking for it."
+    },
+    {
+     "pagina": "publicar.html",
+     "es": "Se explica, paso a paso y con capturas, cómo recibir las respuestas de una ficha cifradas con OpenWorksheets.",
+     "ca": "S'explica, pas a pas i amb captures, com rebre les respostes d'una fitxa xifrades amb OpenWorksheets.",
+     "gl": "Explícase, paso a paso e con capturas, como recibir as respostas dunha ficha cifradas con OpenWorksheets.",
+     "eu": "Urratsez urrats eta pantaila-argazkiekin azaltzen da nola jaso fitxa bateko erantzunak OpenWorksheetsekin zifratuta.",
+     "en": "Step-by-step instructions with screenshots explain how to receive encrypted worksheet answers with OpenWorksheets."
+    },
+    {
+     "pagina": "publicar.html",
+     "es": "El prompt para revisar la privacidad pregunta también qué datos pide la aplicación, quién podría leerlos y cómo se borran.",
+     "ca": "El prompt per revisar la privacitat pregunta també quines dades demana l'aplicació, qui les podria llegir i com s'esborren.",
+     "gl": "O prompt para revisar a privacidade pregunta tamén que datos pide a aplicación, quen podería lelos e como se borran.",
+     "eu": "Pribatutasuna berrikusteko promptak hau ere galdetzen du: zer datu eskatzen dituen aplikazioak, nork irakur ditzakeen eta nola ezabatzen diren.",
+     "en": "The prompt for checking privacy now also asks what data the app requests, who could read it and how it is deleted."
+    },
+    {
      "pagina": "imagenes.html",
      "es": "Nueva página, «Añadir imágenes»: de dónde sacar fotos y dibujos, cómo citarlos y cómo comprobar que no desaparecen al compartir el recurso.",
      "ca": "Nova pàgina, «Afegir imatges»: d'on treure fotos i dibuixos, com citar-los i com comprovar que no desapareixen en compartir el recurs.",

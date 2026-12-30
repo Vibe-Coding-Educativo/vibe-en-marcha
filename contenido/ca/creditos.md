@@ -22,7 +22,7 @@ Tot és al [seu repositori de GitHub](https://github.com/Vibe-Coding-Educativo/v
 | **Escut** del grup | Comunitat [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca) |
 | **Foto** d'una flor, a les captures d'[Afegir imatges](imagenes.html) | Jefficus, a [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RanunculusRepens-FoxRoost-Newfoundland.jpg) | Domini públic |
 
-Les captures de pantalla mostren programes i webs d'Anthropic, GitHub, Google, Microsoft, Moodle, Netlify, OpenAI, OpenCode i Wikimedia Commons. S'hi inclouen només per explicar com s'utilitzen. Les marques i els drets són dels seus titulars, i la llicència de la guia no els inclou.
+Les captures de pantalla mostren programes i webs d'Anthropic, GitHub, Google, Microsoft, Moodle, Netlify, OpenAI, OpenCode, OpenWorksheets i Wikimedia Commons. S'hi inclouen només per explicar com s'utilitzen. Les marques i els drets són dels seus titulars, i la llicència de la guia no els inclou.
 
 ## Privacitat {#privacidad}
 

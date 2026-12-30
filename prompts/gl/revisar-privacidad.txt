@@ -1,1 +1,1 @@
-Revisa todos os ficheiros desta aplicación antes de publicala. Dime se contén nomes, correos, claves ou outros datos persoais, se garda algo no navegador e se se conecta a algún servizo externo. Non cambies nada: fai unha lista co que atopes e co que farías en cada caso.
+Revisa todos os ficheiros desta aplicación antes de publicala. Dime se contén nomes, correos, claves ou outros datos persoais, que datos pide, onde os garda, a que servizos externos se conecta, quen podería lelos e como se borran. Non cambies nada: fai unha lista co que atopes e co que farías en cada caso.
