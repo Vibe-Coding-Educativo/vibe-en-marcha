@@ -9,6 +9,14 @@
    "cambios": [
     {
      "pagina": "preguntar-a-documentos.html",
+     "es": "Se explica paso a paso cómo pedirle un RAG a la IA, con un prompt de ejemplo para adaptar, los datos que hay que darle y cómo probarlo; el resto de la página es más corto.",
+     "ca": "S'explica pas a pas com demanar un RAG a la IA, amb un prompt d'exemple per adaptar, les dades que cal donar-li i com provar-lo; la resta de la pàgina és més curta.",
+     "gl": "Explícase paso a paso como pedirlle un RAG á IA, cun prompt de exemplo para adaptar, os datos que hai que darlle e como probalo; o resto da páxina é máis curto.",
+     "eu": "Urratsez urrats azaltzen da nola eskatu RAG bat AAri, egokitzeko adibide-prompt batekin, eman behar zaizkion datuekin eta probatzeko moduarekin; orriaren gainerakoa laburragoa da.",
+     "en": "There is now a step-by-step explanation of how to ask the AI for a RAG, with an example prompt to adapt, the details to give it and how to test it; the rest of the page is shorter."
+    },
+    {
+     "pagina": "preguntar-a-documentos.html",
      "es": "Se explica mejor qué es un RAG, qué cinco piezas necesita para funcionar y por qué a veces contesta mal; Gemini Notebook queda como un ejemplo más.",
      "ca": "S'explica millor què és un RAG, quines cinc peces necessita per funcionar i per què de vegades respon malament; Gemini Notebook queda com un exemple més.",
      "gl": "Explícase mellor que é un RAG, que cinco pezas necesita para funcionar e por que ás veces contesta mal; Gemini Notebook queda como un exemplo máis.",
