@@ -454,6 +454,7 @@ def novedades():
         if u == "index.html": return NOMBRE
         if u.startswith("seccion-"): return nombre(u[:-5])
         if u == "ayuda.html": return T("Glosario")
+        if u[:-5] in MUDADOS and u[:-5] not in PAGINAS: u = next(iter(MUDADOS[u[:-5]])) + ".html"      # una página que se juntó con otra o se retiró
         return re.search(r"^titulo: (.+)$", (RAIZ / f"contenido/{IDIOMA}/{u[:-5]}.md").read_text(encoding="utf-8"), re.M).group(1)
     lista = "".join(f'<section><h2>{T("Versión {v}").replace("{v}", n["version"])} <small>{fecha(n["fecha"])}{" · " + T("Actualización automática de la IA") if n.get("ia") else ""}</small></h2><ul>'
                     + "".join(f'<li>{e(c[IDIOMA])} <a href="{c["pagina"]}">{e(titulo(c["pagina"]))}</a></li>' for c in n["cambios"]) + "</ul></section>" for n in hay)
