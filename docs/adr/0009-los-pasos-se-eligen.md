@@ -8,13 +8,13 @@ La portada presentaba los cinco pasos como una progresión, y cada uno terminaba
 
 ## Decisión
 
-- **Dos grupos en la portada**: «La primera vez», con el paso 1, y «Después, solo si hace falta», con los otros cuatro.
+- **Dos grupos en «Por dónde empezar»**: «Si es la primera vez», con el chat, y «Si ya se ha probado el chat, o se busca otra cosa», con los otros cuatro. Los cinco botones dicen «Ver cómo». Hasta el 30-12-2026 ponía «La primera vez. Se empieza por aquí», «Después, solo si hace falta» y, en el botón del chat, «Empezar aquí»: parecía que obligaba a empezar por ahí, cuando solo es un consejo para quien no ha creado nada con IA (lo vio Juanjo).
 - **Cada bocadillo lleva el lugar donde se trabaja** (en el chat, en una web, en el ordenador, en la terminal, con agentes) y una frase con lo que se quiere, sin dar por hecho el paso anterior. Los números siguen en los carteles del camino, en el menú y en la página de cada paso.
 - **Los pasos 1 a 3 terminan con «Si se necesita algo más»**: para qué sirve cada opción y que no hace falta pasar por una para llegar a otra.
 - **Los agentes van después de la terminal.** Se dice que conviene conocerla antes, no que sea obligatorio.
 - **La terminal se distingue por su autonomía.** Para crear una aplicación sirve igual que el programa de escritorio, pero el sistema u otro programa pueden ponerla en marcha con un encargo, y se cierra al acabar. Se dice en la portada y en los pasos 3, 4 y 5. La portada decía al principio que servía para lo mismo, y era inexacto.
 - **La portada se queda con el título, una frase que dice que la guía es viva y se actualiza con agentes, los pasos y una línea del grupo.** Se retiran la muestra de aplicaciones, que está en Ideas, los atajos y «Para cada momento», que repetía el menú. Cambia en esto el [ADR 5](0005-un-camino-con-color-y-ejemplos-a-la-vista.md).
-- **Sin botones junto al título (24-12-2026).** «Crear la primera» repetía «Empezar aquí», y «Ver las doce ideas» no se entendía sin conocer la sección, que ya está en el menú.
+- **Sin botones junto al título (24-12-2026).** «Crear la primera» repetía el botón del chat, y «Ver las doce ideas» no se entendía sin conocer la sección, que ya está en el menú.
 - **Un solo margen en toda la web (24-12-2026).** El camino se ajustaba al alto de la pantalla y lo demás tenía un ancho fijo, así que en una pantalla grande había tres márgenes. Ahora todo comparte el ancho del camino, también en las páginas interiores, para que la cabecera no cambie de sitio al navegar. Medido en los cinco idiomas y en cinco tamaños de ventana, de 1100 a 2560 px.
 
 ## Alternativas descartadas

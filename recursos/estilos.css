@@ -210,7 +210,7 @@ article > .tarjetas { max-width: none; } .tarjetas { list-style: none; margin: 0
 .libre ul { display: contents; } .libre li { list-style: none; margin: 0; } .libre h3 { font-size: 1.45rem; line-height: 1.2; } .libre [class^=grupo-] p { margin: .1rem 0 0; font-size: 1.05rem; line-height: 1.35; }
 @container (min-width: 52rem) {
   .camino.libre { grid-template: auto auto auto 1fr / repeat(5, 1fr); }
-  .libre [class^=grupo-] { grid-row: 1; margin: .5rem var(--hueco) .9rem; } .libre .grupo-1 { grid-column: 1; } .libre .grupo-2 { grid-column: 2 / -1; padding-left: 1.2rem; border-left: 3px solid var(--tinta); margin-left: 0; }
+  .libre [class^=grupo-] { grid-row: 1; margin: .5rem var(--hueco) .9rem; } .libre .grupo-1 { grid-column: 1; } .libre .grupo-2 { grid-column: 2 / -1; padding-left: 1.2rem; padding-right: 4rem; border-left: 3px solid var(--tinta); margin-left: 0; }
   .camino.libre li { grid-row: 2 / span 3; } .libre .p1 { grid-column: 1; } .libre .p2 { grid-column: 2; } .libre .p3 { grid-column: 3; } .libre .p4 { grid-column: 4; } .libre .p5 { grid-column: 5; }
 }
 @container (max-width: 51.99rem) {

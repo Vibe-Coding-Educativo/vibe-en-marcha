@@ -3,6 +3,20 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.9.1",
+   "fecha": "2026-12-30",
+   "cambios": [
+    {
+     "pagina": "por-donde-empezar.html",
+     "es": "Se ve mejor que no hay que empezar por el chat: es lo más fácil la primera vez, y las demás formas de crear se eligen sin seguir un orden.",
+     "ca": "Es veu millor que no cal començar pel xat: és el més fàcil la primera vegada, i les altres formes de crear es trien sense seguir un ordre.",
+     "gl": "Vese mellor que non hai que comezar polo chat: é o máis doado a primeira vez, e as demais formas de crear elíxense sen seguir unha orde.",
+     "eu": "Argiago ikusten da ez dela txatetik hasi behar: errazena da lehen aldian, eta sortzeko beste moduak ordenarik jarraitu gabe aukeratzen dira.",
+     "en": "It is now clearer that there is no need to start with the chat: it is the easiest option the first time, and the other ways of creating can be chosen in any order."
+    }
+   ]
+  },
+  {
    "version": "1.9",
    "fecha": "2026-12-29",
    "cambios": [

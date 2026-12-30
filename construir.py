@@ -30,7 +30,7 @@ NOMBRE = "Vibe coding en marcha"
 LEMA = "Crear recursos educativos con inteligencia artificial, desde el primer día"
 DATOS = json.loads((RAIZ / "datos/consolas.json").read_text(encoding="utf-8"))
 PASOS = [
-    (1, "En el chat", "Nunca he creado un recurso con IA", "Sin instalar nada. Para una sola página es suficiente.", "Empezar aquí", "paso-1.html"),
+    (1, "En el chat", "Nunca he creado un recurso con IA", "Sin instalar nada. Para una sola página es suficiente.", "Ver cómo", "paso-1.html"),
     (2, "En una web", "Quiero varias pantallas sin instalar nada", "Con Google AI Studio u otra parecida.", "Ver cómo", "paso-2.html"),
     (3, "En el ordenador", "Quiero tener los archivos en mi ordenador", "Con un programa de ventanas y botones, sin terminal.", "Ver cómo", "paso-3.html"),
     (4, "En la terminal", "Me gusta trabajar con la terminal", "Además, puede ponerse en marcha sola, hacer un trabajo y cerrarse.", "Ver cómo", "paso-4.html"),
@@ -657,8 +657,8 @@ def formas():
     una = lambda n, s, t, d, r, u: (f'<li class="p{n}"><a href="{u}"><span class="dice"><span class="num">{T(s)}</span><b>{T("«")}{e(T(t))}{T("»")}</b></span><span class="parada">{dibujo(f"parada-{n}")}</span><span class="cuenta"><span class="desc">{e(T(d))}</span>'
                 f'<span class="ir">{T(r)}{icono("arrow-right")}</span></span></a></li>')
     return f"""<div class="eleccion"><i class="astro" aria-hidden="true"></i><div class="camino libre">
-<div class="grupo-1"><h3>{T("La primera vez")}</h3><p>{T("Se empieza por aquí.")}</p></div><ul>{una(*PASOS[0])}</ul>
-<div class="grupo-2"><h3>{T("Después, solo si hace falta")}</h3><p>{T("Se elige lo que interese, sin pasar por todo. Para los agentes, conviene conocer antes la terminal.")}</p></div><ul>{"".join(una(*p) for p in PASOS[1:])}</ul></div></div>"""
+<div class="grupo-1"><h3 id="la-primera-vez">{T("Si es la primera vez")}</h3><p>{T("Lo más fácil es el chat.")}</p></div><ul>{una(*PASOS[0])}</ul>
+<div class="grupo-2"><h3 id="despues-solo-si-hace-falta">{T("Si ya se ha probado el chat, o se busca otra cosa")}</h3><p>{T("Se elige lo que interese, sin seguir un orden. Para los agentes, conviene conocer antes la terminal.")}</p></div><ul>{"".join(una(*p) for p in PASOS[1:])}</ul></div></div>"""
 
 
 def portada():
