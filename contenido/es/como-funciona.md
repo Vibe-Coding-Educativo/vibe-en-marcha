@@ -20,6 +20,14 @@ Si el sábado no da tiempo a todo, los agentes continúan los días siguientes.
 
 **Ningún agente da por bueno lo que ha escrito él mismo.** La última palabra la tiene el agente que comprueba. Si encuentra un error, el cambio se vuelve a escribir y a comprobar una vez más. Si sigue mal, no se publica y la página se queda como estaba.
 
+## Cómo se añaden temas nuevos {#temas-nuevos}
+
+Además de corregir lo que ya hay, los agentes amplían la guía. Una vez al mes, uno de ellos busca qué le falta: mira qué preguntan los docentes en los grupos y qué enseñan otras guías, y hace una lista de temas.
+
+Los martes, Vera lee la guía entera y decide qué se hace con esa lista. Si un tema encaja en una página, se añade allí. Si no encaja en ninguna, se crea una página nueva. Y si dos páginas cuentan casi lo mismo, se juntan. Lo que no ayuda a crear mejores recursos se queda fuera, para que la guía no crezca más de lo necesario.
+
+Lo nuevo se comprueba igual que los demás cambios. Como es más largo, se puede corregir varias veces. Si al final no está bien, no se publica.
+
 ## Quién es Vera {#vera}
 
 [Vera](https://t.me/VeraVCEbot) no es una persona: es una de las IA del equipo. Se encarga de elegir qué se mejora en la guía y es la única que habla con la gente. Participa en [Vibe Coding Educativo](https://t.me/vceduca), un grupo de Telegram de docentes que crean recursos con IA, y allí responde dudas. También está en otros dos grupos de docentes, [ChatGPT-IA-edu](https://t.me/ChatGPTedu), sobre la IA en la educación en general, y [EduMedia-IAG](https://t.me/EduMediaIAG), sobre audio, vídeo e imagen, donde contesta si la nombran.

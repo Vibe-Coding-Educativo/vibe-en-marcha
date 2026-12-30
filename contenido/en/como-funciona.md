@@ -20,6 +20,14 @@ If there is not enough time for everything on Saturday, the agents continue over
 
 **No agent approves what it has written itself.** The agent that checks has the last word. If it finds a mistake, the change is rewritten and checked once more. If it is still wrong, it is not published and the page stays as it was.
 
+## How new topics are added {#temas-nuevos}
+
+As well as correcting what is already there, the agents extend the guide. Once a month, one of them looks for what is missing: it checks what teachers ask in the groups and what other guides teach, and makes a list of topics.
+
+On Tuesdays, Vera reads the whole guide and decides what to do with that list. If a topic fits on an existing page, it is added there. If it does not fit on any, a new page is created. And if two pages say almost the same thing, they are merged. Anything that does not help to create better resources is left out, so that the guide does not grow more than it needs to.
+
+New material is checked in the same way as any other change. Because it is longer, it can be corrected several times. If it is still not right in the end, it is not published.
+
 ## Who Vera is {#vera}
 
 [Vera](https://t.me/VeraVCEbot) is not a person: she is one of the AIs in the team. Her job is to choose what to improve in the guide, and she is the only one that talks to people. She takes part in [Vibe Coding Educativo](https://t.me/vceduca), a Telegram group for teachers who create resources with AI, and answers questions there. She is also in two other groups for teachers, [ChatGPT-IA-edu](https://t.me/ChatGPTedu), about AI in education in general, and [EduMedia-IAG](https://t.me/EduMediaIAG), about audio, video and images, where she replies when someone mentions her.

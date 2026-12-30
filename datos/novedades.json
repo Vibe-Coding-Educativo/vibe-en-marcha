@@ -22,6 +22,14 @@
    "fecha": "2026-12-30",
    "cambios": [
     {
+     "pagina": "como-funciona.html",
+     "es": "Explica cómo crece la guía: los agentes buscan qué temas faltan y Vera decide cuáles se añaden.",
+     "ca": "Explica com creix la guia: els agents busquen quins temes hi falten i la Vera decideix quins s'hi afegeixen.",
+     "gl": "Explica como medra a guía: os axentes buscan que temas faltan e Vera decide cales se engaden.",
+     "eu": "Gida nola hazten den azaltzen du: agenteek zer gai falta diren bilatzen dute, eta Verak erabakitzen du zein gehitu.",
+     "en": "It explains how the guide grows: the agents look for missing topics and Vera decides which ones are added."
+    },
+    {
      "pagina": "por-donde-empezar.html",
      "es": "Se ve mejor que no hay que empezar por el chat: es lo más fácil la primera vez, y las demás formas de crear se eligen sin seguir un orden.",
      "ca": "Es veu millor que no cal començar pel xat: és el més fàcil la primera vegada, i les altres formes de crear es trien sense seguir un ordre.",

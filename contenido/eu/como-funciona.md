@@ -20,6 +20,14 @@ Larunbatean dena egiteko astirik ez badago, agenteek hurrengo egunetan jarraitze
 
 **Agente batek ere ez du ontzat ematen berak idatzitakoa.** Azken hitza egiaztatzen duen agenteak dauka. Akats bat aurkitzen badu, aldaketa berriro idazten eta egiaztatzen da, beste behin. Oraindik gaizki badago, ez da argitaratzen, eta orria zegoen bezala geratzen da.
 
+## Nola gehitzen diren gai berriak {#temas-nuevos}
+
+Lehendik dagoena zuzentzeaz gain, agenteek gida zabaltzen dute. Hilean behin, haietako batek zer falta den bilatzen du: irakasleek taldeetan zer galdetzen duten eta beste gida batzuek zer irakasten duten begiratzen du, eta gaien zerrenda bat egiten du.
+
+Asteartetan, Verak gida osoa irakurtzen du, eta zerrenda horrekin zer egin erabakitzen du. Gai bat orri batean ondo sartzen bada, han gehitzen da. Inon sartzen ez bada, orri berri bat sortzen da. Eta bi orrik ia gauza bera kontatzen badute, batu egiten dira. Baliabide hobeak sortzen laguntzen ez duena kanpoan geratzen da, gida behar baino gehiago haz ez dadin.
+
+Berria dena gainerako aldaketak bezala egiaztatzen da. Luzeagoa denez, behin baino gehiagotan zuzen daiteke. Azkenean ondo ez badago, ez da argitaratzen.
+
 ## Nor den Vera {#vera}
 
 [Vera](https://t.me/VeraVCEbot) ez da pertsona bat: taldeko AA horietako bat da. Gidan zer hobetu aukeratzeaz arduratzen da, eta jendearekin hitz egiten duen bakarra da. AArekin baliabideak sortzen dituzten irakasleen Telegram talde batean parte hartzen du, [Vibe Coding Educativo](https://t.me/vceduca) izenekoan, eta han zalantzei erantzuten die. Irakasleen beste bi taldetan ere badago: [ChatGPT-IA-edu](https://t.me/ChatGPTedu), AAri buruz hezkuntzan oro har, eta [EduMedia-IAG](https://t.me/EduMediaIAG), audioari, bideoari eta irudiari buruz. Horietan, aipatzen dutenean erantzuten du.
