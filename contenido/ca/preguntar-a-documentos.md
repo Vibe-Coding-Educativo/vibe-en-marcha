@@ -1,14 +1,34 @@
 paso: 0
 titulo: Preguntar a uns documents (RAG)
-entrada: Què és un RAG, amb Gemini Notebook com a exemple, i quan val la pena crear-ne un.
+entrada: Què és un RAG, què necessita per funcionar i quan val la pena crear-ne un.
 
 ## Què és un RAG {#rag}
 
-L'exemple més conegut és **[Gemini Notebook](https://notebook.google.com/)**, que abans es deia NotebookLM. Se li donen uns documents, se li fa una pregunta i respon a partir d'aquests documents, amb citacions que porten al fragment original.
+Un RAG és un programa que respon preguntes a partir d'uns documents concrets: les normes d'un centre, uns apunts, les actes d'un equip. **Primer cerca i després respon**: localitza els fragments que tracten de la pregunta, els passa a una IA i aquesta redacta la resposta amb ells. Si està ben fet, indica d'on surt cada cosa.
 
-Quan hi ha molts documents, [n'extreu el més important per a aquella pregunta i amb això prepara la resposta](https://support.google.com/gemininotebook/answer/16164461?hl=ca). Això és un RAG: **primer cerca i després respon**. Les sigles volen dir, en anglès, «generació augmentada per recuperació».
+Es fa així perquè una IA només pot llegir una quantitat limitada de text cada vegada. Amb unes poques pàgines, n'hi ha prou de donar-les-hi senceres al xat; amb centenars de documents, cal triar què se li dona. Les sigles volen dir, en anglès, «generació augmentada per recuperació».
 
 {{esquema:rag}}
+
+## Què necessita per funcionar {#piezas}
+
+Té cinc peces. Les tres primeres es preparen abans de la primera pregunta; les altres dues treballen cada vegada que algú pregunta.
+
+- **Els documents, en text que es pugui llegir.** Un PDF escanejat és una foto de la pàgina, i cal reconèixer-ne les lletres. Alguns programes ho fan sols; si no, es pot demanar a la IA. Per comprovar-ho, es pregunta per alguna cosa que sigui en aquell document. Si un document està antiquat o mal llegit, la resposta també sortirà malament.
+- **Els fragments.** Cada document es divideix en trossos, per exemple d'uns quants paràgrafs, i s'apunta de quin document i de quina pàgina surt cadascun. Així després es pot posar la citació.
+- **L'índex.** És com l'índex d'un llibre, però ordenat pel que significa cada fragment i no només per les seves paraules. Per això, en preguntar per «mòbils», pot trobar una norma que diu «telèfons». Quan canvia un document, cal posar-lo al dia.
+- **El cercador.** Compara la pregunta amb l'índex i tria els pocs fragments que més s'hi assemblen.
+- **La IA que redacta.** Rep la pregunta i aquests fragments, amb la instrucció de respondre només amb ells, citar-los i dir que no ho sap si no hi és.
+
+La IA que redacta només veu el que li ha passat el cercador. Per això, quan una resposta és dolenta, l'error pot venir d'abans: el document es va llegir malament, el tros es va tallar per on no tocava o el cercador en va triar un altre.
+
+::: plegado Per saber-ne més: com se cerca per significat
+Un altre model d'IA converteix cada fragment en una llista de nombres que representa el que vol dir. Amb la pregunta es fa el mateix, i es trien els fragments amb els nombres més semblants. En anglès, aquestes llistes es diuen «embeddings».
+
+La cerca per significat pot passar per alt una dada exacta, com un codi o el número d'un article. Per això se sol combinar amb la cerca de paraules de sempre.
+
+El tall dels trossos també importa. Si un diu «en aquest cas, s'avisarà la família» i el cas era al tros anterior, ja no s'entén. Per evitar-ho, es pot repetir a cada tros una mica del final de l'anterior.
+:::
 
 ## Com fer-lo servir millor {#utilizar}
 
@@ -17,15 +37,18 @@ Quan hi ha molts documents, [n'extreu el més important per a aquella pregunta i
 - **Comptar o repassar-ho tot és el que fa pitjor.** Amb «quantes vegades es parla dels mòbils?», pot comptar només els fragments que ha trobat.
 - **També s'equivoca.** Abans de donar per bona una resposta, s'obre la citació i es llegeix.
 
-Els documents es pugen als servidors de Google: no han de tenir dades de l'alumnat, i cal tenir dret a fer-los servir.
+Si el programa és un servei d'internet, els documents s'envien a l'empresa que l'ofereix: no han de tenir dades de l'alumnat, i cal tenir dret a fer-los servir.
 
 ## Quan en cal un de propi {#propio}
 
-Gairebé sempre n'hi ha prou amb Gemini Notebook. El quadern [es pot compartir amb un enllaç](https://support.google.com/gemininotebook/answer/16322204?hl=ca), i aquest enllaç es posa a l'aplicació o al web. Qui l'obri necessita un compte de Google.
+Hi ha programes que ja porten totes aquestes peces muntades: es pugen els documents i es pregunta. Dos exemples:
 
-Un RAG propi té sentit en tres casos: si els documents no poden sortir de l'ordinador, si la resposta ha d'aparèixer dins de l'aplicació o si els ha de consultar un agent mentre treballa. Abans de començar, convé parlar-ne amb la IA:
+- **[Gemini Notebook](https://notebook.google.com/)**, que abans es deia NotebookLM. El quadern [es pot compartir amb un enllaç](https://support.google.com/gemininotebook/answer/16322204?hl=ca), i aquest enllaç es posa a l'aplicació o al web. Qui l'obri necessita un compte de Google; si és el del centre, [qui l'administra ha d'haver activat el programa](https://support.google.com/gemininotebook/answer/16164461?hl=ca).
+- **Els projectes de Claude.** Amb poc material, la IA el llegeix sencer, també en els comptes gratuïts. Quan n'hi ha molt, cerca els fragments, però [només en els plans de pagament](https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects).
 
-«Tinc les normes i els documents del centre en PDF i vull que s'hi puguin fer preguntes. Ha de respondre només amb el que diguin, indicar el document i la pàgina, i dir que no ho sap si no hi és. No facis res encara: digue'm si en tinc prou amb Gemini Notebook, què guanyaria amb un de propi, si es pot fer gratis i on anirien els documents».
+Un de propi té sentit en tres casos: si els documents no poden sortir de l'ordinador, si la resposta ha d'aparèixer dins de l'aplicació o si els ha de consultar un agent mentre treballa. Abans de començar, convé parlar-ne amb la IA, per exemple així:
+
+«Tinc les normes i els documents del centre en PDF i vull que s'hi puguin fer preguntes. Ha de respondre només amb el que diguin, indicar el document i la pàgina, i dir que no ho sap si no hi és. No facis res encara: digue'm si em serveix un programa que ja ho faci, què guanyaria amb un de propi, si es pot fer gratis i on anirien els documents».
 
 Si després es crea, hi ha tres coses que cal vigilar:
 

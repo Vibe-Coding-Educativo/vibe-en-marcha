@@ -1,14 +1,34 @@
 paso: 0
 titulo: Ask some documents (RAG)
-entrada: What a RAG is, with Gemini Notebook as an example, and when it is worth creating one.
+entrada: What a RAG is, what it needs in order to work and when it is worth creating one.
 
 ## What a RAG is {#rag}
 
-The best-known example is **[Gemini Notebook](https://notebook.google.com/)**, formerly called NotebookLM. It is given some documents, it is asked a question and it answers from them, with citations that lead to the original passage.
+A RAG is a program that answers questions from a specific set of documents: a school's rules, some notes, the minutes of a team's meetings. **First it searches, then it answers**: it finds the passages about the question and hands them to an AI, which writes the answer from them. If it is well made, it says where each thing comes from.
 
-When there are many documents, [it extracts what matters most for that question and uses it to prepare the answer](https://support.google.com/gemininotebook/answer/16164461?hl=en). That is a RAG: **first it searches, then it answers**. The letters stand for “retrieval-augmented generation”.
+It works this way because an AI can only read a limited amount of text at a time. A few pages can simply be given to it whole in the chat; with hundreds of documents, someone or something has to choose what it is given. The letters stand for “retrieval-augmented generation”.
 
 {{esquema:rag}}
+
+## What it needs in order to work {#piezas}
+
+It has five parts. The first three are prepared before the first question; the other two work every time someone asks.
+
+- **The documents, as readable text.** A scanned PDF is a photo of the page, and the letters have to be recognised. Some programs do this by themselves; if not, the AI can be asked to do it. To check, a question can be asked about something that is in that document. If a document is out of date or was read badly, the answer will be wrong too.
+- **The passages.** Each document is divided into pieces, for example a few paragraphs long, and a note is kept of which document and page each one comes from. That makes it possible to add the citation later.
+- **The index.** It is like the index of a book, but arranged by what each passage means and not only by its words. That is why a question about “mobiles” can find a rule that says “telephones”. When a document changes, the index has to be updated.
+- **The search tool.** It compares the question with the index and picks the few passages that are closest to it.
+- **The AI that writes.** It receives the question and those passages, with the instruction to answer only from them, cite them and say it doesn't know if the answer isn't there.
+
+The AI that writes only sees what the search tool has given it. So when an answer is poor, the fault may lie earlier: the document was read badly, the piece was cut in the wrong place or the search tool picked a different one.
+
+::: plegado Find out more: how searching by meaning works
+Another AI model turns each passage into a list of numbers that represents what it means. The same is done with the question, and the passages with the most similar numbers are chosen. These lists are called “embeddings”.
+
+Searching by meaning can miss an exact detail, such as a code or the number of an article. That is why it is usually combined with ordinary word search.
+
+Where the pieces are cut also matters. If one says “in that case, the family will be informed” and the case was in the previous piece, it no longer makes sense. To avoid this, a little of the end of the previous piece can be repeated in each one.
+:::
 
 ## How to use it better {#utilizar}
 
@@ -17,15 +37,18 @@ When there are many documents, [it extracts what matters most for that question 
 - **Counting or going through everything is what it does worst.** Asked “how many times are mobile phones mentioned?”, it may count only the passages it has found.
 - **It also makes mistakes.** Before accepting an answer, the citation should be opened and read.
 
-The documents are uploaded to Google's servers: they must not contain student data, and there must be a right to use them.
+If the program is an internet service, the documents are sent to the company that provides it: they must not contain student data, and there must be a right to use them.
 
 ## When a custom one is needed {#propio}
 
-Gemini Notebook is almost always enough. The notebook [can be shared with a link](https://support.google.com/gemininotebook/answer/16322204?hl=en), and that link goes in the application or on the website. Anyone opening it needs a Google account.
+Some programs already come with all those parts in place: the documents are uploaded and questions are asked. Two examples:
 
-A custom RAG makes sense in three cases: if the documents cannot leave the computer, if the answer has to appear inside the application, or if an agent is going to consult them while it works. Before starting, it is worth talking it over with the AI:
+- **[Gemini Notebook](https://notebook.google.com/)**, formerly called NotebookLM. The notebook [can be shared with a link](https://support.google.com/gemininotebook/answer/16322204?hl=en), and that link goes in the application or on the website. Anyone opening it needs a Google account; if it is a school account, [its administrator must have turned the program on](https://support.google.com/gemininotebook/answer/16164461?hl=en).
+- **Claude projects.** When there is little material, the AI reads all of it, on free accounts too. When there is a lot, it searches for the passages, but [only on paid plans](https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects).
 
-“I have the school's rules and documents as PDFs and I want people to be able to ask them questions. It must answer only with what they say, give the document and the page, and say it doesn't know if the answer isn't there. Don't do anything yet: tell me whether Gemini Notebook is enough, what I would gain with a custom one, whether it can be done for free and where the documents would go.”
+A custom one makes sense in three cases: if the documents cannot leave the computer, if the answer has to appear inside the application, or if an agent is going to consult them while it works. Before starting, it is worth talking it over with the AI, for example like this:
+
+“I have the school's rules and documents as PDFs and I want people to be able to ask them questions. It must answer only with what they say, give the document and the page, and say it doesn't know if the answer isn't there. Don't do anything yet: tell me whether a program that already does this would suit me, what I would gain with a custom one, whether it can be done for free and where the documents would go.”
 
 If it is then created, there are three things to watch:
 

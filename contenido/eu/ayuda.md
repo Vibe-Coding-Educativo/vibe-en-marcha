@@ -32,4 +32,4 @@ Lan bat esleitzen zaion AA bat da. Urratsak erabakitzen ditu, fitxategiak eta pr
 AAri zeregin zehatz bat beti modu berean egiten irakasten dioten argibide gordeak dira. Hainbat proiektutan erabil daitezke.
 
 ## rag | RAG
-Erantzun aurretik, dokumentu batzuetan galderari buruzko zatiak bilatu eta haietan oinarrituta erantzuten duen programa bat. Gemini Notebook da ezagunena. [Dokumentu batzuei galdetzea (RAG)](preguntar-a-documentos.html) orrian azaltzen da.
+Erantzun aurretik, dokumentu batzuetan galderari buruzko zatiak bilatu eta haietan oinarrituta erantzuna idazten duen programa bat. [Dokumentu batzuei galdetzea (RAG)](preguntar-a-documentos.html) orrian azaltzen da.

@@ -8,6 +8,14 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "preguntar-a-documentos.html",
+     "es": "Se explica mejor qué es un RAG, qué cinco piezas necesita para funcionar y por qué a veces contesta mal; Gemini Notebook queda como un ejemplo más.",
+     "ca": "S'explica millor què és un RAG, quines cinc peces necessita per funcionar i per què de vegades respon malament; Gemini Notebook queda com un exemple més.",
+     "gl": "Explícase mellor que é un RAG, que cinco pezas necesita para funcionar e por que ás veces contesta mal; Gemini Notebook queda como un exemplo máis.",
+     "eu": "Hobeto azaltzen da zer den RAG bat, zer bost pieza behar dituen funtzionatzeko eta zergatik erantzuten duen batzuetan gaizki; Gemini Notebook beste adibide bat baino ez da orain.",
+     "en": "There is a clearer explanation of what a RAG is, the five parts it needs in order to work and why it sometimes gives poor answers; Gemini Notebook is now just one example."
+    },
+    {
      "pagina": "publicar.html",
      "es": "Un apartado nuevo ayuda a decidir qué hacer si una aplicación necesita datos del alumnado, con cuatro opciones que empiezan por no pedirlos.",
      "ca": "Un apartat nou ajuda a decidir què cal fer si una aplicació necessita dades de l'alumnat, amb quatre opcions que comencen per no demanar-les.",

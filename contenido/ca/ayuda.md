@@ -32,4 +32,4 @@ Una IA a la qual s'encarrega una feina, més enllà de respondre una pregunta. D
 Un conjunt d'instruccions guardades que ensenyen a la IA a fer una tasca concreta sempre de la mateixa manera. Es pot fer servir en diversos projectes.
 
 ## rag | RAG
-Un programa que, abans de respondre, cerca en uns documents els fragments que tracten de la pregunta i respon a partir d'aquests. Gemini Notebook és el més conegut. S'explica a [Preguntar a uns documents (RAG)](preguntar-a-documentos.html).
+Un programa que, abans de respondre, cerca en uns documents els fragments que tracten de la pregunta i redacta la resposta a partir d'aquests. S'explica a [Preguntar a uns documents (RAG)](preguntar-a-documentos.html).
