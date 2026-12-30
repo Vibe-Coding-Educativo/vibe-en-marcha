@@ -1,8 +1,94 @@
 [
- {"id": "empezar", "nombre": "Empezar", "trata": "Para quien llega por primera vez. Ayuda a elegir por dónde empezar, da ideas para probar y compara las herramientas que se pueden utilizar.", "icono": "lightbulb", "dibujo": "por-donde-empezar", "paginas": ["por-donde-empezar", "ideas", "sistemas"]},
- {"id": "crear", "nombre": "Formas de crear", "trata": "Cinco formas de crear un recurso con IA, desde una página en el chat hasta agentes que trabajan solos. No hay que pasar por todas: se elige la que haga falta. El número indica cuánto hace la IA por su cuenta.", "icono": "layout-grid", "dibujo": "paso-3", "paginas": ["paso-1", "paso-2", "paso-3", "paso-4", ["paso-5", ["agentes-memoria", "agentes-equipo", "agentes-cuidados"]]]},
- {"id": "tecnicas", "nombre": "Técnicas", "trata": "Lo que sirve con cualquier forma de crear: conversar mejor con la IA, partir de algo ya hecho o añadir un buscador. Cada página se puede leer por separado, cuando haga falta.", "icono": "puzzle", "dibujo": "adaptar", "paginas": ["conversar", "adaptar", "material", "buscador", "preguntar-a-documentos"]},
- {"id": "revisar", "nombre": "Revisar y publicar", "trata": "Lo que conviene mirar antes de compartir una aplicación y dónde ponerla después: costumbres que evitan problemas, la evaluación para el aula y los sitios donde publicarla.", "icono": "clipboard-check", "dibujo": "evaluar", "paginas": ["buenas-practicas", "evaluar", ["publicar", ["github"]]]},
- {"id": "ayuda", "nombre": "Ayuda", "trata": "Para cuando algo no funciona o no se entiende una palabra: los problemas más habituales, con lo que se le puede decir a la IA, y un glosario.", "icono": "wrench", "dibujo": "fallos", "paginas": ["si-algo-falla", "ayuda"]},
- {"id": "sobre", "nombre": "Sobre la guía", "trata": "Quién hace la guía y cómo se mantiene al día, qué ha cambiado y qué ocurre con los datos de quien la visita.", "icono": "book-open", "dibujo": "agentes-equipo", "paginas": ["como-funciona", "novedades", "creditos"]}
+ {
+  "id": "empezar",
+  "nombre": "Empezar",
+  "trata": "Para quien llega por primera vez. Ayuda a elegir por dónde empezar, da ideas para probar y compara las herramientas que se pueden utilizar.",
+  "icono": "lightbulb",
+  "dibujo": "por-donde-empezar",
+  "paginas": [
+   "por-donde-empezar",
+   "ideas",
+   "sistemas"
+  ]
+ },
+ {
+  "id": "crear",
+  "nombre": "Formas de crear",
+  "trata": "Cinco formas de crear un recurso con IA, desde una página en el chat hasta agentes que trabajan solos. No hay que pasar por todas: se elige la que haga falta. El número indica cuánto hace la IA por su cuenta.",
+  "icono": "layout-grid",
+  "dibujo": "paso-3",
+  "paginas": [
+   "paso-1",
+   "paso-2",
+   "paso-3",
+   "paso-4",
+   [
+    "paso-5",
+    [
+     "agentes-memoria",
+     "agentes-equipo",
+     "agentes-cuidados"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "tecnicas",
+  "nombre": "Técnicas",
+  "trata": "Lo que sirve con cualquier forma de crear: conversar mejor con la IA, partir de algo ya hecho o añadir un buscador. Cada página se puede leer por separado, cuando haga falta.",
+  "icono": "puzzle",
+  "dibujo": "adaptar",
+  "paginas": [
+   "conversar",
+   "adaptar",
+   [
+    "material",
+    [
+     "imagenes"
+    ]
+   ],
+   "buscador",
+   "preguntar-a-documentos"
+  ]
+ },
+ {
+  "id": "revisar",
+  "nombre": "Revisar y publicar",
+  "trata": "Lo que conviene mirar antes de compartir una aplicación y dónde ponerla después: costumbres que evitan problemas, la evaluación para el aula y los sitios donde publicarla.",
+  "icono": "clipboard-check",
+  "dibujo": "evaluar",
+  "paginas": [
+   "buenas-practicas",
+   "evaluar",
+   [
+    "publicar",
+    [
+     "github"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ayuda",
+  "nombre": "Ayuda",
+  "trata": "Para cuando algo no funciona o no se entiende una palabra: los problemas más habituales, con lo que se le puede decir a la IA, y un glosario.",
+  "icono": "wrench",
+  "dibujo": "fallos",
+  "paginas": [
+   "si-algo-falla",
+   "ayuda"
+  ]
+ },
+ {
+  "id": "sobre",
+  "nombre": "Sobre la guía",
+  "trata": "Quién hace la guía y cómo se mantiene al día, qué ha cambiado y qué ocurre con los datos de quien la visita.",
+  "icono": "book-open",
+  "dibujo": "agentes-equipo",
+  "paginas": [
+   "como-funciona",
+   "novedades",
+   "creditos"
+  ]
+ }
 ]

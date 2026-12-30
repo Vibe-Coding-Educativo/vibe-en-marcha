@@ -10,6 +10,8 @@ Una fitxa o uns apunts es poden convertir en una activitat interactiva. S'adjunt
 
 Després cal comparar els enunciats i les solucions amb l'original, perquè la IA els pot canviar. El document no ha de tenir noms, notes ni altres dades de l'alumnat, i ha de ser propi o amb una llicència que permeti adaptar-lo.
 
+Per afegir fotos o dibuixos que no desapareguin en compartir el recurs, es pot consultar [Afegir imatges](imagenes.html).
+
 ## La mateixa fitxa, per emplenar-la a la pantalla {#rellenar}
 
 Si no es vol un joc, sinó la fitxa de sempre amb espais per escriure-hi:

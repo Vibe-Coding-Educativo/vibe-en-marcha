@@ -56,7 +56,7 @@ Se a aplicación ten varios ficheiros, súbese o ZIP, descomprímese alí mesmo 
 
 {{captura:classroom-adjuntar.webp|Un material de Classroom co ficheiro HTML anexado e os botóns «Subir» e «Publicar» sinalados|Classroom: con «Cargar» («Subir» na imaxe) anéxase o ficheiro, que queda debaixo da descrición. Despois prémese «Publicar».}}
 
-Desde decembro de 2026, [Drive mostra a aplicación en marcha](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), en vez do seu código. Todo ten que estar nun só ficheiro, que se lle pode pedir á IA. Google anúnciao para o navegador, así que no móbil hai que probalo antes. Se non se ve ben, engádese unha ligazón, por exemplo a de [Google Sites](#sites).
+Desde decembro de 2026, [Drive mostra a aplicación en marcha](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), en vez do seu código. Todo ten que estar [nun só ficheiro](imagenes.html#comprobar), que se lle pode pedir á IA. Google anúnciao para o navegador, así que no móbil hai que probalo antes. Se non se ve ben, engádese unha ligazón, por exemplo a de [Google Sites](#sites).
 :::
 
 ::: plegado Poñela en Google Sites {#sites}

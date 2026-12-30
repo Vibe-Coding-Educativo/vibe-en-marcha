@@ -10,6 +10,8 @@ Fitxa bat edo apunte batzuk jarduera interaktibo bihur daitezke. Dokumentua txat
 
 Gero, enuntziatuak eta erantzunak jatorrizkoarekin alderatu behar dira, AAk alda ditzakeelako. Dokumentuak ez du ikasleen izenik, notarik edo bestelako daturik izan behar, eta norberarena izan behar du edo egokitzeko aukera ematen duen lizentzia bat eduki.
 
+Baliabidea partekatzean desagertuko ez diren argazkiak edo marrazkiak gehitzeko, [Irudiak gehitzea](imagenes.html) orria kontsulta daiteke.
+
 ## Fitxa bera, pantailan betetzeko {#rellenar}
 
 Jolas bat nahi ez bada, baizik eta betiko fitxa, idazteko hutsuneekin:

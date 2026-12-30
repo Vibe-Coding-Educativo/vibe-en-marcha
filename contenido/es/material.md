@@ -10,6 +10,8 @@ Una ficha o unos apuntes pueden convertirse en una actividad interactiva. Se adj
 
 Después hay que comparar los enunciados y las soluciones con el original, porque la IA puede cambiarlos. El documento no debe tener nombres, notas ni otros datos del alumnado, y tiene que ser propio o con una licencia que permita adaptarlo.
 
+Para añadir fotos o dibujos que no desaparezcan al compartir el recurso, se puede consultar [Añadir imágenes](imagenes.html).
+
 ## La misma ficha, para rellenarla en la pantalla {#rellenar}
 
 Si no se quiere un juego, sino la ficha de siempre con huecos donde escribir:

@@ -56,7 +56,7 @@ Aplikazioak hainbat fitxategi baditu, ZIPa igotzen da, bertan deskonprimitzen da
 
 {{captura:classroom-adjuntar.webp|Classroomeko material bat, HTML fitxategia erantsita eta «Subir» eta «Publicar» botoiak nabarmenduta|Classroom: igotzeko botoiarekin («Subir») fitxategia eransten da, eta deskribapenaren azpian geratzen da. Gero, argitaratzeko botoia («Publicar») sakatzen da.}}
 
-2026ko abendutik, [Drivek aplikazioa martxan erakusten du](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), kodea erakutsi beharrean. Dena fitxategi bakar batean egon behar da, eta hori AAri eska dakioke. Googlek nabigatzailerako iragarri du; beraz, mugikorrean aurrez probatu behar da. Ondo ikusten ez bada, esteka bat eransten da, adibidez [Google Sitesekoa](#sites).
+2026ko abendutik, [Drivek aplikazioa martxan erakusten du](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), kodea erakutsi beharrean. Dena [fitxategi bakar batean](imagenes.html#comprobar) egon behar da, eta hori AAri eska dakioke. Googlek nabigatzailerako iragarri du; beraz, mugikorrean aurrez probatu behar da. Ondo ikusten ez bada, esteka bat eransten da, adibidez [Google Sitesekoa](#sites).
 :::
 
 ::: plegado Google Sitesen jartzea {#sites}

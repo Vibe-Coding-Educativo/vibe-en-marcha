@@ -56,7 +56,7 @@ Si la aplicación tiene varios archivos, se sube el ZIP, se descomprime allí mi
 
 {{captura:classroom-adjuntar.webp|Un material de Classroom con el archivo HTML adjunto y los botones «Subir» y «Publicar» señalados|Classroom: con «Subir» se adjunta el archivo, que queda debajo de la descripción. Después se pulsa «Publicar».}}
 
-Desde diciembre de 2026, [Drive muestra la aplicación en marcha](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), en vez de su código. Todo tiene que estar en un solo archivo, que se le puede pedir a la IA. Google lo anuncia para el navegador, así que en el móvil hay que probarlo antes. Si no se ve bien, se adjunta un enlace, por ejemplo el de [Google Sites](#sites).
+Desde diciembre de 2026, [Drive muestra la aplicación en marcha](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), en vez de su código. Todo tiene que estar [en un solo archivo](imagenes.html#comprobar), que se le puede pedir a la IA. Google lo anuncia para el navegador, así que en el móvil hay que probarlo antes. Si no se ve bien, se adjunta un enlace, por ejemplo el de [Google Sites](#sites).
 :::
 
 ::: plegado Ponerla en Google Sites {#sites}

@@ -20,8 +20,9 @@ Dena [GitHubeko biltegian](https://github.com/Vibe-Coding-Educativo/vibe-en-marc
 | Atkinson Hyperlegible **letra** | Braille Institute of America | [SIL Open Font License 1.1](../recursos/fuentes/OFL.txt) |
 | [Lucide](https://lucide.dev/) **ikonoak** | Lucide Icons eta kolaboratzaileak; batzuk Cole Bemisen Feather proiektutik datoz | [ISC eta MIT](../recursos/iconos/LICENSE) |
 | Taldearen **ikurra** | [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) komunitatea | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.eu) |
+| Lore baten **argazkia**, [Irudiak gehitzea](imagenes.html) orriko pantaila-argazkietan | Jefficus, [Wikimedia Commonsen](https://commons.wikimedia.org/wiki/File:RanunculusRepens-FoxRoost-Newfoundland.jpg) | Jabari publikoa |
 
-Pantaila-argazkiek Anthropic, GitHub, Google, Microsoft, Moodle, Netlify, OpenAI eta OpenCode enpresen programak eta webguneak erakusten dituzte. Nola erabiltzen diren azaltzeko bakarrik daude hemen. Markak eta eskubideak enpresa horienak dira, eta gidaren lizentziak ez ditu barne hartzen.
+Pantaila-argazkiek Anthropic, GitHub, Google, Microsoft, Moodle, Netlify, OpenAI, OpenCode eta Wikimedia Commonsen programak eta webguneak erakusten dituzte. Nola erabiltzen diren azaltzeko bakarrik daude hemen. Markak eta eskubideak haien titularrenak dira, eta gidaren lizentziak ez ditu barne hartzen.
 
 ## Pribatutasuna {#privacidad}
 

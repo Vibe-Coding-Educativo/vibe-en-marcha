@@ -20,8 +20,9 @@ Everything is in [its GitHub repository](https://github.com/Vibe-Coding-Educativ
 | Atkinson Hyperlegible **typeface** | Braille Institute of America | [SIL Open Font License 1.1](../recursos/fuentes/OFL.txt) |
 | [Lucide](https://lucide.dev/) **icons** | Lucide Icons and contributors; some come from Feather, by Cole Bemis | [ISC and MIT](../recursos/iconos/LICENSE) |
 | Group **emblem** | [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) community | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) |
+| **Photo** of a flower, in the screenshots in [Add images](imagenes.html) | Jefficus, on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RanunculusRepens-FoxRoost-Newfoundland.jpg) | Public domain |
 
-The screenshots show programs and websites by Anthropic, GitHub, Google, Microsoft, Moodle, Netlify, OpenAI and OpenCode. They are included only to explain how to use them. The trademarks and rights belong to those companies and are not covered by the guide's licence.
+The screenshots show programs and websites by Anthropic, GitHub, Google, Microsoft, Moodle, Netlify, OpenAI, OpenCode and Wikimedia Commons. They are included only to explain how to use them. The trademarks and rights belong to their respective owners and are not covered by the guide's licence.
 
 ## Privacy {#privacidad}
 

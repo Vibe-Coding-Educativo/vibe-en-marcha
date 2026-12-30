@@ -56,7 +56,7 @@ If the app has several files, the ZIP is uploaded, unzipped there, and “index.
 
 {{captura:classroom-adjuntar.webp|A Classroom material with the HTML file attached and the “Subir” (Upload) and “Publicar” (Post) buttons highlighted|Classroom: “Upload” (“Subir”) attaches the file, which appears below the description. Then “Post” (“Publicar”) is clicked.}}
 
-Since December 2026, [Drive shows the app running](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html) instead of its code. Everything has to be in a single file, which the AI can be asked for. Google announced this for the web browser, so it needs testing on a phone first. If it does not display properly, a link can be attached instead, such as the one from [Google Sites](#sites).
+Since December 2026, [Drive shows the app running](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html) instead of its code. Everything has to be [in a single file](imagenes.html#comprobar), which the AI can be asked for. Google announced this for the web browser, so it needs testing on a phone first. If it does not display properly, a link can be attached instead, such as the one from [Google Sites](#sites).
 :::
 
 ::: plegado Adding it to Google Sites {#sites}

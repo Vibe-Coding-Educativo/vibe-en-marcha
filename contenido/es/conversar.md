@@ -61,7 +61,7 @@ No hace falta una IA especial ni saber diseño: sirve cualquier chatbot, como lo
 
 1. **Decir para quién es y qué ambiente se busca**: «Que sea visualmente atractiva, para alumnado de 8 años, como un cuento ilustrado».
 2. **Pedir varios diseños antes de elegir**: «Enséñame tres estilos distintos de la primera pantalla».
-3. **Enseñarle un ejemplo.** Se adjunta una captura de una página que guste y se le dice por qué: los colores, el tipo de letra o el orden. Se toma el estilo, sin copiar las imágenes ni los logotipos.
+3. **Enseñarle un ejemplo.** Se adjunta una captura de una página que guste y se le dice por qué: los colores, el tipo de letra o el orden. Se toma el estilo, [sin copiar las imágenes](imagenes.html) ni los logotipos.
 4. **Contar lo que se ve**, y pedir los cambios de uno en uno: «Todo parece igual de importante» o «Los botones se ven apagados».
 5. **Mirarla en un móvil** y comprobar que el texto se lee bien sobre el fondo.
 

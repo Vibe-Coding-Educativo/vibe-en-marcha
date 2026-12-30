@@ -61,7 +61,7 @@ No cal una IA especial ni saber disseny: serveix qualsevol xatbot, com els d'[Al
 
 1. **Dir per a qui és i quin ambient es busca**: «Que sigui visualment atractiva, per a alumnat de 8 anys, com un conte il·lustrat».
 2. **Demanar diversos dissenys abans de triar**: «Ensenya'm tres estils diferents de la primera pantalla».
-3. **Ensenyar-li un exemple.** S'adjunta una captura d'una pàgina que agradi i se li diu per què: els colors, el tipus de lletra o l'ordre. Se n'agafa l'estil, sense copiar-ne les imatges ni els logotips.
+3. **Ensenyar-li un exemple.** S'adjunta una captura d'una pàgina que agradi i se li diu per què: els colors, el tipus de lletra o l'ordre. Se n'agafa l'estil, [sense copiar-ne les imatges](imagenes.html) ni els logotips.
 4. **Explicar el que es veu**, i demanar els canvis d'un en un: «Tot sembla igual d'important» o «Els botons es veuen apagats».
 5. **Mirar-la en un mòbil** i comprovar que el text es llegeix bé sobre el fons.
 

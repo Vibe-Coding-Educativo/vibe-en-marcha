@@ -61,7 +61,7 @@ Ez da AA berezirik behar, ezta diseinuaz jakin beharrik ere: edozein txatbotek b
 
 1. **Norentzat den eta zer giro bilatzen den esatea**: «Izan dadila ikusgarria, 8 urteko ikasleentzat, ipuin ilustratu bat bezala».
 2. **Aukeratu aurretik hainbat diseinu eskatzea**: «Erakutsi lehen pantailaren hiru estilo desberdin».
-3. **Adibide bat erakustea.** Gustuko orri baten pantaila-argazkia eransten da, eta zergatik gustatzen den esaten zaio: koloreak, letra-mota edo ordena. Estiloa hartzen da, irudiak eta logotipoak kopiatu gabe.
+3. **Adibide bat erakustea.** Gustuko orri baten pantaila-argazkia eransten da, eta zergatik gustatzen den esaten zaio: koloreak, letra-mota edo ordena. Estiloa hartzen da, [irudiak](imagenes.html) eta logotipoak kopiatu gabe.
 4. **Ikusten dena kontatzea**, eta aldaketak banan-banan eskatzea: «Badirudi denak garrantzi bera duela» edo «Botoien koloreak motelegiak dira».
 5. **Mugikorrean begiratzea** eta testua atzealdearen gainean ondo irakurtzen dela egiaztatzea.
 

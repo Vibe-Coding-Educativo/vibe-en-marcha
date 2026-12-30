@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.10",
+   "fecha": "2026-12-30",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "imagenes.html",
+     "es": "Nueva página, «Añadir imágenes»: de dónde sacar fotos y dibujos, cómo citarlos y cómo comprobar que no desaparecen al compartir el recurso.",
+     "ca": "Nova pàgina, «Afegir imatges»: d'on treure fotos i dibuixos, com citar-los i com comprovar que no desapareixen en compartir el recurs.",
+     "gl": "Nova páxina, «Engadir imaxes»: de onde sacar fotos e debuxos, como citalos e como comprobar que non desaparecen ao compartir o recurso.",
+     "eu": "Orri berria, «Irudiak gehitzea»: argazkiak eta marrazkiak nondik atera, nola aipatu eta nola egiaztatu ez direla desagertzen baliabidea partekatzean.",
+     "en": "New page, “Add images”: where to get photos and drawings, how to credit them and how to check that they do not disappear when the resource is shared."
+    }
+   ]
+  },
+  {
    "version": "1.9.1",
    "fecha": "2026-12-30",
    "cambios": [

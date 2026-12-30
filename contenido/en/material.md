@@ -10,6 +10,8 @@ A worksheet or a set of notes can become an interactive activity. The document i
 
 The exercise statements and solutions must then be compared with the original, because the AI may change them. The document must not contain names, marks or other student data, and it must be the teacher’s own or have a licence that allows adaptation.
 
+To add photos or drawings that do not disappear when the resource is shared, see [Add images](imagenes.html).
+
 ## The same worksheet, to fill in on screen {#rellenar}
 
 When the aim is not a game but the usual worksheet with spaces to write in:

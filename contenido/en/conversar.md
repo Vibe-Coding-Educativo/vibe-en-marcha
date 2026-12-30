@@ -61,7 +61,7 @@ No special AI or design skills are needed: any chatbot will do, such as those li
 
 1. **Say who it is for and what mood it should have**: “Make it visually attractive, for 8-year-old students, like an illustrated storybook”.
 2. **Ask for several designs before choosing**: “Show me three different styles for the first screen”.
-3. **Show it an example.** Attach a screenshot of an appealing page and say what makes it work: the colours, the typeface or the layout. The style can be borrowed, but not the images or logos.
+3. **Show it an example.** Attach a screenshot of an appealing page and say what makes it work: the colours, the typeface or the layout. The style can be borrowed, but [not the images](imagenes.html) or logos.
 4. **Describe what is on the screen**, and ask for changes one at a time: “Everything looks equally important” or “The buttons look dull”.
 5. **Look at it on a phone** and check that the text is easy to read against the background.
 

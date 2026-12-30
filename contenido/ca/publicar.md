@@ -56,7 +56,7 @@ Si l'aplicació té diversos fitxers, es puja el ZIP, es descomprimeix allà mat
 
 {{captura:classroom-adjuntar.webp|Un material de Classroom amb el fitxer HTML adjunt i els botons «Subir» i «Publicar» assenyalats|Classroom: amb «Puja» («Subir») s'adjunta el fitxer, que queda sota la descripció. Després es prem «Publica».}}
 
-Des del desembre del 2026, [Drive mostra l'aplicació en marxa](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), en lloc del codi. Tot ha d'estar en un sol fitxer, que es pot demanar a la IA. Google ho anuncia per al navegador, així que al mòbil cal provar-ho abans. Si no es veu bé, s'adjunta un enllaç, per exemple el de [Google Sites](#sites).
+Des del desembre del 2026, [Drive mostra l'aplicació en marxa](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), en lloc del codi. Tot ha d'estar [en un sol fitxer](imagenes.html#comprobar), que es pot demanar a la IA. Google ho anuncia per al navegador, així que al mòbil cal provar-ho abans. Si no es veu bé, s'adjunta un enllaç, per exemple el de [Google Sites](#sites).
 :::
 
 ::: plegado Posar-la a Google Sites {#sites}
