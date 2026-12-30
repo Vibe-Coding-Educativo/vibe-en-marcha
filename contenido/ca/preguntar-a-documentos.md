@@ -26,7 +26,7 @@ Es copien en una carpeta nova, sense dades de l'alumnat: la IA que prepara el RA
 [S'obre la carpeta al programa](paso-3.html#abrir-la-carpeta) i, al quadre de text, s'escriu una cosa com aquesta. És un exemple: es canvien les dades per les pròpies.
 
 ```{=html}
-<div class="copiable prompt"><p class="texto" tabindex="0">En aquesta carpeta hi ha uns seixanta PDF amb les normes i els protocols del meu centre. Alguns estan escanejats i canvien un cop l'any. Vull fer-los preguntes amb les meves paraules i rebre la resposta: un RAG. El faré servir només jo, en aquest ordinador. Ha de respondre només amb el que diguin els documents, indicar de quin document i de quina pàgina surt cada cosa i dir que no ho sap si no hi és. No sé programar i prefereixo que no costi diners. No facis res encara: digue'm si en tinc prou amb un programa que ja ho faci, què em proposes, què caldria instal·lar, quant costaria i on s'enviarien els documents. Pregunta'm el que et falti.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copiar el prompt</span></button></div>
+<div class="copiable prompt"><p class="texto" tabindex="0">En aquesta carpeta hi ha uns seixanta PDF amb les normes i els protocols del meu centre. Alguns estan escanejats i canvien un cop l'any. Vull fer-los preguntes amb les meves paraules i rebre la resposta: un RAG. El faré servir només jo, en aquest ordinador. Ha de respondre només amb el que diguin els documents, indicar de quin document i de quina pàgina surt cada cosa i dir que no ho sap si no hi és. No facis res encara: digue'm si en tinc prou amb un programa que ja ho faci, què em proposes, què caldria instal·lar i on s'enviarien els documents. Pregunta'm el que et falti.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copiar el prompt</span></button></div>
 ```
 
 Aquestes són les dades que més ajuden la IA:
@@ -35,7 +35,7 @@ Aquestes són les dades que més ajuden la IA:
 - **Cada quant canvien**, perquè sigui fàcil posar-lo al dia.
 - **Qui preguntarà i des d'on**: una sola persona al seu ordinador o diverses des d'una pàgina web. És el que més canvia el resultat.
 - **Com ha de respondre**: només amb els documents, amb la citació i reconeixent el que no troba.
-- **Quins límits hi ha**: quant es pot gastar i si els documents es poden enviar a un servei d'internet.
+- **Quins límits hi ha**: si els documents es poden enviar a un servei d'internet.
 :::
 
 ::: paso

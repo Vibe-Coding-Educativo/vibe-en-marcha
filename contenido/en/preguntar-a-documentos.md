@@ -26,7 +26,7 @@ They are copied into a new folder, with no student data: the AI that prepares th
 [The folder is opened in the program](paso-3.html#abrir-la-carpeta) and something like this is typed in the text box. It is an example: the details are changed to fit each case.
 
 ```{=html}
-<div class="copiable prompt"><p class="texto" tabindex="0">This folder has about sixty PDFs with my school's rules and protocols. Some are scanned, and they change once a year. I want to ask them questions in my own words and get the answer: a RAG. Only I will use it, on this computer. It must answer only with what the documents say, give the document and page each thing comes from, and say it doesn't know if the answer isn't there. I can't code and I would rather it didn't cost money. Don't do anything yet: tell me whether a program that already does this would be enough for me, what you suggest, what would have to be installed, how much it would cost and where the documents would be sent. Ask me for anything you're missing.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copy prompt</span></button></div>
+<div class="copiable prompt"><p class="texto" tabindex="0">This folder has about sixty PDFs with my school's rules and protocols. Some are scanned, and they change once a year. I want to ask them questions in my own words and get the answer: a RAG. Only I will use it, on this computer. It must answer only with what the documents say, give the document and page each thing comes from, and say it doesn't know if the answer isn't there. Don't do anything yet: tell me whether a program that already does this would be enough for me, what you suggest, what would have to be installed and where the documents would be sent. Ask me for anything you're missing.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copy prompt</span></button></div>
 ```
 
 These are the details that help the AI most:
@@ -35,7 +35,7 @@ These are the details that help the AI most:
 - **How often they change**, so that it is easy to keep up to date.
 - **Who is going to ask, and from where**: one person on their own computer or several from a web page. This is what changes the result most.
 - **How it has to answer**: only from the documents, with the citation, and admitting what it cannot find.
-- **What limits there are**: how much can be spent and whether the documents can be sent to an internet service.
+- **What limits there are**: whether the documents can be sent to an internet service.
 :::
 
 ::: paso

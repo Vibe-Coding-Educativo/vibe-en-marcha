@@ -26,7 +26,7 @@ Karpeta berri batean kopiatzen dira, ikasleen daturik gabe: RAGa prestatzen duen
 [Karpeta programan irekitzen da](paso-3.html#abrir-la-carpeta), eta testu-koadroan honelako zerbait idazten da. Adibide bat da: datuen ordez, norberarenak jartzen dira.
 
 ```{=html}
-<div class="copiable prompt"><p class="texto" tabindex="0">Karpeta honetan hirurogei bat PDF daude, nire ikastetxeko arauekin eta protokoloekin. Batzuk eskaneatuta daude, eta urtean behin aldatzen dira. Nire hitzekin galderak egin eta erantzuna jaso nahi dut: RAG bat. Nik bakarrik erabiliko dut, ordenagailu honetan. Dokumentuek diotenarekin bakarrik erantzun behar du, gauza bakoitza zein dokumentutatik eta orrialdetatik ateratzen den adierazi, eta erantzuna hor ez badago, ez dakiela esan. Ez dakit programatzen, eta nahiago dut dirurik ez kostatzea. Ez egin ezer oraindik: esan nahikoa dudan hori jada egiten duen programa batekin, zer proposatzen didazun, zer instalatu beharko litzatekeen, zenbat kostatuko litzatekeen eta nora bidaliko liratekeen dokumentuak. Galdetu falta zaizuna.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Kopiatu prompta</span></button></div>
+<div class="copiable prompt"><p class="texto" tabindex="0">Karpeta honetan hirurogei bat PDF daude, nire ikastetxeko arauekin eta protokoloekin. Batzuk eskaneatuta daude, eta urtean behin aldatzen dira. Nire hitzekin galderak egin eta erantzuna jaso nahi dut: RAG bat. Nik bakarrik erabiliko dut, ordenagailu honetan. Dokumentuek diotenarekin bakarrik erantzun behar du, gauza bakoitza zein dokumentutatik eta orrialdetatik ateratzen den adierazi, eta erantzuna hor ez badago, ez dakiela esan. Ez egin ezer oraindik: esan nahikoa dudan hori jada egiten duen programa batekin, zer proposatzen didazun, zer instalatu beharko litzatekeen eta nora bidaliko liratekeen dokumentuak. Galdetu falta zaizuna.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Kopiatu prompta</span></button></div>
 ```
 
 Hauek dira AAri gehien laguntzen dioten datuak:
@@ -35,7 +35,7 @@ Hauek dira AAri gehien laguntzen dioten datuak:
 - **Zenbatean behin aldatzen diren**, eguneratzea erraza izan dadin.
 - **Nork galdetuko duen eta nondik**: pertsona bakar batek bere ordenagailuan edo hainbatek web-orri batetik. Horrek aldatzen du gehien emaitza.
 - **Nola erantzun behar duen**: dokumentuekin bakarrik, aipuarekin eta aurkitzen ez duena onartuz.
-- **Zer muga dauden**: zenbat gasta daitekeen eta dokumentuak interneteko zerbitzu batera bidal daitezkeen.
+- **Zer muga dauden**: dokumentuak interneteko zerbitzu batera bidal daitezkeen.
 :::
 
 ::: paso

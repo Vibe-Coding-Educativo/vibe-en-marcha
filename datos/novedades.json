@@ -9,6 +9,14 @@
    "cambios": [
     {
      "pagina": "preguntar-a-documentos.html",
+     "es": "El prompt de ejemplo para pedir un RAG de uso personal es más corto: ya no habla de dinero ni de saber programar.",
+     "ca": "El prompt d'exemple per demanar un RAG d'ús personal és més curt: ja no parla de diners ni de saber programar.",
+     "gl": "O prompt de exemplo para pedir un RAG de uso persoal é máis curto: xa non fala de diñeiro nin de saber programar.",
+     "eu": "Erabilera pertsonaleko RAG bat eskatzeko adibideko prompta laburragoa da: jada ez du diruaz ez programatzen jakiteaz hitz egiten.",
+     "en": "The example prompt for requesting a RAG for personal use is shorter: it no longer mentions money or knowing how to code."
+    },
+    {
+     "pagina": "preguntar-a-documentos.html",
      "es": "Se explica paso a paso cómo pedirle un RAG a la IA, con un prompt de ejemplo para adaptar, los datos que hay que darle y cómo probarlo; el resto de la página es más corto.",
      "ca": "S'explica pas a pas com demanar un RAG a la IA, amb un prompt d'exemple per adaptar, les dades que cal donar-li i com provar-lo; la resta de la pàgina és més curta.",
      "gl": "Explícase paso a paso como pedirlle un RAG á IA, cun prompt de exemplo para adaptar, os datos que hai que darlle e como probalo; o resto da páxina é máis curto.",

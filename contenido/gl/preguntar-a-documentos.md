@@ -26,7 +26,7 @@ Cópianse nun cartafol novo, sen datos do alumnado: a IA que prepara o RAG pode 
 [Ábrese o cartafol no programa](paso-3.html#abrir-la-carpeta) e, no cadro de texto, escríbese algo como isto. É un exemplo: cámbianse os datos polos propios.
 
 ```{=html}
-<div class="copiable prompt"><p class="texto" tabindex="0">Neste cartafol hai uns sesenta PDF coas normas e os protocolos do meu centro. Algúns están escaneados e cambian unha vez ao ano. Quero facerlles preguntas coas miñas palabras e recibir a resposta: un RAG. Utilizareino só eu, neste ordenador. Ten que contestar só co que digan os documentos, indicar de que documento e páxina sae cada cousa e dicir que non o sabe se non está. Non sei programar e prefiro que non custe diñeiro. Non fagas nada aínda: dime se me abonda cun programa que xa o faga, que me propós, que habería que instalar, canto custaría e a onde se enviarían os documentos. Pregúntame o que che falte.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copiar o prompt</span></button></div>
+<div class="copiable prompt"><p class="texto" tabindex="0">Neste cartafol hai uns sesenta PDF coas normas e os protocolos do meu centro. Algúns están escaneados e cambian unha vez ao ano. Quero facerlles preguntas coas miñas palabras e recibir a resposta: un RAG. Utilizareino só eu, neste ordenador. Ten que contestar só co que digan os documentos, indicar de que documento e páxina sae cada cousa e dicir que non o sabe se non está. Non fagas nada aínda: dime se me abonda cun programa que xa o faga, que me propós, que habería que instalar e a onde se enviarían os documentos. Pregúntame o que che falte.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copiar o prompt</span></button></div>
 ```
 
 Estes son os datos que máis lle axudan á IA:
@@ -35,7 +35,7 @@ Estes son os datos que máis lle axudan á IA:
 - **Cada canto cambian**, para que sexa doado poñelo ao día.
 - **Quen vai preguntar e desde onde**: unha soa persoa no seu ordenador ou varias desde unha páxina web. É o que máis cambia o resultado.
 - **Como ten que contestar**: só cos documentos, coa cita e recoñecendo o que non atopa.
-- **Que límites hai**: canto se pode gastar e se os documentos se poden enviar a un servizo de internet.
+- **Que límites hai**: se os documentos se poden enviar a un servizo de internet.
 :::
 
 ::: paso
