@@ -53,5 +53,25 @@
     "Redacta la respuesta y pone la cita, para poder comprobarla."
    ]
   ]
+ },
+ "busquedas": {
+  "forma": "tarjetas",
+  "partes": [
+   [
+    "search",
+    "Buscador simple",
+    "Encuentra las palabras exactas. Al buscar «móvil», sale lo que dice «móvil»."
+   ],
+   [
+    "book-open",
+    "Con sinónimos",
+    "Encuentra también otras palabras previstas. Al buscar «móvil», sale lo que dice «teléfono»."
+   ],
+   [
+    "messages-square",
+    "RAG",
+    "Busca por el significado y contesta. Al preguntar por el móvil, responde con lo que dicen las normas."
+   ]
+  ]
  }
 }

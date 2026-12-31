@@ -608,7 +608,7 @@ def marco(archivo, titulo, contenido, paso=0):
     (RAIZ / IDIOMA / archivo).write_text(pag, encoding="utf-8")
 
 
-DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos", "creditos": "evaluar", "como-funciona": "agentes-equipo", "novedades": "buenas", "preguntar-a-documentos": "buscar-y-preguntar"}
+DIBUJOS = {"buenas-practicas": "buenas", "si-algo-falla": "fallos", "creditos": "evaluar", "como-funciona": "agentes-equipo", "novedades": "buenas", "preguntar-a-documentos": "buscar-y-preguntar", "busqueda": "agente-fuentes"}
 
 
 APARTADO = re.compile("|".join((

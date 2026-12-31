@@ -3,6 +3,44 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.11",
+   "fecha": "2026-12-31",
+   "cambios": [
+    {
+     "pagina": "busqueda.html",
+     "es": "Nueva página, «Buscar en páginas y documentos»: qué diferencia hay entre un buscador simple, uno que entiende sinónimos y un RAG, y cómo pedir cada uno.",
+     "ca": "Nova pàgina, «Cercar en pàgines i documents»: quina diferència hi ha entre un cercador simple, un que entén sinònims i un RAG, i com demanar cadascun.",
+     "gl": "Nova páxina, «Buscar en páxinas e documentos»: que diferenza hai entre un buscador simple, un que entende sinónimos e un RAG, e como pedir cada un.",
+     "eu": "Orri berria, «Orrietan eta dokumentuetan bilatzea»: zer alde dagoen bilatzaile soil baten, sinonimoak ulertzen dituen baten eta RAG baten artean, eta nola eskatu bakoitza.",
+     "en": "New page, “Search pages and documents”: the difference between a simple search box, one that understands synonyms and a RAG, and how to ask for each."
+    },
+    {
+     "pagina": "preguntar-a-documentos.html",
+     "es": "El RAG se presenta como un buscador propio para los agentes, y pedirlo es más sencillo: basta una frase, y los documentos pueden estar en varias carpetas.",
+     "ca": "El RAG es presenta com un cercador propi per als agents, i demanar-lo és més senzill: n'hi ha prou amb una frase, i els documents poden ser en diverses carpetes.",
+     "gl": "O RAG preséntase como un buscador propio para os axentes, e pedilo é máis sinxelo: abonda cunha frase, e os documentos poden estar en varios cartafoles.",
+     "eu": "RAGa agenteentzako bilatzaile propio gisa aurkezten da, eta errazagoa da eskatzea: esaldi bat nahikoa da, eta dokumentuak hainbat karpetatan egon daitezke.",
+     "en": "The RAG is presented as a search tool for agents, and asking for one is simpler: one sentence is enough, and the documents can be in several folders."
+    },
+    {
+     "pagina": "buscador.html",
+     "es": "La página del buscador con sinónimos es más corta y lleva ejemplos de búsquedas.",
+     "ca": "La pàgina del cercador amb sinònims és més curta i porta exemples de cerques.",
+     "gl": "A páxina do buscador con sinónimos é máis curta e leva exemplos de buscas.",
+     "eu": "Sinonimoak ulertzen dituen bilatzailearen orria laburragoa da eta bilaketen adibideak ditu.",
+     "en": "The page on the search box with synonyms is shorter and includes sample searches."
+    },
+    {
+     "pagina": "index.html",
+     "es": "En el ordenador, el texto ocupa todo el ancho de la página, con la letra algo más grande.",
+     "ca": "A l'ordinador, el text ocupa tota l'amplada de la pàgina, amb la lletra una mica més gran.",
+     "gl": "No ordenador, o texto ocupa todo o ancho da páxina, coa letra algo máis grande.",
+     "eu": "Ordenagailuan, testuak orriaren zabalera osoa hartzen du, letra pixka bat handiagoarekin.",
+     "en": "On a computer, the text takes up the full width of the page, in slightly larger type."
+    }
+   ]
+  },
+  {
    "version": "1.10",
    "fecha": "2026-12-30",
    "ia": true,

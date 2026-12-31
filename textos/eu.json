@@ -293,5 +293,11 @@
  "Visual Studio Code: los archivos a la izquierda, el código en el centro y la conversación con la IA a la derecha.": "Visual Studio Code: fitxategiak ezkerrean, kodea erdian eta AArekiko elkarrizketa eskuinean.",
  "ChatGPT (con Codex)": "ChatGPT (Codexekin)",
  "Claude (con Claude Code)": "Claude (Claude Coderekin)",
- "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo.": "Zer aldatu den gidan, berrienetik zaharrenera."
+ "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo.": "Zer aldatu den gidan, berrienetik zaharrenera.",
+ "Buscador simple": "Bilatzaile soila",
+ "Encuentra las palabras exactas. Al buscar «móvil», sale lo que dice «móvil».": "Hitz zehatzak aurkitzen ditu. «Mugikor» bilatzean, «mugikor» dioena agertzen da.",
+ "Con sinónimos": "Sinonimoekin",
+ "Encuentra también otras palabras previstas. Al buscar «móvil», sale lo que dice «teléfono».": "Aurreikusitako beste hitz batzuk ere aurkitzen ditu. «Mugikor» bilatzean, «telefono» dioena agertzen da.",
+ "RAG": "RAG",
+ "Busca por el significado y contesta. Al preguntar por el móvil, responde con lo que dicen las normas.": "Esanahiaren arabera bilatu eta erantzun egiten du. Mugikorraz galdetzean, arauek diotenarekin erantzuten du."
 }

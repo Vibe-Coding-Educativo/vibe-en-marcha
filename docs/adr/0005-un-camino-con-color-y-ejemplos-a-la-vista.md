@@ -24,3 +24,7 @@ La primera versión era casi toda texto sobre fondo claro. Juanjo la vio «muy s
 ## Consecuencias
 
 Un cambio de tareas entre pasos se hace en `REPARTO` (`construir.py`), y un rótulo nuevo, en los cinco idiomas.
+
+## Ancho del texto (31-12-2026)
+
+El texto ya no lleva un ancho máximo propio y acaba en el mismo margen que las tarjetas y los esquemas: el límite anterior dejaba un hueco a la derecha en el ordenador. A cambio, las líneas son más largas, y para compensarlo la letra crece un poco con la ventana. En el móvil no cambia nada.

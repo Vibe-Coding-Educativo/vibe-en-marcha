@@ -1,54 +1,30 @@
 paso: 0
 titulo: Dokumentu batzuei galdetzea (RAG)
-entrada: Zer den RAG bat, nola eskatu bat AAri eta zein programak egiten duten jada.
+entrada: Bilatzaile propio bat, agenteek erantzun aurretik dokumentuak kontsulta ditzaten.
 
 ## Zer den RAG bat {#rag}
 
-RAG bat dokumentu jakin batzuetan oinarrituta galderei erantzuten dien programa bat da: ikastetxe bateko arauak, apunte batzuk edo talde baten aktak izan daitezke dokumentu horiek. **Lehenik bilatu eta gero erantzuten du**: galderari buruzko zatiak aurkitzen ditu, eta AA batek haiekin idazten du erantzuna. Ondo eginda badago, gauza bakoitza nondik ateratzen den adierazten du. Siglek, ingelesez, «berreskuratze bidez areagotutako sorkuntza» esan nahi dute.
+RAG batek dokumentu batzuetan bilatzen du, eta aurkitzen duenarekin erantzuten du. Dokumentuak ikastetxe bateko arauak, apunte batzuk edo talde baten aktak izan daitezke. **Lehenik bilatu eta gero erantzuten du**: galderari buruzko zatiak aurkitzen ditu, beste hitz batzuekin esanda badaude ere, eta AA batek erantzuna idazten du eta nondik ateratzen den adierazten du. Siglek, ingelesez, «berreskuratze bidez areagotutako sorkuntza» esan nahi dute.
 
 {{esquema:rag}}
 
-Orrialde gutxi batzuk badira, ez da RAGik behar: nahikoa da txatean eranstea eta galdetzea. Erabilgarria da AAk aldi berean guztiak irakurri ezin dituen adina dokumentu daudenean.
+Orrialde gutxi batzuk badira, ez da RAGik behar: nahikoa da txatean eranstea eta galdetzea.
+
+## Agenteentzako bilatzaile propio bat {#agentes}
+
+Ordenagailuan lan egiten duen [agente](paso-5.html) batek fitxategiak ireki eta haietan hitzak bila ditzake. Ehunka dokumenturekin denbora gehiago behar du, eta ez du aurkitzen beste modu batera esanda dagoena. RAG batekin bere bilatzailea du: jarduera bat prestatzean, lehenik gordetako gidak, arauak eta materialak kontsultatzen ditu, eta gauza bakoitza nondik ateratzen den esaten du.
+
+Zuzenean galdetzeko ere balio du. Agenteari «Zer diote arauek txangoetako mugikorrei buruz?» galdetzen zaio, eta hark bilatu eta erantzun egiten du.
 
 ## Nola eskatu AAri {#pedir}
 
-Ez da jakin behar barrutik nola egiten den. Azaldu behar da zer dokumentu dauden, nork galdetuko duen eta nolakoak izan behar duten erantzunek. Erosoena karpeta batekin lan egiten duen programa bat da, [ordenagailuan](paso-3.html).
+[Ordenagailuan](paso-3.html) lan egiten duen programa batean, hau idazten da: **«RAG bat muntatu nahi dut nire dokumentuekin»**, eta non dauden esaten da. Ez da beharrezkoa lekuz aldatzea edo biltzea: karpeta batean edo batzuetan egon daitezke. AAk behar duena galdetzen du, RAGa prestatzen du eta nola erabiltzen den azaltzen du.
 
-::: paso
-### Dokumentuak biltzea
+Eginda dagoenean, hau esan dakioke: «Kontsultatu nirekin lan egiten duzun guztietan». Eta dokumentuak gehitzen badira: «Eguneratu RAGa».
 
-Karpeta berri batean kopiatzen dira, ikasleen daturik gabe: RAGa prestatzen duen AAk irakur ditzake, eta horrek ia beti esan nahi du AA hori eskaintzen duen enpresari bidaltzea. Erabiltzeko eskubidea ere eduki behar da. Ordenagailutik atera ezin badira, aurrera egin baino lehen komeni da [kasu horretan zer egin](#sin-salir) irakurtzea.
-:::
+Probatzeko, erantzuna ezaguna duen zerbait eta dokumentuetan ez dagoen zerbait galdetzen dira. Huts egiten badu, kontatu egiten zaio: «Txangoei buruz galdetu diot eta jantokiko arauarekin erantzun du».
 
-::: paso
-### Zer behar den azaltzea
-
-[Karpeta programan irekitzen da](paso-3.html#abrir-la-carpeta), eta testu-koadroan honelako zerbait idazten da. Adibide bat da: datuen ordez, norberarenak jartzen dira.
-
-```{=html}
-<div class="copiable prompt"><p class="texto" tabindex="0">Karpeta honetan hirurogei bat PDF daude, nire ikastetxeko arauekin eta protokoloekin. Batzuk eskaneatuta daude, eta urtean behin aldatzen dira. Nire hitzekin galderak egin eta erantzuna jaso nahi dut: RAG bat. Nik bakarrik erabiliko dut, ordenagailu honetan. Dokumentuek diotenarekin bakarrik erantzun behar du, gauza bakoitza zein dokumentutatik eta orrialdetatik ateratzen den adierazi, eta erantzuna hor ez badago, ez dakiela esan. Ez egin ezer oraindik: esan nahikoa dudan hori jada egiten duen programa batekin, zer proposatzen didazun, zer instalatu beharko litzatekeen eta nora bidaliko liratekeen dokumentuak. Galdetu falta zaizuna.</p><button type="button" class="copiar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Kopiatu prompta</span></button></div>
-```
-
-Hauek dira AAri gehien laguntzen dioten datuak:
-
-- **Zer dokumentu diren**: zeri buruzkoak diren, zenbat dauden, zer formatutan dauden eta baten bat eskaneatuta dagoen.
-- **Zenbatean behin aldatzen diren**, eguneratzea erraza izan dadin.
-- **Nork galdetuko duen eta nondik**: pertsona bakar batek bere ordenagailuan edo hainbatek web-orri batetik. Horrek aldatzen du gehien emaitza.
-- **Nola erantzun behar duen**: dokumentuekin bakarrik, aipuarekin eta aurkitzen ez duena onartuz.
-- **Zer muga dauden**: dokumentuak interneteko zerbitzu batera bidal daitezkeen.
-:::
-
-::: paso
-### Proposamenaz hitz egitea
-
-AAk proposamen batekin erantzungo du, eta agian galderekin. Zerbait ulertzen ez bada, esan egiten zaio: «Azaldu hitz teknikorik gabe», «Ba al dago modu errazagorik?» edo «Zer egin beharko nuke nik dokumentu bat aldatzen den bakoitzean?». Proposamena egokia iruditzen denean, lau edo bost dokumenturekin hasteko eskatzen zaio, eta RAGa nola irekitzen den eta galderak non idazten diren azaltzeko.
-:::
-
-::: paso
-### Erantzun ezaguneko galderekin probatzea
-
-AAk esan bezala irekitzen da, eta erantzuna ezaguna duten hainbat galdera egiten dira, baita dokumentuetan erantzunik ez duen bat ere, hori onartzen duen edo erantzuna asmatzen duen ikusteko. Aipu bakoitza ireki eta alderatu egiten da. Huts egiten duena gertatu den bezala kontatzen da: «Txangoei buruz galdetu diot, eta jantokiko arauarekin erantzun du. Begiratu zergatik aukeratu duen zati hori, eta zuzendu». Ondo erantzuten duenean, gainerako dokumentuak gehitzeko eskatzen zaio.
-:::
+**Karpetek ez dute ikasleen daturik izan behar.** RAGa ordenagailuan egon arren, AAk aurkitzen dituen zatiak irakurtzen ditu, eta horrek ia beti esan nahi du AA eskaintzen duen enpresari bidaltzea.
 
 ::: plegado Beste pertsona batzuek webgune batetik erabiliko badute
 Hasieratik esaten da: «Irakasleek web-orri batetik erabiliko dute». Bi gauza aldatzen dira:
@@ -60,8 +36,24 @@ Zerbitzuaren baldintzak ere irakurri behar dira: zerbitzu batzuek doan bidaltzen
 :::
 
 ::: plegado Dokumentuak ordenagailutik atera ezin badira {#sin-salir}
-AAri inolako dokumenturik eman aurretik esaten zaio, eta dena asmatutako dokumentuekin prestatzen da. Erantzuna ordenagailuan instalatutako AA batek idatz dezake: ez du erabileragatik kobratzen eta ez ditu dokumentuak bidaltzen, baina ordenagailu indartsua behar du eta okerrago erantzun ohi du. Benetako dokumentuak amaieran gehitzen dira, karpeta hori RAGa sortu duen programarekin ireki gabe.
+AAri inolako dokumenturik eman aurretik esaten zaio: «Dokumentuak ezin dira nire ordenagailutik atera». Dena asmatutako dokumentuekin prestatzen da. Erantzuna ordenagailuan instalatutako AA batek idatz dezake: ez du erabileragatik kobratzen eta ez ditu dokumentuak bidaltzen, baina ordenagailu indartsua behar du eta okerrago erantzun ohi du. Benetako dokumentuak amaieran gehitzen dira, karpeta hori RAGa sortu duen programarekin ireki gabe.
 :::
+
+## Jada egiten duten programak {#propio}
+
+Badira barruan RAG bat duten programak: dokumentuak igo eta galdetu egiten da. Dokumentuak programa eskaintzen duen enpresari bidaltzen zaizkio; beraz, horiek ere ez dute ikasleen daturik izan behar. Bi adibide:
+
+- **[Gemini Notebook](https://notebook.google.com/)**, lehen NotebookLM izena zuena. Koadernoa [esteka batekin parteka daiteke](https://support.google.com/gemininotebook/answer/16322204?hl=es), eta esteka hori aplikazioan edo webgunean jartzen da. Irekitzen duenak Googleko kontu bat behar du; ikastetxekoa bada, [kontua administratzen duenak programa aktibatuta eduki behar du](https://support.google.com/gemininotebook/answer/16164461?hl=es).
+- **Clauderen proiektuak.** Material gutxi dagoenean, AAk osorik irakurtzen du, baita doako kontuetan ere. Asko dagoenean, zatiak bilatzen ditu, baina [ordainpeko planetan bakarrik](https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects).
+
+Propio batek zentzua du agenteek kontsultatu behar badute, dokumentuak ordenagailutik atera ezin badira edo erantzunak aplikazio baten barruan agertu behar badu.
+
+## Nola erabili hobeto {#utilizar}
+
+- **Galdera zehatz batek hobeto funtzionatzen du** orokor batek baino, bilaketak gehiago asmatzen duelako.
+- **Ez aurkitzeak ez du frogatzen ez dagoenik.** Beste hitz batzuekin galde daiteke.
+- **Zenbatzea edo dena errepasatzea da okerren egiten duena.** «Zenbat aldiz hitz egiten da mugikorrei buruz?» galdetuta, baliteke aurkitu dituen zatiak bakarrik zenbatzea.
+- **Oker ere badabil batzuetan.** Erantzun bat ontzat eman aurretik, aipua ireki eta irakurri egiten da.
 
 ## Zer behar duen funtzionatzeko {#piezas}
 
@@ -82,29 +74,3 @@ Esanahiaren araberako bilaketak datu zehatz bati ihes egiten utz diezaioke, hala
 
 Zatiak nondik mozten diren ere garrantzitsua da. Zati batek «kasu horretan, familiari jakinaraziko zaio» badio eta kasua aurreko zatian bazegoen, ez da ulertzen. Hori saihesteko, zati bakoitzean aurrekoaren amaieraren pixka bat errepika daiteke.
 :::
-
-## Nola erabili hobeto {#utilizar}
-
-- **Galdera zehatz batek hobeto funtzionatzen du** orokor batek baino, bilaketak gehiago asmatzen duelako.
-- **Ez aurkitzeak ez du frogatzen ez dagoenik.** Beste hitz batzuekin galde daiteke.
-- **Zenbatzea edo dena errepasatzea da okerren egiten duena.** «Zenbat aldiz hitz egiten da mugikorrei buruz?» galdetuta, baliteke aurkitu dituen zatiak bakarrik zenbatzea.
-- **Oker ere badabil batzuetan.** Erantzun bat ontzat eman aurretik, aipua ireki eta irakurri egiten da.
-
-## Jada egiten duten programak {#propio}
-
-Badira pieza horiek guztiak dituzten programak: dokumentuak igo eta galdetu egiten da. Dokumentuak programa eskaintzen duen enpresari bidaltzen zaizkio; beraz, horiek ere ez dute ikasleen daturik izan behar. Bi adibide:
-
-- **[Gemini Notebook](https://notebook.google.com/)**, lehen NotebookLM izena zuena. Koadernoa [esteka batekin parteka daiteke](https://support.google.com/gemininotebook/answer/16322204?hl=es), eta esteka hori aplikazioan edo webgunean jartzen da. Irekitzen duenak Googleko kontu bat behar du; ikastetxekoa bada, [kontua administratzen duenak programa aktibatuta eduki behar du](https://support.google.com/gemininotebook/answer/16164461?hl=es).
-- **Clauderen proiektuak.** Material gutxi dagoenean, AAk osorik irakurtzen du, baita doako kontuetan ere. Asko dagoenean, zatiak bilatzen ditu, baina [ordainpeko planetan bakarrik](https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects).
-
-Propio batek zentzua du dokumentuak ordenagailutik atera ezin badira, erantzunak aplikazio baten barruan agertu behar badu edo agente batek lanean ari dela kontsultatu behar baditu. Nahikoa bada zatia aurkitzea, idatzitako erantzunik gabe, aski da [bilatzaile bat](buscador.html): errazagoa da eta ez du erantzunik asmatzen.
-
-## Agenteek kontsulta dezaten {#agentes}
-
-Ordenagailuan lan egiten duen [agente](paso-5.html) batek karpeta bateko fitxategiak ireki eta haietan hitzak bila ditzake. Ehunka dokumenturekin denbora gehiago behar du, eta beste modu batera esandakoak ihes egiten dio. Horretarako balio du esanahiaren arabera bilatzen duen eta agenteak erabil dezakeen bilatzaile batek: jarduera bat prestatzean, agenteak lehenik gordetako gidetan, arauetan eta materialetan bilatzen du, eta gauza bakoitza nondik ateratzen den esaten du.
-
-Honela eska dakioke:
-
-«Dokumentu asko ditut karpeta honetan, eta nirekin lan egiten duzunean kontsultatzea nahi dut. Prestatu bilatzaile bat, beste hitz batzuekin esandakoa ere aurkituko duena, nire ordenagailuan eta kosturik gabe funtzionatuko duena, eta dokumentuak gehitzen ditudanean eguneratuko dena. Idatzi zure jarraibideetan interneten bilatu aurretik erabiltzeko eta dokumentua eta orrialdea aipatzeko. Egin aurretik, azaldu zer instalatuko duzun».
-
-Bilatzaileak osorik ordenagailuan funtziona dezake, baina **aurkitzen dituen zatiak agenteak irakurtzen ditu**, eta horrek ia beti esan nahi du agentea eskaintzen duen enpresari bidaltzea. Karpeta horretan ez da ikasleen daturik egon behar.

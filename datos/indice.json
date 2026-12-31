@@ -47,8 +47,13 @@
      "imagenes"
     ]
    ],
-   "buscador",
-   "preguntar-a-documentos"
+   [
+    "busqueda",
+    [
+     "buscador",
+     "preguntar-a-documentos"
+    ]
+   ]
   ]
  },
  {

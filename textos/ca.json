@@ -293,5 +293,11 @@
  "Visual Studio Code: los archivos a la izquierda, el código en el centro y la conversación con la IA a la derecha.": "Visual Studio Code: els fitxers a l'esquerra, el codi al centre i la conversa amb la IA a la dreta.",
  "ChatGPT (con Codex)": "ChatGPT (amb Codex)",
  "Claude (con Claude Code)": "Claude (amb Claude Code)",
- "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo.": "Què ha canviat a la guia, del més recent al més antic."
+ "Qué ha cambiado en la guía, de lo más reciente a lo más antiguo.": "Què ha canviat a la guia, del més recent al més antic.",
+ "Buscador simple": "Cercador simple",
+ "Encuentra las palabras exactas. Al buscar «móvil», sale lo que dice «móvil».": "Troba les paraules exactes. En buscar «mòbil», surt el que diu «mòbil».",
+ "Con sinónimos": "Amb sinònims",
+ "Encuentra también otras palabras previstas. Al buscar «móvil», sale lo que dice «teléfono».": "Troba també altres paraules previstes. En buscar «mòbil», surt el que diu «telèfon».",
+ "RAG": "RAG",
+ "Busca por el significado y contesta. Al preguntar por el móvil, responde con lo que dicen las normas.": "Cerca pel significat i respon. En preguntar pel mòbil, respon amb el que diuen les normes."
 }

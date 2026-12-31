@@ -1,25 +1,26 @@
 paso: 0
 titulo: Un buscador que entienda sinónimos
-entrada: Para que en una web con muchas fichas se encuentre lo que se busca, aunque se escriba con otras palabras.
+entrada: Para encontrar una ficha en una web aunque se busque con otras palabras.
 
 ## Qué resuelve {#sinonimos}
 
-Un buscador sencillo solo encuentra las palabras exactas. Si una ficha se titula «Sorteo de turnos», quien escribe «elegir a alguien al azar» no la ve y piensa que no existe.
+Un [buscador simple](busqueda.html#simple) solo encuentra las palabras exactas. Si no aparecen en la ficha, parece que no existe. Con sinónimos, en cambio, se llega a ella de varias maneras:
 
-La IA puede arreglarlo con una lista de palabras que significan lo mismo y con las preguntas que haría la gente. Todo va dentro de la página: no hace falta un servidor ni una cuenta, y lo que se escribe no se envía a ningún sitio. El buscador de esta guía funciona así.
+- Al buscar «elegir a alguien al azar», sale **Sorteo de turnos**.
+- Al buscar «quebrados», sale **Fracciones**.
+- Al buscar «cuentas de repartir», sale **La división**.
+- Al buscar «volcan», sin tilde, sale **Los volcanes**.
 
-Para recibir una respuesta redactada, en lugar de llegar al sitio donde está, hace falta otra cosa: [preguntar a unos documentos](preguntar-a-documentos.html).
+La IA prepara la lista de palabras que significan lo mismo y la pone dentro de la página. No hace falta un servidor ni una cuenta, y las búsquedas no se envían a ningún sitio. El buscador de esta guía funciona así.
 
 ## Cómo pedirlo {#pedir}
 
-1. **Contar quién va a buscar y qué pasa ahora.** Por ejemplo: «Quiero que el buscador de esta web encuentre las fichas aunque se escriba con otras palabras, sin tildes o con alguna errata. Piensa cómo lo pediría alguien que no conoce el título. Lo que se escriba no puede salir de la página».
-2. **Pedir que lo pruebe.** «Inventa veinte búsquedas como las que haría la gente, pruébalas y enséñame las que fallan».
-3. **Probarlo con otra persona.** Se le dice qué tiene que encontrar, sin decirle el título, y se mira qué escribe. Lo que no encuentre se le cuenta a la IA: «Ha escrito "a quién le toca" y no sale el sorteo».
+Con la página abierta en el programa o adjunta en el chat, se escribe: «Pon un buscador que entienda sinónimos». La IA lee las fichas y piensa las palabras.
 
-Al añadir una ficha nueva, hay que pedirle también sus sinónimos.
+Después se prueba. Si algo no sale, se le dice tal cual: «He buscado "a quién le toca" y no sale el sorteo». También se le puede pedir que lo compruebe ella: «Prueba el buscador con palabras que usaría la gente y arregla lo que falle».
 
-## Cuando la lista de sinónimos no basta {#significado}
+Al añadir una ficha nueva, se le recuerda: «Añade también sus sinónimos».
 
-Con miles de textos, o si cambian cada día, es difícil prever todas las palabras. Existe otra forma, la **búsqueda por significado**: un modelo de IA compara lo que quiere decir la pregunta con lo que dice cada texto, sin ninguna lista.
+## Cuando los sinónimos no bastan {#significado}
 
-A cambio, hay que descargar ese modelo o tener un servidor. Para la web de una clase o de un centro no suele compensar. Ante la duda, se le pregunta a la IA: «Tengo unos trescientos textos. ¿Me basta con sinónimos o necesito buscar por significado? Dime qué cambia para quien usa la página y qué tendría que mantener yo».
+Con muchos documentos largos es difícil prever todas las palabras. En ese caso es mejor buscar por el significado, como hace un [RAG](preguntar-a-documentos.html).

@@ -1,25 +1,26 @@
 paso: 0
 titulo: Un cercador que entengui sinònims
-entrada: Perquè en un web amb moltes fitxes es trobi el que es busca, encara que s'escrigui amb altres paraules.
+entrada: Per trobar una fitxa en un web encara que es busqui amb altres paraules.
 
 ## Què resol {#sinonimos}
 
-Un cercador senzill només troba les paraules exactes. Si una fitxa es titula «Sorteig de torns», qui escriu «triar algú a l'atzar» no la veu i pensa que no existeix.
+Un [cercador simple](busqueda.html#simple) només troba les paraules exactes. Si no apareixen a la fitxa, sembla que no existeix. Amb sinònims, en canvi, s'hi arriba de diverses maneres:
 
-La IA ho pot arreglar amb una llista de paraules que volen dir el mateix i amb les preguntes que faria la gent. Tot va dins de la pàgina: no cal cap servidor ni cap compte, i el que s'escriu no s'envia enlloc. El cercador d'aquesta guia funciona així.
+- En buscar «triar algú a l'atzar», surt **Sorteig de torns**.
+- En buscar «trencats», surt **Fraccions**.
+- En buscar «comptes de repartir», surt **La divisió**.
+- En buscar «volca», sense accent, surt **Els volcans**.
 
-Per rebre una resposta redactada, en lloc d'arribar al lloc on és, cal una altra cosa: [preguntar a uns documents](preguntar-a-documentos.html).
+La IA prepara la llista de paraules que volen dir el mateix i la posa dins de la pàgina. No cal cap servidor ni cap compte, i les cerques no s'envien enlloc. El cercador d'aquesta guia funciona així.
 
 ## Com demanar-lo {#pedir}
 
-1. **Explicar qui cercarà i què passa ara.** Per exemple: «Vull que el cercador d'aquest web trobi les fitxes encara que s'escrigui amb altres paraules, sense accents o amb alguna errada. Pensa com ho demanaria algú que no coneix el títol. El que s'escrigui no pot sortir de la pàgina».
-2. **Demanar que ho provi.** «Inventa vint cerques com les que faria la gent, prova-les i ensenya'm les que fallen».
-3. **Provar-ho amb una altra persona.** Se li diu què ha de trobar, sense dir-li el títol, i es mira què escriu. El que no trobi s'explica a la IA: «Ha escrit "a qui li toca" i no surt el sorteig».
+Amb la pàgina oberta al programa o adjunta al xat, s'escriu: «Posa un cercador que entengui sinònims». La IA llegeix les fitxes i pensa les paraules.
 
-En afegir una fitxa nova, cal demanar-li també els sinònims.
+Després es prova. Si alguna cosa no surt, se li diu tal qual: «He buscat "a qui li toca" i no surt el sorteig». També se li pot demanar que ho comprovi ella: «Prova el cercador amb paraules que faria servir la gent i arregla el que falli».
 
-## Quan la llista de sinònims no és suficient {#significado}
+En afegir una fitxa nova, se li recorda: «Afegeix també els seus sinònims».
 
-Amb milers de textos, o si canvien cada dia, és difícil preveure totes les paraules. Hi ha una altra manera, la **cerca per significat**: un model d'IA compara el que vol dir la pregunta amb el que diu cada text, sense cap llista.
+## Quan els sinònims no són suficients {#significado}
 
-A canvi, cal descarregar aquest model o tenir un servidor. Per al web d'una classe o d'un centre no sol compensar. En cas de dubte, es pregunta a la IA: «Tinc uns tres-cents textos. En tinc prou amb sinònims o necessito cercar per significat? Digue'm què canvia per a qui fa servir la pàgina i què hauria de mantenir jo».
+Amb molts documents llargs és difícil preveure totes les paraules. En aquest cas és millor cercar pel significat, com fa un [RAG](preguntar-a-documentos.html).
