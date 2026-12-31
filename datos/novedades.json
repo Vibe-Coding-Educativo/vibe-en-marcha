@@ -37,6 +37,14 @@
      "gl": "No ordenador, o texto ocupa todo o ancho da páxina, coa letra algo máis grande.",
      "eu": "Ordenagailuan, testuak orriaren zabalera osoa hartzen du, letra pixka bat handiagoarekin.",
      "en": "On a computer, the text takes up the full width of the page, in slightly larger type."
+    },
+    {
+     "pagina": "index.html",
+     "es": "Cada página lleva bajo el título un botón para copiar su enlace y, en el móvil, otro para enviarlo. El enlace se abre en el idioma de cada persona.",
+     "ca": "Cada pàgina porta sota el títol un botó per copiar-ne l’enllaç i, al mòbil, un altre per enviar-lo. L’enllaç s’obre en l’idioma de cada persona.",
+     "gl": "Cada páxina leva baixo o título un botón para copiar a súa ligazón e, no móbil, outro para enviala. A ligazón ábrese no idioma de cada persoa.",
+     "eu": "Orri bakoitzak esteka kopiatzeko botoi bat du izenburuaren azpian, eta, mugikorrean, beste bat bidaltzeko. Esteka pertsona bakoitzaren hizkuntzan irekitzen da.",
+     "en": "Every page has a button under its title to copy its link and, on phones, another to send it. The link opens in each person’s language."
     }
    ]
   },

@@ -522,12 +522,27 @@ def autonomia(n):
     return (f'<p class="autonomia"><a href="por-donde-empezar.html#quien-hace-cada-cosa">{T("Autonomía de la IA:")} <b>{n} {T("de 5")}</b></a><span aria-hidden="true">' + "".join(f'<i{" class=si" if k <= n else ""}></i>' for k in range(1, 6)) + "</span></p>") if n else ""
 
 
+def compartir(a):
+    """Copiar el enlace, con un solo clic, y enviarlo donde el dispositivo sabe hacerlo. La dirección no lleva idioma (ADR 13)."""
+    return (f'<p class="compartir" data-enlace="{WEB}{a}.html"><button type="button" class="copia-enlace">{icono("link")}<span>{T("Copiar enlace")}</span></button>'
+            f'<button type="button" class="envia" hidden>{icono("share-2")}<span>{T("Enviar")}</span></button></p>')
+
+
+def sin_idioma(f):
+    """La dirección que se comparte: abre la página en el idioma de cada persona y conserva el apartado (ADR 13)."""
+    h = f.read_text(encoding="utf-8"); t = re.search(r"<title>(.*?)</title>", h)[1]; og = re.search(r'<meta property="og:title" content="(.*?)">', h)
+    (RAIZ / f.name).write_text(f'<!DOCTYPE html>\n<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{t}</title><link rel="canonical" href="{WEB}es/{f.name}">'
+        f'<meta name="description" content="{LEMA}."><meta property="og:type" content="website"><meta property="og:title" content="{og[1] if og else NOMBRE}"><meta property="og:description" content="{LEMA}."><meta property="og:url" content="{WEB}{f.name}"><meta property="og:site_name" content="{NOMBRE}">'
+        f'<meta property="og:image" content="{WEB}recursos/redes/es.jpg?v={huella("recursos/redes/es.jpg")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">'
+        f'<script>{ELIGE};location.replace((n||"en")+"/{f.name}"+location.hash)</script><noscript><meta http-equiv="refresh" content="0; url=es/{f.name}"></noscript></head><body><a href="es/{f.name}">{t}</a></body></html>\n', encoding="utf-8")
+
+
 def franja(a, titulo, entrada="", paso=0, dib=None):
     """La cabeza de la página: en qué sección está, cómo se llama y de qué trata."""
     sec, madre = donde(a)
     if a.startswith("seccion-"): migas, madre = T("Sección"), None
     else: migas = f'<a href="seccion-{sec["id"]}.html">{T(sec["nombre"])}</a>' + (f' <span aria-hidden="true">›</span> <a href="{madre}.html">{e(nombre(madre))}</a>' if madre else f' <span aria-hidden="true">›</span> {e(nombre(a))}' if paso else "")
-    return (f'<div class="franja"><div><p class="migas">{migas}</p><h1>{e(titulo)}</h1>' + (f'<p class="entrada">{entrada}</p>' if entrada else "") + (autonomia(paso) if a.startswith("paso-") else "") + f"</div>{dibujo(dib or DIBUJOS.get(a, a))}</div>")
+    return (f'<div class="franja"><div><p class="migas">{migas}</p><h1>{e(titulo)}</h1>' + (f'<p class="entrada">{entrada}</p>' if entrada else "") + (autonomia(paso) if a.startswith("paso-") else "") + compartir(a) + f"</div>{dibujo(dib or DIBUJOS.get(a, a))}</div>")
 
 
 def apartados(h):
@@ -682,6 +697,7 @@ def pagina(a):
 
 PAGINAS = [x for s in INDICE_GUIA for p, hs in map(hijas, s["paginas"]) for x in (p, *hs) if x not in ("ayuda", "novedades")]
 LISTOS = [k for k in IDIOMAS if k == "es" or (RAIZ / f"textos/{k}.json").exists()]
+ELIGE = f"var l={json.dumps(LISTOS)},n=(navigator.languages||[navigator.language]).map(function(x){{return x.slice(0,2)}}).find(function(x){{return l.includes(x)}})"
 
 
 def main():
@@ -710,7 +726,9 @@ def main():
         for f in (RAIZ / IDIOMA).glob("*.html"): f.write_text(f.read_text(encoding="utf-8").replace('"indice.js?v="', f'"indice.js?v={indice}"'), encoding="utf-8")      # así el navegador no guarda uno viejo
     (RAIZ / "textos").mkdir(exist_ok=True)
     (RAIZ / "textos/fuente.json").write_text(json.dumps(list(USADOS), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    (RAIZ / "index.html").write_text(f'<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>{NOMBRE}</title><meta name="description" content="{LEMA}."><meta property="og:type" content="website"><meta property="og:title" content="{NOMBRE}"><meta property="og:description" content="{LEMA}."><meta property="og:url" content="{WEB}"><meta property="og:image" content="{WEB}recursos/redes/es.jpg?v={huella("recursos/redes/es.jpg")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script>var l={json.dumps(LISTOS)},n=(navigator.languages||[navigator.language]).map(function(x){{return x.slice(0,2)}}).find(function(x){{return l.includes(x)}});location.replace((n||"en")+"/")</script><noscript><meta http-equiv="refresh" content="0; url=es/"></noscript><a href="es/">{NOMBRE}</a></html>\n', encoding="utf-8")
+    (RAIZ / "index.html").write_text(f'<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>{NOMBRE}</title><meta name="description" content="{LEMA}."><meta property="og:type" content="website"><meta property="og:title" content="{NOMBRE}"><meta property="og:description" content="{LEMA}."><meta property="og:url" content="{WEB}"><meta property="og:image" content="{WEB}recursos/redes/es.jpg?v={huella("recursos/redes/es.jpg")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script>{ELIGE};location.replace((n||"en")+"/")</script><noscript><meta http-equiv="refresh" content="0; url=es/"></noscript><a href="es/">{NOMBRE}</a></html>\n', encoding="utf-8")
+    for f in (RAIZ / "es").glob("*.html"):
+        if f.name != "index.html": sin_idioma(f)
     if FALTAN: raise SystemExit("Textos sin traducir: " + json.dumps(FALTAN, ensure_ascii=False, indent=1))
 
 

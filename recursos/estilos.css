@@ -303,3 +303,9 @@ main [id] { scroll-margin-top: .4rem; } @media (max-width: 40rem) { main [id] { 
 }
 /* El texto llega al mismo margen que las tarjetas; la letra crece con la ventana para que las líneas no queden tan largas (Juanjo, 31-12-2026) */
 @media (min-width: 64rem) { article { font-size: clamp(1rem, .8rem + .4vw, 1.2rem); } }
+/* Compartir la página, bajo su título (ADR 13) */
+.compartir { display: none; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 0; } .js .compartir { display: flex; }
+.compartir button { font: inherit; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 2.6rem; padding: .3rem .9rem; border: 2px solid currentColor; border-radius: 6px; background: transparent; color: var(--tinta); cursor: pointer; transition: background-color .2s, color .2s; } .compartir button[hidden] { display: none; }
+.compartir button:hover, .compartir .hecho { background: var(--tinta); color: var(--hoja); }
+@media (max-width: 40rem) { .franja:has(.compartir) .dibujo { align-self: flex-start; } .compartir { flex-wrap: nowrap; gap: .4rem; width: calc(100% + 8.1rem); } .compartir button { flex: none; gap: .35rem; padding-inline: .5rem; font-size: .95rem; } [data-pagina^=seccion-] .compartir { width: auto; } }     /* en una fila, también bajo el dibujo */
+@media print { .js .compartir { display: none; } }

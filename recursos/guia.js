@@ -34,6 +34,19 @@
       clearTimeout(b.t); b.t = setTimeout(() => { r.textContent = antes; b.classList.remove('hecho'); av.textContent = ''; }, 2000);
     });
 
+    // Compartir la página: un clic copia su enlace; «Enviar» sale solo donde el dispositivo sabe hacerlo (ADR 13)
+    const comp = $('.compartir');
+    if (comp) {
+      const url = comp.dataset.enlace, b = $('.copia-enlace', comp), r = $('span', b), antes = r.textContent, av = $('.aviso-copiado'), envia = $('.envia', comp);
+      b.onclick = async () => {
+        try { await navigator.clipboard.writeText(url); }
+        catch (_) { const c = document.createElement('textarea'); c.value = url; c.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.append(c); c.select(); const bien = document.execCommand('copy'); c.remove(); b.focus(); if (!bien) return; }
+        b.style.minWidth = b.offsetWidth + 'px'; r.textContent = document.body.dataset.copiado; b.classList.add('hecho'); av.textContent = ''; setTimeout(() => av.textContent = r.textContent, 100);
+        clearTimeout(b.t); b.t = setTimeout(() => { r.textContent = antes; b.classList.remove('hecho'); av.textContent = ''; }, 2000);
+      };
+      if (navigator.share) { envia.hidden = false; envia.onclick = () => navigator.share({ title: $('h1').textContent, url }).catch(() => {}); }
+    }
+
     // Ordenador y consola: se muestra solo lo que corresponde a la elección (Windows, si no se cambia)
     if ($('.selectores')) {
       const pinta = () => { const v = { sistema: $('input[name=sistema]:checked')?.value, consola: $('input[name=consola]:checked').value };
