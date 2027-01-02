@@ -42,13 +42,27 @@ Aldaketa bakoitzaren ondoren, komeni da hau probatzea: asmatze bat, hutsegite ba
 
 ## Aplikazioa GitHuben dago {#de-github}
 
+[Biltegia](ayuda:repositorio) proiektu baten karpeta da: horregatik ikusten dira fitxategiak. Ez dago haiek ireki edo ulertu beharrik. Abiapuntua «izena.github.io/aplikazioa» helbidea duen aplikazio bat bada, haren biltegia «github.com/izena/aplikazioa» helbidean egon ohi da.
+
+### Lehenik, zer den jakitea {#saber-que-es}
+
+1. **Orrian behera egitea.** Fitxategien zerrendaren azpian aurkezpen-testu bat egon ohi da, «README» izenekoa, proiektua zer den kontatzen duena. Aplikazioa probatzeko esteka bat badu, probatu egiten da.
+2. **AAri galdetzea.** Nabigatzailearen barrako helbidea kopiatu eta web-orriak ireki ditzakeen [txatbot](paso-1.html) batean itsasten da, web-bilaketa aktibatuta, botoi hori badu. Adibidez: «Begiratu biltegi hau: [kopiatutako helbidea]. Azaldu teknizismorik gabe zertarako balio duen, ezer instalatu gabe erabil dezakedan eta zer baimentzen duen haren lizentziak. Ezin baduzu ireki, esan».
+3. **AAk ezin badu ireki**, aurkezpen-testua kopiatu eta elkarrizketan itsasten da.
+4. **Erabakitzea.** Dagoen bezala balio badu, erabili egiten da. Zerbait aldatu behar bada, [deskargatu egiten da, aldatzeko](#cambiarla). Programa bat zer egiten duen jakin gabe instalatu aurretik, AAri galdetzen zaio.
+
+{{captura:github-presentacion.webp|GitHubeko biltegi baten orria: goian, fitxategien zerrenda; azpian, aurkezpen-testua, izenburua nabarmenduta|GitHub: aurkezpen-testua fitxategien zerrendaren azpian hasten da. Adibideko biltegi bat da, ingelesez.}}
+
+### Aplikazioa aldatzea {#cambiarla}
+
 Ktrl + S sakatuta, fitxategi batzuk kanpoan gera daitezke. Hobe da proiektu osoa deskargatzea.
 
-1. **Joan bere [biltegira](ayuda:repositorio).** Aplikazioaren helbidea «izena.github.io/aplikazioa» bada, «github.com/izena/aplikazioa» helbidean egon ohi da.
-2. **Begiratu [lizentzia](ayuda:licencia)**, GitHubek orri horren goialdean erakutsi ohi duena. Zer egin daitekeen eta zer baldintzarekin esaten du, hala nola egilea aipatzea. Han agertzen ez bada, baliteke aplikazioan bertan edo orri horretako testuan adierazita egotea. Lizentziarik ez badu, ezin da bertsio propiorik argitaratu baimena eskatu gabe.
-3. **Deskargatu** «Code» > «Download ZIP» botoiarekin, eta deskonprimitu karpeta berri batean.
-4. **Ireki karpeta hori** [ordenagailuko programa](paso-3.html) batekin eta kontatu aldaketa. Adibidez: «Irakurri aplikazio hau eta esan zer baimentzen duen bere lizentziak. Ondoren, gehitu euskara, dituen hizkuntzak kendu gabe, baita botoietan, mezuetan eta ariketetan ere. Probatu eta esan zer aldatu duzun». HTML fitxategi bakarra bada, txatbot batean ere erants daiteke.
-5. **[Argitaratu bertsio propioa](publicar.html)**, bertan adieraziz zein aplikaziotatik abiatzen den, nork egin zuen eta zer lizentziarekin.
+1. **Begiratu [lizentzia](ayuda:licencia)**, GitHubek orri horren goialdean erakutsi ohi duena. Zer egin daitekeen eta zer baldintzarekin esaten du, hala nola egilea aipatzea. Han agertzen ez bada, baliteke aplikazioan bertan edo orri horretako testuan adierazita egotea. Lizentziarik ez badu, ezin da bertsio propiorik argitaratu baimena eskatu gabe.
+2. **Deskargatu aplikazioa.** Sakatu «Code» botoi berdea, fitxategien zerrendaren gainean dagoena (ez goiko «Code» fitxa), eta gero «Download ZIP». ZIP fitxategi bat deskargatzen da; deskonprimitu karpeta berri batean.
+3. **Ireki karpeta hori** [ordenagailuko programa](paso-3.html) batekin eta kontatu aldaketa. Adibidez: «Irakurri aplikazio hau eta esan zer baimentzen duen bere lizentziak. Ondoren, gehitu euskara, dituen hizkuntzak kendu gabe, baita botoietan, mezuetan eta ariketetan ere. Probatu eta esan zer aldatu duzun». HTML fitxategi bakarra bada, txatbot batean ere erants daiteke.
+4. **[Argitaratu bertsio propioa](publicar.html)**, bertan adieraziz zein aplikaziotatik abiatzen den, nork egin zuen eta zer lizentziarekin.
+
+{{captura:github-zip.webp|GitHubeko biltegi bat, «Code» botoi berdearen menua irekita; botoi hori eta «Download ZIP» nabarmenduta daude|GitHub: lehenik «Code» botoi berdea sakatzen da, eta gero «Download ZIP».}}
 
 ## Trebatzeko: aldaketa bat, hasieratik amaierara {#practicar}
 

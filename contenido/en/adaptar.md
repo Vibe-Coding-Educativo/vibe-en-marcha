@@ -42,13 +42,27 @@ After each change, it is worth testing a correct answer, a wrong answer followed
 
 ## The app is on GitHub {#de-github}
 
+A [repository](ayuda:repositorio) is a project's folder: that is why it shows files. There is no need to open or understand them. If the starting point is an app with the address “name.github.io/app”, its repository is usually at “github.com/name/app”.
+
+### First, find out what it is {#saber-que-es}
+
+1. **Scroll down the page.** Below the list of files there is usually an introduction, called the “README”, which says what the project is. If it has a link to try the app, try it.
+2. **Ask the AI.** Copy the address from the browser's address bar and paste it into a [chatbot](paso-1.html) that can open web pages, with web search turned on if it has that button. For example: “Look at this repository: [the copied address]. Explain without jargon what it is for, whether I can use it without installing anything and what its licence allows. If you can't open it, tell me”.
+3. **If it cannot open it**, copy the introduction and paste it into the conversation.
+4. **Decide.** If it is useful as it is, use it. If something needs changing, [download it and change it](#cambiarla). Before installing something without knowing what it does, ask the AI.
+
+{{captura:github-presentacion.webp|A GitHub repository page: the list of files at the top and, below it, the introduction, with its heading highlighted|GitHub: the introduction starts below the list of files. This is an example repository.}}
+
+### Change it {#cambiarla}
+
 Ctrl + S can leave some of its files out. It is better to download the whole project.
 
-1. **Go to its [repository](ayuda:repositorio).** If the app's address is “name.github.io/app”, it is usually at “github.com/name/app”.
-2. **Check the [licence](ayuda:licencia)**, which GitHub usually shows near the top of that page. It says what can be done and on what conditions, such as crediting the author. If it does not appear there, it may be stated in the app itself or in the text on that page. If there is no licence, a version of one's own cannot be published without asking permission.
-3. **Download it** with the “Code” > “Download ZIP” button and unzip it into a new folder.
-4. **Open that folder** with a [program on the computer](paso-3.html) and explain the change. For example: “Read this app and tell me what its licence allows. Then add French without removing the languages it has, including in the buttons, messages and exercises. Test it and tell me what you have changed”. If it is a single HTML file, it can also be attached to a chatbot.
-5. **[Publish the new version](publicar.html)**, stating in it which app it is based on, who made it and under what licence.
+1. **Check the [licence](ayuda:licencia)**, which GitHub usually shows near the top of that page. It says what can be done and on what conditions, such as crediting the author. If it does not appear there, it may be stated in the app itself or in the text on that page. If there is no licence, a version of one's own cannot be published without asking permission.
+2. **Download it.** Press the green “Code” button above the list of files (not the “Code” tab at the top), then “Download ZIP”. This downloads a ZIP file, to be unzipped into a new folder.
+3. **Open that folder** with a [program on the computer](paso-3.html) and explain the change. For example: “Read this app and tell me what its licence allows. Then add French without removing the languages it has, including in the buttons, messages and exercises. Test it and tell me what you have changed”. If it is a single HTML file, it can also be attached to a chatbot.
+4. **[Publish the new version](publicar.html)**, stating in it which app it is based on, who made it and under what licence.
+
+{{captura:github-zip.webp|A GitHub repository with the green “Code” button's menu open; that button and “Download ZIP” are highlighted|GitHub: first press the green “Code” button, then “Download ZIP”.}}
 
 ## For practice: one change, from start to finish {#practicar}
 

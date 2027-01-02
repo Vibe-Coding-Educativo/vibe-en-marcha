@@ -42,13 +42,27 @@ Després de cada canvi convé provar un encert, un error seguit d'un encert i do
 
 ## L'aplicació és a GitHub {#de-github}
 
+Un [repositori](ayuda:repositorio) és la carpeta d'un projecte: per això s'hi veuen fitxers. No cal obrir-los ni entendre'ls. Si es parteix d'una aplicació amb l'adreça «nom.github.io/aplicacio», el seu repositori sol ser a «github.com/nom/aplicacio».
+
+### Saber primer què és {#saber-que-es}
+
+1. **Baixar per la pàgina.** Sota la llista de fitxers sol haver-hi un text de presentació, anomenat «README», que explica què és. Si porta un enllaç per provar l'aplicació, es prova.
+2. **Preguntar a la IA.** Es copia l'adreça de la barra del navegador i s'enganxa en un [xatbot](paso-1.html) que pugui obrir pàgines web, amb la cerca web activada si té aquest botó. Per exemple: «Mira aquest repositori: [l'adreça copiada]. Explica'm sense tecnicismes per a què serveix, si el puc fer servir sense instal·lar res i què permet la seva llicència. Si no el pots obrir, digues-m'ho».
+3. **Si no el pot obrir**, es copia el text de presentació i s'enganxa a la conversa.
+4. **Decidir.** Si serveix tal com està, es fa servir. Si cal canviar alguna cosa, es [descarrega per canviar-la](#cambiarla). Abans d'instal·lar alguna cosa que no se sap què fa, es pregunta a la IA.
+
+{{captura:github-presentacion.webp|Pàgina d'un repositori de GitHub: a dalt, la llista de fitxers; a sota, el text de presentació, amb el títol assenyalat|GitHub: el text de presentació comença sota la llista de fitxers. És un repositori d'exemple, en anglès.}}
+
+### Canviar-la {#cambiarla}
+
 Amb Ctrl + S poden quedar fora alguns fitxers. És millor descarregar el projecte sencer.
 
-1. **Anar al seu [repositori](ayuda:repositorio).** Si l'adreça de l'aplicació és «nom.github.io/aplicacio», sol ser a «github.com/nom/aplicacio».
-2. **Mirar la [llicència](ayuda:licencia)**, que GitHub sol mostrar a la part de dalt d'aquella pàgina. Diu què es pot fer i amb quines condicions, com citar qui la va crear. Si no hi apareix, pot estar indicada a la mateixa aplicació o al text d'aquella pàgina. Si no en té, no se'n pot publicar una versió pròpia sense demanar permís.
-3. **Descarregar-la** amb el botó «Code» > «Download ZIP» i descomprimir-la en una carpeta nova.
-4. **Obrir aquella carpeta** amb un [programa de l'ordinador](paso-3.html) i explicar el canvi. Per exemple: «Llegeix aquesta aplicació i digues-me què permet la seva llicència. Després afegeix-hi el català sense treure els idiomes que té, també als botons, als missatges i als exercicis. Prova-la i digues-me què has canviat». Si és un sol fitxer HTML, també es pot adjuntar en un xatbot.
-5. **[Publicar la versió pròpia](publicar.html)**, dient-hi de quina aplicació parteix, qui la va fer i amb quina llicència.
+1. **Mirar la [llicència](ayuda:licencia)**, que GitHub sol mostrar a la part de dalt d'aquella pàgina. Diu què es pot fer i amb quines condicions, com citar qui la va crear. Si no hi apareix, pot estar indicada a la mateixa aplicació o al text d'aquella pàgina. Si no en té, no se'n pot publicar una versió pròpia sense demanar permís.
+2. **Descarregar-la.** Es prem el botó verd «Code», damunt de la llista de fitxers (no la pestanya «Code» de dalt), i després «Download ZIP». Es descarrega un fitxer ZIP, que es descomprimeix en una carpeta nova.
+3. **Obrir aquella carpeta** amb un [programa de l'ordinador](paso-3.html) i explicar el canvi. Per exemple: «Llegeix aquesta aplicació i digues-me què permet la seva llicència. Després afegeix-hi el català sense treure els idiomes que té, també als botons, als missatges i als exercicis. Prova-la i digues-me què has canviat». Si és un sol fitxer HTML, també es pot adjuntar en un xatbot.
+4. **[Publicar la versió pròpia](publicar.html)**, dient-hi de quina aplicació parteix, qui la va fer i amb quina llicència.
+
+{{captura:github-zip.webp|Repositori de GitHub amb el menú del botó verd «Code» obert; hi ha assenyalats aquest botó i «Download ZIP»|GitHub: primer es prem el botó verd «Code» i després «Download ZIP».}}
 
 ## Per practicar: un canvi, de principi a fi {#practicar}
 

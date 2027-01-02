@@ -8,6 +8,14 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "adaptar.html",
+     "es": "Se explica qué hacer al abrir un repositorio de GitHub y ver solo archivos: cómo saber para qué sirve, qué preguntar a la IA y dónde se descarga.",
+     "ca": "S'explica què cal fer en obrir un repositori de GitHub i veure-hi només fitxers: com saber per a què serveix, què preguntar a la IA i on es descarrega.",
+     "gl": "Explícase que facer ao abrir un repositorio de GitHub e ver só ficheiros: como saber para que serve, que preguntar á IA e onde se descarga.",
+     "eu": "GitHubeko biltegi bat ireki eta fitxategiak baino ikusten ez direnean zer egin azaltzen da: nola jakin zertarako balio duen, zer galdetu AAri eta nondik deskargatzen den.",
+     "en": "The guide now explains what to do when a GitHub repository shows only files: how to find out what it is for, what to ask the AI and where to download it."
+    },
+    {
      "pagina": "si-algo-falla.html",
      "es": "Se explica qué hacer, paso a paso, cuando una aplicación funciona en casa y en el centro no.",
      "ca": "S'explica què cal fer, pas a pas, quan una aplicació funciona a casa i al centre no.",

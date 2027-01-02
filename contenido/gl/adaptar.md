@@ -42,13 +42,27 @@ Despois de cada cambio convén probar un acerto, un fallo seguido dun acerto e d
 
 ## A aplicación está en GitHub {#de-github}
 
+Un [repositorio](ayuda:repositorio) é o cartafol dun proxecto: por iso se ven ficheiros. Non cómpre abrilos nin entendelos. Se se parte dunha aplicación co enderezo «nome.github.io/aplicacion», o seu repositorio adoita estar en «github.com/nome/aplicacion».
+
+### Saber primeiro que é {#saber-que-es}
+
+1. **Baixar pola páxina.** Debaixo da lista de ficheiros adoita haber un texto de presentación, chamado «README», que conta que é. Se trae unha ligazón para probar a aplicación, próbase.
+2. **Preguntar á IA.** Cópiase o enderezo da barra do navegador e pégase nun [chatbot](paso-1.html) que poida abrir páxinas web, coa busca web activada se ten ese botón. Por exemplo: «Mira este repositorio: [o enderezo copiado]. Explícame sen tecnicismos para que serve, se podo usalo sen instalar nada e que permite a súa licenza. Se non podes abrilo, dimo».
+3. **Se non pode abrilo**, cópiase o texto de presentación e pégase na conversa.
+4. **Decidir.** Se serve tal como está, úsase. Se hai que cambiar algo, [descárgase para cambiala](#cambiarla). Antes de instalar algo que non se sabe que fai, pregúntaselle á IA.
+
+{{captura:github-presentacion.webp|Páxina dun repositorio de GitHub: arriba, a lista de ficheiros; debaixo, o texto de presentación, co seu título sinalado|GitHub: o texto de presentación comeza debaixo da lista de ficheiros. É un repositorio de exemplo, en inglés.}}
+
+### Cambiala {#cambiarla}
+
 Con Ctrl + S poden quedar fóra algúns ficheiros. É mellor descargar o proxecto enteiro.
 
-1. **Ir ao seu [repositorio](ayuda:repositorio).** Se o enderezo da aplicación é «nome.github.io/aplicacion», adoita estar en «github.com/nome/aplicacion».
-2. **Mirar a [licenza](ayuda:licencia)**, que GitHub adoita amosar na parte de arriba desa páxina. Di que se pode facer e con que condicións, como citar a quen a creou. Se non aparece, pode estar indicada na propia aplicación ou no texto desa páxina. Se non a ten, non se pode publicar unha versión propia sen pedir permiso.
-3. **Descargala** co botón «Code» > «Download ZIP» e descomprimila nun cartafol novo.
-4. **Abrir ese cartafol** cun [programa do ordenador](paso-3.html) e contar o cambio. Por exemplo: «Le esta aplicación e dime que permite a súa licenza. Despois engade o galego sen quitar os idiomas que ten, tamén nos botóns, nas mensaxes e nos exercicios. Próbaa e dime que cambiaches». Se é un só ficheiro HTML, tamén se pode anexar nun chatbot.
-5. **[Publicar a versión propia](publicar.html)**, dicindo nela de que aplicación parte, quen a fixo e con que licenza.
+1. **Mirar a [licenza](ayuda:licencia)**, que GitHub adoita amosar na parte de arriba desa páxina. Di que se pode facer e con que condicións, como citar a quen a creou. Se non aparece, pode estar indicada na propia aplicación ou no texto desa páxina. Se non a ten, non se pode publicar unha versión propia sen pedir permiso.
+2. **Descargala.** Prémese o botón verde «Code», enriba da lista de ficheiros (non a lapela «Code» de arriba), e despois «Download ZIP». Descárgase un ficheiro ZIP, que se descomprime nun cartafol novo.
+3. **Abrir ese cartafol** cun [programa do ordenador](paso-3.html) e contar o cambio. Por exemplo: «Le esta aplicación e dime que permite a súa licenza. Despois engade o galego sen quitar os idiomas que ten, tamén nos botóns, nas mensaxes e nos exercicios. Próbaa e dime que cambiaches». Se é un só ficheiro HTML, tamén se pode anexar nun chatbot.
+4. **[Publicar a versión propia](publicar.html)**, dicindo nela de que aplicación parte, quen a fixo e con que licenza.
+
+{{captura:github-zip.webp|Repositorio de GitHub co menú do botón verde «Code» aberto; están sinalados ese botón e «Download ZIP»|GitHub: primeiro prémese o botón verde «Code» e despois «Download ZIP».}}
 
 ## Para practicar: un cambio, de principio a fin {#practicar}
 

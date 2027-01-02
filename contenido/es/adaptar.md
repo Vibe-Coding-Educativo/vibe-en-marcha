@@ -42,13 +42,27 @@ Después de cada cambio conviene probar un acierto, un fallo seguido de un acier
 
 ## La aplicación está en GitHub {#de-github}
 
+Un [repositorio](ayuda:repositorio) es la carpeta de un proyecto: por eso se ven archivos. No hace falta abrirlos ni entenderlos. Si se parte de una aplicación con la dirección «nombre.github.io/aplicacion», su repositorio suele estar en «github.com/nombre/aplicacion».
+
+### Saber primero qué es {#saber-que-es}
+
+1. **Bajar por la página.** Debajo de la lista de archivos suele haber un texto de presentación, llamado «README», que cuenta qué es. Si trae un enlace para probar la aplicación, se prueba.
+2. **Preguntar a la IA.** Se copia la dirección de la barra del navegador y se pega en un [chatbot](paso-1.html) que pueda abrir páginas web, con la búsqueda web activada si tiene ese botón. Por ejemplo: «Mira este repositorio: [la dirección copiada]. Explícame sin tecnicismos para qué sirve, si puedo usarlo sin instalar nada y qué permite su licencia. Si no puedes abrirlo, dímelo».
+3. **Si no puede abrirlo**, se copia el texto de presentación y se pega en la conversación.
+4. **Decidir.** Si sirve tal como está, se usa. Si hay que cambiar algo, se [descarga para cambiarla](#cambiarla). Antes de instalar algo que no se sabe qué hace, se le pregunta a la IA.
+
+{{captura:github-presentacion.webp|Página de un repositorio de GitHub: arriba, la lista de archivos; debajo, el texto de presentación, con su título señalado|GitHub: el texto de presentación empieza debajo de la lista de archivos. Es un repositorio de ejemplo, en inglés.}}
+
+### Cambiarla {#cambiarla}
+
 Con Ctrl + S pueden quedarse fuera algunos archivos. Es mejor descargar el proyecto entero.
 
-1. **Ir a su [repositorio](ayuda:repositorio).** Si la dirección de la aplicación es «nombre.github.io/aplicacion», suele estar en «github.com/nombre/aplicacion».
-2. **Mirar la [licencia](ayuda:licencia)**, que GitHub suele mostrar en la parte de arriba de esa página. Dice qué se puede hacer y con qué condiciones, como citar a quien la creó. Si no aparece, puede estar indicada en la propia aplicación o en el texto de esa página. Si no la tiene, no se puede publicar una versión propia sin pedir permiso.
-3. **Descargarla** con el botón «Code» > «Download ZIP» y descomprimirla en una carpeta nueva.
-4. **Abrir esa carpeta** con un [programa del ordenador](paso-3.html) y contar el cambio. Por ejemplo: «Lee esta aplicación y dime qué permite su licencia. Después añade el gallego sin quitar los idiomas que tiene, también en los botones, los mensajes y los ejercicios. Pruébala y dime qué has cambiado». Si es un solo archivo HTML, también se puede adjuntar en un chatbot.
-5. **[Publicar la versión propia](publicar.html)**, diciendo en ella de qué aplicación parte, quién la hizo y con qué licencia.
+1. **Mirar la [licencia](ayuda:licencia)**, que GitHub suele mostrar en la parte de arriba de esa página. Dice qué se puede hacer y con qué condiciones, como citar a quien la creó. Si no aparece, puede estar indicada en la propia aplicación o en el texto de esa página. Si no la tiene, no se puede publicar una versión propia sin pedir permiso.
+2. **Descargarla.** Se pulsa el botón verde «Code», encima de la lista de archivos (no la pestaña «Code» de arriba), y después «Download ZIP». Se descarga un archivo ZIP, que se descomprime en una carpeta nueva.
+3. **Abrir esa carpeta** con un [programa del ordenador](paso-3.html) y contar el cambio. Por ejemplo: «Lee esta aplicación y dime qué permite su licencia. Después añade el gallego sin quitar los idiomas que tiene, también en los botones, los mensajes y los ejercicios. Pruébala y dime qué has cambiado». Si es un solo archivo HTML, también se puede adjuntar en un chatbot.
+4. **[Publicar la versión propia](publicar.html)**, diciendo en ella de qué aplicación parte, quién la hizo y con qué licencia.
+
+{{captura:github-zip.webp|Repositorio de GitHub con el menú del botón verde «Code» abierto; están señalados ese botón y «Download ZIP»|GitHub: primero se pulsa el botón verde «Code» y después «Download ZIP».}}
 
 ## Para practicar: un cambio, de principio a fin {#practicar}
 
