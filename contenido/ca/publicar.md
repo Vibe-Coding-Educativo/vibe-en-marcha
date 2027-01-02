@@ -7,6 +7,8 @@ entrada: Per compartir una aplicació ja provada. El lloc depèn de qui l'ha de 
 ::: paso
 ### Pujar l'aplicació
 
+**Abans de pujar-la**, a la conversa on es va crear, es demana a la IA que revisi quines dades demana l'aplicació i on les envia. Es pot copiar [aquest prompt d'exemple](#privacidad), que demana una llista sense canviar res. Si cal corregir alguna cosa, es demana allà mateix i es puja la versió corregida.
+
 - **Si el centre té aula virtual**, el més senzill és pujar-hi el fitxer, a [Moodle](#moodle) o a [Classroom](#classroom). No cal cap altre compte i només hi entren les persones autoritzades.
 - **Si no en té**, [Netlify Drop](#netlify) dona un enllaç en arrossegar la carpeta. Qualsevol persona que el tingui la pot obrir.
 - **Si s'ha creat a Google AI Studio** amb un compte personal, [es pot publicar des d'allà](#ai-studio), sense descarregar-la.

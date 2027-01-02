@@ -7,6 +7,8 @@ entrada: Para compartir unha aplicación xa probada. O sitio depende de quen ten
 ::: paso
 ### Subir a aplicación
 
+**Antes de subila**, na conversa onde se creou, pídeselle á IA que revise que datos pide a aplicación e a onde os envía. Pódese copiar [este prompt de exemplo](#privacidad), que pide unha lista sen cambiar nada. Se hai algo que corrixir, pídeselle alí mesmo e súbese a versión corrixida.
+
 - **Se o centro ten aula virtual**, o máis sinxelo é subir alí o ficheiro, en [Moodle](#moodle) ou en [Classroom](#classroom). Non fai falta outra conta e só entran as persoas autorizadas.
 - **Se non a ten**, [Netlify Drop](#netlify) dá unha ligazón ao arrastrar o cartafol. Calquera que a teña pode abrir a aplicación.
 - **Se se creou en Google AI Studio** cunha conta persoal, [pódese publicar desde alí](#ai-studio), sen descargala.

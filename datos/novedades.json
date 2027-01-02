@@ -3,6 +3,21 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
+   "version": "1.11.1",
+   "fecha": "2027-01-02",
+   "ia": true,
+   "cambios": [
+    {
+     "pagina": "publicar.html",
+     "es": "En «Dónde publicar», la revisión de los datos que pide y envía la aplicación aparece ahora antes de subirla, con un enlace al prompt de ejemplo.",
+     "ca": "A «On publicar», la revisió de les dades que demana i envia l'aplicació apareix ara abans de pujar-la, amb un enllaç al prompt d'exemple.",
+     "gl": "En «Onde publicar», a revisión dos datos que pide e envía a aplicación aparece agora antes de subila, cunha ligazón ao prompt de exemplo.",
+     "eu": "«Non argitaratu» orrian, aplikazioak eskatzen eta bidaltzen dituen datuen berrikuspena aplikazioa igo aurretik agertzen da orain, adibideko prompterako esteka batekin.",
+     "en": "In “Where to publish”, checking what data the app requests and sends now comes before uploading it, with a link to the example prompt."
+    }
+   ]
+  },
+  {
    "version": "1.11",
    "fecha": "2026-12-31",
    "cambios": [

@@ -7,6 +7,8 @@ entrada: Jada probatutako aplikazio bat partekatzeko. Tokia hura nork ikusi beha
 ::: paso
 ### Aplikazioa igotzea
 
+**Igo aurretik**, aplikazioa sortu zen elkarrizketan, AAri eskatzen zaio berrikusteko aplikazioak zer datu eskatzen dituen eta nora bidaltzen dituen. [Adibideko prompt hau](#privacidad) kopia daiteke: zerrenda bat eskatzen du, ezer aldatu gabe. Zerbait zuzendu behar bada, han bertan eskatzen zaio, eta zuzendutako bertsioa igotzen da.
+
 - **Ikastetxeak ikasgela birtuala badu**, errazena fitxategia hara igotzea, [Moodlera](#moodle) edo [Classroomera](#classroom), da. Ez da beste konturik behar, eta baimendutako pertsonak bakarrik sartzen dira.
 - **Ez badu**, [Netlify Drop](#netlify) zerbitzuak esteka bat ematen du karpeta arrastatzean. Esteka duen edonork ireki dezake.
 - **Google AI Studion sortu bada** kontu pertsonal batekin, [handik bertatik argitara daiteke](#ai-studio), deskargatu gabe.

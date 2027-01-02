@@ -7,6 +7,8 @@ entrada: For sharing an app that has already been tested. The right place depend
 ::: paso
 ### Upload the app
 
+**Before uploading it**, in the conversation where it was created, the AI is asked to check what data the app requests and where it sends it. [This example prompt](#privacidad) can be copied: it asks for a list, without changing anything. If something needs correcting, the AI is asked to do it there, and the corrected version is uploaded.
+
 - **If the school has a virtual classroom**, the simplest option is to upload the file there, in [Moodle](#moodle) or [Classroom](#classroom). No other account is needed and only authorised people have access.
 - **If it does not**, [Netlify Drop](#netlify) gives a link when the folder is dragged in. Anyone with the link can open the app.
 - **If it was created in Google AI Studio** with a personal account, [it can be published from there](#ai-studio), without downloading it.
