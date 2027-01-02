@@ -78,11 +78,17 @@ La IA puede equivocarse en una respuesta o en una explicación. Este prompt le p
 :::
 
 ::: plegado Compartirla con el alumnado {#compartir}
-En muchos chatbots, el botón de compartir da un enlace. Si no lo ofrece, o para no depender de esa plataforma, se descarga el [archivo HTML](ayuda:html) y se elige [dónde publicarlo](publicar.html). Antes de difundirla conviene consultar las recomendaciones de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/es/guia.html).
+Se comparte la aplicación, no la dirección que se ve arriba en el navegador mientras se conversa. Lo más seguro es descargar el [archivo HTML](ayuda:html) y, antes de subirlo a ningún sitio, [revisar qué datos pide](publicar.html#privacidad). Después se elige según el caso:
+
+- **Con aula virtual**: se sube el archivo a [Moodle](publicar.html#moodle) o a [Classroom](publicar.html#classroom).
+- **Sin aula virtual**: se cambia el nombre del archivo a «index.html», se arrastra a [Netlify Drop](publicar.html#netlify), entrando con una cuenta, y se obtiene un enlace.
+- **Para una prueba rápida**: sirve el botón de compartir del chatbot, si da un enlace. Puede pedir una cuenta. Con una cuenta de centro puede estar desactivado: en Gemini, [lo decide quien administra las cuentas](https://support.google.com/gemini/answer/13743730?hl=es).
 
 En Claude, por ejemplo, con un plan de pago se guarda como artefacto, se pulsa «Compartir» y se cambia «Solo tú» por «Cualquier persona con el enlace». Con la cuenta gratuita, ese enlace no se ofrece para una aplicación, solo para documentos, presentaciones y hojas de cálculo.
 
 {{captura:chat-compartir.webp|Ventana de compartir de Claude con las opciones Solo personas invitadas y Cualquier persona con el enlace|Compartir en Claude. Con la primera opción, el enlace no se abre fuera de la propia cuenta.}}
+
+Antes de dar el enlace, se abre en una [ventana privada](publicar.html#probar-el-enlace-antes-de-darlo): así se ve lo mismo que verá el alumnado. Antes de difundirla conviene consultar las recomendaciones de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/es/guia.html).
 :::
 
 ::: plegado Si se necesita algo más {#siguiente}

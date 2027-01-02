@@ -78,11 +78,17 @@ AAk huts egin dezake erantzun edo azalpen batean. Prompt honek berrikuspen bat e
 :::
 
 ::: plegado Ikasleekin partekatzea {#compartir}
-Txatbot askotan, partekatzeko botoiak esteka bat ematen du. Eskaintzen ez badu, edo plataforma horren mende ez egoteko, [HTML fitxategia](ayuda:html) deskargatzen da eta [non argitaratu](publicar.html) aukeratzen da. Zabaldu aurretik, komeni da [Vibe coding arduratsuaren](https://vibe-coding-educativo.github.io/vibe-responsable/eu/guia.html) gomendioak kontsultatzea.
+Aplikazioa partekatzen da, ez elkarrizketan ari denean nabigatzailearen goialdean ikusten den helbidea. Seguruena [HTML fitxategia](ayuda:html) deskargatzea da eta, inora igo aurretik, [zer datu eskatzen dituen berrikustea](publicar.html#privacidad). Gero, kasuaren arabera aukeratzen da:
+
+- **Ikasgela birtualarekin**: fitxategia [Moodlera](publicar.html#moodle) edo [Classroomera](publicar.html#classroom) igotzen da.
+- **Ikasgela birtualik gabe**: fitxategiari «index.html» izena jartzen zaio, [Netlify Dropera](publicar.html#netlify) arrastatzen da, kontu batekin sartuta, eta esteka bat lortzen da.
+- **Proba azkar baterako**: txatbotaren partekatzeko botoiak balio du, esteka ematen badu. Baliteke kontu bat eskatzea. Ikastetxeko kontu batekin desaktibatuta egon daiteke: Geminin, [kontuak administratzen dituenak erabakitzen du](https://support.google.com/gemini/answer/13743730?hl=es).
 
 Clauden, adibidez, ordainpeko plan batekin artefaktu gisa gordetzen da, «Compartir» sakatzen da eta «Solo tú» aukeraren ordez «Cualquier persona con el enlace» hautatzen da. Doako kontuarekin, esteka hori ez da aplikazio baterako eskaintzen; dokumentu, aurkezpen eta kalkulu-orrietarako bakarrik.
 
 {{captura:chat-compartir.webp|Clauderen partekatzeko leihoa, Solo personas invitadas eta Cualquier persona con el enlace aukerekin|Clauden partekatzea. Lehen aukerarekin, esteka ez da norberaren kontutik kanpo irekitzen.}}
+
+Esteka eman aurretik, [leiho pribatu](publicar.html#probar-el-enlace-antes-de-darlo) batean irekitzen da: horrela, ikasleek ikusiko duten gauza bera ikusten da. Aplikazioa zabaldu aurretik, komeni da [Vibe coding arduratsuaren](https://vibe-coding-educativo.github.io/vibe-responsable/eu/guia.html) gomendioak kontsultatzea.
 :::
 
 ::: plegado Beste zerbait behar bada {#siguiente}

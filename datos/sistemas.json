@@ -38,6 +38,11 @@
      "cita": "To open slides in Google Slides: Click Export to Slides."
     },
     {
+     "dato": "exporta",
+     "url": "https://support.google.com/gemini/answer/13743730?hl=en",
+     "cita": "Your Workspace administrator can turn conversation sharing on or off."
+    },
+    {
      "dato": "datos",
      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
      "cita": "You can control whether Google uses your chat content, including text & attachments, to train generative AI models in Gemini History."

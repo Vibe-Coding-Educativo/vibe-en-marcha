@@ -8,6 +8,14 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "paso-1.html",
+     "es": "«Compartirla con el alumnado» explica qué hacer para pasar la aplicación hecha en un chat, con aula virtual o sin ella, y cómo probar el enlace antes de darlo.",
+     "ca": "«Compartir-la amb l'alumnat» explica què cal fer per passar l'aplicació feta en un xat, amb aula virtual o sense, i com provar l'enllaç abans de donar-lo.",
+     "gl": "«Compartila co alumnado» explica que facer para pasar a aplicación feita nun chat, con aula virtual ou sen ela, e como probar a ligazón antes de dala.",
+     "eu": "«Ikasleekin partekatzea» atalak txat batean egindako aplikazioa nola pasatu azaltzen du, ikasgela birtualarekin edo gabe, eta esteka eman aurretik nola probatu.",
+     "en": "“Share it with students” explains how to pass on an app made in a chat, with or without a virtual classroom, and how to test the link before handing it out."
+    },
+    {
      "pagina": "agentes-cuidados.html",
      "es": "Se explica qué riesgo hay para la privacidad al dejar que un agente use los archivos del ordenador y cómo reducirlo.",
      "ca": "S'explica quin risc hi ha per a la privacitat en deixar que un agent faci servir els fitxers de l'ordinador i com reduir-lo.",

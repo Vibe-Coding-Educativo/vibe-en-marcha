@@ -78,11 +78,17 @@ A IA pode equivocarse nunha resposta ou nunha explicación. Este prompt pídelle
 :::
 
 ::: plegado Compartila co alumnado {#compartir}
-En moitos chatbots, o botón de compartir dá unha ligazón. Se non a ofrece, ou para non depender desa plataforma, descárgase o [ficheiro HTML](ayuda:html) e elíxese [onde publicalo](publicar.html). Antes de difundila convén consultar as recomendacións de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/gl/guia.html).
+Compártese a aplicación, non o enderezo que se ve arriba no navegador mentres se conversa. O máis seguro é descargar o [ficheiro HTML](ayuda:html) e, antes de subilo a ningún sitio, [revisar que datos pide](publicar.html#privacidad). Despois elíxese segundo o caso:
+
+- **Con aula virtual**: súbese o ficheiro a [Moodle](publicar.html#moodle) ou a [Classroom](publicar.html#classroom).
+- **Sen aula virtual**: cámbiase o nome do ficheiro a «index.html», arrástrase a [Netlify Drop](publicar.html#netlify), entrando cunha conta, e obtense unha ligazón.
+- **Para unha proba rápida**: serve o botón de compartir do chatbot, se dá unha ligazón. Pode pedir unha conta. Cunha conta de centro pode estar desactivado: en Gemini, [decídeo quen administra as contas](https://support.google.com/gemini/answer/13743730?hl=es).
 
 En Claude, por exemplo, cun plan de pagamento gárdase como artefacto, prémese «Compartir» e cámbiase «Solo tú» por «Cualquier persona con el enlace». Coa conta gratuíta, esa ligazón non se ofrece para unha aplicación, só para documentos, presentacións e follas de cálculo.
 
 {{captura:chat-compartir.webp|Ventá de compartir de Claude coas opcións Solo personas invitadas e Cualquier persona con el enlace|Compartir en Claude. Coa primeira opción, a ligazón non se abre fóra da propia conta.}}
+
+Antes de dar a ligazón, ábrese nunha [xanela privada](publicar.html#probar-el-enlace-antes-de-darlo): así vese o mesmo que verá o alumnado. Antes de difundila convén consultar as recomendacións de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/gl/guia.html).
 :::
 
 ::: plegado Se se necesita algo máis {#siguiente}

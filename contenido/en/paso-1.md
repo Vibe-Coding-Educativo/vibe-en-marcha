@@ -78,11 +78,17 @@ AI can get an answer or an explanation wrong. This prompt asks it to review the 
 :::
 
 ::: plegado Share it with students {#compartir}
-In many chatbots, the share button gives a link. If it does not, or to avoid relying on that platform, the [HTML file](ayuda:html) can be downloaded and published elsewhere, as explained under [where to publish it](publicar.html). Before sharing it widely, it is worth checking the recommendations in [Responsible Vibe Coding](https://vibe-coding-educativo.github.io/vibe-responsable/en/guia.html).
+What gets shared is the app, not the address shown at the top of the browser during the conversation. The safest way is to download the [HTML file](ayuda:html) and, before uploading it anywhere, [check what data it asks for](publicar.html#privacidad). Then the choice depends on the case:
+
+- **With a virtual classroom**: the file is uploaded to [Moodle](publicar.html#moodle) or [Classroom](publicar.html#classroom).
+- **Without a virtual classroom**: the file is renamed “index.html” and dragged to [Netlify Drop](publicar.html#netlify), signed in with an account, which gives a link.
+- **For a quick test**: the chatbot's share button will do, if it gives a link. It may ask for an account. With a school account it may be turned off: in Gemini, [whoever administers the accounts decides](https://support.google.com/gemini/answer/13743730?hl=en).
 
 In Claude, for example, on a paid plan the app is saved as an artifact, then “Compartir” (Share) is pressed and “Solo tú” (Only you) is changed to “Cualquier persona con el enlace” (Anyone with the link). With a free account, that link is not offered for an app, only for documents, presentations and spreadsheets.
 
 {{captura:chat-compartir.webp|Claude share window, in Spanish, with the options for invited people only and for anyone with the link|Sharing in Claude, with the interface in Spanish. With the first option, the link does not open outside the author's own account.}}
+
+Before handing out the link, it is opened in a [private window](publicar.html#probar-el-enlace-antes-de-darlo): this shows what students will see. Before sharing it widely, it is worth checking the recommendations in [Responsible Vibe Coding](https://vibe-coding-educativo.github.io/vibe-responsable/en/guia.html).
 :::
 
 ::: plegado If something more is needed {#siguiente}

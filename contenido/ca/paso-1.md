@@ -78,11 +78,17 @@ La IA es pot equivocar en una resposta o en una explicació. Aquest prompt li de
 :::
 
 ::: plegado Compartir-la amb l'alumnat {#compartir}
-En molts xatbots, el botó de compartir dona un enllaç. Si no l'ofereix, o per no dependre d'aquella plataforma, es descarrega el [fitxer HTML](ayuda:html) i es tria [on publicar-lo](publicar.html). Abans de difondre-la convé consultar les recomanacions de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/ca/guia.html).
+Es comparteix l'aplicació, no l'adreça que es veu a dalt al navegador mentre es conversa. El més segur és descarregar el [fitxer HTML](ayuda:html) i, abans de pujar-lo enlloc, [revisar quines dades demana](publicar.html#privacidad). Després es tria segons el cas:
+
+- **Amb aula virtual**: es puja el fitxer a [Moodle](publicar.html#moodle) o a [Classroom](publicar.html#classroom).
+- **Sense aula virtual**: es canvia el nom del fitxer a «index.html», s'arrossega a [Netlify Drop](publicar.html#netlify), entrant-hi amb un compte, i s'obté un enllaç.
+- **Per a una prova ràpida**: serveix el botó de compartir del xatbot, si dona un enllaç. Pot demanar un compte. Amb un compte de centre pot estar desactivat: a Gemini, [ho decideix qui administra els comptes](https://support.google.com/gemini/answer/13743730?hl=ca).
 
 A Claude, per exemple, amb un pla de pagament es desa com a artefacte, es prem «Compartir» i es canvia «Solo tú» per «Cualquier persona con el enlace». Amb el compte gratuït, aquest enllaç no s'ofereix per a una aplicació, només per a documents, presentacions i fulls de càlcul.
 
 {{captura:chat-compartir.webp|Finestra de compartir de Claude amb les opcions Solo personas invitadas i Cualquier persona con el enlace|Compartir a Claude. Amb la primera opció, l'enllaç no s'obre fora del compte propi.}}
+
+Abans de donar l'enllaç, s'obre en una [finestra privada](publicar.html#probar-el-enlace-antes-de-darlo): així es veu el mateix que veurà l'alumnat. Abans de difondre-la convé consultar les recomanacions de [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/ca/guia.html).
 :::
 
 ::: plegado Si cal alguna cosa més {#siguiente}
