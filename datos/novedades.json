@@ -9,6 +9,14 @@
    "cambios": [
     {
      "pagina": "conversar.html",
+     "es": "Se explica cómo guardar cada versión de una aplicación hecha en un chat y cómo volver a la última que iba bien.",
+     "ca": "S'explica com guardar cada versió d'una aplicació feta en un xat i com tornar a l'última que anava bé.",
+     "gl": "Explícase como gardar cada versión dunha aplicación feita nun chat e como volver á última que ía ben.",
+     "eu": "Txat batean egindako aplikazio baten bertsio bakoitza nola gorde eta ondo zebilen azken bertsiora nola itzuli azaltzen da.",
+     "en": "The guide now explains how to save each version of an app made in a chat and how to go back to the last one that worked."
+    },
+    {
+     "pagina": "conversar.html",
      "es": "Se explica cómo comprobar, con una lista corta de pruebas, que un cambio no ha estropeado otra parte de la aplicación.",
      "ca": "S'explica com comprovar, amb una llista curta de proves, que un canvi no ha espatllat una altra part de l'aplicació.",
      "gl": "Explícase como comprobar, cunha lista curta de probas, que un cambio non estragou outra parte da aplicación.",

@@ -32,7 +32,7 @@ Gairebé cap aplicació queda bé a la primera. La primera versió serveix per v
 - **Provar com l'alumnat.** Respondre malament, deixar buits, prémer dues vegades, arribar al final i obrir-la en un mòbil.
 - **Parlar d'un canvi cada vegada.** Amb cinc canvis junts, és difícil saber quin ha espatllat alguna cosa.
 - **Dir què es veu i què s'esperava.** «No funciona» no ajuda; «en prémer Següent a l'últim exercici no passa res, i hi hauria de sortir el resum», sí. També s'hi pot enganxar una captura de pantalla.
-- **Guardar cada versió que funciona**, abans de demanar el canvi següent.
+- **Guardar cada versió que funciona**, abans de demanar el canvi següent. En un xat, es [descarrega](paso-1.html#descarga) el fitxer i se li canvia el nom, amb un número: «fraccions-1.html», «fraccions-2.html»… Per tornar enrere, s'obre una conversa nova, s'adjunta l'última que anava bé i es diu a la IA: «Continua a partir d'aquesta versió», juntament amb el canvi que es vol. Amb un programa que treballa en una carpeta ([a l'ordinador](paso-3.html) o [al terminal](paso-4.html)), es demana a la IA que guardi una còpia abans de cada canvi i, si alguna cosa falla, que torni a l'anterior.
 - **Repetir sempre les mateixes proves.** S'apunten tres o quatre coses que s'han de complir i es comproven després de cada canvi, [també les que no hi tenen res a veure](#comprobar-cambios).
 - **Parar a temps.** Està acabada quan serveix per a la classe, no quan és perfecta.
 
@@ -40,8 +40,8 @@ Gairebé cap aplicació queda bé a la primera. La primera versió serveix per v
 Hi ha errors que no es veuen en obrir l'aplicació, com un recompte d'encerts mal fet. Una llista curta ajuda a descobrir-los abans de la classe.
 
 1. **Apuntar la llista.** Per a una pràctica de fraccions, per exemple: al primer error surt una pista; al segon, l'explicació; el resum compta bé els encerts; es pot fer servir al mòbil.
-2. **Guardar la versió que funciona**, abans de demanar el canvi. En un xat, es [descarrega](paso-1.html#descarga) i se li posa un nom clar, com «fraccions-1.html». Amb [un programa a l'ordinador](paso-3.html), es demana a la IA que en guardi una còpia.
-3. **Recórrer tota la llista després del canvi.** S'obre la versió nova i es prova cada punt. Per comprovar el recompte, es fallen dues preguntes expressament i es mira si el resum diu el mateix. Si alguna cosa s'ha deixat de complir, es torna a la versió guardada i es demana el canvi d'una altra manera. En un xat, aquesta versió s'adjunta en una conversa nova.
+2. **Guardar la versió que funciona**, abans de demanar el canvi, [com s'explica més amunt](#repetir).
+3. **Recórrer tota la llista després del canvi.** S'obre la versió nova i es prova cada punt. Per comprovar el recompte, es fallen dues preguntes expressament i es mira si el resum diu el mateix. Si alguna cosa s'ha deixat de complir, es torna a la versió guardada i es demana el canvi d'una altra manera.
 4. **Demanar una altra revisió, si l'aplicació és llarga o calcula resultats.** En una altra IA, o almenys en una conversa nova, s'adjunten les dues versions, s'enganxa la llista i s'explica quin canvi s'havia demanat. Per exemple: «Et passo dues versions d'una aplicació, l'anterior i la nova, i la llista del que ha de complir. Vaig demanar que la pista es veiés més gran. Digue'm què ha canviat, si hi ha algun canvi que no vaig demanar, quins punts de la llista no es compleixen i quins no has pogut comprovar. No arreglis res».
 5. **Provar a mà el que la IA no hagi pogut comprovar**, i també els errors que assenyali. Aquesta revisió tampoc no ho troba tot: encara que no assenyali res, hi pot quedar algun error.
 :::

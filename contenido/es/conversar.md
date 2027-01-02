@@ -32,7 +32,7 @@ Casi ninguna aplicación queda bien a la primera. La primera versión sirve para
 - **Probar como el alumnado.** Responder mal, dejar huecos, pulsar dos veces, llegar al final y abrirla en un móvil.
 - **Hablar de un cambio cada vez.** Con cinco cambios juntos, es difícil saber cuál ha estropeado algo.
 - **Decir qué se ve y qué se esperaba.** «No funciona» no ayuda; «al pulsar Siguiente en el último ejercicio no pasa nada, y debería salir el resumen», sí. También se puede pegar una captura de pantalla.
-- **Guardar cada versión que funciona**, antes de pedir el cambio siguiente.
+- **Guardar cada versión que funciona**, antes de pedir el cambio siguiente. En un chat, se [descarga](paso-1.html#descarga) el archivo y se le cambia el nombre, con un número: «fracciones-1.html», «fracciones-2.html»… Para volver atrás, se abre una conversación nueva, se adjunta la última que iba bien y se le dice a la IA: «Sigue a partir de esta versión», junto con el cambio que se quiere. Con un programa que trabaja en una carpeta ([en el ordenador](paso-3.html) o [en la terminal](paso-4.html)), se le pide a la IA que guarde una copia antes de cada cambio y, si algo falla, que vuelva a la anterior.
 - **Repetir siempre las mismas pruebas.** Se apuntan tres o cuatro cosas que tienen que cumplirse y se comprueban después de cada cambio, [también las que no tienen que ver con él](#comprobar-cambios).
 - **Parar a tiempo.** Está terminada cuando sirve para la clase, no cuando es perfecta.
 
@@ -40,8 +40,8 @@ Casi ninguna aplicación queda bien a la primera. La primera versión sirve para
 Hay fallos que no se ven al abrir la aplicación, como un recuento de aciertos mal hecho. Una lista corta ayuda a descubrirlos antes de la clase.
 
 1. **Apuntar la lista.** Para una práctica de fracciones, por ejemplo: al primer fallo sale una pista; al segundo, la explicación; el resumen cuenta bien los aciertos; se puede usar en el móvil.
-2. **Guardar la versión que funciona**, antes de pedir el cambio. En un chat, se [descarga](paso-1.html#descarga) y se le pone un nombre claro, como «fracciones-1.html». Con [un programa en el ordenador](paso-3.html), se le pide a la IA que guarde una copia.
-3. **Recorrer la lista entera después del cambio.** Se abre la versión nueva y se prueba cada punto. Para comprobar el recuento, se fallan dos preguntas a propósito y se mira si el resumen dice lo mismo. Si algo ha dejado de cumplirse, se vuelve a la versión guardada y se pide el cambio de otra manera. En un chat, esa versión se adjunta en una conversación nueva.
+2. **Guardar la versión que funciona**, antes de pedir el cambio, [como se explica más arriba](#repetir).
+3. **Recorrer la lista entera después del cambio.** Se abre la versión nueva y se prueba cada punto. Para comprobar el recuento, se fallan dos preguntas a propósito y se mira si el resumen dice lo mismo. Si algo ha dejado de cumplirse, se vuelve a la versión guardada y se pide el cambio de otra manera.
 4. **Pedir otra revisión, si la aplicación es larga o calcula resultados.** En otra IA, o al menos en una conversación nueva, se adjuntan las dos versiones, se pega la lista y se cuenta qué cambio se había pedido. Por ejemplo: «Te paso dos versiones de una aplicación, la anterior y la nueva, y la lista de lo que tiene que cumplir. Pedí que la pista se viera más grande. Dime qué ha cambiado, si hay algún cambio que no pedí, qué puntos de la lista no se cumplen y cuáles no has podido comprobar. No arregles nada».
 5. **Probar a mano lo que la IA no haya podido comprobar**, y también los fallos que señale. Esta revisión tampoco lo encuentra todo: aunque no señale nada, puede quedar algún fallo.
 :::
