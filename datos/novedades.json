@@ -8,6 +8,14 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "conversar.html",
+     "es": "Se explica cómo comprobar, con una lista corta de pruebas, que un cambio no ha estropeado otra parte de la aplicación.",
+     "ca": "S'explica com comprovar, amb una llista curta de proves, que un canvi no ha espatllat una altra part de l'aplicació.",
+     "gl": "Explícase como comprobar, cunha lista curta de probas, que un cambio non estragou outra parte da aplicación.",
+     "eu": "Proba-zerrenda labur batekin aldaketa batek aplikazioaren beste zatirik hondatu ez duela nola egiaztatu azaltzen da.",
+     "en": "The guide now explains how to check, with a short list of tests, that a change has not broken another part of the app."
+    },
+    {
      "pagina": "paso-1.html",
      "es": "«Compartirla con el alumnado» explica qué hacer para pasar la aplicación hecha en un chat, con aula virtual o sin ella, y cómo probar el enlace antes de darlo.",
      "ca": "«Compartir-la amb l'alumnat» explica què cal fer per passar l'aplicació feta en un xat, amb aula virtual o sense, i com provar l'enllaç abans de donar-lo.",

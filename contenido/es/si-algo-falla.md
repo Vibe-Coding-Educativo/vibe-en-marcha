@@ -112,7 +112,7 @@ La publicación puede tardar unos minutos, y el navegador puede mostrar la versi
 ## Al trabajar con la IA
 
 ::: plegado Arregla una cosa y estropea otra {#atasco}
-Es la señal de que conviene volver a la última versión que funcionaba y pedir los cambios de uno en uno, como se explica en [Conversar con la IA](conversar.html#repetir).
+Es la señal de que conviene volver a la última versión que funcionaba y pedir los cambios de uno en uno, como se explica en [Conversar con la IA](conversar.html#repetir). Para descubrirlo a tiempo, conviene [repetir las mismas pruebas después de cada cambio](conversar.html#comprobar-cambios).
 
 {{prompt:atasco}}
 :::

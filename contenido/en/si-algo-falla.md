@@ -112,7 +112,7 @@ Publishing can take a few minutes, and the browser may still show the older vers
 ## When working with the AI
 
 ::: plegado Fixing one thing breaks another {#atasco}
-This is a sign that it is worth going back to the last working version and asking for changes one at a time, as explained in [Talking with the AI](conversar.html#repetir).
+This is a sign that it is worth going back to the last working version and asking for changes one at a time, as explained in [Talking with the AI](conversar.html#repetir). To notice it in time, it helps to [repeat the same tests after every change](conversar.html#comprobar-cambios).
 
 {{prompt:atasco}}
 :::

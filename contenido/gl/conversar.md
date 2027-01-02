@@ -33,7 +33,18 @@ Case ningunha aplicación queda ben á primeira. A primeira versión serve para 
 - **Falar dun cambio cada vez.** Con cinco cambios xuntos, é difícil saber cal estragou algo.
 - **Dicir qué se ve e qué se esperaba.** «Non funciona» non axuda; «ao premer Seguinte no último exercicio non pasa nada, e debería saír o resumo», si. Tamén se pode pegar unha captura de pantalla.
 - **Gardar cada versión que funciona**, antes de pedir o cambio seguinte.
+- **Repetir sempre as mesmas probas.** Apúntanse tres ou catro cousas que se teñen que cumprir e compróbanse despois de cada cambio, [tamén as que non teñen que ver con el](#comprobar-cambios).
 - **Parar a tempo.** Está rematada cando serve para a clase, non cando é perfecta.
+
+::: plegado Comprobar que non se estragou outra cousa {#comprobar-cambios}
+Hai fallos que non se ven ao abrir a aplicación, como un reconto de acertos mal feito. Unha lista curta axuda a descubrilos antes da clase.
+
+1. **Apuntar a lista.** Para unha práctica de fraccións, por exemplo: ao primeiro fallo sae unha pista; ao segundo, a explicación; o resumo conta ben os acertos; pódese usar no móbil.
+2. **Gardar a versión que funciona**, antes de pedir o cambio. Nun chat, [descárgase](paso-1.html#descarga) e ponse un nome claro, como «fraccions-1.html». Con [un programa no ordenador](paso-3.html), pídeselle á IA que garde unha copia.
+3. **Percorrer a lista enteira despois do cambio.** Ábrese a versión nova e próbase cada punto. Para comprobar o reconto, fállanse dúas preguntas á mantenta e mírase se o resumo di o mesmo. Se algo deixou de cumprirse, vólvese á versión gardada e pídese o cambio doutra maneira. Nun chat, esa versión anéxase nunha conversa nova.
+4. **Pedir outra revisión, se a aplicación é longa ou calcula resultados.** Noutra IA, ou polo menos nunha conversa nova, anéxanse as dúas versións, pégase a lista e cóntase que cambio se pedira. Por exemplo: «Pásoche dúas versións dunha aplicación, a anterior e a nova, e a lista do que ten que cumprir. Pedín que a pista se vise máis grande. Dime que cambiou, se hai algún cambio que non pedín, que puntos da lista non se cumpren e cales non puideches comprobar. Non arranxes nada».
+5. **Probar a man o que a IA non puidese comprobar**, e tamén os fallos que sinale. Esta revisión tampouco o atopa todo: aínda que non sinale nada, pode quedar algún fallo.
+:::
 
 ::: plegado Un exemplo real: unha pista en lugar da resposta {#un-ejemplo-real}
 {{ejemplo-iteracion}}

@@ -112,7 +112,7 @@ A publicación pode tardar uns minutos, e o navegador pode mostrar a versión an
 ## Ao traballar coa IA
 
 ::: plegado Arranxa unha cousa e estraga outra {#atasco}
-É o sinal de que convén volver á última versión que funcionaba e pedir os cambios dun en un, como se explica en [Conversar coa IA](conversar.html#repetir).
+É o sinal de que convén volver á última versión que funcionaba e pedir os cambios dun en un, como se explica en [Conversar coa IA](conversar.html#repetir). Para descubrilo a tempo, convén [repetir as mesmas probas despois de cada cambio](conversar.html#comprobar-cambios).
 
 {{prompt:atasco}}
 :::

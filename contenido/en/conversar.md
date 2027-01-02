@@ -33,7 +33,18 @@ Hardly any app turns out right on the first try. The first version shows the ide
 - **Discussing one change at a time.** With five changes at once, it is hard to tell which one broke something.
 - **Describing what happens and what was expected.** “It doesn’t work” does not help; “clicking Next on the last exercise does nothing, whereas the summary should appear” does. Pasting a screenshot also helps.
 - **Saving each working version** before asking for the next change.
+- **Always repeating the same tests.** Three or four things that must hold true are written down and checked after every change, [including those unrelated to it](#comprobar-cambios).
 - **Knowing when to stop.** The app is finished when it works for class, not when it is perfect.
+
+::: plegado Check that nothing else has broken {#comprobar-cambios}
+Some bugs do not show when the app is opened, such as a wrong count of correct answers. A short list helps to find them before class.
+
+1. **Write the list.** For fractions practice, for example: the first mistake brings up a hint; the second, the explanation; the summary counts the correct answers properly; the app can be used on a mobile phone.
+2. **Save the working version** before asking for the change. In a chat, [download it](paso-1.html#descarga) and give it a clear name, such as “fractions-1.html”. With [a program on the computer](paso-3.html), ask the AI to save a copy.
+3. **Go through the whole list after the change.** Open the new version and test each point. To check the count, get two questions wrong on purpose and see whether the summary says the same. If something no longer holds true, go back to the saved version and ask for the change in a different way. In a chat, attach that version to a new conversation.
+4. **Ask for a second review, if the app is long or calculates results.** In another AI, or at least in a new conversation, attach both versions, paste the list and say what change was requested. For example: “Here are two versions of an app, the previous one and the new one, and the list of what it must do. I asked for the hint to be shown larger. Tell me what has changed, whether there is any change I did not ask for, which points on the list are not met and which ones you could not check. Don't fix anything”.
+5. **Test by hand whatever the AI could not check**, as well as any bugs it points out. This review does not find everything either: even if it points out nothing, a bug may remain.
+:::
 
 ::: plegado A real example: a hint instead of the solution {#un-ejemplo-real}
 {{ejemplo-iteracion}}

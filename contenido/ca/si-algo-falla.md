@@ -112,7 +112,7 @@ La publicació pot trigar uns minuts, i el navegador pot mostrar la versió ante
 ## En treballar amb la IA
 
 ::: plegado Arregla una cosa i n'espatlla una altra {#atasco}
-És el senyal que convé tornar a l'última versió que funcionava i demanar els canvis d'un en un, com s'explica a [Conversar amb la IA](conversar.html#repetir).
+És el senyal que convé tornar a l'última versió que funcionava i demanar els canvis d'un en un, com s'explica a [Conversar amb la IA](conversar.html#repetir). Per descobrir-ho a temps, convé [repetir les mateixes proves després de cada canvi](conversar.html#comprobar-cambios).
 
 {{prompt:atasco}}
 :::

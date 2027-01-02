@@ -112,7 +112,7 @@ Argitaratzeko minutu batzuk behar izan daitezke, eta nabigatzaileak aurreko bert
 ## AArekin lan egitean
 
 ::: plegado Gauza bat konpondu eta bestea hondatzen du {#atasco}
-Funtzionatzen zuen azken bertsiora itzultzea eta aldaketak banan-banan eskatzea komeni den seinale da, [AArekin solastea](conversar.html#repetir) orrian azaltzen den bezala.
+Funtzionatzen zuen azken bertsiora itzultzea eta aldaketak banan-banan eskatzea komeni den seinale da, [AArekin solastea](conversar.html#repetir) orrian azaltzen den bezala. Garaiz konturatzeko, komeni da [aldaketa bakoitzaren ondoren proba berberak errepikatzea](conversar.html#comprobar-cambios).
 
 {{prompt:atasco}}
 :::

@@ -33,7 +33,18 @@ Ia aplikazio bat ere ez da ondo geratzen lehenengoan. Lehen bertsioak ideiak nol
 - **Aldi bakoitzean aldaketa bakar bati buruz hitz egitea.** Bost aldaketa batera eskatuta, zaila da jakitea zeinek hondatu duen zerbait.
 - **Zer ikusten den eta zer espero zen esatea.** «Ez dabil» esateak ez du laguntzen; «azken ariketan Hurrengoa sakatzean ez da ezer gertatzen, eta laburpena atera beharko litzateke» esateak, bai. Pantaila-argazki bat ere itsats daiteke.
 - **Funtzionatzen duen bertsio bakoitza gordetzea**, hurrengo aldaketa eskatu aurretik.
+- **Beti proba berberak errepikatzea.** Bete behar diren hiru edo lau gauza idazten dira, eta aldaketa bakoitzaren ondoren egiaztatzen dira, [aldaketarekin zerikusirik ez dutenak ere bai](#comprobar-cambios).
 - **Garaiz gelditzea.** Eskolarako baliagarri denean dago amaituta, ez perfektua denean.
+
+::: plegado Beste ezer hondatu ez dela egiaztatzea {#comprobar-cambios}
+Akats batzuk ez dira ikusten aplikazioa irekitzean; adibidez, asmatutakoak gaizki zenbatzea. Zerrenda labur batek akats horiek eskola baino lehen aurkitzen laguntzen du.
+
+1. **Zerrenda idaztea.** Zatikien ariketa baterako, adibidez: lehen hutsegitean pista bat agertzen da; bigarrenean, azalpena; laburpenak ondo zenbatzen ditu asmatutakoak; mugikorrean erabil daiteke.
+2. **Funtzionatzen duen bertsioa gordetzea**, aldaketa eskatu aurretik. Txat batean, bertsio hori [deskargatu](paso-1.html#descarga) eta izen argi bat jartzen zaio, «zatikiak-1.html» adibidez. [Ordenagailuko programa batekin](paso-3.html), kopia bat gordetzeko eskatzen zaio AAri.
+3. **Aldaketaren ondoren zerrenda osoa egiaztatzea.** Bertsio berria ireki eta puntuak banan-banan probatzen dira. Zenbaketa egiaztatzeko, nahita bi galderatan huts egiten da, eta laburpenak gauza bera dioen begiratzen da. Zerbait betetzeari utzi bazaio, gordetako bertsiora itzultzen da, eta aldaketa beste modu batera eskatzen da. Txat batean, bertsio hori elkarrizketa berri batean eransten da.
+4. **Beste berrikuspen bat eskatzea, aplikazioa luzea bada edo emaitzak kalkulatzen baditu.** Beste AA batean, edo gutxienez elkarrizketa berri batean, bi bertsioak erantsi, zerrenda itsatsi eta zer aldaketa eskatu zen kontatzen da. Adibidez: «Aplikazio baten bi bertsio bidaltzen dizkizut, aurrekoa eta berria, eta bete behar duenaren zerrenda. Pista handiago ikustea eskatu nuen. Esadazu zer aldatu den, eskatu ez nuen aldaketaren bat dagoen, zerrendako zein puntu ez diren betetzen eta zein ezin izan dituzun egiaztatu. Ez konpondu ezer».
+5. **AAk egiaztatu ezin izan duena eskuz probatzea**, baita hark aipatutako akatsak ere. Berrikuspen honek ere ez du dena aurkitzen: ezer aipatzen ez badu ere, akatsen bat gera daiteke.
+:::
 
 ::: plegado Benetako adibide bat: erantzunaren ordez, pista bat {#un-ejemplo-real}
 {{ejemplo-iteracion}}
