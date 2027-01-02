@@ -145,6 +145,17 @@ Nunha conversa moi longa, a IA pode resumir o anterior e perder algunha condici�
 **Cun programa que traballa nun cartafol** ([no ordenador](paso-3.html) ou [no terminal](paso-4.html)), as condicións déixanse escritas nun ficheiro que a IA le ao comezar. Abonda con dicirlle: «Apunta estas condicións nas instrucións do proxecto, para telas sempre en conta». Convén comprobar que están todas.
 :::
 
+::: plegado Négase a facer unha parte por seguridade {#se-niega}
+Os controis de seguridade da IA tamén se equivocan e poden frear algo inofensivo. Non hai que inventar escusas nin disfrazar a petición, senón explicala ben. Se o problema é que se recollen [datos do alumnado](publicar.html#datos), é mellor cambiar o que se pide.
+
+1. **Preguntar que pasa**, na mesma conversa: «Que parte non podes facer e por que? Que si podes facer para conseguir o mesmo?».
+2. **Contar para que é**: a materia, a idade do alumnado e o que se vai aprender. Por exemplo: «É para que alumnado de 15 anos recoñeza os perigos do laboratorio e saiba evitalos. Non necesito saber como se prepara ningunha substancia».
+3. **Quitar o que non faga falta** e volver pedilo. Se segue negándose, abrir unha conversa nova, achegar o ficheiro da aplicación, se xa o hai, e explicar o que falta.
+4. **Probar con outra IA**, do mesmo xeito. O que unha non fai, outra pode facelo.
+
+Cando a parte estea feita, próbase a aplicación enteira. Se se negan varias, convén cambiar o que se pide.
+:::
+
 ::: plegado Esgotouse o límite de uso
 Os plans gratuítos, e tamén os de pago, teñen un límite que se renova só, pasadas unhas horas ou uns días. Pódese esperar ou continuar con outra IA: abonda con darlle os ficheiros da aplicación e contarlle que falta. Por iso convén [gardar cada versión](conversar.html#repetir).
 

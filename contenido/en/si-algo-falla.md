@@ -145,6 +145,17 @@ In a very long conversation, the AI may summarise the earlier part and lose a co
 **With a program that works in a folder** ([on the computer](paso-3.html) or [in the terminal](paso-4.html)), the conditions are written down in a file that the AI reads when it starts. It is enough to say: “Note these conditions in the project instructions, so they are always taken into account”. It is worth checking that they are all there.
 :::
 
+::: plegado It refuses to do one part for safety reasons {#se-niega}
+The AI’s safety checks also make mistakes and can stop something harmless. There is no need to make up excuses or disguise the request: it just has to be explained well. If the problem is that [student data](publicar.html#datos) is collected, it is better to change what is being asked for.
+
+1. **Ask what is going on**, in the same conversation: “Which part can’t you do, and why? What can you do to achieve the same thing?”.
+2. **Say what it is for**: the subject, the age of the students and what they are going to learn. For example: “It is so that 15-year-old students can recognise the dangers in the laboratory and know how to avoid them. I don’t need to know how any substance is prepared”.
+3. **Remove whatever is not needed** and ask again. If it still refuses, open a new conversation, attach the app file, if there is one already, and explain what is missing.
+4. **Try another AI**, in the same way. What one will not do, another may.
+
+Once that part is done, the whole app is tested. If several refuse, it is best to change what is being asked for.
+:::
+
 ::: plegado The usage limit has been reached
 Free plans—and paid ones too—have limits that reset on their own after a few hours or days. It is possible to wait or continue with another AI by giving it the app’s files and explaining what is left to do. That is why it pays to [save every working version](conversar.html#repetir).
 

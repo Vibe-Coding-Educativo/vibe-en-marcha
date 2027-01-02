@@ -145,6 +145,17 @@ En una conversa molt llarga, la IA pot resumir el que hi ha abans i perdre algun
 **Amb un programa que treballa en una carpeta** ([a l'ordinador](paso-3.html) o [al terminal](paso-4.html)), les condicions es deixen escrites en un fitxer que la IA llegeix en començar. N'hi ha prou amb dir-li: «Apunta aquestes condicions a les instruccions del projecte, per tenir-les sempre en compte». Convé comprovar que hi són totes.
 :::
 
+::: plegado Es nega a fer una part per seguretat {#se-niega}
+Els controls de seguretat de la IA també s'equivoquen i poden frenar una cosa inofensiva. No cal inventar excuses ni disfressar la petició, sinó explicar-la bé. Si la pega és que es recullen [dades de l'alumnat](publicar.html#datos), és millor canviar el que es demana.
+
+1. **Preguntar què passa**, a la mateixa conversa: «Quina part no pots fer i per què? Què sí que pots fer per aconseguir el mateix?».
+2. **Explicar per a què és**: la matèria, l'edat de l'alumnat i el que s'aprendrà. Per exemple: «És perquè alumnat de 15 anys reconegui els perills del laboratori i sàpiga evitar-los. No necessito saber com es prepara cap substància».
+3. **Treure el que no calgui** i tornar-ho a demanar. Si s'hi continua negant, obrir una conversa nova, adjuntar el fitxer de l'aplicació, si ja n'hi ha, i explicar el que falta.
+4. **Provar amb una altra IA**, de la mateixa manera. El que una no fa, una altra ho pot fer.
+
+Quan la part estigui feta, es prova l'aplicació sencera. Si s'hi neguen diverses, convé canviar el que es demana.
+:::
+
 ::: plegado S'ha esgotat el límit d'ús
 Els plans gratuïts, i també els de pagament, tenen un límit que es renova sol, passades unes hores o uns dies. Es pot esperar o continuar amb una altra IA: només cal donar-li els fitxers de l'aplicació i explicar-li què falta. Per això convé [guardar cada versió](conversar.html#repetir).
 

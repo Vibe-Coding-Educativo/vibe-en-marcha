@@ -8,6 +8,14 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "si-algo-falla.html",
+     "es": "Nuevo apartado sobre qué hacer si la IA se niega a hacer una parte por seguridad.",
+     "ca": "Nou apartat sobre què fer si la IA es nega a fer una part per seguretat.",
+     "gl": "Novo apartado sobre que facer se a IA se nega a facer unha parte por seguridade.",
+     "eu": "Atal berria: zer egin AAk segurtasunagatik zati bat egiteari uko egiten dionean.",
+     "en": "New section on what to do if the AI refuses to do one part for safety reasons."
+    },
+    {
      "pagina": "adaptar.html",
      "es": "Se explica qué hacer al abrir un repositorio de GitHub y ver solo archivos: cómo saber para qué sirve, qué preguntar a la IA y dónde se descarga.",
      "ca": "S'explica què cal fer en obrir un repositori de GitHub i veure-hi només fitxers: com saber per a què serveix, què preguntar a la IA i on es descarrega.",

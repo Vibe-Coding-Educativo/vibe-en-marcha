@@ -145,6 +145,17 @@ Elkarrizketa oso luze batean, baliteke AAk aurrekoa laburtzea eta hasierako bald
 **Karpeta batean lan egiten duen programa batekin** ([ordenagailuan](paso-3.html) edo [terminalean](paso-4.html)), baldintzak AAk hasieran irakurtzen duen fitxategi batean idatzita uzten dira. Nahikoa da hau esatea: «Idatzi baldintza hauek proiektuaren jarraibideetan, beti kontuan izateko». Komeni da denak daudela egiaztatzea.
 :::
 
+::: plegado Segurtasunagatik, zati bat egiteari uko egiten dio {#se-niega}
+AAren segurtasun-kontrolek ere akatsak egiten dituzte, eta kalterik gabeko zerbait geldiaraz dezakete. Ez da aitzakiarik asmatu behar, ezta eskaera mozorrotu ere: ondo azaldu behar da. Arazoa [ikasleen datuak](publicar.html#datos) biltzea bada, hobe da eskatzen dena aldatzea.
+
+1. **Zer gertatzen den galdetzea**, elkarrizketa berean: «Zein zati ezin duzu egin, eta zergatik? Zer egin dezakezu gauza bera lortzeko?».
+2. **Zertarako den kontatzea**: irakasgaia, ikasleen adina eta zer ikasiko den. Adibidez: «15 urteko ikasleek laborategiko arriskuak ezagutu eta saihesten jakin dezaten da. Ez dut substantziarik nola prestatzen den jakin behar».
+3. **Behar ez dena kentzea** eta berriro eskatzea. Uko egiten jarraitzen badu, elkarrizketa berri bat ireki, aplikazioaren fitxategia erantsi, dagoeneko baldin badago, eta falta dena azaldu.
+4. **Beste AA batekin probatzea**, modu berean. Batek egiten ez duena beste batek egin dezake.
+
+Zatia eginda dagoenean, aplikazio osoa probatzen da. Batek baino gehiagok uko egiten badute, komeni da eskatzen dena aldatzea.
+:::
+
 ::: plegado Erabilera-muga agortu da
 Doako planek, eta ordainpekoek ere bai, ordu edo egun batzuk igaro ondoren berez berritzen den muga bat dute. Itxaron egin daiteke edo beste AA batekin jarraitu: nahikoa da aplikazioaren fitxategiak ematea eta zer falta den kontatzea. Horregatik komeni da [bertsio bakoitza gordetzea](conversar.html#repetir).
 

@@ -145,6 +145,17 @@ En una conversación muy larga, la IA puede resumir lo anterior y perder alguna 
 **Con un programa que trabaja en una carpeta** ([en el ordenador](paso-3.html) o [en la terminal](paso-4.html)), las condiciones se dejan escritas en un archivo que la IA lee al empezar. Basta con decirle: «Apunta estas condiciones en las instrucciones del proyecto, para tenerlas siempre en cuenta». Conviene comprobar que están todas.
 :::
 
+::: plegado Se niega a hacer una parte por seguridad {#se-niega}
+Los controles de seguridad de la IA también se equivocan y pueden frenar algo inofensivo. No hay que inventar excusas ni disfrazar la petición, sino explicarla bien. Si la pega es que se recogen [datos del alumnado](publicar.html#datos), es mejor cambiar lo que se pide.
+
+1. **Preguntar qué pasa**, en la misma conversación: «¿Qué parte no puedes hacer y por qué? ¿Qué sí puedes hacer para conseguir lo mismo?».
+2. **Contar para qué es**: la materia, la edad del alumnado y lo que se va a aprender. Por ejemplo: «Es para que alumnado de 15 años reconozca los peligros del laboratorio y sepa evitarlos. No necesito saber cómo se prepara ninguna sustancia».
+3. **Quitar lo que no haga falta** y volver a pedirlo. Si se sigue negando, abrir una conversación nueva, adjuntar el archivo de la aplicación, si ya lo hay, y explicar lo que falta.
+4. **Probar con otra IA**, de la misma manera. Lo que una no hace, otra puede hacerlo.
+
+Cuando la parte esté hecha, se prueba la aplicación entera. Si varias se niegan, conviene cambiar lo que se pide.
+:::
+
 ::: plegado Se ha agotado el límite de uso
 Los planes gratuitos, y también los de pago, tienen un límite que se renueva solo, pasadas unas horas o unos días. Se puede esperar o continuar con otra IA: basta con darle los archivos de la aplicación y contarle qué falta. Por eso conviene [guardar cada versión](conversar.html#repetir).
 
