@@ -27,7 +27,23 @@ O ficheiro gardouse como texto. O seu nome debe rematar en .html, e non en .txt 
 :::
 
 ::: plegado Funciona nun ordenador e no centro non
-A rede do centro pode bloquear a web na que está publicada ou algún servizo que utiliza. Convén probala alí antes da clase. Unha aplicación que o leva todo dentro, sen conectarse a outros servizos, dá menos problemas.
+A rede do centro pode bloquear a web na que está publicada ou algo que a aplicación carga doutra web. Convén probala alí antes da clase.
+
+**Para saber que pasa:**
+
+1. Ábrese noutro aparello do centro, conectado á mesma rede. Un móbil cos seus propios datos non serve para esta proba. Se alí funciona ben, o problema pode estar no primeiro aparello: próbase nel con outro navegador.
+2. Se falla nos dous, mírase que ocorre. Se a páxina non se abre, pode estar bloqueado o sitio onde está publicada. Se se abre descolocada ou lle faltan partes, pode estar bloqueado algo que carga doutra web.
+
+**Se se abre descolocada ou incompleta:**
+
+1. Na conversa na que se creou, díselle á IA: «Na rede do centro esta aplicación vese descolocada. Mira se carga algo doutras webs, como tipos de letra, estilos ou programas, e méteo todo dentro do ficheiro HTML. Se algo necesita internet para funcionar, dimo».
+2. Na casa, descárgase o [ficheiro HTML](ayuda:html) novo, desconéctase internet e arrástrase o ficheiro a unha [xanela privada](publicar.html#probar-el-enlace-antes-de-darlo) acabada de abrir. Ten que verse e funcionar igual, agás o que a IA dixese que necesita internet.
+3. Conéctase internet, [cámbiase a aplicación publicada](publicar.html#cambiar) pola nova e próbase no centro.
+
+**Se non se abre**, non hai que intentar saltar o bloqueo. Hai dúas saídas:
+
+- **Subir o ficheiro á aula virtual do centro**, como se explica en [Onde publicar](publicar.html#enlace). Ten que levalo todo dentro: serve a mesma mensaxe á IA.
+- **Pedirlle a quen administra a rede que autorice a web.** Dáselle o enderezo e explícaselle para que serve.
 :::
 
 ::: plegado Windows non deixa abrir o programa no centro {#windows-bloquea}

@@ -27,7 +27,23 @@ Fitxategia testu gisa gorde da. Izenak .html luzapena izan behar du, ez .txt edo
 :::
 
 ::: plegado Ordenagailu batean badabil eta ikastetxean ez
-Ikastetxeko sareak argitaratuta dagoen webgunea edo erabiltzen duen zerbitzuren bat blokea dezake. Komeni da han probatzea eskola hasi aurretik. Dena barruan daraman aplikazio batek, beste zerbitzuetara konektatu gabe, arazo gutxiago ematen ditu.
+Ikastetxeko sareak blokea dezake aplikazioa argitaratuta dagoen webgunea, edo aplikazioak beste webgune batetik kargatzen duen zerbait. Komeni da han probatzea eskola hasi aurretik.
+
+**Zer gertatzen den jakiteko:**
+
+1. Ikastetxeko beste gailu batean irekitzen da, sare berera konektatuta. Bere datuekin konektatutako mugikor batek ez du proba honetarako balio. Han ondo badabil, arazoa lehen gailuan egon daiteke: gailu horretan beste nabigatzaile batekin probatzen da.
+2. Bietan huts egiten badu, zer gertatzen den begiratzen da. Orria irekitzen ez bada, argitaratuta dagoen tokia blokeatuta egon daiteke. Desordenatuta irekitzen bada edo zatiak falta bazaizkio, beste webgune batetik kargatzen duen zerbait egon daiteke blokeatuta.
+
+**Desordenatuta edo osatu gabe irekitzen bada:**
+
+1. Aplikazioa sortu zen elkarrizketan, AAri esaten zaio: «Ikastetxeko sarean aplikazio hau desordenatuta ikusten da. Begiratu beste webgune batzuetatik zerbait kargatzen duen, hala nola letra-tipoak, estiloak edo programak, eta sartu dena HTML fitxategiaren barruan. Zerbaitek funtzionatzeko internet behar badu, esadazu».
+2. Etxean, [HTML fitxategi](ayuda:html) berria deskargatu, internet deskonektatu eta fitxategia ireki berri den [leiho pribatu](publicar.html#probar-el-enlace-antes-de-darlo) batera arrastatzen da. Aplikazioa berdin ikusi behar da, eta berdin funtzionatu behar du, AAk internet behar dutela esan duen zatiek izan ezik.
+3. Internet konektatu, [argitaratutako aplikazioaren ordez berria jarri](publicar.html#cambiar) eta ikastetxean probatzen da.
+
+**Irekitzen ez bada**, ez da blokeoa saihesten saiatu behar. Bi irtenbide daude:
+
+- **Fitxategia ikastetxeko ikasgela birtualera igotzea**, [Non argitaratu](publicar.html#enlace) atalean azaltzen den bezala. Fitxategiak dena barruan eraman behar du: AArentzako mezu berak balio du.
+- **Sarea administratzen duenari webgunea baimentzeko eskatzea.** Helbidea ematen zaio, eta zertarako den azaltzen zaio.
 :::
 
 ::: plegado Windowsek ez du programa ikastetxean irekitzen uzten {#windows-bloquea}

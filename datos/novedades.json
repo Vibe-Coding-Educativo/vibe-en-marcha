@@ -8,6 +8,14 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "si-algo-falla.html",
+     "es": "Se explica qué hacer, paso a paso, cuando una aplicación funciona en casa y en el centro no.",
+     "ca": "S'explica què cal fer, pas a pas, quan una aplicació funciona a casa i al centre no.",
+     "gl": "Explícase que facer, paso a paso, cando unha aplicación funciona na casa e no centro non.",
+     "eu": "Aplikazio batek etxean funtzionatzen duenean eta ikastetxean ez, zer egin azaltzen da, urratsez urrats.",
+     "en": "There are now step-by-step instructions for when an app works at home but not at school."
+    },
+    {
      "pagina": "conversar.html",
      "es": "Se explica cómo guardar cada versión de una aplicación hecha en un chat y cómo volver a la última que iba bien.",
      "ca": "S'explica com guardar cada versió d'una aplicació feta en un xat i com tornar a l'última que anava bé.",

@@ -27,7 +27,23 @@ El archivo se ha guardado como texto. Su nombre debe terminar en .html, y no en 
 :::
 
 ::: plegado Funciona en un ordenador y en el centro no
-La red del centro puede bloquear la web en la que está publicada o algún servicio que utiliza. Conviene probarla allí antes de la clase. Una aplicación que lo lleva todo dentro, sin conectarse a otros servicios, da menos problemas.
+La red del centro puede bloquear la web en la que está publicada o algo que la aplicación carga de otra web. Conviene probarla allí antes de la clase.
+
+**Para saber qué pasa:**
+
+1. Se abre en otro aparato del centro, conectado a la misma red. Un móvil con sus propios datos no sirve para esta prueba. Si allí funciona bien, el problema puede estar en el primer aparato: se prueba en él con otro navegador.
+2. Si falla en los dos, se mira qué ocurre. Si la página no se abre, puede estar bloqueado el sitio donde está publicada. Si se abre descolocada o le faltan partes, puede estar bloqueado algo que carga de otra web.
+
+**Si se abre descolocada o incompleta:**
+
+1. En la conversación en la que se creó, se le dice a la IA: «En la red del centro esta aplicación se ve descolocada. Mira si carga algo de otras webs, como tipos de letra, estilos o programas, y mételo todo dentro del archivo HTML. Si algo necesita internet para funcionar, dímelo».
+2. En casa, se descarga el [archivo HTML](ayuda:html) nuevo, se desconecta internet y se arrastra el archivo a una [ventana privada](publicar.html#probar-el-enlace-antes-de-darlo) recién abierta. Tiene que verse y funcionar igual, salvo lo que la IA haya dicho que necesita internet.
+3. Se conecta internet, se [cambia la aplicación publicada](publicar.html#cambiar) por la nueva y se prueba en el centro.
+
+**Si no se abre**, no hay que intentar saltarse el bloqueo. Hay dos salidas:
+
+- **Subir el archivo al aula virtual del centro**, como se explica en [Dónde publicar](publicar.html#enlace). Tiene que llevarlo todo dentro: sirve el mismo mensaje a la IA.
+- **Pedir a quien administra la red que autorice la web.** Se le da la dirección y se le explica para qué sirve.
 :::
 
 ::: plegado Windows no deja abrir el programa en el centro {#windows-bloquea}

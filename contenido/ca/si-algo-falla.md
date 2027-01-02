@@ -27,7 +27,23 @@ El fitxer s'ha guardat com a text. El seu nom ha d'acabar en .html, i no en .txt
 :::
 
 ::: plegado Funciona en un ordinador i al centre no
-La xarxa del centre pot bloquejar la web on està publicada o algun servei que utilitza. Convé provar-la allà abans de la classe. Una aplicació que ho porta tot a dins, sense connectar-se a altres serveis, dona menys problemes.
+La xarxa del centre pot bloquejar la web on està publicada o alguna cosa que l'aplicació carrega d'una altra web. Convé provar-la allà abans de la classe.
+
+**Per saber què passa:**
+
+1. S'obre en un altre aparell del centre, connectat a la mateixa xarxa. Un mòbil amb les seves pròpies dades no serveix per a aquesta prova. Si allà funciona bé, el problema pot ser al primer aparell: s'hi prova amb un altre navegador.
+2. Si falla en tots dos, es mira què passa. Si la pàgina no s'obre, pot estar bloquejat el lloc on està publicada. Si s'obre descol·locada o li falten parts, pot estar bloquejada alguna cosa que carrega d'una altra web.
+
+**Si s'obre descol·locada o incompleta:**
+
+1. A la conversa on es va crear, es diu a la IA: «A la xarxa del centre aquesta aplicació es veu descol·locada. Mira si carrega res d'altres webs, com ara tipus de lletra, estils o programes, i fica-ho tot dins del fitxer HTML. Si alguna cosa necessita internet per funcionar, digues-m'ho».
+2. A casa, es descarrega el [fitxer HTML](ayuda:html) nou, es desconnecta internet i s'arrossega el fitxer a una [finestra privada](publicar.html#probar-el-enlace-antes-de-darlo) acabada d'obrir. S'ha de veure i ha de funcionar igual, tret del que la IA hagi dit que necessita internet.
+3. Es connecta internet, es [canvia l'aplicació publicada](publicar.html#cambiar) per la nova i es prova al centre.
+
+**Si no s'obre**, no s'ha d'intentar saltar-se el bloqueig. Hi ha dues sortides:
+
+- **Pujar el fitxer a l'aula virtual del centre**, com s'explica a [On publicar](publicar.html#enlace). Ho ha de portar tot a dins: serveix el mateix missatge a la IA.
+- **Demanar a qui administra la xarxa que autoritzi la web.** Se li dona l'adreça i se li explica per a què serveix.
 :::
 
 ::: plegado Windows no deixa obrir el programa al centre {#windows-bloquea}

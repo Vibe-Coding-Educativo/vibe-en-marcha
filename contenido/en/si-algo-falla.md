@@ -27,7 +27,23 @@ The file was saved as plain text. Its name must end in .html, not .txt or .html.
 :::
 
 ::: plegado It works on one computer but not at school
-The school network may block the website where the app is hosted or a service it relies on. It is worth testing it at school before the lesson. A self-contained app that does not connect to external services causes fewer problems.
+The school network may block the website where the app is published or something the app loads from another website. It is worth testing it at school before the lesson.
+
+**To find out what is happening:**
+
+1. Open it on another school device connected to the same network. A phone using its own mobile data is no use for this test. If it works well there, the problem may be in the first device: try another browser on it.
+2. If it fails on both, look at what happens. If the page does not open, the site where it is published may be blocked. If it opens with the layout broken or parts missing, something it loads from another website may be blocked.
+
+**If it opens with the layout broken or parts missing:**
+
+1. In the conversation where it was created, tell the AI: “On the school network, the layout of this app looks broken. Check whether it loads anything from other websites, such as fonts, styles or programs, and put it all inside the HTML file. If anything needs the internet to work, tell me”.
+2. At home, download the new [HTML file](ayuda:html), disconnect the internet and drag the file into a newly opened [private window](publicar.html#probar-el-enlace-antes-de-darlo). It must look and work the same, except for anything the AI said needs the internet.
+3. Reconnect the internet, [replace the published app](publicar.html#cambiar) with the new one and test it at school.
+
+**If it does not open**, do not try to get round the block. There are two options:
+
+- **Upload the file to the school’s virtual classroom**, as explained in [Where to publish](publicar.html#enlace). Everything must be inside the file: the same message to the AI can be used.
+- **Ask whoever manages the network to allow the website.** Give them the address and explain what it is for.
 :::
 
 ::: plegado Windows will not open the program at school {#windows-bloquea}
