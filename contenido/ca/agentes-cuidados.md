@@ -4,13 +4,27 @@ entrada: Què cal vigilar quan els agents treballen sense ningú al davant: la s
 
 ## Abans de deixar-los sols {#antes}
 
+**Deixar que un agent faci servir els fitxers té un risc per a la privacitat.** El que llegeix s'envia gairebé sempre a l'empresa que ofereix la IA. A més, triar una carpeta no l'hi tanca a dins: segons el programa i els [permisos](ayuda:permiso) que se li hagin donat, pot llegir altres fitxers de l'ordinador sense preguntar. Per reduir el risc:
+
+- Es crea una carpeta només per a l'agent, amb còpies del que necessita, i es tria aquesta en començar la conversa.
+- No se li donen dades de l'alumnat, ni en aquesta carpeta ni a les instruccions ni a les notes.
+- Si a l'ordinador hi ha documents amb aquestes dades, convé fer servir l'agent en un altre que no en tingui, o consultar-ho abans amb el centre.
+
+Després, a la conversa on s'ha creat l'agent, es demana a la IA que revisi la resta:
+
 {{prompt:agente-seguridad}}
 
 En provar aquest prompt, la IA va advertir d'un detall que pot passar per alt: si el programa té accés al correu o al núvol, l'agent també en té. Convé desconnectar els serveis que no necessiti o prohibir-n'hi l'ús.
 
 Al diari i en aquesta guia, els agents llegeixen textos que pot haver escrit qualsevol persona i que podrien amagar ordres. Per això [només poden escriure a la seva carpeta i no poden publicar](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0002-agentes-sin-terminal.md): de publicar se n'encarrega un programa, després de comprovar el resultat.
 
-Cap agent no ha de rebre dades de l'alumnat, ni a les instruccions ni a les notes.
+::: plegado Per saber-ne més: fins on pot llegir un agent {#leer}
+Per exemple, en el mode «Auto», en què treballa sense demanar permís a cada pas, Claude Code [pot llegir sense preguntar fitxers de l'ordinador que són fora de la carpeta triada](https://code.claude.com/docs/en/permission-modes), si no se'n canvia la configuració.
+
+Per bloquejar-ho, amb la carpeta de l'agent oberta, se li diu: «Configura't per no poder llegir fitxers de fora d'aquesta carpeta». Per comprovar-ho, en una conversa nova se li demana que llegeixi un document sense importància d'una altra carpeta. Si el llegeix, no està bloquejat.
+
+[Aquest bloqueig no ho cobreix tot](https://code.claude.com/docs/en/permissions): les ordres del terminal i els serveis connectats van a part. Demanar-li només a les instruccions que no surti de la carpeta ajuda, però no l'hi impedeix. El més segur és que aquests fitxers no siguin a l'ordinador.
+:::
 
 ## Quan alguna cosa falla {#avisos}
 

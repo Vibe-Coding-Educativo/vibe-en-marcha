@@ -11,7 +11,7 @@ Botoiak sakatu beharrean aginduak idazteko sistemaren leihoa. Instalatuta dator 
 Terminalaren barruan funtzionatzen duen programa, AAri ordenagailuko fitxategiekin lan egiteko aukera ematen diona. Erabilienak Antigravity, Codex eta Claude Code dira. Haien prezioak eta baldintzak [AA kontsolak: zer diren eta nola instalatzen diren](https://educacion.bilateria.org/consolas-de-ia-en-2026-que-son-como-se-instalan-y-que-cuestan-ahora) orrian daude zehaztuta.
 
 ## carpeta | Proiektuaren karpeta
-Aplikazio baten fitxategi guztiak gordetzen diren karpeta. Proiektu bakoitzerako bat erabiltzen da, eta kontsola beti haren barruan irekitzen da, beste dokumentuekin lan egin ez dezan. Ez du ikasleen daturik eduki behar.
+Aplikazio baten fitxategi guztiak gordetzen diren karpeta. Proiektu bakoitzerako bat erabiltzen da, eta kontsola beti haren barruan irekitzen da, fitxategi horiekin lan egin dezan; hala ere, horrek ez dio beti eragozten beste batzuk irakurtzea. Ez du ikasleen daturik eduki behar.
 
 ## permiso | Kontsolaren baimenak
 Zenbait agindu exekutatu aurretik, kontsolak galdetzen du ea exekuta ditzakeen. Behin bakarrik edo saio osorako eman daiteke baimena. Eskaera ulertzen ez bada, onartu aurretik azaltzeko eska dakioke.

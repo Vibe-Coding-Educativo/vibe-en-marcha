@@ -4,13 +4,27 @@ entrada: Agenteek inor aurrean izan gabe lan egiten dutenean zer zaindu behar de
 
 ## Bere kabuz lanean utzi aurretik {#antes}
 
+**Agente bati fitxategiak erabiltzen uzteak arriskua dakar pribatutasunerako.** Agenteak irakurtzen duena AA eskaintzen duen enpresari bidaltzen zaio ia beti. Gainera, karpeta bat aukeratzeak ez du agentea haren barruan ixten: programaren eta eman zaizkion [baimenen](ayuda:permiso) arabera, ordenagailuko beste fitxategi batzuk irakur ditzake galdetu gabe. Arriskua murrizteko:
+
+- Agentearentzat bakarrik den karpeta bat sortzen da, behar dituen fitxategien kopiekin, eta karpeta hori aukeratzen da elkarrizketa hastean.
+- Ez zaio ikasleen daturik ematen, ez karpeta horretan, ez argibideetan, ez oharretan.
+- Ordenagailuan ikasleen datuak dituzten dokumentuak badaude, komeni da agentea halako daturik ez duen beste ordenagailu batean erabiltzea, edo aurretik ikastetxean galdetzea.
+
+Ondoren, agentea sortu den elkarrizketan, gainerakoa berrikusteko eskatzen zaio AAri:
+
 {{prompt:agente-seguridad}}
 
 Prompta probatzean, AAk erraz oharkabean gera daitekeen zerbaitez ohartarazi zuen: programak posta elektronikorako edo hodeirako sarbidea badu, agenteak ere badu. Behar ez dituen zerbitzuak deskonektatu edo erabiltzea debekatzen zaio.
 
 Egunkarian eta gida honetan, agenteek edonork idatzitako testuak irakurtzen dituzte, eta testu horiek agindu ezkutuak izan ditzakete. Horregatik, [beren karpetan bakarrik idazten dute eta ezin dute argitaratu](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0002-agentes-sin-terminal.md): programa batek argitaratzen du, emaitza egiaztatu ondoren.
 
-Ez zaio ikasleen daturik eman behar ezein agenteri, ezta argibideetan edo oharretan ere.
+::: plegado Gehiago jakiteko: noraino irakur dezakeen agente batek {#leer}
+Adibidez, «Auto» moduan, urrats bakoitzean baimenik eskatu gabe lan egiten duenean, Claude Codek [galdetu gabe irakur ditzake aukeratutako karpetatik kanpo dauden ordenagailuko fitxategiak](https://code.claude.com/docs/en/permission-modes), konfigurazioa aldatzen ez bada.
+
+Hori blokeatzeko, agentearen karpeta irekita dagoela, hau esaten zaio: «Aldatu zure konfigurazioa, karpeta honetatik kanpoko fitxategiak irakurri ezin ditzazun». Egiaztatzeko, elkarrizketa berri batean, beste karpeta bateko garrantzirik gabeko dokumentu bat irakurtzeko eskatzen zaio. Irakurtzen badu, ez dago blokeatuta.
+
+[Blokeo horrek ez du dena estaltzen](https://code.claude.com/docs/en/permissions): terminaleko aginduak eta konektatutako zerbitzuak bereiz doaz. Argibideetan karpetatik ez irteteko eskatzeak laguntzen du, baina ez dio irakurtzea eragozten. Seguruena fitxategi horiek ordenagailuan ez edukitzea da.
+:::
 
 ## Zerbaitek huts egiten duenean {#avisos}
 

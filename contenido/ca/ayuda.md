@@ -11,7 +11,7 @@ Una finestra del sistema on s'escriuen ordres en lloc de prémer botons. Ja est�
 Un programa que funciona dins del terminal i permet que la IA treballi amb els fitxers de l'ordinador. Les més utilitzades són Antigravity, Codex i Claude Code. Els seus preus i condicions es detallen a [Consoles d'IA: què són i com s'instal·len](https://educacion.bilateria.org/consolas-de-ia-en-2026-que-son-como-se-instalan-y-que-cuestan-ahora).
 
 ## carpeta | Carpeta del projecte
-La carpeta on es guarden tots els fitxers d'una aplicació. Se'n fa servir una per a cada projecte, i la consola s'obre sempre a dins perquè no treballi amb altres documents. No ha de contenir dades de l'alumnat.
+La carpeta on es guarden tots els fitxers d'una aplicació. Se'n fa servir una per a cada projecte, i la consola s'obre sempre a dins perquè treballi amb aquests fitxers, tot i que això no sempre li impedeix llegir-ne d'altres. No ha de contenir dades de l'alumnat.
 
 ## permiso | Permisos de la consola
 Abans d'executar certes ordres, la consola pregunta si pot fer-ho. Es pot acceptar una vegada o per a tota la sessió. Si no s'entén la petició, se li pot demanar que l'expliqui abans d'acceptar-la.

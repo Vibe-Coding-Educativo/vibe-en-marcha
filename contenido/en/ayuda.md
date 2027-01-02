@@ -11,7 +11,7 @@ A system window where commands are typed instead of clicking buttons. It comes p
 A program that runs inside the terminal and lets the AI work with files on the computer. The most widely used are Antigravity, Codex and Claude Code. Their pricing and terms are detailed in [AI consoles: what they are and how to install them](https://educacion.bilateria.org/consolas-de-ia-en-2026-que-son-como-se-instalan-y-que-cuestan-ahora).
 
 ## carpeta | Project folder
-The folder where all the files for an app are stored. Each project has its own folder, and the console is always opened inside it so it does not touch other documents. The folder must not contain student data.
+The folder where all the files for an app are stored. Each project has its own folder, and the console is always opened inside it so that it works with those files, although this does not always stop it from reading others. The folder must not contain student data.
 
 ## permiso | Console permissions
 Before running certain commands, the console asks for permission. It can be granted once or for the whole session. If a request is unclear, the console can be asked to explain it before permission is granted.

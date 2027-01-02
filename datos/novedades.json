@@ -8,6 +8,22 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "agentes-cuidados.html",
+     "es": "Se explica qué riesgo hay para la privacidad al dejar que un agente use los archivos del ordenador y cómo reducirlo.",
+     "ca": "S'explica quin risc hi ha per a la privacitat en deixar que un agent faci servir els fitxers de l'ordinador i com reduir-lo.",
+     "gl": "Explícase que risco hai para a privacidade ao deixar que un axente use os ficheiros do ordenador e como reducilo.",
+     "eu": "Agente bati ordenagailuko fitxategiak erabiltzen uzteak pribatutasunerako zer arrisku dakarren eta arrisku hori nola murriztu azaltzen da.",
+     "en": "The guide now explains the privacy risk of letting an agent use the files on a computer and how to reduce it."
+    },
+    {
+     "pagina": "ayuda.html",
+     "es": "El Glosario aclara que abrir la consola en una carpeta no siempre le impide leer otros archivos.",
+     "ca": "El Glossari aclareix que obrir la consola en una carpeta no sempre li impedeix llegir altres fitxers.",
+     "gl": "O Glosario aclara que abrir a consola nun cartafol non sempre lle impide ler outros ficheiros.",
+     "eu": "Glosarioak argitzen du kontsola karpeta batean irekitzeak ez diola beti eragozten beste fitxategi batzuk irakurtzea.",
+     "en": "The Glossary now makes clear that opening the console in a folder does not always stop it from reading other files."
+    },
+    {
      "pagina": "agentes-equipo.html",
      "es": "El ejemplo del equipo de agentes del Diario se cuenta ahora con fechas: empezó con siete en noviembre de 2026 y, en enero de 2027, tiene 18.",
      "ca": "L'exemple de l'equip d'agents del Diario ara s'explica amb dates: va començar amb set el novembre del 2026 i, el gener del 2027, en té 18.",

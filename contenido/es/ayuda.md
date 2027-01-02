@@ -11,7 +11,7 @@ Una ventana del sistema en la que se escriben órdenes en lugar de pulsar botone
 Un programa que funciona dentro de la terminal y permite que la IA trabaje con los archivos del ordenador. Las más utilizadas son Antigravity, Codex y Claude Code. Sus precios y condiciones se detallan en [Consolas de IA: qué son y cómo se instalan](https://educacion.bilateria.org/consolas-de-ia-en-2026-que-son-como-se-instalan-y-que-cuestan-ahora).
 
 ## carpeta | Carpeta del proyecto
-La carpeta donde se guardan todos los archivos de una aplicación. Se utiliza una para cada proyecto, y la consola se abre siempre dentro de ella para que no trabaje con otros documentos. No debe contener datos del alumnado.
+La carpeta donde se guardan todos los archivos de una aplicación. Se utiliza una para cada proyecto, y la consola se abre siempre dentro de ella para que trabaje con esos archivos, aunque eso no siempre le impide leer otros. No debe contener datos del alumnado.
 
 ## permiso | Permisos de la consola
 Antes de ejecutar ciertas órdenes, la consola pregunta si puede hacerlo. Se puede aceptar una vez o para toda la sesión. Si no se entiende la petición, se le puede pedir que la explique antes de aceptar.

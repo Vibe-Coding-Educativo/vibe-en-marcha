@@ -4,13 +4,27 @@ entrada: What to monitor when agents work unattended, including security, failur
 
 ## Before leaving agents to work on their own {#antes}
 
+**Letting an agent use files carries a privacy risk.** What it reads is almost always sent to the company that provides the AI. Choosing a folder does not confine the agent to it either: depending on the program and the [permissions](ayuda:permiso) it has been given, it may read other files on the computer without asking. To reduce the risk:
+
+- Create a folder just for the agent, with copies of what it needs, and choose that folder when starting the conversation.
+- Do not give it student data, whether in that folder, in its instructions or in its notes.
+- If the computer holds documents with such data, it is best to use the agent on another computer that does not, or to check with the school first.
+
+Then, in the conversation where the agent was created, ask the AI to review everything else:
+
 {{prompt:agente-seguridad}}
 
 In the test, the AI pointed out something easy to overlook. If the program has access to email or cloud storage, so does the agent. Any services it does not need should be disconnected or placed off limits.
 
 At the newspaper and in this guide, agents read material that anyone could have written, and it could contain hidden instructions. That is why [agents can write only in their own folder and cannot publish](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0002-agentes-sin-terminal.md). A separate program checks the result before publishing.
 
-Agents must never receive student data, including in their instructions or notes.
+::: plegado Find out more: how far an agent can read {#leer}
+For example, in “Auto” mode, where it works without asking for permission at every step, Claude Code [can read files on the computer outside the chosen folder without asking](https://code.claude.com/docs/en/permission-modes), unless its settings are changed.
+
+To block this, open the agent’s folder and tell it: “Configure yourself so that you can’t read files outside this folder.” To check, start a new conversation and ask it to read an unimportant document in another folder. If it reads the document, the block is not working.
+
+[That block does not cover everything](https://code.claude.com/docs/en/permissions): terminal commands and connected services are handled separately. Simply telling the agent in its instructions to stay in the folder helps, but does not prevent it from leaving. The safest option is not to have those files on the computer.
+:::
 
 ## When something goes wrong {#avisos}
 

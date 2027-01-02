@@ -4,13 +4,27 @@ entrada: Qué hay que vigilar cuando los agentes trabajan sin nadie delante: la 
 
 ## Antes de dejarlos solos {#antes}
 
+**Dejar que un agente use los archivos tiene un riesgo para la privacidad.** Lo que lee se envía casi siempre a la empresa que ofrece la IA. Además, elegir una carpeta no lo encierra en ella: según el programa y los [permisos](ayuda:permiso) que se le hayan dado, puede leer otros archivos del ordenador sin preguntar. Para reducir el riesgo:
+
+- Se crea una carpeta solo para el agente, con copias de lo que necesita, y se elige esa al empezar la conversación.
+- No se le dan datos del alumnado, ni en esa carpeta ni en las instrucciones ni en las notas.
+- Si en el ordenador hay documentos con esos datos, conviene usar el agente en otro que no los tenga, o consultarlo antes con el centro.
+
+Después, en la conversación donde se ha creado el agente, se le pide a la IA que revise lo demás:
+
 {{prompt:agente-seguridad}}
 
 Al probar este prompt, la IA avisó de algo fácil de pasar por alto: si el programa está conectado al correo o a la nube, el agente también. Lo que no necesite, se desconecta o se le prohíbe.
 
 En el diario y en esta guía, los agentes leen textos que ha escrito cualquiera, y podrían esconder órdenes. Por eso [escriben solo en su carpeta y no pueden publicar](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0002-agentes-sin-terminal.md): de eso se encarga un programa, después de comprobar el resultado.
 
-Ningún agente debe recibir datos del alumnado, tampoco en las instrucciones ni en las notas.
+::: plegado Para saber más: hasta dónde puede leer un agente {#leer}
+Por ejemplo, en el modo «Auto», en el que trabaja sin pedir permiso a cada paso, Claude Code [puede leer sin preguntar archivos del ordenador que están fuera de la carpeta elegida](https://code.claude.com/docs/en/permission-modes), si no se cambia su configuración.
+
+Para bloquearlo, con la carpeta del agente abierta, se le dice: «Configúrate para no poder leer archivos de fuera de esta carpeta». Para comprobarlo, en una conversación nueva se le pide que lea un documento sin importancia de otra carpeta. Si lo lee, no está bloqueado.
+
+[Ese bloqueo no lo cubre todo](https://code.claude.com/docs/en/permissions): las órdenes de la terminal y los servicios conectados van aparte. Pedirle solo en las instrucciones que no salga de la carpeta ayuda, pero no se lo impide. Lo más seguro es que esos archivos no estén en el ordenador.
+:::
 
 ## Cuando algo falla {#avisos}
 

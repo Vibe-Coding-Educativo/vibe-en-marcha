@@ -4,13 +4,27 @@ entrada: Que hai que vixiar cando os axentes traballan sen ninguén diante: a se
 
 ## Antes de deixalos sós {#antes}
 
+**Deixar que un axente use os ficheiros ten un risco para a privacidade.** O que le envíase case sempre á empresa que ofrece a IA. Ademais, elixir un cartafol non o encerra nel: segundo o programa e os [permisos](ayuda:permiso) que se lle desen, pode ler outros ficheiros do ordenador sen preguntar. Para reducir o risco:
+
+- Créase un cartafol só para o axente, con copias do que precisa, e elíxese ese ao comezar a conversa.
+- Non se lle dan datos do alumnado, nin nese cartafol nin nas instrucións nin nas notas.
+- Se no ordenador hai documentos con eses datos, convén usar o axente noutro que non os teña, ou consultalo antes co centro.
+
+Despois, na conversa onde se creou o axente, pídeselle á IA que revise o demais:
+
 {{prompt:agente-seguridad}}
 
 Ao probar este prompt, a IA avisou de algo que é doado pasar por alto: se o programa ten acceso ao correo ou á nube, o axente tamén o ten. O que non precise, desconéctase ou prohíbeselle usalo.
 
 No diario e nesta guía, os axentes len textos que pode escribir calquera e que poderían agochar ordes. Por iso [só escriben no seu cartafol e non poden publicar](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0002-agentes-sin-terminal.md): diso encárgase un programa, despois de comprobar o resultado.
 
-Ningún axente debe recibir datos do alumnado, tampouco nas instrucións nin nas notas.
+::: plegado Para saber máis: ata onde pode ler un axente {#leer}
+Por exemplo, no modo «Auto», no que traballa sen pedir permiso a cada paso, Claude Code [pode ler sen preguntar ficheiros do ordenador que están fóra do cartafol elixido](https://code.claude.com/docs/en/permission-modes), se non se cambia a súa configuración.
+
+Para bloquealo, co cartafol do axente aberto, díselle: «Configúrate para non poder ler ficheiros de fóra deste cartafol». Para comprobalo, nunha conversa nova pídeselle que lea un documento sen importancia doutro cartafol. Se o le, non está bloqueado.
+
+[Ese bloqueo non o cobre todo](https://code.claude.com/docs/en/permissions): as ordes da terminal e os servizos conectados van á parte. Pedirlle só nas instrucións que non saia do cartafol axuda, pero non llo impide. O máis seguro é que eses ficheiros non estean no ordenador.
+:::
 
 ## Cando algo falla {#avisos}
 
