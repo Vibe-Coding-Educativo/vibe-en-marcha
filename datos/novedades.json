@@ -3,10 +3,18 @@
  "fecha": "2026-12-23",
  "novedades": [
   {
-   "version": "1.11.1",
+   "version": "1.12",
    "fecha": "2027-01-02",
    "ia": true,
    "cambios": [
+    {
+     "pagina": "agentes-equipo.html",
+     "es": "El ejemplo del equipo de agentes del Diario se cuenta ahora con fechas: empezó con siete en noviembre de 2026 y, en enero de 2027, tiene 18.",
+     "ca": "L'exemple de l'equip d'agents del Diario ara s'explica amb dates: va començar amb set el novembre del 2026 i, el gener del 2027, en té 18.",
+     "gl": "O exemplo do equipo de axentes do Diario cóntase agora con datas: comezou con sete en novembro de 2026 e, en xaneiro de 2027, ten 18.",
+     "eu": "Diarioaren agente-taldearen adibidea datekin azaltzen da orain: 2026ko azaroan zazpirekin hasi zen, eta 2027ko urtarrilean 18 ditu.",
+     "en": "The Diario agent team example is now told with dates: it started with seven in November 2026 and, in January 2027, has 18."
+    },
     {
      "pagina": "preguntar-a-documentos.html",
      "es": "Para montar un buscador de documentos propio se nombran ahora programas de ejemplo con los que pedirlo.",

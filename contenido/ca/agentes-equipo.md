@@ -4,7 +4,7 @@ entrada: Quan amb un sol agent no n'hi ha prou, es reparteix la feina entre dive
 
 ## Cada problema indica què cal afegir {#crecer}
 
-Cada nit, una redacció d'agents escriu el [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html). Va començar amb set agents i, set setmanes després, en té 18. Aquests són alguns dels problemes que la van fer créixer:
+Cada nit, una redacció d'agents escriu el [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html). Va començar amb set agents el novembre del 2026 i, el gener del 2027, en té 18. Aquests són alguns dels problemes que la van fer créixer:
 
 - **Un dibuix va sortir amb taques negres i ningú no se l'havia mirat.** Es va afegir [un agent que revisa els dibuixos](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0005-revision-de-dibujos.md), a més d'un programa que comprova els colors i els rètols.
 - **Ningú no vetllava pel compliment de les normes d'estil**, perquè qui revisava les dades ja tenia prou feina. Es va afegir [un corrector](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0083-revision-de-estilo-cada-noche-con-programa-y-con-corrector.md).

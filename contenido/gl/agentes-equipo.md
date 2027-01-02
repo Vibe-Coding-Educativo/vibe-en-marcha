@@ -4,7 +4,7 @@ entrada: Cando cun axente non abonda, repártese o traballo entre varios. O equi
 
 ## Cada problema indica que engadir {#crecer}
 
-O [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) escríbeo cada noite unha redacción de axentes. Comezou con sete e, sete semanas despois, ten 18. Estes son algúns dos problemas que a fixeron medrar:
+O [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) escríbeo cada noite unha redacción de axentes. Comezou con sete en novembro de 2026 e, en xaneiro de 2027, ten 18. Estes son algúns dos problemas que a fixeron medrar:
 
 - **Un debuxo saíu con manchas negras e ninguén o mirara.** Engadiuse [un axente que revisa os debuxos](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0005-revision-de-dibujos.md), ademais dun programa que comproba as cores e os rótulos.
 - **Ninguén vixiaba as normas de estilo**, porque a quen revisaba os datos xa lle chegaba con ese traballo. Engadiuse [un corrector](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0083-revision-de-estilo-cada-noche-con-programa-y-con-corrector.md).

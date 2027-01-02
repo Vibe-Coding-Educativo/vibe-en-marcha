@@ -4,7 +4,7 @@ entrada: When one agent is no longer enough, the work can be shared among severa
 
 ## Each problem shows what to add {#crecer}
 
-A newsroom of agents writes the [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) every night. It started with seven agents and grew to 18 in seven weeks. These are some of the problems that prompted it to grow.
+A newsroom of agents writes the [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) every night. It started with seven agents in November 2026 and, in January 2027, has 18. These are some of the problems that prompted it to grow.
 
 - **An illustration had black blotches and nobody had checked it.** The newsroom added [an agent to review illustrations](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0005-revision-de-dibujos.md), along with a program to check colours and labels.
 - **Nobody checked compliance with the style guide**, because the fact checker already had enough to do. The newsroom added [a copy editor](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0083-revision-de-estilo-cada-noche-con-programa-y-con-corrector.md).

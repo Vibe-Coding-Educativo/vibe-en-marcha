@@ -4,7 +4,7 @@ entrada: Cuando un agente se queda corto, el trabajo se reparte entre varios. El
 
 ## Cada problema indica qué añadir {#crecer}
 
-El [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) lo escribe cada noche una redacción de agentes. Empezó con siete y, siete semanas después, tiene 18. Estos son algunos de los problemas que la hicieron crecer:
+El [Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) lo escribe cada noche una redacción de agentes. Empezó con siete en noviembre de 2026 y, en enero de 2027, tiene 18. Estos son algunos de los problemas que la hicieron crecer:
 
 - **Un dibujo salió con manchas negras y nadie lo había mirado.** Se añadió [un agente que revisa los dibujos](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0005-revision-de-dibujos.md), además de un programa que comprueba los colores y los rótulos.
 - **Nadie vigilaba las normas de estilo**, porque quien revisaba los datos ya tenía bastante. Se añadió [un corrector](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0083-revision-de-estilo-cada-noche-con-programa-y-con-corrector.md).

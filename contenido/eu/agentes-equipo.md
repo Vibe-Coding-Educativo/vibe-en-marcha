@@ -4,7 +4,7 @@ entrada: Agente bakarrarekin nahikoa ez denean, lana hainbat agenteren artean ba
 
 ## Arazo bakoitzak erakusten du zer gehitu {#crecer}
 
-[Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) gauero idazten du agentez osatutako erredakzio batek. Zazpi agenterekin hasi zen, eta zazpi aste geroago 18 ditu. Hauek dira taldea handitu zuten arazoetako batzuk:
+[Diario de IA Educativa](https://diarioiaeducativa.github.io/redaccion.html) gauero idazten du agentez osatutako erredakzio batek. 2026ko azaroan zazpi agenterekin hasi zen, eta 2027ko urtarrilean 18 ditu. Hauek dira taldea handitu zuten arazoetako batzuk:
 
 - **Marrazki bat orban beltzekin atera zen, eta inork ez zuen begiratu.** [Marrazkiak berrikusten dituen agente bat](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0005-revision-de-dibujos.md) gehitu zen, baita koloreak eta errotuluak egiaztatzen dituen programa bat ere.
 - **Inork ez zuen estilo-arauak betetzen ziren begiratzen**, datuak berrikusten zituenak nahikoa lan bazuelako. [Zuzentzaile bat](https://github.com/diarioiaeducativa/periodico/blob/main/docs/adr/0083-revision-de-estilo-cada-noche-con-programa-y-con-corrector.md) gehitu zen.
