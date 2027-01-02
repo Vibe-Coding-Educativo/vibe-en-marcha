@@ -18,7 +18,9 @@ entrada: Jada probatutako aplikazio bat partekatzeko. Tokia hura nork ikusi beha
 ::: paso
 ### Esteka probatzea eman aurretik
 
-Nabigatzailearen leiho pribatu batean eta mugikor batean irekitzen da. Jarduerak agertu eta funtzionatu egin behar du, AArekiko elkarrizketa edo datu pertsonalak erakutsi gabe. Saioa hasteko eskatzen badu, ikasleek ere egin beharko dute.
+**Leiho pribatu** batean probatzen da, hau da, konturik irekita ez duen nabigatzailearen leiho batean: horrela, beste pertsona batek ikusiko duen gauza bera ikusten da. Chromen, ordenagailuan, Ctrl + Maius + N sakatuta irekitzen da (Macen, Komando + Maius + N), eta «ezkutuko leihoa» deitzen zaio. Beste nabigatzaileetan, menuan bilatzen da.
+
+Esteka han itsatsi eta Sartu tekla sakatzen da. Ondoren, mugikor batean ere irekitzen da. Jarduerak agertu eta funtzionatu egin behar du, AArekiko elkarrizketa edo datu pertsonalak erakutsi gabe. Saioa hasteko eskatzen badu, ikasleek ere egin beharko dute.
 :::
 
 ## Beste toki bat aukeratzea
@@ -27,9 +29,9 @@ Nabigatzailearen leiho pribatu batean eta mugikor batean irekitzen da. Jarduerak
 |---|---|---|---|
 | **Gaur talde batekin probatzea** | Aplikazioa sortzeko erabili den txatbotak edo webguneak emandako esteka | Berehalakoa da | Plataforma horren mende dago: baliteke estekarik ez eskaintzea edo irekitzeko kontu bat eskatzea |
 | **Ikastetxeko ikasleek erabiltzea** | Ikasgela birtuala, Moodle edo Classroom adibidez | Ikasgaiko gainerako materialarekin batera geratzen da | Ikasgelarako sarbidea duten pertsonek bakarrik ikusten dute |
-| **Webgune publiko eta iraunkor bat** | [GitHub Pages](github.html) | Doakoa da, eta bertsio guztiak gordetzen ditu | Doako kontuarekin, fitxategiak publikoak dira |
+| **Webgune publiko eta iraunkor bat** | [GitHub Pages](github.html) | Doakoa da, eta aurreko bertsioak gordetzen ditu, haietako batera itzuli behar izanez gero | Doako kontuarekin, fitxategiak publikoak dira |
 | **Webgune publiko bat GitHub erabili gabe** | [Netlify Drop](https://app.netlify.com/drop) | Karpeta arrastatzen da eta esteka bat lortzen da | Kontu batekin sartu behar da: konturik gabe, orriak pasahitza eskatzen du eta ordubete irauten du |
-| **ZIP edo eXeLearning fitxategi bat partekatzea** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Esteka batekin irekitzen da, webgunerik eduki gabe | Fitxategiak toki publiko batean egon behar du, hodei batean adibidez |
+| **Lehendik dagoen ZIP fitxategi bat (hainbat fitxategi bakar batean bilduta) edo eXeLearning fitxategi bat partekatzea** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Barruan dagoena esteka batekin erakusten du, webgunerik eduki gabe | Fitxategiak toki publiko batean egon behar du, hodei batean adibidez |
 
 Beste asko daude, hala nola [Codeberg Pages](https://codeberg.page), irabazi-asmorik gabeko elkarte batena, edo [Cloudflare Pages](https://pages.cloudflare.com). Zalantzarik izanez gero, **urteetan erabiliko den zerbaitetarako, GitHub Pages komeni da**: bertan daude argitaratuta [Vibe Coding Educativoren baliabideen biltegiko](https://vibe-coding-educativo.github.io/app_edu/) aplikazioen erdia baino gehiago.
 
@@ -79,7 +81,7 @@ Berriro sartzean, baliteke aplikazioak gordetakoa ahaztu izana. Gorde behar bada
 ::: plegado Netlify Droprekin argitaratzea {#netlify}
 1. [Netlify Drop](https://app.netlify.com/drop) orrian kontu batekin sartzen da. Konturik gabe, orriak pasahitza eskatzen du eta ordubete igarotakoan ezabatzen da.
 2. Aplikazioaren karpeta arrastatzen da. Fitxategi nagusiak «index.html» izena izan behar du.
-3. Esteka kopiatu eta leiho pribatu batean irekitzen da. Ikusten ez bada, proiektua pribatu gisa dago eta Netlifyn publiko egin behar da.
+3. Esteka kopiatu eta [leiho pribatu](#probar-el-enlace-antes-de-darlo) batean irekitzen da. Ikusten ez bada, proiektua pribatu gisa dago eta Netlifyn publiko egin behar da.
 
 {{captura:netlify-drop.webp|Netlify Drop orria, proiektua arrastatzeko laukiarekin|Netlify Drop: karpeta, ZIPa edo HTML fitxategia laukira arrastatzen da.}}
 
@@ -113,7 +115,7 @@ Aplikazioa lehendik dagoen tokian bertan aldatzen da. Hasieratik berriro argitar
 - **Netlify.** Lehendik dagoen proiektuan sartu eta karpeta berria «Production deploys» ataleko laukira arrastatzen da.
 - **GitHub.** AAri eskatzen zaio, [Orria eguneratzea](github.html#actualizar-la-pagina) ataleko promptarekin.
 
-Ondoren, betiko esteka leiho pribatu batean ireki eta aldaketa agertzen dela egiaztatzen da. Ikasgela birtual batean saioa hasi beharko da. Aurreko bertsioa agertzen bada, [minutu batzuk behar izan ditzake](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
+Ondoren, betiko esteka [leiho pribatu](#probar-el-enlace-antes-de-darlo) batean ireki eta aldaketa agertzen dela egiaztatzen da. Ikasgela birtual batean saioa hasi beharko da. Aurreko bertsioa agertzen bada, [minutu batzuk behar izan ditzake](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
 :::
 
 ## Ikasleen datuekin lan egitea {#datos}
@@ -173,11 +175,11 @@ AEPDk azaltzen duenez, izenaren ordez kode bat duten datuak ere [legeak babestut
 
 ## Pribatutasuna eta kontrola {#privacidad}
 
-Argitaratutako aplikazio bat tokia kudeatzen duen enpresaren edo erakundearen esku geratzen da. **Datu pertsonalik bidaltzen ez badu, arriskua txikia da. Izenak, erantzunak edo notak zerbitzari batera bidaltzen baditu, ikastetxeak baimendutakoa izan behar du**, inoiz ez edozein webgune. Ikasleen datuak behar badira, komeni da aurretik [zer aukera dauden](#datos) ikustea.
+Argitaratutako aplikazio bat tokia kudeatzen duen enpresaren edo erakundearen esku geratzen da. **Datu pertsonalik bidaltzen ez badu, arriskua txikia da. Izenak, erantzunak edo notak zerbitzari batera bidaltzen baditu, ikastetxeak baimendutakoa izan behar du**, inoiz ez edozein webgune. Zerbitzaria datuak jasotzen dituen eta internetera konektatuta dagoen ordenagailu bat da. Ikasleen datuak behar badira, komeni da aurretik [zer aukera dauden](#datos) ikustea.
 
 **Inongo tokiren mende ez egoteko, komeni da beti fitxategien kopia bat ordenagailuan gordetzea.** Enpresak baldintzak aldatzen baditu edo ixten badu, aplikazioa beste toki batera eraman daiteke.
 
-Aplikazioak berak ere datuak bidal ditzake oharkabean, adibidez beste webgune batzuetako letra-tipoak, bideoak edo kontagailuak kargatzean. Argitaratu aurretik, AAri berrikusteko eskatzen zaio:
+Aplikazioak berak ere datuak bidal ditzake oharkabean, adibidez beste webgune batzuetako letra-tipoak, bideoak edo kontagailuak kargatzean. Argitaratu aurretik, AAri berrikusteko eskatzen zaio. AAk gakoak ere bilatzen ditu: zerbitzu bat erabiltzeko pasahitzen antzekoak dira, eta ez dira argitaratu behar.
 
 {{prompt:revisar-privacidad}}
 
@@ -201,7 +203,7 @@ Aplikazioaren oinak adierazi behar du nork egin duen, zer [lizentziarekin](ayuda
 ::: plegado Beste irakasleei ezagutaraztea {#darla-a-conocer-a-otros-docentes}
 [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) komunitateak bere kideen aplikazioak biltzen ditu [baliabideen biltegian](https://vibe-coding-educativo.github.io/app_edu/). [Bi baldintza](https://vibe-coding-educativo.github.io/app_edu/ayuda.html) daude: aplikazioak doakoa izan behar du, ordainpeko bertsiorik gabe, eta haren kodeak [lizentzia irekia](ayuda:licencia) izan behar du. Horregatik, bidali aurretik [lizentzia eta AAren erabilera gehitzen dira](#anadir-la-licencia-y-el-uso-de-ia).
 
-1. Aplikazioa argitaratzen da, eta esteka leiho pribatu batean konturik eskatu gabe irekitzen dela egiaztatzen da.
+1. Aplikazioa argitaratzen da, eta esteka [leiho pribatu](#probar-el-enlace-antes-de-darlo) batean konturik eskatu gabe irekitzen dela egiaztatzen da.
 2. Komunitatearen [Telegram taldean](https://t.me/vceduca) sartzen da.
 3. Esteka [Bot de IA Educativa](https://t.me/IAEducativa_bot) izeneko botari bidaltzen zaio, hori ere Telegramen. Botak aplikazioa irakurri eta haren fitxa prestatzen du.
 4. Fitxa berrikusi eta oniritzia ematen zaio. Orduan argitaratzen da biltegian.

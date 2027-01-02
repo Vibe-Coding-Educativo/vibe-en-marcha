@@ -106,7 +106,7 @@ Se abonda cunha ligazón e se utiliza unha conta persoal de Google, tamén se po
 :::
 
 ::: plegado Os cambios non aparecen na web
-A publicación pode tardar uns minutos, e o navegador pode mostrar a versión anterior. Próbase nunha xanela privada. Se alí tampouco aparecen, pídeselle á IA que comprobe se a última versión está publicada.
+A publicación pode tardar uns minutos, e o navegador pode mostrar a versión anterior. Próbase nunha [xanela privada](publicar.html#probar-el-enlace-antes-de-darlo). Se alí tampouco aparecen, pídeselle á IA que comprobe se a última versión está publicada.
 :::
 
 ## Ao traballar coa IA

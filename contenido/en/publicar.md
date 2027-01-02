@@ -18,7 +18,9 @@ entrada: For sharing an app that has already been tested. The right place depend
 ::: paso
 ### Test the link before sharing it
 
-The link should be opened in a private browser window and on a mobile phone. The activity must appear and work, without showing the conversation with the AI or any personal data. If sign-in is required, students will have to sign in too.
+The link is tested in a **private window**, which is a browser window with no accounts signed in: it shows what another person will see. In Chrome, on a computer, it opens with Ctrl + Shift + N (Command + Shift + N on a Mac) and is called an “Incognito window”. In other browsers, it can be found in the menu.
+
+The link is pasted there, followed by Enter. It is then opened on a mobile phone too. The activity must appear and work, without showing the conversation with the AI or any personal data. If sign-in is required, students will have to sign in too.
 :::
 
 ## Choose another platform
@@ -27,9 +29,9 @@ The link should be opened in a private browser window and on a mobile phone. The
 |---|---|---|---|
 | **A trial with a group today** | The share link from the chatbot or app-building website | Instant | Depends on that platform, which may not offer a link or may require an account to open it |
 | **Access for students at the school** | The virtual classroom, such as Moodle or Classroom | Stays alongside the rest of the course | Visible only to people with access to the course |
-| **A lasting public website** | [GitHub Pages](github.html) | Free, and keeps every version | On a free account, the files are public |
+| **A lasting public website** | [GitHub Pages](github.html) | Free, and keeps previous versions in case one is needed again | On a free account, the files are public |
 | **A public website without GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Dropping the folder generates a link | An account is needed: without one, the page asks for a password and lasts an hour |
-| **Sharing a ZIP or eXeLearning file** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Opens via a link, without needing a website | The file must be hosted somewhere public, such as cloud storage |
+| **Sharing an existing ZIP file (several files bundled into one) or eXeLearning file** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Shows what is inside via a link, without needing a website | The file must be hosted somewhere public, such as cloud storage |
 
 There are many others, such as [Codeberg Pages](https://codeberg.page), run by a non-profit association, or [Cloudflare Pages](https://pages.cloudflare.com). When in doubt, **for something intended to last for years, GitHub Pages is a solid choice**: more than half of the apps in the [Vibe Coding Educativo resource repository](https://vibe-coding-educativo.github.io/app_edu/) are published there.
 
@@ -79,7 +81,7 @@ When it is opened again, the app may have forgotten what it saved. If that needs
 ::: plegado Publishing it with Netlify Drop {#netlify}
 1. [Netlify Drop](https://app.netlify.com/drop) is opened with an account. Without one, the page asks for a password and is deleted after an hour.
 2. The app folder is dragged into the frame. The main file must be called “index.html”.
-3. The link is copied and opened in a private window. If the page does not appear, the project is private and has to be made public in Netlify.
+3. The link is copied and opened in a [private window](#probar-el-enlace-antes-de-darlo). If the page does not appear, the project is private and has to be made public in Netlify.
 
 {{captura:netlify-drop.webp|Netlify Drop page with a frame for dragging the project|Netlify Drop: the folder, ZIP or HTML file is dragged into the frame.}}
 
@@ -113,7 +115,7 @@ The app is changed in the place where it already is. Publishing it again from sc
 - **Netlify.** The existing project is opened and the new folder is dragged into the “Production deploys” area.
 - **GitHub.** The AI is asked to do it, with the prompt in [Update the page](github.html#actualizar-la-pagina).
 
-The usual link is then opened in a private window to check that the change appears. In a virtual classroom, signing in will be necessary. If the previous version appears, [the update may take a few minutes](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
+The usual link is then opened in a [private window](#probar-el-enlace-antes-de-darlo) to check that the change appears. In a virtual classroom, signing in will be necessary. If the previous version appears, [the update may take a few minutes](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
 :::
 
 ## Working with student data {#datos}
@@ -173,11 +175,11 @@ The AEPD also explains that data in which the name has been replaced by a code [
 
 ## Privacy and control {#privacidad}
 
-A published app is in the hands of the company or institution that runs the site. **If it sends no personal data, the risk is small. If it sends names, answers or marks to a server, that server must be one authorised by the school**, never just any website. If student data is needed, it is best to look first at [what options there are](#datos).
+A published app is in the hands of the company or institution that runs the site. **If it sends no personal data, the risk is small. If it sends names, answers or marks to a server, a computer connected to the internet that receives them, that server must be one authorised by the school**, never just any website. If student data is needed, it is best to look first at [what options there are](#datos).
 
 **To avoid depending on any one site, it is advisable to always keep a copy of the files on a computer.** If the company changes its terms or closes, the app can be moved elsewhere.
 
-The app itself can also send data unnoticed, for example when it loads fonts, videos or visitor counters from other websites. Before publishing it, the AI is asked to check:
+The app itself can also send data unnoticed, for example when it loads fonts, videos or visitor counters from other websites. Before publishing it, the AI is asked to check. It also looks for keys, which are like passwords for using a service and must not be published:
 
 {{prompt:revisar-privacidad}}
 
@@ -201,7 +203,7 @@ The app’s footer should state who created it, under which [licence](ayuda:lice
 ::: plegado Share it with other teachers {#darla-a-conocer-a-otros-docentes}
 The [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) community collects its members’ apps in its [resource repository](https://vibe-coding-educativo.github.io/app_edu/). There are [two conditions](https://vibe-coding-educativo.github.io/app_edu/ayuda.html): the app must be free, with no paid versions, and its code must have an [open licence](ayuda:licencia). For this reason, [the licence and AI-use declaration are added](#anadir-la-licencia-y-el-uso-de-ia) before submitting it.
 
-1. The app is published and the link is checked in a private window: it should open without asking for an account.
+1. The app is published and the link is checked in a [private window](#probar-el-enlace-antes-de-darlo): it should open without asking for an account.
 2. The next step is joining the community’s [Telegram group](https://t.me/vceduca).
 3. The link is sent to the [Bot de IA Educativa](https://t.me/IAEducativa_bot), also on Telegram. The bot reads the app and prepares its entry.
 4. The entry is reviewed and approved. It is then published in the repository.

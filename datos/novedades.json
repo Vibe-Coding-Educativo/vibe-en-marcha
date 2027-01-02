@@ -9,6 +9,14 @@
    "cambios": [
     {
      "pagina": "publicar.html",
+     "es": "«Dónde publicar» explica cómo abrir una ventana privada para probar el enlace, y aclara qué son un servidor, las claves y un archivo ZIP.",
+     "ca": "«On publicar» explica com obrir una finestra privada per provar l'enllaç, i aclareix què són un servidor, les claus i un fitxer ZIP.",
+     "gl": "«Onde publicar» explica como abrir unha xanela privada para probar a ligazón, e aclara que son un servidor, as claves e un ficheiro ZIP.",
+     "eu": "«Non argitaratu» orriak azaltzen du nola ireki leiho pribatu bat esteka probatzeko, eta argitzen du zer diren zerbitzaria, gakoak eta ZIP fitxategia.",
+     "en": "“Where to publish” explains how to open a private window to test the link, and clarifies what a server, keys and a ZIP file are."
+    },
+    {
+     "pagina": "publicar.html",
      "es": "En «Dónde publicar», la revisión de los datos que pide y envía la aplicación aparece ahora antes de subirla, con un enlace al prompt de ejemplo.",
      "ca": "A «On publicar», la revisió de les dades que demana i envia l'aplicació apareix ara abans de pujar-la, amb un enllaç al prompt d'exemple.",
      "gl": "En «Onde publicar», a revisión dos datos que pide e envía a aplicación aparece agora antes de subila, cunha ligazón ao prompt de exemplo.",

@@ -106,7 +106,7 @@ Esteka bat nahikoa bada eta Googleren kontu pertsonal bat erabiltzen bada, [Goog
 :::
 
 ::: plegado Aldaketak ez dira webgunean agertzen
-Argitaratzeko minutu batzuk behar izan daitezke, eta nabigatzaileak aurreko bertsioa erakuts dezake. Leiho pribatu batean probatzen da. Han ere agertzen ez badira, AAri eskatzen zaio azken bertsioa argitaratuta dagoen egiaztatzeko.
+Argitaratzeko minutu batzuk behar izan daitezke, eta nabigatzaileak aurreko bertsioa erakuts dezake. [Leiho pribatu](publicar.html#probar-el-enlace-antes-de-darlo) batean probatzen da. Han ere agertzen ez badira, AAri eskatzen zaio azken bertsioa argitaratuta dagoen egiaztatzeko.
 :::
 
 ## AArekin lan egitean

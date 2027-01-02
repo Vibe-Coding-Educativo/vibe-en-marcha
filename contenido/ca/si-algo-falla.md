@@ -106,7 +106,7 @@ Si n'hi ha prou amb un enllaç i es fa servir un compte personal de Google, tamb
 :::
 
 ::: plegado Els canvis no apareixen a la web
-La publicació pot trigar uns minuts, i el navegador pot mostrar la versió anterior. Es prova en una finestra privada. Si allà tampoc no apareixen, es demana a la IA que comprovi si l'última versió està publicada.
+La publicació pot trigar uns minuts, i el navegador pot mostrar la versió anterior. Es prova en una [finestra privada](publicar.html#probar-el-enlace-antes-de-darlo). Si allà tampoc no apareixen, es demana a la IA que comprovi si l'última versió està publicada.
 :::
 
 ## En treballar amb la IA

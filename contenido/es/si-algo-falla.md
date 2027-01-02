@@ -106,7 +106,7 @@ Si basta con un enlace y se utiliza una cuenta personal de Google, también se p
 :::
 
 ::: plegado Los cambios no aparecen en la web
-La publicación puede tardar unos minutos, y el navegador puede mostrar la versión anterior. Se prueba en una ventana privada. Si allí tampoco aparecen, se le pide a la IA que compruebe si la última versión está publicada.
+La publicación puede tardar unos minutos, y el navegador puede mostrar la versión anterior. Se prueba en una [ventana privada](publicar.html#probar-el-enlace-antes-de-darlo). Si allí tampoco aparecen, se le pide a la IA que compruebe si la última versión está publicada.
 :::
 
 ## Al trabajar con la IA

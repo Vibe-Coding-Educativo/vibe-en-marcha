@@ -106,7 +106,7 @@ If a link is enough and a personal Google account is being used, another option 
 :::
 
 ::: plegado Changes do not appear on the website
-Publishing can take a few minutes, and the browser may still show the older version. The page can be tested in a private window. If the changes are still missing, the AI can check whether the latest version has been published.
+Publishing can take a few minutes, and the browser may still show the older version. The page can be tested in a [private window](publicar.html#probar-el-enlace-antes-de-darlo). If the changes are still missing, the AI can check whether the latest version has been published.
 :::
 
 ## When working with the AI

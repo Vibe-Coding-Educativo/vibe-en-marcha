@@ -18,7 +18,9 @@ entrada: Para compartir unha aplicación xa probada. O sitio depende de quen ten
 ::: paso
 ### Probar a ligazón antes de dala
 
-Ábrese nunha xanela privada do navegador e nun móbil. Ten que aparecer a actividade e funcionar, sen mostrar a conversa coa IA nin datos persoais. Se pide iniciar sesión, o alumnado tamén terá que facelo.
+Próbase nunha **xanela privada**, que é unha xanela do navegador sen as contas abertas: así vese o mesmo que verá outra persoa. En Chrome, no ordenador, ábrese con Ctrl + Maiúsculas + N (Comando + Maiúsculas + N en Mac) e chámase «xanela de incógnito». Noutros navegadores, búscase no menú.
+
+Pégase alí a ligazón e prémese Intro. Despois ábrese tamén nun móbil. Ten que aparecer a actividade e funcionar, sen mostrar a conversa coa IA nin datos persoais. Se pide iniciar sesión, o alumnado tamén terá que facelo.
 :::
 
 ## Elixir outro sitio
@@ -27,9 +29,9 @@ entrada: Para compartir unha aplicación xa probada. O sitio depende de quen ten
 |---|---|---|---|
 | **Probala hoxe cun grupo** | A ligazón para compartir do chatbot ou da web onde se creou | É inmediato | Depende desa plataforma: pode non ofrecela ou pedir unha conta para abrila |
 | **Que a use o alumnado do centro** | A aula virtual, como Moodle ou Classroom | Queda xunto ao resto da materia | Só a ven as persoas con acceso á aula |
-| **Unha web pública e duradeira** | [GitHub Pages](github.html) | É gratis, e garda todas as versións | Coa conta gratuíta, os ficheiros son públicos |
+| **Unha web pública e duradeira** | [GitHub Pages](github.html) | É gratis, e garda as versións anteriores, por se hai que volver a unha | Coa conta gratuíta, os ficheiros son públicos |
 | **Unha web pública sen utilizar GitHub** | [Netlify Drop](https://app.netlify.com/drop) | Arrástrase o cartafol e obtense unha ligazón | Hai que entrar cunha conta: sen ela, a páxina pide un contrasinal e dura unha hora |
-| **Compartir un ficheiro ZIP ou de eXeLearning** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Ábrese cunha ligazón, sen ter unha web | O ficheiro debe estar nun sitio público, como unha nube |
+| **Compartir un ficheiro ZIP (varios ficheiros reunidos nun) ou de eXeLearning que xa se ten** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Mostra o que hai dentro cunha ligazón, sen ter unha web | O ficheiro debe estar nun sitio público, como unha nube |
 
 Hai moitos máis, como [Codeberg Pages](https://codeberg.page), dunha asociación sen ánimo de lucro, ou [Cloudflare Pages](https://pages.cloudflare.com). Ante a dúbida, **para algo que se vai utilizar durante anos convén GitHub Pages**: é onde están publicadas máis da metade das aplicacións do [repositorio de recursos de Vibe Coding Educativo](https://vibe-coding-educativo.github.io/app_edu/).
 
@@ -79,7 +81,7 @@ Ao volver entrar, a aplicación pode ter esquecido o que gardou. Se fai falta co
 ::: plegado Publicala con Netlify Drop {#netlify}
 1. Éntrase en [Netlify Drop](https://app.netlify.com/drop) cunha conta. Sen ela, a páxina pide un contrasinal e bórrase ao cabo dunha hora.
 2. Arrástrase o cartafol da aplicación. O ficheiro principal debe chamarse «index.html».
-3. Cópiase a ligazón e ábrese nunha xanela privada. Se non se ve, o proxecto está como privado e hai que facelo público en Netlify.
+3. Cópiase a ligazón e ábrese nunha [xanela privada](#probar-el-enlace-antes-de-darlo). Se non se ve, o proxecto está como privado e hai que facelo público en Netlify.
 
 {{captura:netlify-drop.webp|Páxina de Netlify Drop cun recadro para arrastrar o proxecto|Netlify Drop: o cartafol, o ZIP ou o ficheiro HTML arrástrase ao recadro.}}
 
@@ -113,7 +115,7 @@ Cámbiase a aplicación dentro do sitio onde xa está. Se se publica outra vez d
 - **Netlify.** Éntrase no proxecto que xa existe e arrástrase o cartafol novo ao recadro de «Production deploys».
 - **GitHub.** Pídeselle á IA, co prompt de [Actualizar a páxina](github.html#actualizar-la-pagina).
 
-Despois ábrese a ligazón de sempre nunha xanela privada e compróbase que aparece o cambio. Nunha aula virtual haberá que iniciar sesión. Se sae a versión anterior, [pode tardar uns minutos](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
+Despois ábrese a ligazón de sempre nunha [xanela privada](#probar-el-enlace-antes-de-darlo) e compróbase que aparece o cambio. Nunha aula virtual haberá que iniciar sesión. Se sae a versión anterior, [pode tardar uns minutos](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
 :::
 
 ## Traballar con datos do alumnado {#datos}
@@ -173,11 +175,11 @@ A AEPD tamén explica que os datos nos que o nome se cambiou por un código [seg
 
 ## Privacidade e control {#privacidad}
 
-Unha aplicación publicada queda en mans da empresa ou da institución que xestiona o sitio. **Se non envía datos persoais, o risco é pequeno. Se envía nomes, respostas ou notas a un servidor, ten que ser un autorizado polo centro**, nunca unha web calquera. Se fan falta datos do alumnado, convén ver antes [que opcións hai](#datos).
+Unha aplicación publicada queda en mans da empresa ou da institución que xestiona o sitio. **Se non envía datos persoais, o risco é pequeno. Se envía nomes, respostas ou notas a un servidor, un ordenador conectado a internet que os recibe, ten que ser un autorizado polo centro**, nunca unha web calquera. Se fan falta datos do alumnado, convén ver antes [que opcións hai](#datos).
 
 **Para non depender de ningún sitio, convén gardar sempre unha copia dos ficheiros no ordenador.** Se a empresa cambia as condicións ou pecha, a aplicación pódese levar a outro lugar.
 
-A propia aplicación tamén pode enviar datos sen que se note, por exemplo ao cargar tipos de letra, vídeos ou contadores doutras webs. Antes de publicala, pídeselle á IA que o revise:
+A propia aplicación tamén pode enviar datos sen que se note, por exemplo ao cargar tipos de letra, vídeos ou contadores doutras webs. Antes de publicala, pídeselle á IA que o revise. Tamén busca claves, que son como contrasinais para usar un servizo e non deben publicarse:
 
 {{prompt:revisar-privacidad}}
 
@@ -201,7 +203,7 @@ O pé da aplicación debe dicir quen a fixo, con que [licenza](ayuda:licencia) s
 ::: plegado Dala a coñecer a outros docentes {#darla-a-conocer-a-otros-docentes}
 A comunidade [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) reúne aplicacións dos seus membros no seu [repositorio de recursos](https://vibe-coding-educativo.github.io/app_edu/). Hai [dúas condicións](https://vibe-coding-educativo.github.io/app_edu/ayuda.html): que a aplicación sexa gratuíta, sen versións de pagamento, e que o seu código teña unha [licenza aberta](ayuda:licencia). Por iso, antes de enviala [engádense a licenza e o uso de IA](#anadir-la-licencia-y-el-uso-de-ia).
 
-1. Publícase a aplicación e compróbase que a ligazón se abre nunha xanela privada, sen pedir unha conta.
+1. Publícase a aplicación e compróbase que a ligazón se abre nunha [xanela privada](#probar-el-enlace-antes-de-darlo), sen pedir unha conta.
 2. Éntrase no [grupo de Telegram](https://t.me/vceduca) da comunidade.
 3. Envíase a ligazón ao [Bot de IA Educativa](https://t.me/IAEducativa_bot), tamén en Telegram. O bot le a aplicación e prepara a súa ficha.
 4. Revísase a ficha e dáselle o visto e prace. Entón publícase no repositorio.

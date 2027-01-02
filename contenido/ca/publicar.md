@@ -18,7 +18,9 @@ entrada: Per compartir una aplicació ja provada. El lloc depèn de qui l'ha de 
 ::: paso
 ### Provar l'enllaç abans de donar-lo
 
-S'obre en una finestra privada del navegador i en un mòbil. Ha d'aparèixer l'activitat i funcionar, sense mostrar la conversa amb la IA ni dades personals. Si demana iniciar sessió, l'alumnat també ho haurà de fer.
+Es prova en una **finestra privada**, que és una finestra del navegador sense els comptes oberts: així es veu el mateix que veurà una altra persona. A Chrome, a l'ordinador, s'obre amb Ctrl + Majúscules + N (Ordre + Majúscules + N a Mac) i s'anomena «finestra d'incògnit». En altres navegadors, es busca al menú.
+
+S'hi enganxa l'enllaç i es prem Retorn. Després s'obre també en un mòbil. Ha d'aparèixer l'activitat i funcionar, sense mostrar la conversa amb la IA ni dades personals. Si demana iniciar sessió, l'alumnat també ho haurà de fer.
 :::
 
 ## Triar un altre lloc
@@ -27,9 +29,9 @@ S'obre en una finestra privada del navegador i en un mòbil. Ha d'aparèixer l'a
 |---|---|---|---|
 | **Provar-la avui amb un grup** | L'enllaç que dona el xatbot o la web per compartir l'aplicació | És immediat | Depèn d'aquella plataforma: pot no oferir-lo o demanar un compte per obrir-la |
 | **Que la faci servir l'alumnat del centre** | L'aula virtual, com Moodle o Classroom | Queda al costat de la resta de l'assignatura | Només la veuen les persones amb accés a l'aula |
-| **Una web pública i duradora** | [GitHub Pages](github.html) | És gratuït, i guarda totes les versions | Amb el compte gratuït, els fitxers són públics |
+| **Una web pública i duradora** | [GitHub Pages](github.html) | És gratuït, i guarda les versions anteriors, per si cal tornar a una | Amb el compte gratuït, els fitxers són públics |
 | **Una web pública sense fer servir GitHub** | [Netlify Drop](https://app.netlify.com/drop) | S'arrossega la carpeta i s'obté un enllaç | Cal entrar amb un compte: sense, la pàgina demana una contrasenya i dura una hora |
-| **Compartir un fitxer ZIP o d'eXeLearning** | [Visor Web-ZIP](https://visor-webzip.github.io/) | S'obre amb un enllaç, sense tenir una web | El fitxer ha de ser en un lloc públic, com un núvol |
+| **Compartir un fitxer ZIP (diversos fitxers reunits en un) o d'eXeLearning que ja es té** | [Visor Web-ZIP](https://visor-webzip.github.io/) | Mostra el que hi ha a dins amb un enllaç, sense tenir una web | El fitxer ha de ser en un lloc públic, com un núvol |
 
 N'hi ha molts més, com [Codeberg Pages](https://codeberg.page), d'una associació sense ànim de lucre, o [Cloudflare Pages](https://pages.cloudflare.com). En cas de dubte, **per a una aplicació que es farà servir durant anys convé GitHub Pages**: és on hi ha publicades més de la meitat de les aplicacions del [repositori de recursos de Vibe Coding Educativo](https://vibe-coding-educativo.github.io/app_edu/).
 
@@ -79,7 +81,7 @@ En tornar-hi a entrar, l'aplicació pot haver oblidat el que va desar. Si cal co
 ::: plegado Publicar-la amb Netlify Drop {#netlify}
 1. S'entra a [Netlify Drop](https://app.netlify.com/drop) amb un compte. Sense, la pàgina demana una contrasenya i s'esborra al cap d'una hora.
 2. S'arrossega la carpeta de l'aplicació. El fitxer principal s'ha de dir «index.html».
-3. Es copia l'enllaç i s'obre en una finestra privada. Si no es veu, el projecte està com a privat i cal fer-lo públic a Netlify.
+3. Es copia l'enllaç i s'obre en una [finestra privada](#probar-el-enlace-antes-de-darlo). Si no es veu, el projecte està com a privat i cal fer-lo públic a Netlify.
 
 {{captura:netlify-drop.webp|Pàgina de Netlify Drop amb un requadre per arrossegar-hi el projecte|Netlify Drop: la carpeta, el ZIP o el fitxer HTML s'arrossega al requadre.}}
 
@@ -113,7 +115,7 @@ Es canvia l'aplicació dins del lloc on ja és. Si es torna a publicar des del p
 - **Netlify.** S'entra al projecte que ja existeix i s'arrossega la carpeta nova al requadre de «Production deploys».
 - **GitHub.** Es demana a la IA, amb el prompt d'[Actualitzar la pàgina](github.html#actualizar-la-pagina).
 
-Després s'obre l'enllaç de sempre en una finestra privada i es comprova que apareix el canvi. En una aula virtual caldrà iniciar sessió. Si surt la versió anterior, [pot trigar uns minuts](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
+Després s'obre l'enllaç de sempre en una [finestra privada](#probar-el-enlace-antes-de-darlo) i es comprova que apareix el canvi. En una aula virtual caldrà iniciar sessió. Si surt la versió anterior, [pot trigar uns minuts](si-algo-falla.html#los-cambios-no-aparecen-en-la-web).
 :::
 
 ## Treballar amb dades de l'alumnat {#datos}
@@ -173,11 +175,11 @@ L'AEPD també explica que les dades en què el nom s'ha canviat per un codi [con
 
 ## Privacitat i control {#privacidad}
 
-Una aplicació publicada queda en mans de l'empresa o la institució que gestiona el lloc. **Si no envia dades personals, el risc és petit. Si envia noms, respostes o notes a un servidor, ha de ser un d'autoritzat pel centre**, mai una web qualsevol. Si calen dades de l'alumnat, convé veure abans [quines opcions hi ha](#datos).
+Una aplicació publicada queda en mans de l'empresa o la institució que gestiona el lloc. **Si no envia dades personals, el risc és petit. Si envia noms, respostes o notes a un servidor, un ordinador connectat a internet que els rep, ha de ser un d'autoritzat pel centre**, mai una web qualsevol. Si calen dades de l'alumnat, convé veure abans [quines opcions hi ha](#datos).
 
 **Per no dependre de cap lloc, convé desar sempre una còpia dels fitxers a l'ordinador.** Si l'empresa canvia les condicions o tanca, l'aplicació es pot portar a un altre lloc.
 
-La mateixa aplicació també pot enviar dades sense que es noti, per exemple en carregar tipus de lletra, vídeos o comptadors d'altres webs. Abans de publicar-la, es demana a la IA que ho revisi:
+La mateixa aplicació també pot enviar dades sense que es noti, per exemple en carregar tipus de lletra, vídeos o comptadors d'altres webs. Abans de publicar-la, es demana a la IA que ho revisi. També busca claus, que són com contrasenyes per fer servir un servei i no s'han de publicar:
 
 {{prompt:revisar-privacidad}}
 
@@ -201,7 +203,7 @@ El peu de l'aplicació ha de dir qui l'ha feta, amb quina [llicència](ayuda:lic
 ::: plegado Donar-la a conèixer a altres docents {#darla-a-conocer-a-otros-docentes}
 La comunitat [Vibe Coding Educativo](https://vibe-coding-educativo.github.io/) reuneix aplicacions dels seus membres al seu [repositori de recursos](https://vibe-coding-educativo.github.io/app_edu/). Hi ha [dues condicions](https://vibe-coding-educativo.github.io/app_edu/ayuda.html): que l'aplicació sigui gratuïta, sense versions de pagament, i que el seu codi tingui una [llicència oberta](ayuda:licencia). Per això, abans d'enviar-la s'hi [afegeixen la llicència i l'ús d'IA](#anadir-la-licencia-y-el-uso-de-ia).
 
-1. Es publica l'aplicació i es comprova que l'enllaç s'obre en una finestra privada, sense demanar cap compte.
+1. Es publica l'aplicació i es comprova que l'enllaç s'obre en una [finestra privada](#probar-el-enlace-antes-de-darlo), sense demanar cap compte.
 2. S'entra al [grup de Telegram](https://t.me/vceduca) de la comunitat.
 3. S'envia l'enllaç al [Bot de IA Educativa](https://t.me/IAEducativa_bot), també a Telegram. El bot llegeix l'aplicació i en prepara la fitxa.
 4. Es revisa la fitxa i s'hi dona el vistiplau. Aleshores es publica al repositori.
