@@ -18,7 +18,7 @@ Tamén serve para preguntar directamente. Díselle ao axente «Que din as normas
 
 ## Como pedirllo á IA {#pedir}
 
-Nun programa que traballe [no ordenador](paso-3.html), escríbese: **«Quero montar un RAG cos meus documentos»**, e dise onde están. Non fai falta movelos nin reunilos: poden estar nun cartafol ou en varios. A IA pregunta o que necesite, prepárao e explica como se utiliza.
+Pídese nun programa que traballe [no ordenador](paso-3.html): por exemplo, Antigravity, ChatGPT (na parte de **Codex**) ou Claude (na lapela **Code**, con subscrición de pago). Escríbese: **«Quero montar un RAG cos meus documentos»**, e dise onde están. Non fai falta movelos nin reunilos: poden estar nun cartafol ou en varios. A IA pregunta o que necesite, prepárao e explica como se utiliza.
 
 Cando estea feito, pódeselle dicir: «Consúltao sempre que traballes comigo». E se se engaden documentos: «Pon ao día o RAG».
 

@@ -8,6 +8,14 @@
    "ia": true,
    "cambios": [
     {
+     "pagina": "preguntar-a-documentos.html",
+     "es": "Para montar un buscador de documentos propio se nombran ahora programas de ejemplo con los que pedirlo.",
+     "ca": "Per muntar un cercador de documents propi ara s'anomenen programes d'exemple amb què demanar-ho.",
+     "gl": "Para montar un buscador de documentos propio nómbranse agora programas de exemplo cos que pedilo.",
+     "eu": "Dokumentuen bilatzaile propioa muntatzeko, orain adibide gisa programa batzuk aipatzen dira, horiei eskatzeko.",
+     "en": "The page on building your own document search now names example programs where you can ask for it."
+    },
+    {
      "pagina": "publicar.html",
      "es": "«Dónde publicar» explica cómo abrir una ventana privada para probar el enlace, y aclara qué son un servidor, las claves y un archivo ZIP.",
      "ca": "«On publicar» explica com obrir una finestra privada per provar l'enllaç, i aclareix què són un servidor, les claus i un fitxer ZIP.",

@@ -18,7 +18,7 @@ Zuzenean galdetzeko ere balio du. Agenteari «Zer diote arauek txangoetako mugik
 
 ## Nola eskatu AAri {#pedir}
 
-[Ordenagailuan](paso-3.html) lan egiten duen programa batean, hau idazten da: **«RAG bat muntatu nahi dut nire dokumentuekin»**, eta non dauden esaten da. Ez da beharrezkoa lekuz aldatzea edo biltzea: karpeta batean edo batzuetan egon daitezke. AAk behar duena galdetzen du, RAGa prestatzen du eta nola erabiltzen den azaltzen du.
+[Ordenagailuan](paso-3.html) lan egiten duen programa batean eskatzen da: adibidez, Antigravity, ChatGPT (**Codex** atalean) edo Claude (**Code** fitxan, ordainpeko harpidetzarekin). Hau idazten da: **«RAG bat muntatu nahi dut nire dokumentuekin»**, eta non dauden esaten da. Ez da beharrezkoa lekuz aldatzea edo biltzea: karpeta batean edo batzuetan egon daitezke. AAk behar duena galdetzen du, RAGa prestatzen du eta nola erabiltzen den azaltzen du.
 
 Eginda dagoenean, hau esan dakioke: «Kontsultatu nirekin lan egiten duzun guztietan». Eta dokumentuak gehitzen badira: «Eguneratu RAGa».
 

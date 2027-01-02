@@ -18,7 +18,7 @@ También sirve para preguntar directamente. Se le dice al agente «¿Qué dicen 
 
 ## Cómo pedírselo a la IA {#pedir}
 
-En un programa que trabaje [en el ordenador](paso-3.html), se escribe: **«Quiero montar un RAG con mis documentos»**, y se dice dónde están. No hace falta moverlos ni reunirlos: pueden estar en una carpeta o en varias. La IA pregunta lo que necesite, lo prepara y explica cómo se utiliza.
+Se pide en un programa que trabaje [en el ordenador](paso-3.html): por ejemplo, Antigravity, ChatGPT (en la parte de **Codex**) o Claude (en la pestaña **Code**, con suscripción de pago). Se escribe: **«Quiero montar un RAG con mis documentos»**, y se dice dónde están. No hace falta moverlos ni reunirlos: pueden estar en una carpeta o en varias. La IA pregunta lo que necesite, lo prepara y explica cómo se utiliza.
 
 Cuando esté hecho, se le puede decir: «Consúltalo siempre que trabajes conmigo». Y si se añaden documentos: «Pon al día el RAG».
 

@@ -18,7 +18,7 @@ També serveix per preguntar directament. Es diu a l'agent «Què diuen les norm
 
 ## Com demanar-lo a la IA {#pedir}
 
-En un programa que treballi [a l'ordinador](paso-3.html), s'escriu: **«Vull muntar un RAG amb els meus documents»**, i es diu on són. No cal moure'ls ni reunir-los: poden ser en una carpeta o en diverses. La IA pregunta el que necessiti, el prepara i explica com es fa servir.
+Es demana en un programa que treballi [a l'ordinador](paso-3.html): per exemple, Antigravity, ChatGPT (a l'apartat de **Codex**) o Claude (a la pestanya **Code**, amb subscripció de pagament). S'escriu: **«Vull muntar un RAG amb els meus documents»**, i es diu on són. No cal moure'ls ni reunir-los: poden ser en una carpeta o en diverses. La IA pregunta el que necessiti, el prepara i explica com es fa servir.
 
 Quan estigui fet, se li pot dir: «Consulta'l sempre que treballis amb mi». I si s'afegeixen documents: «Posa al dia el RAG».
 

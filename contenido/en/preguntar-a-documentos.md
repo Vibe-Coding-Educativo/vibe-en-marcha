@@ -18,7 +18,7 @@ It can also be used to ask questions directly. The agent is asked “What do the
 
 ## How to ask the AI for one {#pedir}
 
-In a program that works [on the computer](paso-3.html), type: **“I want to set up a RAG with my documents”**, and say where they are. There is no need to move them or gather them together: they can be in one folder or in several. The AI asks for whatever it needs, sets it up and explains how to use it.
+Ask in a program that works [on the computer](paso-3.html): for example, Antigravity, ChatGPT (in the **Codex** section) or Claude (in the **Code** tab, with a paid subscription). Type: **“I want to set up a RAG with my documents”**, and say where they are. There is no need to move them or gather them together: they can be in one folder or in several. The AI asks for whatever it needs, sets it up and explains how to use it.
 
 Once it is ready, the AI can be told: “Consult it whenever you work with me.” And if documents are added: “Update the RAG.”
 
